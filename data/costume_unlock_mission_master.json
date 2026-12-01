@@ -8,6 +8,10 @@
     "MissionCode": 910020101
   },
   {
+    "CostumeCode": 100202,
+    "MissionCode": 910020201
+  },
+  {
     "CostumeCode": 100301,
     "MissionCode": 910030101
   },
@@ -46,6 +50,10 @@
   {
     "CostumeCode": 101501,
     "MissionCode": 910150101
+  },
+  {
+    "CostumeCode": 101502,
+    "MissionCode": 910150201
   },
   {
     "CostumeCode": 101601,
@@ -94,6 +102,10 @@
   {
     "CostumeCode": 102901,
     "MissionCode": 910290101
+  },
+  {
+    "CostumeCode": 102902,
+    "MissionCode": 910290201
   },
   {
     "CostumeCode": 103101,
@@ -146,5 +158,9 @@
   {
     "CostumeCode": 104501,
     "MissionCode": 910450101
+  },
+  {
+    "CostumeCode": 104502,
+    "MissionCode": 910450201
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "Id": 100011,
+    "TabCode": 10001,
+    "SortOrder": 1,
+    "RewardItemType": 2,
+    "RewardItemId": 200000004,
+    "RewardAmount": 0
+  },
+  {
+    "Id": 100012,
+    "TabCode": 10001,
+    "SortOrder": 2,
+    "RewardItemType": 8,
+    "RewardItemId": 8800101,
+    "RewardAmount": 0
+  },
+  {
+    "Id": 100013,
+    "TabCode": 10001,
+    "SortOrder": 3,
+    "RewardItemType": 8,
+    "RewardItemId": 72100012,
+    "RewardAmount": 0
+  },
+  {
     "Id": 300011,
     "TabCode": 30001,
     "SortOrder": 1,

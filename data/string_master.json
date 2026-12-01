@@ -2540,6 +2540,10 @@
     "Text": "{0}に開放されます。"
   },
   {
+    "Key": "EVENT_PORTAL_SUB_TAB_TRANSITION_BUTTON_IDLE_EVENT",
+    "Text": "移動する"
+  },
+  {
     "Key": "EVENT_PORTAL_SUB_TAB_TRANSITION_BUTTON_NEWS",
     "Text": "確認する"
   },
@@ -5940,8 +5944,16 @@
     "Text": "{0}が不足しているため、続けて対局ができません"
   },
   {
+    "Key": "RANKMATCH_RESULT_DATE_CHANGED_GUIDE_MESSAGE",
+    "Text": "日付が変わったため、「終了」を押してください。"
+  },
+  {
     "Key": "RANKMATCH_RESULT_MATCHMAKING_CANCEL_BUTTON",
     "Text": "取り消し"
+  },
+  {
+    "Key": "RANKMATCH_RESULT_MATCHMAKING_TIMEOUT_GUIDE_MESSAGE",
+    "Text": "マッチングがタイムアウトしました。"
   },
   {
     "Key": "RANKMATCH_ROOM_DIVA_INFO_TEXT",
@@ -6213,7 +6225,7 @@
   },
   {
     "Key": "SHOP_AD_WATCH_UNABLE_MESSAGE",
-    "Text": "PCアプリ／ブラウザ版では「広告を見る」を利用できません。\nスマートフォンアプリからお試しください。"
+    "Text": "PCアプリでは「広告を見る」を利用できません。\nスマートフォンアプリからお試しください。"
   },
   {
     "Key": "SHOP_AD_WATCH_UNABLE_TITLE",

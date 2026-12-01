@@ -150,6 +150,21 @@
     "Priority": 11
   },
   {
+    "Code": 110020201,
+    "AdvFileName": "110020201",
+    "CharacterCode": 1002,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_100202",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "クリスマスは特別な装いで",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910020201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
+  },
+  {
     "Code": 110030001,
     "AdvFileName": "110030001",
     "CharacterCode": 1003,
@@ -898,6 +913,21 @@
     "ScheduleCode": "",
     "ChapterCode": 0,
     "Priority": 11
+  },
+  {
+    "Code": 110150201,
+    "AdvFileName": "110150201",
+    "CharacterCode": 1015,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_101502",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "ドキドキのクリスマスを、一緒に！",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910150201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
   },
   {
     "Code": 110160001,
@@ -1798,6 +1828,21 @@
     "ScheduleCode": "",
     "ChapterCode": 0,
     "Priority": 11
+  },
+  {
+    "Code": 110290201,
+    "AdvFileName": "110290201",
+    "CharacterCode": 1029,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_102902",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "デートじゃないよ♡",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910290201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
   },
   {
     "Code": 110310001,
@@ -2773,5 +2818,20 @@
     "ScheduleCode": "",
     "ChapterCode": 0,
     "Priority": 11
+  },
+  {
+    "Code": 110450201,
+    "AdvFileName": "110450201",
+    "CharacterCode": 1045,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_104502",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "遊園地に行きたいだけやから！",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910450201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
   }
 ]

@@ -31,6 +31,37 @@
     "ResetType": 0
   },
   {
+    "Code": 210001,
+    "ButtonSettings": [
+      {
+        "ButtonIndex": 1,
+        "ConsumeItemCode": 100000001,
+        "ConsumeCount": 300,
+        "CommonTicketCode": 200000004,
+        "CommonTicketCount": 1,
+        "TimesA": 1,
+        "TimesB": 0,
+        "LimittedTime": 0,
+        "AnnotationType": 0,
+        "IsHighlighted": false
+      },
+      {
+        "ButtonIndex": 2,
+        "ConsumeItemCode": 100000001,
+        "ConsumeCount": 3000,
+        "CommonTicketCode": 200000004,
+        "CommonTicketCount": 10,
+        "TimesA": 10,
+        "TimesB": 0,
+        "LimittedTime": 0,
+        "AnnotationType": 0,
+        "IsHighlighted": false
+      }
+    ],
+    "LotteryRateCode": 210001,
+    "ResetType": 0
+  },
+  {
     "Code": 430001,
     "ButtonSettings": [
       {
@@ -47,6 +78,49 @@
       }
     ],
     "LotteryRateCode": 430001,
+    "ResetType": 0
+  },
+  {
+    "Code": 510001,
+    "ButtonSettings": [
+      {
+        "ButtonIndex": 1,
+        "ConsumeItemCode": 100000001,
+        "ConsumeCount": 300,
+        "CommonTicketCode": 0,
+        "CommonTicketCount": 0,
+        "TimesA": 1,
+        "TimesB": 0,
+        "LimittedTime": 0,
+        "AnnotationType": 0,
+        "IsHighlighted": false
+      },
+      {
+        "ButtonIndex": 2,
+        "ConsumeItemCode": 100000001,
+        "ConsumeCount": 3000,
+        "CommonTicketCode": 0,
+        "CommonTicketCount": 0,
+        "TimesA": 10,
+        "TimesB": 0,
+        "LimittedTime": 0,
+        "AnnotationType": 0,
+        "IsHighlighted": false
+      },
+      {
+        "ButtonIndex": 3,
+        "ConsumeItemCode": 100000001,
+        "ConsumeCount": 0,
+        "CommonTicketCode": 0,
+        "CommonTicketCount": 0,
+        "TimesA": 1,
+        "TimesB": 0,
+        "LimittedTime": 1,
+        "AnnotationType": 1,
+        "IsHighlighted": false
+      }
+    ],
+    "LotteryRateCode": 110001,
     "ResetType": 0
   },
   {

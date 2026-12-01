@@ -12,6 +12,30 @@
     ]
   },
   {
+    "Code": 110002,
+    "BonusPointItemCode": 911110002,
+    "BonusSettings": [
+      {
+        "BonusRewardCode": 110002,
+        "StartPoint": 0,
+        "IsLoop": true,
+        "LoopLimit": 4
+      }
+    ]
+  },
+  {
+    "Code": 110003,
+    "BonusPointItemCode": 911110003,
+    "BonusSettings": [
+      {
+        "BonusRewardCode": 110003,
+        "StartPoint": 0,
+        "IsLoop": true,
+        "LoopLimit": 4
+      }
+    ]
+  },
+  {
     "Code": 110010,
     "BonusPointItemCode": 911110010,
     "BonusSettings": [
@@ -41,6 +65,30 @@
     "BonusSettings": [
       {
         "BonusRewardCode": 110012,
+        "StartPoint": 0,
+        "IsLoop": true,
+        "LoopLimit": 4
+      }
+    ]
+  },
+  {
+    "Code": 210001,
+    "BonusPointItemCode": 911210001,
+    "BonusSettings": [
+      {
+        "BonusRewardCode": 210001,
+        "StartPoint": 0,
+        "IsLoop": true,
+        "LoopLimit": 0
+      }
+    ]
+  },
+  {
+    "Code": 510001,
+    "BonusPointItemCode": 911510001,
+    "BonusSettings": [
+      {
+        "BonusRewardCode": 510001,
         "StartPoint": 0,
         "IsLoop": true,
         "LoopLimit": 4

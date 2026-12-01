@@ -1,5 +1,15 @@
 [
   {
+    "Code": 10001,
+    "EventCode": 10001,
+    "TabBannerImage": "UI_Textures_Images_EventBanner_EBA_10001",
+    "ScheduleCode": 100011,
+    "SortOrder": 302,
+    "BgmCode": 71100012,
+    "BackgroundImage": "UI_Textures_Images_EventBackground_EBG_10001",
+    "Description": "期間限定で特別なログインボーナスやミッションが開催\nミッションをクリアして限定アクセをゲットしよう！"
+  },
+  {
     "Code": 30001,
     "EventCode": 30001,
     "TabBannerImage": "UI_Textures_Images_EventBanner_EBA_30001",

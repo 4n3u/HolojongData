@@ -1,5 +1,21 @@
 [
   {
+    "Code": 100013,
+    "MissionShowScreenType": 0,
+    "TabName": "クリスマス前半",
+    "ImageAddress": "",
+    "CompleteMissionCode": 0,
+    "HideForCompleted": false
+  },
+  {
+    "Code": 100014,
+    "MissionShowScreenType": 0,
+    "TabName": "クリスマス後半",
+    "ImageAddress": "",
+    "CompleteMissionCode": 0,
+    "HideForCompleted": false
+  },
+  {
     "Code": 1100101,
     "MissionShowScreenType": 1,
     "TabName": "デイリー",

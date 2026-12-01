@@ -14,6 +14,34 @@
     "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000001"
   },
   {
+    "Code": 110002,
+    "BonusPoint": 30,
+    "RewardCode": 11000201,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000002"
+  },
+  {
+    "Code": 110002,
+    "BonusPoint": 200,
+    "RewardCode": 11000202,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000001"
+  },
+  {
+    "Code": 110003,
+    "BonusPoint": 30,
+    "RewardCode": 11000301,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000002"
+  },
+  {
+    "Code": 110003,
+    "BonusPoint": 200,
+    "RewardCode": 11000302,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000001"
+  },
+  {
     "Code": 110010,
     "BonusPoint": 30,
     "RewardCode": 11001001,
@@ -52,6 +80,34 @@
     "Code": 110012,
     "BonusPoint": 200,
     "RewardCode": 11001202,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000001"
+  },
+  {
+    "Code": 210001,
+    "BonusPoint": 30,
+    "RewardCode": 21000101,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000002"
+  },
+  {
+    "Code": 210001,
+    "BonusPoint": 200,
+    "RewardCode": 21000102,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_210000002"
+  },
+  {
+    "Code": 510001,
+    "BonusPoint": 30,
+    "RewardCode": 51000101,
+    "IsRecommended": true,
+    "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000002"
+  },
+  {
+    "Code": 510001,
+    "BonusPoint": 200,
+    "RewardCode": 51000102,
     "IsRecommended": true,
     "RewardResourceAddress": "UI_Textures_Images_Icon_SmallIcon_SMI_930000001"
   },

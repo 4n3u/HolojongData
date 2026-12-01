@@ -146,6 +146,15 @@
   {
     "SetNo": 0,
     "PrefixName": "delay",
+    "KeyName": "hules",
+    "milsec": 500,
+    "JitterMin": 0,
+    "JitterMax": 0,
+    "AutoAdjust": 0
+  },
+  {
+    "SetNo": 0,
+    "PrefixName": "delay",
     "KeyName": "jieju",
     "milsec": 0,
     "JitterMin": 0,

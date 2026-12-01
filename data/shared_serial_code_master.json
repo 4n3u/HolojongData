@@ -24,6 +24,14 @@
     ]
   },
   {
+    "Code": "comptiq261210",
+    "Name": "コンプティーク 2027年1月号 シリアルコード報酬",
+    "TimeLimit": "2027-12-31T14:59:59+00:00",
+    "RewardCode": [
+      99000006
+    ]
+  },
+  {
     "Code": "gamespahardcore",
     "Name": "Game*Spark シリアルコード報酬",
     "TimeLimit": null,

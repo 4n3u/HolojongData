@@ -72,6 +72,150 @@
     "AddItems": []
   },
   {
+    "LotteryCode": 110002,
+    "InventoryType": 8,
+    "InventoryCode": 1104001,
+    "Category": 2,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110002,
+    "InventoryType": 8,
+    "InventoryCode": 2104001,
+    "Category": 3,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110002,
+    "InventoryType": 8,
+    "InventoryCode": 3104001,
+    "Category": 4,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110002,
+    "InventoryType": 8,
+    "InventoryCode": 5104001,
+    "Category": 6,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110002,
+    "InventoryType": 8,
+    "InventoryCode": 6104001,
+    "Category": 7,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110002,
+    "InventoryType": 8,
+    "InventoryCode": 7104001,
+    "Category": 8,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110002,
+    "InventoryType": 8,
+    "InventoryCode": 8104001,
+    "Category": 9,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110002,
+    "InventoryType": 11,
+    "InventoryCode": 104001,
+    "Category": 1,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 8,
+    "InventoryCode": 1102601,
+    "Category": 2,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 8,
+    "InventoryCode": 2102601,
+    "Category": 3,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 8,
+    "InventoryCode": 3102601,
+    "Category": 4,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 8,
+    "InventoryCode": 5102601,
+    "Category": 6,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 8,
+    "InventoryCode": 6102601,
+    "Category": 7,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 8,
+    "InventoryCode": 7102601,
+    "Category": 8,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 8,
+    "InventoryCode": 8102601,
+    "Category": 9,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 110003,
+    "InventoryType": 11,
+    "InventoryCode": 102601,
+    "Category": 1,
+    "PickupType": 1,
+    "SortOrder": 0,
+    "AddItems": []
+  },
+  {
     "LotteryCode": 110010,
     "InventoryType": 8,
     "InventoryCode": 1100601,
@@ -282,6 +426,114 @@
     "LotteryCode": 110012,
     "InventoryType": 11,
     "InventoryCode": 103801,
+    "Category": 1,
+    "PickupType": 1,
+    "SortOrder": 1,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 210001,
+    "InventoryType": 8,
+    "InventoryCode": 5101502,
+    "Category": 6,
+    "PickupType": 1,
+    "SortOrder": 2,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 210001,
+    "InventoryType": 11,
+    "InventoryCode": 101502,
+    "Category": 1,
+    "PickupType": 1,
+    "SortOrder": 1,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 210002,
+    "InventoryType": 8,
+    "InventoryCode": 5104502,
+    "Category": 6,
+    "PickupType": 1,
+    "SortOrder": 2,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 210002,
+    "InventoryType": 11,
+    "InventoryCode": 104502,
+    "Category": 1,
+    "PickupType": 1,
+    "SortOrder": 1,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 8,
+    "InventoryCode": 1101101,
+    "Category": 2,
+    "PickupType": 1,
+    "SortOrder": 2,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 8,
+    "InventoryCode": 2101101,
+    "Category": 3,
+    "PickupType": 1,
+    "SortOrder": 3,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 8,
+    "InventoryCode": 3101101,
+    "Category": 4,
+    "PickupType": 1,
+    "SortOrder": 4,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 8,
+    "InventoryCode": 5101101,
+    "Category": 6,
+    "PickupType": 1,
+    "SortOrder": 5,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 8,
+    "InventoryCode": 6101101,
+    "Category": 7,
+    "PickupType": 1,
+    "SortOrder": 6,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 8,
+    "InventoryCode": 7101101,
+    "Category": 8,
+    "PickupType": 1,
+    "SortOrder": 7,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 8,
+    "InventoryCode": 8101101,
+    "Category": 9,
+    "PickupType": 1,
+    "SortOrder": 8,
+    "AddItems": []
+  },
+  {
+    "LotteryCode": 510001,
+    "InventoryType": 11,
+    "InventoryCode": 101101,
     "Category": 1,
     "PickupType": 1,
     "SortOrder": 1,

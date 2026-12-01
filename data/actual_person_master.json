@@ -220,5 +220,29 @@
     "Name": "綺々羅々ヴィヴィ",
     "PrefabAddress": "UI_Prefabs_Mahjong_Cutin_PersonHimself_PersonHimself_1045",
     "NameImageAddress": ""
+  },
+  {
+    "Code": 1046,
+    "Name": "熱千めら",
+    "PrefabAddress": "UI_Prefabs_Mahjong_Cutin_PersonHimself_PersonHimself_1046",
+    "NameImageAddress": ""
+  },
+  {
+    "Code": 1047,
+    "Name": "宙科そぴあ",
+    "PrefabAddress": "UI_Prefabs_Mahjong_Cutin_PersonHimself_PersonHimself_1047",
+    "NameImageAddress": ""
+  },
+  {
+    "Code": 1048,
+    "Name": "鈴鳴つづり",
+    "PrefabAddress": "UI_Prefabs_Mahjong_Cutin_PersonHimself_PersonHimself_1048",
+    "NameImageAddress": ""
+  },
+  {
+    "Code": 1049,
+    "Name": "百灯キョーコ",
+    "PrefabAddress": "UI_Prefabs_Mahjong_Cutin_PersonHimself_PersonHimself_1049",
+    "NameImageAddress": ""
   }
 ]

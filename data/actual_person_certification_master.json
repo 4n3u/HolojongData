@@ -294,5 +294,37 @@
     "IsTalent": true,
     "SignImageAddress": "UI_Textures_Images_Sign_SGN_1045",
     "CharacterPortraitAddress": "UI_Textures_Images_TalentImage_CertificationImage_APC_1045"
+  },
+  {
+    "Code": 1046,
+    "Name": "熱千めら",
+    "GroupName": "アソビ★まわり隊！",
+    "IsTalent": true,
+    "SignImageAddress": "UI_Textures_Images_Sign_SGN_1046",
+    "CharacterPortraitAddress": "UI_Textures_Images_TalentImage_CertificationImage_APC_1046"
+  },
+  {
+    "Code": 1047,
+    "Name": "宙科そぴあ",
+    "GroupName": "アソビ★まわり隊！",
+    "IsTalent": true,
+    "SignImageAddress": "UI_Textures_Images_Sign_SGN_1047",
+    "CharacterPortraitAddress": "UI_Textures_Images_TalentImage_CertificationImage_APC_1047"
+  },
+  {
+    "Code": 1048,
+    "Name": "鈴鳴つづり",
+    "GroupName": "アソビ★まわり隊！",
+    "IsTalent": true,
+    "SignImageAddress": "UI_Textures_Images_Sign_SGN_1048",
+    "CharacterPortraitAddress": "UI_Textures_Images_TalentImage_CertificationImage_APC_1048"
+  },
+  {
+    "Code": 1049,
+    "Name": "百灯キョーコ",
+    "GroupName": "アソビ★まわり隊！",
+    "IsTalent": true,
+    "SignImageAddress": "UI_Textures_Images_Sign_SGN_1049",
+    "CharacterPortraitAddress": "UI_Textures_Images_TalentImage_CertificationImage_APC_1049"
   }
 ]

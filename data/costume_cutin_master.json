@@ -44,6 +44,28 @@
     "AgariCutinScale": 1.2719999551773071
   },
   {
+    "Code": 1002021,
+    "CostumeCode": 100202,
+    "CutinAddress": "Chara_1_002_02_cutin_spine_1_cutin_1002021_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1002021",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1002021",
+    "AgariCutinOffsetX": -86.0,
+    "AgariCutinOffsetY": -303.0,
+    "AgariCutinRotationDegree": 21.700000762939453,
+    "AgariCutinScale": 1.2799999713897705
+  },
+  {
+    "Code": 1002022,
+    "CostumeCode": 100202,
+    "CutinAddress": "Chara_1_002_02_cutin_spine_2_cutin_1002022_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1002022",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1002022",
+    "AgariCutinOffsetX": -108.0,
+    "AgariCutinOffsetY": -212.0,
+    "AgariCutinRotationDegree": -2.700000047683716,
+    "AgariCutinScale": 1.1399999856948853
+  },
+  {
     "Code": 1003011,
     "CostumeCode": 100301,
     "CutinAddress": "Chara_1_003_01_cutin_spine_1_cutin_1003011_SkeletonData",
@@ -262,6 +284,28 @@
     "AgariCutinOffsetY": -353.0,
     "AgariCutinRotationDegree": -24.299999237060547,
     "AgariCutinScale": 1.3029999732971191
+  },
+  {
+    "Code": 1015021,
+    "CostumeCode": 101502,
+    "CutinAddress": "Chara_1_015_02_cutin_spine_1_cutin_1015021_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1015021",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1015021",
+    "AgariCutinOffsetX": -209.0,
+    "AgariCutinOffsetY": -147.0,
+    "AgariCutinRotationDegree": -20.299999237060547,
+    "AgariCutinScale": 1.2699999809265137
+  },
+  {
+    "Code": 1015022,
+    "CostumeCode": 101502,
+    "CutinAddress": "Chara_1_015_02_cutin_spine_2_cutin_1015022_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1015022",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1015022",
+    "AgariCutinOffsetX": -75.0,
+    "AgariCutinOffsetY": -92.0,
+    "AgariCutinRotationDegree": 4.199999809265137,
+    "AgariCutinScale": 1.2799999713897705
   },
   {
     "Code": 1016011,
@@ -526,6 +570,28 @@
     "AgariCutinOffsetY": -67.0,
     "AgariCutinRotationDegree": 27.0,
     "AgariCutinScale": 0.9100000262260437
+  },
+  {
+    "Code": 1029021,
+    "CostumeCode": 102902,
+    "CutinAddress": "Chara_1_029_02_cutin_spine_1_cutin_1029021_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1029021",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1029021",
+    "AgariCutinOffsetX": -182.0,
+    "AgariCutinOffsetY": -126.0,
+    "AgariCutinRotationDegree": -22.799999237060547,
+    "AgariCutinScale": 1.0800000429153442
+  },
+  {
+    "Code": 1029022,
+    "CostumeCode": 102902,
+    "CutinAddress": "Chara_1_029_02_cutin_spine_2_cutin_1029022_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1029022",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1029022",
+    "AgariCutinOffsetX": -22.0,
+    "AgariCutinOffsetY": -95.0,
+    "AgariCutinRotationDegree": -4.800000190734863,
+    "AgariCutinScale": 1.0299999713897705
   },
   {
     "Code": 1031011,
@@ -812,5 +878,27 @@
     "AgariCutinOffsetY": -170.0,
     "AgariCutinRotationDegree": -21.399999618530273,
     "AgariCutinScale": 1.149999976158142
+  },
+  {
+    "Code": 1045021,
+    "CostumeCode": 104502,
+    "CutinAddress": "Chara_1_045_02_cutin_spine_1_cutin_1045021_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1045021",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1045021",
+    "AgariCutinOffsetX": -96.0,
+    "AgariCutinOffsetY": -196.0,
+    "AgariCutinRotationDegree": -8.399999618530273,
+    "AgariCutinScale": 1.2699999809265137
+  },
+  {
+    "Code": 1045022,
+    "CostumeCode": 104502,
+    "CutinAddress": "Chara_1_045_02_cutin_spine_2_cutin_1045022_SkeletonData",
+    "CutinIconAddress": "UI_Textures_Images_TalentImage_SmallCutinImage_SCI_1045022",
+    "YakumanIllustAddress": "UI_Textures_Images_ClipCutinImage_CTI_1045022",
+    "AgariCutinOffsetX": -47.0,
+    "AgariCutinOffsetY": -196.0,
+    "AgariCutinRotationDegree": -9.800000190734863,
+    "AgariCutinScale": 1.3600000143051147
   }
 ]

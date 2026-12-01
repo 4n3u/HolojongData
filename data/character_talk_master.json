@@ -648,18 +648,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10020103012,
-    "EventCode": 1002010301,
-    "TalkOrder": 2,
-    "TalkText": "つまり昨日のボクより\n今のボクのほうがすごい！",
-    "VoiceCode": 111002010402,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10020103011,
     "EventCode": 1002010301,
     "TalkOrder": 1,
@@ -672,13 +660,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10020103022,
-    "EventCode": 1002010302,
+    "Code": 10020103012,
+    "EventCode": 1002010301,
     "TalkOrder": 2,
     "TalkText": "つまり昨日のボクより\n今のボクのほうがすごい！",
     "VoiceCode": 111002010402,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -694,6 +682,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020103022,
+    "EventCode": 1002010302,
+    "TalkOrder": 2,
+    "TalkText": "つまり昨日のボクより\n今のボクのほうがすごい！",
+    "VoiceCode": 111002010402,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10020104011,
@@ -720,18 +720,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10020104021,
-    "EventCode": 1002010402,
-    "TalkOrder": 1,
-    "TalkText": "キミはボクのこと\nPONだなんて\n思ってないよね？",
-    "VoiceCode": 111002010501,
-    "Action": "",
-    "Facial": "face_03",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10020104022,
     "EventCode": 1002010402,
     "TalkOrder": 2,
@@ -742,6 +730,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020104021,
+    "EventCode": 1002010402,
+    "TalkOrder": 1,
+    "TalkText": "キミはボクのこと\nPONだなんて\n思ってないよね？",
+    "VoiceCode": 111002010501,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10020105011,
@@ -768,18 +768,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10020105022,
-    "EventCode": 1002010502,
-    "TalkOrder": 2,
-    "TalkText": "キミにメンテしてもらえて\nすごーーーーく助かる！",
-    "VoiceCode": 111002010602,
-    "Action": "action_01",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10020105021,
     "EventCode": 1002010502,
     "TalkOrder": 1,
@@ -790,6 +778,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020105022,
+    "EventCode": 1002010502,
+    "TalkOrder": 2,
+    "TalkText": "キミにメンテしてもらえて\nすごーーーーく助かる！",
+    "VoiceCode": 111002010602,
+    "Action": "action_01",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10020106011,
@@ -888,18 +888,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10020110011,
-    "EventCode": 1002011001,
-    "TalkOrder": 1,
-    "TalkText": "ビーム砲でもミサイルでも\nキミの好きなように\nボクに増やしていいよ？",
-    "VoiceCode": 111002011101,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10020110012,
     "EventCode": 1002011001,
     "TalkOrder": 2,
@@ -912,16 +900,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10020121012,
-    "EventCode": 1002012101,
-    "TalkOrder": 2,
-    "TalkText": "へぇ～、ありがとう！\nなんだか今日は、\nとてもいい日になりそう！",
-    "VoiceCode": 121002010102,
+    "Code": 10020110011,
+    "EventCode": 1002011001,
+    "TalkOrder": 1,
+    "TalkText": "ビーム砲でもミサイルでも\nキミの好きなように\nボクに増やしていいよ？",
+    "VoiceCode": 111002011101,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_02",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10020121011,
@@ -934,6 +922,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020121012,
+    "EventCode": 1002012101,
+    "TalkOrder": 2,
+    "TalkText": "へぇ～、ありがとう！\nなんだか今日は、\nとてもいい日になりそう！",
+    "VoiceCode": 121002010102,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10020121021,
@@ -1044,6 +1044,474 @@
     "TalkOvertime": 0.0
   },
   {
+    "Code": 10020200021,
+    "EventCode": 1002020002,
+    "TalkOrder": 1,
+    "TalkText": "はろーぼー！\n遊園地、楽しみだね！",
+    "VoiceCode": 111002020101,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020200022,
+    "EventCode": 1002020002,
+    "TalkOrder": 2,
+    "TalkText": "今日はボクとキミで\n特別な思い出を作ろうね！",
+    "VoiceCode": 111002020102,
+    "Action": "action_02",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020201011,
+    "EventCode": 1002020101,
+    "TalkOrder": 1,
+    "TalkText": "冬の遊園地って寒いけど、\n景色がキレイだよね～？",
+    "VoiceCode": 111002020201,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020201012,
+    "EventCode": 1002020101,
+    "TalkOrder": 2,
+    "TalkText": "キミと一緒に来れて、\nよかったな～って思うよ！",
+    "VoiceCode": 111002020202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020201022,
+    "EventCode": 1002020102,
+    "TalkOrder": 2,
+    "TalkText": "キミと一緒に来れて、\nよかったな～って思うよ！",
+    "VoiceCode": 111002020202,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020201021,
+    "EventCode": 1002020102,
+    "TalkOrder": 1,
+    "TalkText": "冬の遊園地って寒いけど、\n景色がキレイだよね～？",
+    "VoiceCode": 111002020201,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020202012,
+    "EventCode": 1002020201,
+    "TalkOrder": 2,
+    "TalkText": "褒めてもらえて\n嬉しいなぁ……えへへ♪",
+    "VoiceCode": 111002020302,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020202011,
+    "EventCode": 1002020201,
+    "TalkOrder": 1,
+    "TalkText": "えっ？　この服可愛い？\nありがとう～！",
+    "VoiceCode": 111002020301,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020202021,
+    "EventCode": 1002020202,
+    "TalkOrder": 1,
+    "TalkText": "えっ？　この服可愛い？\nありがとう～！",
+    "VoiceCode": 111002020301,
+    "Action": "action_01",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020202022,
+    "EventCode": 1002020202,
+    "TalkOrder": 2,
+    "TalkText": "褒めてもらえて\n嬉しいなぁ……えへへ♪",
+    "VoiceCode": 111002020302,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020203011,
+    "EventCode": 1002020301,
+    "TalkOrder": 1,
+    "TalkText": "この服、見た目よりも\nあったかいんだぁ～！",
+    "VoiceCode": 111002020401,
+    "Action": "",
+    "Facial": "EyeClose",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020203012,
+    "EventCode": 1002020301,
+    "TalkOrder": 2,
+    "TalkText": "高性能なボクと同じで\n機能性もバッチリ♪",
+    "VoiceCode": 111002020402,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020203021,
+    "EventCode": 1002020302,
+    "TalkOrder": 1,
+    "TalkText": "この服、見た目よりも\nあったかいんだぁ～！",
+    "VoiceCode": 111002020401,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020203022,
+    "EventCode": 1002020302,
+    "TalkOrder": 2,
+    "TalkText": "高性能なボクと同じで\n機能性もバッチリ♪",
+    "VoiceCode": 111002020402,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020204011,
+    "EventCode": 1002020401,
+    "TalkOrder": 1,
+    "TalkText": "超高性能なボクにかかれば\n寒～い遊園地でも大丈夫！",
+    "VoiceCode": 111002020501,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020204012,
+    "EventCode": 1002020401,
+    "TalkOrder": 2,
+    "TalkText": "あちあちなスポットに\n変えちゃうんだから！",
+    "VoiceCode": 111002020502,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020204021,
+    "EventCode": 1002020402,
+    "TalkOrder": 1,
+    "TalkText": "超高性能なボクにかかれば\n寒～い遊園地でも大丈夫！",
+    "VoiceCode": 111002020501,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020204022,
+    "EventCode": 1002020402,
+    "TalkOrder": 2,
+    "TalkText": "あちあちなスポットに\n変えちゃうんだから！",
+    "VoiceCode": 111002020502,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020205012,
+    "EventCode": 1002020501,
+    "TalkOrder": 2,
+    "TalkText": "さすがのボクでも\n恥ずかしいから……！",
+    "VoiceCode": 111002020602,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020205011,
+    "EventCode": 1002020501,
+    "TalkOrder": 1,
+    "TalkText": "えへへ……そんなに\nまじまじと見ないでよ～。",
+    "VoiceCode": 111002020601,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020206012,
+    "EventCode": 1002020601,
+    "TalkOrder": 2,
+    "TalkText": "待ってる間に\nボク倒れちゃうかも……。",
+    "VoiceCode": 111002020702,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020206011,
+    "EventCode": 1002020601,
+    "TalkOrder": 1,
+    "TalkText": "人気のアトラクションは\nやっぱり並んでるね～。",
+    "VoiceCode": 111002020701,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020207012,
+    "EventCode": 1002020701,
+    "TalkOrder": 2,
+    "TalkText": "誰にも送っちゃダメだよ！\nわかった～？",
+    "VoiceCode": 111002020802,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020207011,
+    "EventCode": 1002020701,
+    "TalkOrder": 1,
+    "TalkText": "その写真、キミとボクの\n秘密だからね……！",
+    "VoiceCode": 111002020801,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020208011,
+    "EventCode": 1002020801,
+    "TalkOrder": 1,
+    "TalkText": "なりゆきとはいえ、\nキミと２人きりで\n遊園地を回るなんて……",
+    "VoiceCode": 111002020901,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020208012,
+    "EventCode": 1002020801,
+    "TalkOrder": 2,
+    "TalkText": "照れるけど、嬉しいよ♪",
+    "VoiceCode": 111002020902,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020209011,
+    "EventCode": 1002020901,
+    "TalkOrder": 1,
+    "TalkText": "これからどこ回ろうか？\n楽しみだねっ♪",
+    "VoiceCode": 111002021001,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020209012,
+    "EventCode": 1002020901,
+    "TalkOrder": 2,
+    "TalkText": "せっかく遊びに来たんだし\nはしゃいで行かなくちゃ！",
+    "VoiceCode": 111002021002,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020210011,
+    "EventCode": 1002021001,
+    "TalkOrder": 1,
+    "TalkText": "人、いっぱいだね～。\nみんな楽しそう！",
+    "VoiceCode": 111002021101,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020210012,
+    "EventCode": 1002021001,
+    "TalkOrder": 2,
+    "TalkText": "こういう場所って\n見てるだけで\nワクワクしない？",
+    "VoiceCode": 111002021102,
+    "Action": "action_01",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020221012,
+    "EventCode": 1002022101,
+    "TalkOrder": 2,
+    "TalkText": "ボクにピッタリの\nプレゼントを選ぶセンス、\nさすがだよ～！",
+    "VoiceCode": 121002020102,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020221011,
+    "EventCode": 1002022101,
+    "TalkOrder": 1,
+    "TalkText": "プレゼントありがとう！",
+    "VoiceCode": 121002020101,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020221021,
+    "EventCode": 1002022102,
+    "TalkOrder": 1,
+    "TalkText": "プレゼントありがとう！",
+    "VoiceCode": 121002020101,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020221022,
+    "EventCode": 1002022102,
+    "TalkOrder": 2,
+    "TalkText": "ボクにピッタリの\nプレゼントを選ぶセンス、\nさすがだよ～！",
+    "VoiceCode": 121002020102,
+    "Action": "action_01",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020222011,
+    "EventCode": 1002022201,
+    "TalkOrder": 1,
+    "TalkText": "すっご～い！\nこれ欲しかったんだ～♪",
+    "VoiceCode": 121002020201,
+    "Action": "",
+    "Facial": "Surprise",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020222012,
+    "EventCode": 1002022201,
+    "TalkOrder": 2,
+    "TalkText": "もしかしてキミって\nサンタさんだったりする？",
+    "VoiceCode": 121002020202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020222021,
+    "EventCode": 1002022202,
+    "TalkOrder": 1,
+    "TalkText": "すっご～い！\nこれ欲しかったんだ～♪",
+    "VoiceCode": 121002020201,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10020222022,
+    "EventCode": 1002022202,
+    "TalkOrder": 2,
+    "TalkText": "もしかしてキミって\nサンタさんだったりする？",
+    "VoiceCode": 121002020202,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10020240031,
+    "EventCode": 1002024003,
+    "TalkOrder": 1,
+    "TalkText": "",
+    "VoiceCode": 0,
+    "Action": "action_01",
+    "Facial": "face_00",
+    "Mouth": false,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
     "Code": 10030100021,
     "EventCode": 1003010002,
     "TalkOrder": 1,
@@ -1116,18 +1584,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10030102011,
-    "EventCode": 1003010201,
-    "TalkOrder": 1,
-    "TalkText": "こういう大会って\n色んな人と楽しく遊べて\n大好きなの！",
-    "VoiceCode": 111003010301,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10030102012,
     "EventCode": 1003010201,
     "TalkOrder": 2,
@@ -1138,6 +1594,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10030102011,
+    "EventCode": 1003010201,
+    "TalkOrder": 1,
+    "TalkText": "こういう大会って\n色んな人と楽しく遊べて\n大好きなの！",
+    "VoiceCode": 111003010301,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10030102021,
@@ -1188,18 +1656,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10030103022,
-    "EventCode": 1003010302,
-    "TalkOrder": 2,
-    "TalkText": "ふふ、私、意外と\n負けず嫌いなんだよ～？",
-    "VoiceCode": 111003010402,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10030103021,
     "EventCode": 1003010302,
     "TalkOrder": 1,
@@ -1210,6 +1666,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10030103022,
+    "EventCode": 1003010302,
+    "TalkOrder": 2,
+    "TalkText": "ふふ、私、意外と\n負けず嫌いなんだよ～？",
+    "VoiceCode": 111003010402,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10030104011,
@@ -1260,18 +1728,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10030105011,
-    "EventCode": 1003010501,
-    "TalkOrder": 1,
-    "TalkText": "うーん……どんなゲームも\n勉強すればするほど\n奥深くて……",
-    "VoiceCode": 111003010601,
-    "Action": "",
-    "Facial": "Worry",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10030105012,
     "EventCode": 1003010501,
     "TalkOrder": 2,
@@ -1282,6 +1738,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10030105011,
+    "EventCode": 1003010501,
+    "TalkOrder": 1,
+    "TalkText": "うーん……どんなゲームも\n勉強すればするほど\n奥深くて……",
+    "VoiceCode": 111003010601,
+    "Action": "",
+    "Facial": "Worry",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10030105022,
@@ -1308,18 +1776,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10030106012,
-    "EventCode": 1003010601,
-    "TalkOrder": 2,
-    "TalkText": "君も一緒にどう？",
-    "VoiceCode": 111003010702,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10030106011,
     "EventCode": 1003010601,
     "TalkOrder": 1,
@@ -1330,6 +1786,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10030106012,
+    "EventCode": 1003010601,
+    "TalkOrder": 2,
+    "TalkText": "君も一緒にどう？",
+    "VoiceCode": 111003010702,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10030107011,
@@ -1428,18 +1896,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10030121011,
-    "EventCode": 1003012101,
-    "TalkOrder": 1,
-    "TalkText": "これ、私にくれるの？\nふふっ、君は本当に\n優しいなぁ……♪",
-    "VoiceCode": 121003010101,
-    "Action": "",
-    "Facial": "Blush",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10030121012,
     "EventCode": 1003012101,
     "TalkOrder": 2,
@@ -1452,13 +1908,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10030121021,
-    "EventCode": 1003012102,
+    "Code": 10030121011,
+    "EventCode": 1003012101,
     "TalkOrder": 1,
     "TalkText": "これ、私にくれるの？\nふふっ、君は本当に\n優しいなぁ……♪",
     "VoiceCode": 121003010101,
-    "Action": "action_01",
-    "Facial": "face_03",
+    "Action": "",
+    "Facial": "Blush",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -1476,16 +1932,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10030122012,
-    "EventCode": 1003012201,
-    "TalkOrder": 2,
-    "TalkText": "眺めてるだけで元気が\nもらえるよ、ありがとう！",
-    "VoiceCode": 121003010202,
-    "Action": "",
-    "Facial": "Smile",
+    "Code": 10030121021,
+    "EventCode": 1003012102,
+    "TalkOrder": 1,
+    "TalkText": "これ、私にくれるの？\nふふっ、君は本当に\n優しいなぁ……♪",
+    "VoiceCode": 121003010101,
+    "Action": "action_01",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10030122011,
@@ -1498,6 +1954,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10030122012,
+    "EventCode": 1003012201,
+    "TalkOrder": 2,
+    "TalkText": "眺めてるだけで元気が\nもらえるよ、ありがとう！",
+    "VoiceCode": 121003010202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10030122021,
@@ -1620,18 +2088,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10040101022,
-    "EventCode": 1004010102,
-    "TalkOrder": 2,
-    "TalkText": "スゴい役をバンバン決めて\n会場はあえんびえんだぁ！",
-    "VoiceCode": 111004010202,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10040101021,
     "EventCode": 1004010102,
     "TalkOrder": 1,
@@ -1642,6 +2098,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10040101022,
+    "EventCode": 1004010102,
+    "TalkOrder": 2,
+    "TalkText": "スゴい役をバンバン決めて\n会場はあえんびえんだぁ！",
+    "VoiceCode": 111004010202,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10040102011,
@@ -1692,18 +2160,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10040103012,
-    "EventCode": 1004010301,
-    "TalkOrder": 2,
-    "TalkText": "そういう時こそ、\nみこちゃんに頼りなさい！\n笑顔をわけてあげるね！",
-    "VoiceCode": 111004010402,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10040103011,
     "EventCode": 1004010301,
     "TalkOrder": 1,
@@ -1714,6 +2170,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10040103012,
+    "EventCode": 1004010301,
+    "TalkOrder": 2,
+    "TalkText": "そういう時こそ、\nみこちゃんに頼りなさい！\n笑顔をわけてあげるね！",
+    "VoiceCode": 111004010402,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10040103021,
@@ -1764,18 +2232,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10040104021,
-    "EventCode": 1004010402,
-    "TalkOrder": 1,
-    "TalkText": "君の応援があれば\nみこちゃんは無敵っ！",
-    "VoiceCode": 111004010501,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10040104022,
     "EventCode": 1004010402,
     "TalkOrder": 2,
@@ -1786,6 +2242,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10040104021,
+    "EventCode": 1004010402,
+    "TalkOrder": 1,
+    "TalkText": "君の応援があれば\nみこちゃんは無敵っ！",
+    "VoiceCode": 111004010501,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10040105011,
@@ -1836,18 +2304,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10040106012,
-    "EventCode": 1004010601,
-    "TalkOrder": 2,
-    "TalkText": "できたてで美味しいけど\nあんこ、あっちゅ！",
-    "VoiceCode": 111004010702,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10040106011,
     "EventCode": 1004010601,
     "TalkOrder": 1,
@@ -1858,6 +2314,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": false,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10040106012,
+    "EventCode": 1004010601,
+    "TalkOrder": 2,
+    "TalkText": "できたてで美味しいけど\nあんこ、あっちゅ！",
+    "VoiceCode": 111004010702,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10040107011,
@@ -1944,18 +2412,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10040121011,
-    "EventCode": 1004012101,
-    "TalkOrder": 1,
-    "TalkText": "みこにプレゼント？\nえへへ、ありがと！",
-    "VoiceCode": 121004010101,
-    "Action": "",
-    "Facial": "Blush",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10040121012,
     "EventCode": 1004012101,
     "TalkOrder": 2,
@@ -1966,6 +2422,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10040121011,
+    "EventCode": 1004012101,
+    "TalkOrder": 1,
+    "TalkText": "みこにプレゼント？\nえへへ、ありがと！",
+    "VoiceCode": 121004010101,
+    "Action": "",
+    "Facial": "Blush",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10040121021,
@@ -5364,18 +5832,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10130104012,
-    "EventCode": 1013010401,
-    "TalkOrder": 2,
-    "TalkText": "スバルのツッコミが\n追いつかないんだよな～。",
-    "VoiceCode": 111013010502,
-    "Action": "",
-    "Facial": "Unique2",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10130104011,
     "EventCode": 1013010401,
     "TalkOrder": 1,
@@ -5386,6 +5842,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10130104012,
+    "EventCode": 1013010401,
+    "TalkOrder": 2,
+    "TalkText": "スバルのツッコミが\n追いつかないんだよな～。",
+    "VoiceCode": 111013010502,
+    "Action": "",
+    "Facial": "Unique2",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10130104022,
@@ -5436,18 +5904,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10130105021,
-    "EventCode": 1013010502,
-    "TalkOrder": 1,
-    "TalkText": "動きが可愛らしいって……",
-    "VoiceCode": 111013010601,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10130105022,
     "EventCode": 1013010502,
     "TalkOrder": 2,
@@ -5458,6 +5914,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10130105021,
+    "EventCode": 1013010502,
+    "TalkOrder": 1,
+    "TalkText": "動きが可愛らしいって……",
+    "VoiceCode": 111013010601,
+    "Action": "",
+    "Facial": "face_05",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10130106012,
@@ -5484,18 +5952,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10130107012,
-    "EventCode": 1013010701,
-    "TalkOrder": 2,
-    "TalkText": "嬉しいけど……ひまわりも\nちゃんと撮ってくれよ～！",
-    "VoiceCode": 111013010802,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10130107011,
     "EventCode": 1013010701,
     "TalkOrder": 1,
@@ -5506,6 +5962,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10130107012,
+    "EventCode": 1013010701,
+    "TalkOrder": 2,
+    "TalkText": "嬉しいけど……ひまわりも\nちゃんと撮ってくれよ～！",
+    "VoiceCode": 111013010802,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10130108012,
@@ -5580,18 +6048,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10130121011,
-    "EventCode": 1013012101,
-    "TalkOrder": 1,
-    "TalkText": "プレゼント？　マジで！？",
-    "VoiceCode": 121013010101,
-    "Action": "",
-    "Facial": "Surprise",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10130121012,
     "EventCode": 1013012101,
     "TalkOrder": 2,
@@ -5604,13 +6060,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10130121021,
-    "EventCode": 1013012102,
+    "Code": 10130121011,
+    "EventCode": 1013012101,
     "TalkOrder": 1,
     "TalkText": "プレゼント？　マジで！？",
     "VoiceCode": 121013010101,
     "Action": "",
-    "Facial": "face_04",
+    "Facial": "Surprise",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -5628,13 +6084,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10130122011,
-    "EventCode": 1013012201,
+    "Code": 10130121021,
+    "EventCode": 1013012102,
     "TalkOrder": 1,
-    "TalkText": "これ、スバルに？\nガチィ？　すっげー！",
-    "VoiceCode": 121013010201,
+    "TalkText": "プレゼント？　マジで！？",
+    "VoiceCode": 121013010101,
     "Action": "",
-    "Facial": "Surprise",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -5652,16 +6108,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10130122022,
-    "EventCode": 1013012202,
-    "TalkOrder": 2,
-    "TalkText": "マジで嬉しいよ！\nホントありがとねー！！",
-    "VoiceCode": 121013010202,
+    "Code": 10130122011,
+    "EventCode": 1013012201,
+    "TalkOrder": 1,
+    "TalkText": "これ、スバルに？\nガチィ？　すっげー！",
+    "VoiceCode": 121013010201,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Surprise",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10130122021,
@@ -5674,6 +6130,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10130122022,
+    "EventCode": 1013012202,
+    "TalkOrder": 2,
+    "TalkText": "マジで嬉しいよ！\nホントありがとねー！！",
+    "VoiceCode": 121013010202,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10130140011,
@@ -5880,18 +6348,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10150104012,
-    "EventCode": 1015010401,
-    "TalkOrder": 2,
-    "TalkText": "まさにぺこーらの\n得意分野なわけよ！",
-    "VoiceCode": 111015010502,
-    "Action": "",
-    "Facial": "Smug",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10150104011,
     "EventCode": 1015010401,
     "TalkOrder": 1,
@@ -5902,6 +6358,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150104012,
+    "EventCode": 1015010401,
+    "TalkOrder": 2,
+    "TalkText": "まさにぺこーらの\n得意分野なわけよ！",
+    "VoiceCode": 111015010502,
+    "Action": "",
+    "Facial": "Smug",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10150104022,
@@ -5928,18 +6396,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10150105011,
-    "EventCode": 1015010501,
-    "TalkOrder": 1,
-    "TalkText": "ぺこーらはまだまだ\n成長途中ってわけ！",
-    "VoiceCode": 111015010601,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10150105012,
     "EventCode": 1015010501,
     "TalkOrder": 2,
@@ -5950,6 +6406,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150105011,
+    "EventCode": 1015010501,
+    "TalkOrder": 1,
+    "TalkText": "ぺこーらはまだまだ\n成長途中ってわけ！",
+    "VoiceCode": 111015010601,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10150105022,
@@ -6000,18 +6468,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10150107012,
-    "EventCode": 1015010701,
-    "TalkOrder": 2,
-    "TalkText": "ちょっと！　アンタも\nなに笑ってるぺこか！",
-    "VoiceCode": 111015010802,
-    "Action": "",
-    "Facial": "face_03",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10150107011,
     "EventCode": 1015010701,
     "TalkOrder": 1,
@@ -6024,11 +6480,11 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10150108012,
-    "EventCode": 1015010801,
+    "Code": 10150107012,
+    "EventCode": 1015010701,
     "TalkOrder": 2,
-    "TalkText": "見逃してたとか、\nありえないぺこなんだが！",
-    "VoiceCode": 111015010902,
+    "TalkText": "ちょっと！　アンタも\nなに笑ってるぺこか！",
+    "VoiceCode": 111015010802,
     "Action": "",
     "Facial": "face_03",
     "Mouth": true,
@@ -6046,6 +6502,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150108012,
+    "EventCode": 1015010801,
+    "TalkOrder": 2,
+    "TalkText": "見逃してたとか、\nありえないぺこなんだが！",
+    "VoiceCode": 111015010902,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10150109012,
@@ -6120,18 +6588,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10150121021,
-    "EventCode": 1015012102,
-    "TalkOrder": 1,
-    "TalkText": "え、もらっていいの～？",
-    "VoiceCode": 121015010101,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10150121022,
     "EventCode": 1015012102,
     "TalkOrder": 2,
@@ -6142,6 +6598,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150121021,
+    "EventCode": 1015012102,
+    "TalkOrder": 1,
+    "TalkText": "え、もらっていいの～？",
+    "VoiceCode": 121015010101,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10150122012,
@@ -6228,14 +6696,470 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10160100022,
-    "EventCode": 1016010002,
+    "Code": 10150200022,
+    "EventCode": 1015020002,
     "TalkOrder": 2,
-    "TalkText": "えへへ、ちょっと照れくさい\nこと言っちゃったかも♪",
-    "VoiceCode": 111016010102,
+    "TalkText": "ほかのアトラクションにも\nあとで乗ってみるぺこ！",
+    "VoiceCode": 111015020102,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150200021,
+    "EventCode": 1015020002,
+    "TalkOrder": 1,
+    "TalkText": "イェーイ♪\nメリーゴーランド\n楽しい～！",
+    "VoiceCode": 111015020101,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150201012,
+    "EventCode": 1015020101,
+    "TalkOrder": 2,
+    "TalkText": "遊園地のグルメも\nついでに楽しむか！",
+    "VoiceCode": 111015020202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150201011,
+    "EventCode": 1015020101,
+    "TalkOrder": 1,
+    "TalkText": "んん？　美味しそうな\n匂いがどこかから……！",
+    "VoiceCode": 111015020201,
+    "Action": "",
+    "Facial": "Surprise",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150201022,
+    "EventCode": 1015020102,
+    "TalkOrder": 2,
+    "TalkText": "遊園地のグルメも\nついでに楽しむか！",
+    "VoiceCode": 111015020202,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150201021,
+    "EventCode": 1015020102,
+    "TalkOrder": 1,
+    "TalkText": "んん？　美味しそうな\n匂いがどこかから……！",
+    "VoiceCode": 111015020201,
     "Action": "",
     "Facial": "face_02",
     "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150202012,
+    "EventCode": 1015020201,
+    "TalkOrder": 2,
+    "TalkText": "良い思い出を\nたーっくさん作るぺこ！",
+    "VoiceCode": 111015020302,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150202011,
+    "EventCode": 1015020201,
+    "TalkOrder": 1,
+    "TalkText": "せっかく来たんだから\nいーっぱい楽しんで、",
+    "VoiceCode": 111015020301,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150202022,
+    "EventCode": 1015020202,
+    "TalkOrder": 2,
+    "TalkText": "良い思い出を\nたーっくさん作るぺこ！",
+    "VoiceCode": 111015020302,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150202021,
+    "EventCode": 1015020202,
+    "TalkOrder": 1,
+    "TalkText": "せっかく来たんだから\nいーっぱい楽しんで、",
+    "VoiceCode": 111015020301,
+    "Action": "action_01",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150203012,
+    "EventCode": 1015020301,
+    "TalkOrder": 2,
+    "TalkText": "冬の遊園地にはぴったりの\n格好ってわーけ！",
+    "VoiceCode": 111015020402,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150203011,
+    "EventCode": 1015020301,
+    "TalkOrder": 1,
+    "TalkText": "この服可愛いでしょ～！\nクリスマス仕様ぺこ！",
+    "VoiceCode": 111015020401,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150203022,
+    "EventCode": 1015020302,
+    "TalkOrder": 2,
+    "TalkText": "冬の遊園地にはぴったりの\n格好ってわーけ！",
+    "VoiceCode": 111015020402,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150203021,
+    "EventCode": 1015020302,
+    "TalkOrder": 1,
+    "TalkText": "この服可愛いでしょ～！\nクリスマス仕様ぺこ！",
+    "VoiceCode": 111015020401,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150204012,
+    "EventCode": 1015020401,
+    "TalkOrder": 2,
+    "TalkText": "この服は、寒さ耐性も\nすごいんだから！",
+    "VoiceCode": 111015020502,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150204011,
+    "EventCode": 1015020401,
+    "TalkOrder": 1,
+    "TalkText": "え？　寒くないかって？\nよゆーよゆー！",
+    "VoiceCode": 111015020501,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150204021,
+    "EventCode": 1015020402,
+    "TalkOrder": 1,
+    "TalkText": "え？　寒くないかって？\nよゆーよゆー！",
+    "VoiceCode": 111015020501,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150204022,
+    "EventCode": 1015020402,
+    "TalkOrder": 2,
+    "TalkText": "この服は、寒さ耐性も\nすごいんだから！",
+    "VoiceCode": 111015020502,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150205012,
+    "EventCode": 1015020501,
+    "TalkOrder": 2,
+    "TalkText": "……一緒に来られて嬉しい？\nなら良かったぺこ！",
+    "VoiceCode": 111015020602,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150205011,
+    "EventCode": 1015020501,
+    "TalkOrder": 1,
+    "TalkText": "今さらだけど、急に誘って\n大丈夫だった……？",
+    "VoiceCode": 111015020601,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150206012,
+    "EventCode": 1015020601,
+    "TalkOrder": 2,
+    "TalkText": "次はどれ乗ろうかな～？\nぐずぐずしてられない！",
+    "VoiceCode": 111015020702,
+    "Action": "action_01",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150206011,
+    "EventCode": 1015020601,
+    "TalkOrder": 1,
+    "TalkText": "今日はお客さん多くて\nどこも行列ぺこだね！",
+    "VoiceCode": 111015020701,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150207012,
+    "EventCode": 1015020701,
+    "TalkOrder": 2,
+    "TalkText": "アンタは行きたい\nアトラクションある？",
+    "VoiceCode": 111015020802,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150207011,
+    "EventCode": 1015020701,
+    "TalkOrder": 1,
+    "TalkText": "グッズが貰えたら、\nあとは適当に回ろっか～。",
+    "VoiceCode": 111015020801,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150208012,
+    "EventCode": 1015020801,
+    "TalkOrder": 2,
+    "TalkText": "あとでもう１回乗るから\nカメラ係お願いするぺこ！",
+    "VoiceCode": 111015020902,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150208011,
+    "EventCode": 1015020801,
+    "TalkOrder": 1,
+    "TalkText": "これさ、外から動画とか\n撮ったら超良くない！？",
+    "VoiceCode": 111015020901,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150209011,
+    "EventCode": 1015020901,
+    "TalkOrder": 1,
+    "TalkText": "あとすこしで\nグッズが手に入る……！",
+    "VoiceCode": 111015021001,
+    "Action": "action_01",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150209012,
+    "EventCode": 1015020901,
+    "TalkOrder": 2,
+    "TalkText": "張り切っていくぺこだよ！\nアンタもついてきて！",
+    "VoiceCode": 111015021002,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150210011,
+    "EventCode": 1015021001,
+    "TalkOrder": 1,
+    "TalkText": "次に乗るのは\nジェットコースター！",
+    "VoiceCode": 111015021101,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150210012,
+    "EventCode": 1015021001,
+    "TalkOrder": 2,
+    "TalkText": "遊園地まで来てんだから\n乗らなきゃでしょ～！",
+    "VoiceCode": 111015021102,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150221011,
+    "EventCode": 1015022101,
+    "TalkOrder": 1,
+    "TalkText": "えっ、プレゼント？\nありがとう～、嬉しい！",
+    "VoiceCode": 121015020101,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150221012,
+    "EventCode": 1015022101,
+    "TalkOrder": 2,
+    "TalkText": "クリスマスプレゼント\nみたいで良いぺこだね♪",
+    "VoiceCode": 121015020102,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150221022,
+    "EventCode": 1015022102,
+    "TalkOrder": 2,
+    "TalkText": "クリスマスプレゼント\nみたいで良いぺこだね♪",
+    "VoiceCode": 121015020102,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150221021,
+    "EventCode": 1015022102,
+    "TalkOrder": 1,
+    "TalkText": "えっ、プレゼント？\nありがとう～、嬉しい！",
+    "VoiceCode": 121015020101,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150222012,
+    "EventCode": 1015022201,
+    "TalkOrder": 2,
+    "TalkText": "ぺこーらにとってアンタは\nサンタさんぺこ！",
+    "VoiceCode": 121015020202,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150222011,
+    "EventCode": 1015022201,
+    "TalkOrder": 1,
+    "TalkText": "これもらっていいのー！？\n最高ぺこじゃんっ！",
+    "VoiceCode": 121015020201,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150222022,
+    "EventCode": 1015022202,
+    "TalkOrder": 2,
+    "TalkText": "ぺこーらにとってアンタは\nサンタさんぺこ！",
+    "VoiceCode": 121015020202,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10150222021,
+    "EventCode": 1015022202,
+    "TalkOrder": 1,
+    "TalkText": "これもらっていいのー！？\n最高ぺこじゃんっ！",
+    "VoiceCode": 121015020201,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10150240031,
+    "EventCode": 1015024003,
+    "TalkOrder": 1,
+    "TalkText": "",
+    "VoiceCode": 0,
+    "Action": "action_01",
+    "Facial": "face_00",
+    "Mouth": false,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
   },
@@ -6252,13 +7176,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10160101012,
-    "EventCode": 1016010101,
+    "Code": 10160100022,
+    "EventCode": 1016010002,
     "TalkOrder": 2,
-    "TalkText": "キミと私が、一緒に楽しめる\n大会になるよう頑張るね！",
-    "VoiceCode": 111016010202,
+    "TalkText": "えへへ、ちょっと照れくさい\nこと言っちゃったかも♪",
+    "VoiceCode": 111016010102,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_02",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -6274,6 +7198,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10160101012,
+    "EventCode": 1016010101,
+    "TalkOrder": 2,
+    "TalkText": "キミと私が、一緒に楽しめる\n大会になるよう頑張るね！",
+    "VoiceCode": 111016010202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10160101021,
@@ -6300,18 +7236,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10160102011,
-    "EventCode": 1016010201,
-    "TalkOrder": 1,
-    "TalkText": "一度大好きになったことは\nとことん突き詰めたくなる\nタイプなんだよね！",
-    "VoiceCode": 111016010301,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10160102012,
     "EventCode": 1016010201,
     "TalkOrder": 2,
@@ -6324,13 +7248,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10160102021,
-    "EventCode": 1016010202,
+    "Code": 10160102011,
+    "EventCode": 1016010201,
     "TalkOrder": 1,
     "TalkText": "一度大好きになったことは\nとことん突き詰めたくなる\nタイプなんだよね！",
     "VoiceCode": 111016010301,
-    "Action": "action_01",
-    "Facial": "face_01",
+    "Action": "",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -6346,6 +7270,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10160102021,
+    "EventCode": 1016010202,
+    "TalkOrder": 1,
+    "TalkText": "一度大好きになったことは\nとことん突き詰めたくなる\nタイプなんだよね！",
+    "VoiceCode": 111016010301,
+    "Action": "action_01",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10160103012,
@@ -6420,18 +7356,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10160104022,
-    "EventCode": 1016010402,
-    "TalkOrder": 2,
-    "TalkText": "そういう時は\n我慢せず私に頼って。ね？",
-    "VoiceCode": 111016010502,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10160104021,
     "EventCode": 1016010402,
     "TalkOrder": 1,
@@ -6442,6 +7366,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10160104022,
+    "EventCode": 1016010402,
+    "TalkOrder": 2,
+    "TalkText": "そういう時は\n我慢せず私に頼って。ね？",
+    "VoiceCode": 111016010502,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10160105012,
@@ -6468,18 +7404,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10160105022,
-    "EventCode": 1016010502,
-    "TalkOrder": 2,
-    "TalkText": "なんだか安心するなぁ。",
-    "VoiceCode": 111016010602,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10160105021,
     "EventCode": 1016010502,
     "TalkOrder": 1,
@@ -6490,6 +7414,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10160105022,
+    "EventCode": 1016010502,
+    "TalkOrder": 2,
+    "TalkText": "なんだか安心するなぁ。",
+    "VoiceCode": 111016010602,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10160106011,
@@ -6540,18 +7476,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10160108012,
-    "EventCode": 1016010801,
-    "TalkOrder": 2,
-    "TalkText": "で、でも、キミと一緒なら\n怖くない、かも？",
-    "VoiceCode": 111016010902,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10160108011,
     "EventCode": 1016010801,
     "TalkOrder": 1,
@@ -6564,13 +7488,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10160109012,
-    "EventCode": 1016010901,
+    "Code": 10160108012,
+    "EventCode": 1016010801,
     "TalkOrder": 2,
-    "TalkText": "えへへ、ちょっと照れるけど\nすっごく幸せで、\n胸がいっぱいだよ～！",
-    "VoiceCode": 111016011002,
-    "Action": "action_01",
-    "Facial": "face_01",
+    "TalkText": "で、でも、キミと一緒なら\n怖くない、かも？",
+    "VoiceCode": 111016010902,
+    "Action": "",
+    "Facial": "face_02",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -6586,6 +7510,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10160109012,
+    "EventCode": 1016010901,
+    "TalkOrder": 2,
+    "TalkText": "えへへ、ちょっと照れるけど\nすっごく幸せで、\n胸がいっぱいだよ～！",
+    "VoiceCode": 111016011002,
+    "Action": "action_01",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10160110012,
@@ -6636,18 +7572,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10160121021,
-    "EventCode": 1016012102,
-    "TalkOrder": 1,
-    "TalkText": "このプレゼント、\nキミが選んでくれたの？",
-    "VoiceCode": 121016010101,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10160121022,
     "EventCode": 1016012102,
     "TalkOrder": 2,
@@ -6658,6 +7582,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10160121021,
+    "EventCode": 1016012102,
+    "TalkOrder": 1,
+    "TalkText": "このプレゼント、\nキミが選んでくれたの？",
+    "VoiceCode": 121016010101,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10160122012,
@@ -6768,18 +7704,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10170101012,
-    "EventCode": 1017010101,
-    "TalkOrder": 2,
-    "TalkText": "筋肉と気合で\n勝利をゲットしちゃうよ！",
-    "VoiceCode": 111017010202,
-    "Action": "",
-    "Facial": "Smug",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10170101011,
     "EventCode": 1017010101,
     "TalkOrder": 1,
@@ -6790,6 +7714,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10170101012,
+    "EventCode": 1017010101,
+    "TalkOrder": 2,
+    "TalkText": "筋肉と気合で\n勝利をゲットしちゃうよ！",
+    "VoiceCode": 111017010202,
+    "Action": "",
+    "Facial": "Smug",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10170101021,
@@ -6864,18 +7800,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10170103012,
-    "EventCode": 1017010301,
-    "TalkOrder": 2,
-    "TalkText": "君は団長の元気の源なの！",
-    "VoiceCode": 111017010402,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10170103011,
     "EventCode": 1017010301,
     "TalkOrder": 1,
@@ -6886,6 +7810,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10170103012,
+    "EventCode": 1017010301,
+    "TalkOrder": 2,
+    "TalkText": "君は団長の元気の源なの！",
+    "VoiceCode": 111017010402,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10170103022,
@@ -6912,18 +7848,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10170104011,
-    "EventCode": 1017010401,
-    "TalkOrder": 1,
-    "TalkText": "何か困ったことがあったら\nなんでも団長に相談して！",
-    "VoiceCode": 111017010501,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10170104012,
     "EventCode": 1017010401,
     "TalkOrder": 2,
@@ -6934,6 +7858,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10170104011,
+    "EventCode": 1017010401,
+    "TalkOrder": 1,
+    "TalkText": "何か困ったことがあったら\nなんでも団長に相談して！",
+    "VoiceCode": 111017010501,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10170104021,
@@ -7032,18 +7968,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10170107011,
-    "EventCode": 1017010701,
-    "TalkOrder": 1,
-    "TalkText": "団長の甘やかし力は\n半端ないからね～。",
-    "VoiceCode": 111017010801,
-    "Action": "",
-    "Facial": "face_03",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10170107012,
     "EventCode": 1017010701,
     "TalkOrder": 2,
@@ -7056,13 +7980,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10170108011,
-    "EventCode": 1017010801,
+    "Code": 10170107011,
+    "EventCode": 1017010701,
     "TalkOrder": 1,
-    "TalkText": "団長のお膝柔らかいから、\nすぐに眠れると思うな！",
-    "VoiceCode": 111017010901,
+    "TalkText": "団長の甘やかし力は\n半端ないからね～。",
+    "VoiceCode": 111017010801,
     "Action": "",
-    "Facial": "face_04",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -7080,13 +8004,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10170109011,
-    "EventCode": 1017010901,
+    "Code": 10170108011,
+    "EventCode": 1017010801,
     "TalkOrder": 1,
-    "TalkText": "君と過ごせることが、\n団長にとっては\nすっごーく幸せなの！",
-    "VoiceCode": 111017011001,
+    "TalkText": "団長のお膝柔らかいから、\nすぐに眠れると思うな！",
+    "VoiceCode": 111017010901,
     "Action": "",
-    "Facial": "face_02",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -7104,16 +8028,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10170110012,
-    "EventCode": 1017011001,
-    "TalkOrder": 2,
-    "TalkText": "頑張る君を、いっぱい\nよしよしさせてほしいな♪",
-    "VoiceCode": 111017011102,
+    "Code": 10170109011,
+    "EventCode": 1017010901,
+    "TalkOrder": 1,
+    "TalkText": "君と過ごせることが、\n団長にとっては\nすっごーく幸せなの！",
+    "VoiceCode": 111017011001,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "face_02",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10170110011,
@@ -7128,13 +8052,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10170121012,
-    "EventCode": 1017012101,
+    "Code": 10170110012,
+    "EventCode": 1017011001,
     "TalkOrder": 2,
-    "TalkText": "えへへ、嬉しいよ～！\n贈り物はもちろんだけど\n君からの気持ちが嬉しい♪",
-    "VoiceCode": 121017010102,
+    "TalkText": "頑張る君を、いっぱい\nよしよしさせてほしいな♪",
+    "VoiceCode": 111017011102,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -7150,6 +8074,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10170121012,
+    "EventCode": 1017012101,
+    "TalkOrder": 2,
+    "TalkText": "えへへ、嬉しいよ～！\n贈り物はもちろんだけど\n君からの気持ちが嬉しい♪",
+    "VoiceCode": 121017010102,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10170121022,
@@ -7176,18 +8112,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10170122011,
-    "EventCode": 1017012201,
-    "TalkOrder": 1,
-    "TalkText": "え、ええ～っ！？　これ\n団長が前から欲しがってた\nプレゼントだぁ～！",
-    "VoiceCode": 121017010201,
-    "Action": "",
-    "Facial": "Blush",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10170122012,
     "EventCode": 1017012201,
     "TalkOrder": 2,
@@ -7198,6 +8122,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10170122011,
+    "EventCode": 1017012201,
+    "TalkOrder": 1,
+    "TalkText": "え、ええ～っ！？　これ\n団長が前から欲しがってた\nプレゼントだぁ～！",
+    "VoiceCode": 121017010201,
+    "Action": "",
+    "Facial": "Blush",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10170122021,
@@ -7356,18 +8292,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10180102021,
-    "EventCode": 1018010202,
-    "TalkOrder": 1,
-    "TalkText": "キミが落ち込んだ時は、\n船長のセクシーアピールで\nなぐさめてあ・げ・る♪",
-    "VoiceCode": 111018010301,
-    "Action": "action_01",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10180102022,
     "EventCode": 1018010202,
     "TalkOrder": 2,
@@ -7380,13 +8304,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10180103011,
-    "EventCode": 1018010301,
+    "Code": 10180102021,
+    "EventCode": 1018010202,
     "TalkOrder": 1,
-    "TalkText": "こんなプリチーな船長も、\n時々落ち込んじゃうの……",
-    "VoiceCode": 111018010401,
-    "Action": "",
-    "Facial": "Blush",
+    "TalkText": "キミが落ち込んだ時は、\n船長のセクシーアピールで\nなぐさめてあ・げ・る♪",
+    "VoiceCode": 111018010301,
+    "Action": "action_01",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -7402,6 +8326,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10180103011,
+    "EventCode": 1018010301,
+    "TalkOrder": 1,
+    "TalkText": "こんなプリチーな船長も、\n時々落ち込んじゃうの……",
+    "VoiceCode": 111018010401,
+    "Action": "",
+    "Facial": "Blush",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10180103022,
@@ -7452,18 +8388,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10180104022,
-    "EventCode": 1018010402,
-    "TalkOrder": 2,
-    "TalkText": "で？　ほかには？",
-    "VoiceCode": 111018010502,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10180104021,
     "EventCode": 1018010402,
     "TalkOrder": 1,
@@ -7474,6 +8398,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10180104022,
+    "EventCode": 1018010402,
+    "TalkOrder": 2,
+    "TalkText": "で？　ほかには？",
+    "VoiceCode": 111018010502,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10180105011,
@@ -7500,18 +8436,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10180106011,
-    "EventCode": 1018010601,
-    "TalkOrder": 1,
-    "TalkText": "キミへのご褒美！\nマリ箱の中のお宝は……",
-    "VoiceCode": 111018010701,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10180106012,
     "EventCode": 1018010601,
     "TalkOrder": 2,
@@ -7522,6 +8446,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10180106011,
+    "EventCode": 1018010601,
+    "TalkOrder": 1,
+    "TalkText": "キミへのご褒美！\nマリ箱の中のお宝は……",
+    "VoiceCode": 111018010701,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10180107012,
@@ -7692,18 +8628,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10180122021,
-    "EventCode": 1018012202,
-    "TalkOrder": 1,
-    "TalkText": "ちょっとぉ～……！\n何このプレゼント……超絶\n船長好みなんですけど♪",
-    "VoiceCode": 121018010201,
-    "Action": "action_01",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10180122022,
     "EventCode": 1018012202,
     "TalkOrder": 2,
@@ -7714,6 +8638,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10180122021,
+    "EventCode": 1018012202,
+    "TalkOrder": 1,
+    "TalkText": "ちょっとぉ～……！\n何このプレゼント……超絶\n船長好みなんですけど♪",
+    "VoiceCode": 121018010201,
+    "Action": "action_01",
+    "Facial": "face_05",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10180140011,
@@ -7752,18 +8688,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200100021,
-    "EventCode": 1020010002,
-    "TalkOrder": 1,
-    "TalkText": "今日は絶好の\nピクニック日和だね♪",
-    "VoiceCode": 111020010101,
-    "Action": "action_01",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10200100022,
     "EventCode": 1020010002,
     "TalkOrder": 2,
@@ -7776,13 +8700,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200101011,
-    "EventCode": 1020010101,
+    "Code": 10200100021,
+    "EventCode": 1020010002,
     "TalkOrder": 1,
-    "TalkText": "麻雀大会、楽しいね～！",
-    "VoiceCode": 111020010201,
-    "Action": "",
-    "Facial": "Idle",
+    "TalkText": "今日は絶好の\nピクニック日和だね♪",
+    "VoiceCode": 111020010101,
+    "Action": "action_01",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -7800,13 +8724,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200101021,
-    "EventCode": 1020010102,
+    "Code": 10200101011,
+    "EventCode": 1020010101,
     "TalkOrder": 1,
     "TalkText": "麻雀大会、楽しいね～！",
     "VoiceCode": 111020010201,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -7824,13 +8748,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200102011,
-    "EventCode": 1020010201,
+    "Code": 10200101021,
+    "EventCode": 1020010102,
     "TalkOrder": 1,
-    "TalkText": "ゲームするのって\nやっぱり楽しいな～♪",
-    "VoiceCode": 111020010301,
+    "TalkText": "麻雀大会、楽しいね～！",
+    "VoiceCode": 111020010201,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -7846,6 +8770,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10200102011,
+    "EventCode": 1020010201,
+    "TalkOrder": 1,
+    "TalkText": "ゲームするのって\nやっぱり楽しいな～♪",
+    "VoiceCode": 111020010301,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10200102022,
@@ -7896,18 +8832,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200103021,
-    "EventCode": 1020010302,
-    "TalkOrder": 1,
-    "TalkText": "うわ～ん、また負けたっ！",
-    "VoiceCode": 111020010401,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10200103022,
     "EventCode": 1020010302,
     "TalkOrder": 2,
@@ -7918,6 +8842,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10200103021,
+    "EventCode": 1020010302,
+    "TalkOrder": 1,
+    "TalkText": "うわ～ん、また負けたっ！",
+    "VoiceCode": 111020010401,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10200104011,
@@ -7944,18 +8880,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200105011,
-    "EventCode": 1020010501,
-    "TalkOrder": 1,
-    "TalkText": "え～？　わため、\nなんか変なこと言った～？",
-    "VoiceCode": 111020010601,
-    "Action": "",
-    "Facial": "Smug",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10200105012,
     "EventCode": 1020010501,
     "TalkOrder": 2,
@@ -7966,6 +8890,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10200105011,
+    "EventCode": 1020010501,
+    "TalkOrder": 1,
+    "TalkText": "え～？　わため、\nなんか変なこと言った～？",
+    "VoiceCode": 111020010601,
+    "Action": "",
+    "Facial": "Smug",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10200105022,
@@ -8016,18 +8952,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10200107011,
-    "EventCode": 1020010701,
-    "TalkOrder": 1,
-    "TalkText": "今日は風が涼しくて\n過ごしやすいね♪",
-    "VoiceCode": 111020010801,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10200107012,
     "EventCode": 1020010701,
     "TalkOrder": 2,
@@ -8040,13 +8964,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200108011,
-    "EventCode": 1020010801,
+    "Code": 10200107011,
+    "EventCode": 1020010701,
     "TalkOrder": 1,
-    "TalkText": "あれ～？　前はもっと\n上手く弾けたのにな～？",
-    "VoiceCode": 111020010901,
-    "Action": "action_02",
-    "Facial": "face_02",
+    "TalkText": "今日は風が涼しくて\n過ごしやすいね♪",
+    "VoiceCode": 111020010801,
+    "Action": "",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8064,13 +8988,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10200109011,
-    "EventCode": 1020010901,
+    "Code": 10200108011,
+    "EventCode": 1020010801,
     "TalkOrder": 1,
-    "TalkText": "ふふん、わための演奏\nけっこう上手いでしょ！",
-    "VoiceCode": 111020011001,
-    "Action": "",
-    "Facial": "face_04",
+    "TalkText": "あれ～？　前はもっと\n上手く弾けたのにな～？",
+    "VoiceCode": 111020010901,
+    "Action": "action_02",
+    "Facial": "face_02",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8086,6 +9010,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10200109011,
+    "EventCode": 1020010901,
+    "TalkOrder": 1,
+    "TalkText": "ふふん、わための演奏\nけっこう上手いでしょ！",
+    "VoiceCode": 111020011001,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10200110012,
@@ -8292,18 +9228,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10210101022,
-    "EventCode": 1021010102,
-    "TalkOrder": 2,
-    "TalkText": "悪魔らしく、ホロメンを\n恐怖のどん底に叩き落す！",
-    "VoiceCode": 111021010202,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10210101021,
     "EventCode": 1021010102,
     "TalkOrder": 1,
@@ -8316,13 +9240,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10210102012,
-    "EventCode": 1021010201,
+    "Code": 10210101022,
+    "EventCode": 1021010102,
     "TalkOrder": 2,
-    "TalkText": "OKOK。\nコテンパンにしてやるよ！",
-    "VoiceCode": 111021010302,
+    "TalkText": "悪魔らしく、ホロメンを\n恐怖のどん底に叩き落す！",
+    "VoiceCode": 111021010202,
     "Action": "",
-    "Facial": "Smug",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -8340,13 +9264,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10210102022,
-    "EventCode": 1021010202,
+    "Code": 10210102012,
+    "EventCode": 1021010201,
     "TalkOrder": 2,
     "TalkText": "OKOK。\nコテンパンにしてやるよ！",
     "VoiceCode": 111021010302,
     "Action": "",
-    "Facial": "face_05",
+    "Facial": "Smug",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -8362,6 +9286,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10210102022,
+    "EventCode": 1021010202,
+    "TalkOrder": 2,
+    "TalkText": "OKOK。\nコテンパンにしてやるよ！",
+    "VoiceCode": 111021010302,
+    "Action": "",
+    "Facial": "face_05",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10210103012,
@@ -8412,18 +9348,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10210104011,
-    "EventCode": 1021010401,
-    "TalkOrder": 1,
-    "TalkText": "ふっふーん。\nどうよ、トワの偉大さ！",
-    "VoiceCode": 111021010501,
-    "Action": "",
-    "Facial": "Smug",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10210104012,
     "EventCode": 1021010401,
     "TalkOrder": 2,
@@ -8436,13 +9360,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10210104021,
-    "EventCode": 1021010402,
+    "Code": 10210104011,
+    "EventCode": 1021010401,
     "TalkOrder": 1,
     "TalkText": "ふっふーん。\nどうよ、トワの偉大さ！",
     "VoiceCode": 111021010501,
     "Action": "",
-    "Facial": "face_05",
+    "Facial": "Smug",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8460,13 +9384,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10210105011,
-    "EventCode": 1021010501,
+    "Code": 10210104021,
+    "EventCode": 1021010402,
     "TalkOrder": 1,
-    "TalkText": "前々からサバゲー\nやりたかったんだよね！",
-    "VoiceCode": 111021010601,
+    "TalkText": "ふっふーん。\nどうよ、トワの偉大さ！",
+    "VoiceCode": 111021010501,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8484,16 +9408,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10210105022,
-    "EventCode": 1021010502,
-    "TalkOrder": 2,
-    "TalkText": "あーあ、ゲームなら\nもっと当てられたのに！",
-    "VoiceCode": 111021010602,
+    "Code": 10210105011,
+    "EventCode": 1021010501,
+    "TalkOrder": 1,
+    "TalkText": "前々からサバゲー\nやりたかったんだよね！",
+    "VoiceCode": 111021010601,
     "Action": "",
-    "Facial": "face_03",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10210105021,
@@ -8508,13 +9432,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10210106012,
-    "EventCode": 1021010601,
+    "Code": 10210105022,
+    "EventCode": 1021010502,
     "TalkOrder": 2,
-    "TalkText": "君も楽しめた？\nよかったよかった！",
-    "VoiceCode": 111021010702,
+    "TalkText": "あーあ、ゲームなら\nもっと当てられたのに！",
+    "VoiceCode": 111021010602,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -8530,6 +9454,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10210106012,
+    "EventCode": 1021010601,
+    "TalkOrder": 2,
+    "TalkText": "君も楽しめた？\nよかったよかった！",
+    "VoiceCode": 111021010702,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10210107012,
@@ -8604,18 +9540,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10210110011,
-    "EventCode": 1021011001,
-    "TalkOrder": 1,
-    "TalkText": "いやー、\n勝てて本当に嬉しかった！",
-    "VoiceCode": 111021011101,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10210110012,
     "EventCode": 1021011001,
     "TalkOrder": 2,
@@ -8628,13 +9552,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10210121011,
-    "EventCode": 1021012101,
+    "Code": 10210110011,
+    "EventCode": 1021011001,
     "TalkOrder": 1,
-    "TalkText": "おいおい、トワに貢いでも\nなぁんにも出ませんよ～？\nそれでもくれるんだ？",
-    "VoiceCode": 121021010101,
+    "TalkText": "いやー、\n勝てて本当に嬉しかった！",
+    "VoiceCode": 111021011101,
     "Action": "",
-    "Facial": "Idle",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8652,16 +9576,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10210121022,
-    "EventCode": 1021012102,
-    "TalkOrder": 2,
-    "TalkText": "じゃあ貰っちゃいまーす♪",
-    "VoiceCode": 121021010102,
+    "Code": 10210121011,
+    "EventCode": 1021012101,
+    "TalkOrder": 1,
+    "TalkText": "おいおい、トワに貢いでも\nなぁんにも出ませんよ～？\nそれでもくれるんだ？",
+    "VoiceCode": 121021010101,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10210121021,
@@ -8676,13 +9600,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10210122012,
-    "EventCode": 1021012201,
+    "Code": 10210121022,
+    "EventCode": 1021012102,
     "TalkOrder": 2,
-    "TalkText": "トワの力、貸してあげる！",
-    "VoiceCode": 121021010202,
+    "TalkText": "じゃあ貰っちゃいまーす♪",
+    "VoiceCode": 121021010102,
     "Action": "",
-    "Facial": "Idle",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -8698,6 +9622,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10210122012,
+    "EventCode": 1021012201,
+    "TalkOrder": 2,
+    "TalkText": "トワの力、貸してあげる！",
+    "VoiceCode": 121021010202,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10210122022,
@@ -8784,18 +9720,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10220101011,
-    "EventCode": 1022010101,
-    "TalkOrder": 1,
-    "TalkText": "んな～っ！　麻雀大会だか\nなんだか知らねーのらけど",
-    "VoiceCode": 111022010201,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10220101012,
     "EventCode": 1022010101,
     "TalkOrder": 2,
@@ -8808,13 +9732,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10220101021,
-    "EventCode": 1022010102,
+    "Code": 10220101011,
+    "EventCode": 1022010101,
     "TalkOrder": 1,
     "TalkText": "んな～っ！　麻雀大会だか\nなんだか知らねーのらけど",
     "VoiceCode": 111022010201,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8830,6 +9754,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10220101021,
+    "EventCode": 1022010102,
+    "TalkOrder": 1,
+    "TalkText": "んな～っ！　麻雀大会だか\nなんだか知らねーのらけど",
+    "VoiceCode": 111022010201,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10220102012,
@@ -8880,18 +9816,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10220103011,
-    "EventCode": 1022010301,
-    "TalkOrder": 1,
-    "TalkText": "こないだ控え室で、みんなが\nホラゲを遊んでたのらよ。",
-    "VoiceCode": 111022010401,
-    "Action": "",
-    "Facial": "Unique2",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10220103012,
     "EventCode": 1022010301,
     "TalkOrder": 2,
@@ -8904,13 +9828,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10220103021,
-    "EventCode": 1022010302,
+    "Code": 10220103011,
+    "EventCode": 1022010301,
     "TalkOrder": 1,
     "TalkText": "こないだ控え室で、みんなが\nホラゲを遊んでたのらよ。",
     "VoiceCode": 111022010401,
     "Action": "",
-    "Facial": "face_05",
+    "Facial": "Unique2",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8928,13 +9852,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10220104011,
-    "EventCode": 1022010401,
+    "Code": 10220103021,
+    "EventCode": 1022010302,
     "TalkOrder": 1,
-    "TalkText": "楽しく遊べれば、それが\n一番なのらけど、負けたら\n楽しくないのらね。",
-    "VoiceCode": 111022010501,
+    "TalkText": "こないだ控え室で、みんなが\nホラゲを遊んでたのらよ。",
+    "VoiceCode": 111022010401,
     "Action": "",
-    "Facial": "Worry",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8952,13 +9876,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10220104021,
-    "EventCode": 1022010402,
+    "Code": 10220104011,
+    "EventCode": 1022010401,
     "TalkOrder": 1,
     "TalkText": "楽しく遊べれば、それが\n一番なのらけど、負けたら\n楽しくないのらね。",
     "VoiceCode": 111022010501,
     "Action": "",
-    "Facial": "face_03",
+    "Facial": "Worry",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -8976,13 +9900,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10220105011,
-    "EventCode": 1022010501,
+    "Code": 10220104021,
+    "EventCode": 1022010402,
     "TalkOrder": 1,
-    "TalkText": "――その話、前も聞いた？",
-    "VoiceCode": 111022010601,
+    "TalkText": "楽しく遊べれば、それが\n一番なのらけど、負けたら\n楽しくないのらね。",
+    "VoiceCode": 111022010501,
     "Action": "",
-    "Facial": "Worry",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -9000,13 +9924,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10220105021,
-    "EventCode": 1022010502,
+    "Code": 10220105011,
+    "EventCode": 1022010501,
     "TalkOrder": 1,
     "TalkText": "――その話、前も聞いた？",
     "VoiceCode": 111022010601,
     "Action": "",
-    "Facial": "face_03",
+    "Facial": "Worry",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -9024,16 +9948,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10220106012,
-    "EventCode": 1022010601,
-    "TalkOrder": 2,
-    "TalkText": "ふふ～ん♪ってなるのら。",
-    "VoiceCode": 111022010702,
+    "Code": 10220105021,
+    "EventCode": 1022010502,
+    "TalkOrder": 1,
+    "TalkText": "――その話、前も聞いた？",
+    "VoiceCode": 111022010601,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10220106011,
@@ -9046,6 +9970,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10220106012,
+    "EventCode": 1022010601,
+    "TalkOrder": 2,
+    "TalkText": "ふふ～ん♪ってなるのら。",
+    "VoiceCode": 111022010702,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10220107012,
@@ -9072,18 +10008,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10220108012,
-    "EventCode": 1022010801,
-    "TalkOrder": 2,
-    "TalkText": "ここからは絶対に\n逃がしてあげないのら。",
-    "VoiceCode": 111022010902,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10220108011,
     "EventCode": 1022010801,
     "TalkOrder": 1,
@@ -9096,16 +10020,16 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10220109011,
-    "EventCode": 1022010901,
-    "TalkOrder": 1,
-    "TalkText": "んなたんに差し入れ！？",
-    "VoiceCode": 111022011001,
+    "Code": 10220108012,
+    "EventCode": 1022010801,
+    "TalkOrder": 2,
+    "TalkText": "ここからは絶対に\n逃がしてあげないのら。",
+    "VoiceCode": 111022010902,
     "Action": "",
-    "Facial": "face_04",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10220109012,
@@ -9118,6 +10042,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10220109011,
+    "EventCode": 1022010901,
+    "TalkOrder": 1,
+    "TalkText": "んなたんに差し入れ！？",
+    "VoiceCode": 111022011001,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10220110011,
@@ -9204,18 +10140,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10220122022,
-    "EventCode": 1022012202,
-    "TalkOrder": 2,
-    "TalkText": "すっごい嬉しいのら！\nありがちゅ～♡",
-    "VoiceCode": 121022010202,
-    "Action": "action_02",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10220122021,
     "EventCode": 1022012202,
     "TalkOrder": 1,
@@ -9226,6 +10150,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10220122022,
+    "EventCode": 1022012202,
+    "TalkOrder": 2,
+    "TalkText": "すっごい嬉しいのら！\nありがちゅ～♡",
+    "VoiceCode": 121022010202,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10220140011,
@@ -9312,18 +10248,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10240101021,
-    "EventCode": 1024010102,
-    "TalkOrder": 1,
-    "TalkText": "ふふふっ、ラミィはね\nすっごく麻雀勉強したの。",
-    "VoiceCode": 111024010201,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10240101022,
     "EventCode": 1024010102,
     "TalkOrder": 2,
@@ -9336,13 +10260,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10240102011,
-    "EventCode": 1024010201,
+    "Code": 10240101021,
+    "EventCode": 1024010102,
     "TalkOrder": 1,
-    "TalkText": "ラミィに夢中って～？\nえへへ～、知ってる～♪",
-    "VoiceCode": 111024010301,
+    "TalkText": "ふふふっ、ラミィはね\nすっごく麻雀勉強したの。",
+    "VoiceCode": 111024010201,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -9360,13 +10284,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10240102021,
-    "EventCode": 1024010202,
+    "Code": 10240102011,
+    "EventCode": 1024010201,
     "TalkOrder": 1,
     "TalkText": "ラミィに夢中って～？\nえへへ～、知ってる～♪",
     "VoiceCode": 111024010301,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -9382,6 +10306,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10240102021,
+    "EventCode": 1024010202,
+    "TalkOrder": 1,
+    "TalkText": "ラミィに夢中って～？\nえへへ～、知ってる～♪",
+    "VoiceCode": 111024010301,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10240103011,
@@ -9600,18 +10536,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10240109012,
-    "EventCode": 1024010901,
-    "TalkOrder": 2,
-    "TalkText": "そんなはずないよね……\nラミィを１人にして\n寝ちゃうわけないもんね？",
-    "VoiceCode": 111024011002,
-    "Action": "action_02",
-    "Facial": "face_03",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10240109011,
     "EventCode": 1024010901,
     "TalkOrder": 1,
@@ -9622,6 +10546,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10240109012,
+    "EventCode": 1024010901,
+    "TalkOrder": 2,
+    "TalkText": "そんなはずないよね……\nラミィを１人にして\n寝ちゃうわけないもんね？",
+    "VoiceCode": 111024011002,
+    "Action": "action_02",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10240110011,
@@ -9648,18 +10584,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10240121011,
-    "EventCode": 1024012101,
-    "TalkOrder": 1,
-    "TalkText": "ラミィにプレゼント？\nふふ……ありがとう♪",
-    "VoiceCode": 121024010101,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10240121012,
     "EventCode": 1024012101,
     "TalkOrder": 2,
@@ -9670,6 +10594,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10240121011,
+    "EventCode": 1024012101,
+    "TalkOrder": 1,
+    "TalkText": "ラミィにプレゼント？\nふふ……ありがとう♪",
+    "VoiceCode": 121024010101,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10240121022,
@@ -10020,18 +10956,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10250105021,
-    "EventCode": 1025010502,
-    "TalkOrder": 1,
-    "TalkText": "ねねの嫌いな野菜が出たら\n代わりに食べてくれる？",
-    "VoiceCode": 111025010601,
-    "Action": "action_02",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10250105022,
     "EventCode": 1025010502,
     "TalkOrder": 2,
@@ -10044,13 +10968,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10250106011,
-    "EventCode": 1025010601,
+    "Code": 10250105021,
+    "EventCode": 1025010502,
     "TalkOrder": 1,
-    "TalkText": "わっ！　あそこ！\n超大きいカブトムシ！！",
-    "VoiceCode": 111025010701,
-    "Action": "action_01",
-    "Facial": "face_03",
+    "TalkText": "ねねの嫌いな野菜が出たら\n代わりに食べてくれる？",
+    "VoiceCode": 111025010601,
+    "Action": "action_02",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -10068,13 +10992,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10250107011,
-    "EventCode": 1025010701,
+    "Code": 10250106011,
+    "EventCode": 1025010601,
     "TalkOrder": 1,
-    "TalkText": "見て見て～、これっ！\nすごい可愛いカブトムシ！",
-    "VoiceCode": 111025010801,
-    "Action": "",
-    "Facial": "face_01",
+    "TalkText": "わっ！　あそこ！\n超大きいカブトムシ！！",
+    "VoiceCode": 111025010701,
+    "Action": "action_01",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -10092,13 +11016,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10250108011,
-    "EventCode": 1025010801,
+    "Code": 10250107011,
+    "EventCode": 1025010701,
     "TalkOrder": 1,
-    "TalkText": "この種類の虫はね～。\n……え？　解説は大丈夫？",
-    "VoiceCode": 111025010901,
+    "TalkText": "見て見て～、これっ！\nすごい可愛いカブトムシ！",
+    "VoiceCode": 111025010801,
     "Action": "",
-    "Facial": "face_05",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -10116,13 +11040,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10250109011,
-    "EventCode": 1025010901,
+    "Code": 10250108011,
+    "EventCode": 1025010801,
     "TalkOrder": 1,
-    "TalkText": "すっかりテンションが\n上がっちゃった……！",
-    "VoiceCode": 111025011001,
+    "TalkText": "この種類の虫はね～。\n……え？　解説は大丈夫？",
+    "VoiceCode": 111025010901,
     "Action": "",
-    "Facial": "face_02",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -10140,13 +11064,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10250110011,
-    "EventCode": 1025011001,
+    "Code": 10250109011,
+    "EventCode": 1025010901,
     "TalkOrder": 1,
-    "TalkText": "カブクワの世界は\n奥深いんだよ～！",
-    "VoiceCode": 111025011101,
+    "TalkText": "すっかりテンションが\n上がっちゃった……！",
+    "VoiceCode": 111025011001,
     "Action": "",
-    "Facial": "face_05",
+    "Facial": "face_02",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -10164,16 +11088,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10250121012,
-    "EventCode": 1025012101,
-    "TalkOrder": 2,
-    "TalkText": "すっごい嬉しいよ～！\n大事にするからね！",
-    "VoiceCode": 121025010102,
+    "Code": 10250110011,
+    "EventCode": 1025011001,
+    "TalkOrder": 1,
+    "TalkText": "カブクワの世界は\n奥深いんだよ～！",
+    "VoiceCode": 111025011101,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10250121011,
@@ -10186,6 +11110,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10250121012,
+    "EventCode": 1025012101,
+    "TalkOrder": 2,
+    "TalkText": "すっごい嬉しいよ～！\n大事にするからね！",
+    "VoiceCode": 121025010102,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10250121021,
@@ -10536,18 +11472,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10260105022,
-    "EventCode": 1026010502,
-    "TalkOrder": 2,
-    "TalkText": "こっからガチ本気で\nやってくから、見てて！",
-    "VoiceCode": 111026010602,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10260105021,
     "EventCode": 1026010502,
     "TalkOrder": 1,
@@ -10558,6 +11482,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10260105022,
+    "EventCode": 1026010502,
+    "TalkOrder": 2,
+    "TalkText": "こっからガチ本気で\nやってくから、見てて！",
+    "VoiceCode": 111026010602,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10260106012,
@@ -10584,18 +11520,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10260107011,
-    "EventCode": 1026010701,
-    "TalkOrder": 1,
-    "TalkText": "よっしゃ、K.O.！",
-    "VoiceCode": 111026010801,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10260107012,
     "EventCode": 1026010701,
     "TalkOrder": 2,
@@ -10606,6 +11530,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10260107011,
+    "EventCode": 1026010701,
+    "TalkOrder": 1,
+    "TalkText": "よっしゃ、K.O.！",
+    "VoiceCode": 111026010801,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10260108012,
@@ -10656,18 +11592,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10260110011,
-    "EventCode": 1026011001,
-    "TalkOrder": 1,
-    "TalkText": "なるほどね～、おっけおっけ。\nこのキャラの戦い方\nやっとわかってきたわ。",
-    "VoiceCode": 111026011101,
-    "Action": "action_01",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10260110012,
     "EventCode": 1026011001,
     "TalkOrder": 2,
@@ -10678,6 +11602,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10260110011,
+    "EventCode": 1026011001,
+    "TalkOrder": 1,
+    "TalkText": "なるほどね～、おっけおっけ。\nこのキャラの戦い方\nやっとわかってきたわ。",
+    "VoiceCode": 111026011101,
+    "Action": "action_01",
+    "Facial": "face_05",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10260121012,
@@ -10884,18 +11820,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10270102011,
-    "EventCode": 1027010201,
-    "TalkOrder": 1,
-    "TalkText": "ふっふ～ん♪　\n今日の配信は何しよ～。",
-    "VoiceCode": 111027010301,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10270102012,
     "EventCode": 1027010201,
     "TalkOrder": 2,
@@ -10908,13 +11832,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10270102021,
-    "EventCode": 1027010202,
+    "Code": 10270102011,
+    "EventCode": 1027010201,
     "TalkOrder": 1,
     "TalkText": "ふっふ～ん♪　\n今日の配信は何しよ～。",
     "VoiceCode": 111027010301,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -10930,6 +11854,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10270102021,
+    "EventCode": 1027010202,
+    "TalkOrder": 1,
+    "TalkText": "ふっふ～ん♪　\n今日の配信は何しよ～。",
+    "VoiceCode": 111027010301,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10270103011,
@@ -10956,18 +11892,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10270103021,
-    "EventCode": 1027010302,
-    "TalkOrder": 1,
-    "TalkText": "うっ、これは……！\n低気圧の気配！？",
-    "VoiceCode": 111027010401,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10270103022,
     "EventCode": 1027010302,
     "TalkOrder": 2,
@@ -10980,13 +11904,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10270104011,
-    "EventCode": 1027010401,
+    "Code": 10270103021,
+    "EventCode": 1027010302,
     "TalkOrder": 1,
-    "TalkText": "この前、ライブの演出を\n頼まれたんだよね～！",
-    "VoiceCode": 111027010501,
+    "TalkText": "うっ、これは……！\n低気圧の気配！？",
+    "VoiceCode": 111027010401,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -11002,6 +11926,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10270104011,
+    "EventCode": 1027010401,
+    "TalkOrder": 1,
+    "TalkText": "この前、ライブの演出を\n頼まれたんだよね～！",
+    "VoiceCode": 111027010501,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10270104021,
@@ -11028,18 +11964,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10270105012,
-    "EventCode": 1027010501,
-    "TalkOrder": 2,
-    "TalkText": "今は悲鳴より歓声でしょ！",
-    "VoiceCode": 111027010602,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10270105011,
     "EventCode": 1027010501,
     "TalkOrder": 1,
@@ -11050,6 +11974,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10270105012,
+    "EventCode": 1027010501,
+    "TalkOrder": 2,
+    "TalkText": "今は悲鳴より歓声でしょ！",
+    "VoiceCode": 111027010602,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10270105021,
@@ -11100,18 +12036,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10270107011,
-    "EventCode": 1027010701,
-    "TalkOrder": 1,
-    "TalkText": "いぇーーい！\n楽しんでるー？",
-    "VoiceCode": 111027010801,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10270107012,
     "EventCode": 1027010701,
     "TalkOrder": 2,
@@ -11124,6 +12048,18 @@
     "TalkOvertime": 0.0
   },
   {
+    "Code": 10270107011,
+    "EventCode": 1027010701,
+    "TalkOrder": 1,
+    "TalkText": "いぇーーい！\n楽しんでるー？",
+    "VoiceCode": 111027010801,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
     "Code": 10270108011,
     "EventCode": 1027010801,
     "TalkOrder": 1,
@@ -11131,6 +12067,18 @@
     "VoiceCode": 111027010901,
     "Action": "action_02",
     "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10270109012,
+    "EventCode": 1027010901,
+    "TalkOrder": 2,
+    "TalkText": "それはご愛嬌ってことで！",
+    "VoiceCode": 111027011002,
+    "Action": "",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -11146,18 +12094,6 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
-  },
-  {
-    "Code": 10270109012,
-    "EventCode": 1027010901,
-    "TalkOrder": 2,
-    "TalkText": "それはご愛嬌ってことで！",
-    "VoiceCode": 111027011002,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
   },
   {
     "Code": 10270110011,
@@ -11364,18 +12300,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10280101022,
-    "EventCode": 1028010102,
-    "TalkOrder": 2,
-    "TalkText": "応援してくれると嬉しいな～！",
-    "VoiceCode": 111028010202,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10280101021,
     "EventCode": 1028010102,
     "TalkOrder": 1,
@@ -11388,13 +12312,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10280102012,
-    "EventCode": 1028010201,
+    "Code": 10280101022,
+    "EventCode": 1028010102,
     "TalkOrder": 2,
-    "TalkText": "今日も１日、無理せず\n頑張っていこうね～。",
-    "VoiceCode": 111028010302,
+    "TalkText": "応援してくれると嬉しいな～！",
+    "VoiceCode": 111028010202,
     "Action": "",
-    "Facial": "Idle",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -11412,13 +12336,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10280102022,
-    "EventCode": 1028010202,
+    "Code": 10280102012,
+    "EventCode": 1028010201,
     "TalkOrder": 2,
     "TalkText": "今日も１日、無理せず\n頑張っていこうね～。",
     "VoiceCode": 111028010302,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -11436,13 +12360,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10280103012,
-    "EventCode": 1028010301,
+    "Code": 10280102022,
+    "EventCode": 1028010202,
     "TalkOrder": 2,
-    "TalkText": "ホラゲはやりたくなーい！\nせめて一緒に見ててぇ。",
-    "VoiceCode": 111028010402,
+    "TalkText": "今日も１日、無理せず\n頑張っていこうね～。",
+    "VoiceCode": 111028010302,
     "Action": "",
-    "Facial": "Unique1",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -11458,6 +12382,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10280103012,
+    "EventCode": 1028010301,
+    "TalkOrder": 2,
+    "TalkText": "ホラゲはやりたくなーい！\nせめて一緒に見ててぇ。",
+    "VoiceCode": 111028010402,
+    "Action": "",
+    "Facial": "Unique1",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10280103022,
@@ -11484,18 +12420,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10280104011,
-    "EventCode": 1028010401,
-    "TalkOrder": 1,
-    "TalkText": "君と一緒に麻雀やりたいなぁ。\nもしかして忙しい？",
-    "VoiceCode": 111028010501,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10280104012,
     "EventCode": 1028010401,
     "TalkOrder": 2,
@@ -11508,13 +12432,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10280104021,
-    "EventCode": 1028010402,
+    "Code": 10280104011,
+    "EventCode": 1028010401,
     "TalkOrder": 1,
     "TalkText": "君と一緒に麻雀やりたいなぁ。\nもしかして忙しい？",
     "VoiceCode": 111028010501,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -11532,13 +12456,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10280105011,
-    "EventCode": 1028010501,
+    "Code": 10280104021,
+    "EventCode": 1028010402,
     "TalkOrder": 1,
-    "TalkText": "今サイン書いてるんだ♪\n〆切は守らないとね～。",
-    "VoiceCode": 111028010601,
+    "TalkText": "君と一緒に麻雀やりたいなぁ。\nもしかして忙しい？",
+    "VoiceCode": 111028010501,
     "Action": "",
-    "Facial": "Idle",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -11556,13 +12480,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10280105021,
-    "EventCode": 1028010502,
+    "Code": 10280105011,
+    "EventCode": 1028010501,
     "TalkOrder": 1,
     "TalkText": "今サイン書いてるんだ♪\n〆切は守らないとね～。",
     "VoiceCode": 111028010601,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -11580,16 +12504,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10280106011,
-    "EventCode": 1028010601,
+    "Code": 10280105021,
+    "EventCode": 1028010502,
     "TalkOrder": 1,
-    "TalkText": "よっし。今日も君の運勢を\n占っちゃいますか～。",
-    "VoiceCode": 111028010701,
-    "Action": "action_02",
+    "TalkText": "今サイン書いてるんだ♪\n〆切は守らないとね～。",
+    "VoiceCode": 111028010601,
+    "Action": "",
     "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.75
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10280106012,
@@ -11602,6 +12526,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10280106011,
+    "EventCode": 1028010601,
+    "TalkOrder": 1,
+    "TalkText": "よっし。今日も君の運勢を\n占っちゃいますか～。",
+    "VoiceCode": 111028010701,
+    "Action": "action_02",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.75
   },
   {
     "Code": 10280107011,
@@ -11628,18 +12564,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10280108012,
-    "EventCode": 1028010801,
-    "TalkOrder": 2,
-    "TalkText": "おおっ！　これはっ！\nきっといいことあるよ～♪",
-    "VoiceCode": 111028010902,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10280108011,
     "EventCode": 1028010801,
     "TalkOrder": 1,
@@ -11650,6 +12574,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.75
+  },
+  {
+    "Code": 10280108012,
+    "EventCode": 1028010801,
+    "TalkOrder": 2,
+    "TalkText": "おおっ！　これはっ！\nきっといいことあるよ～♪",
+    "VoiceCode": 111028010902,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10280109011,
@@ -11700,18 +12636,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10280121011,
-    "EventCode": 1028012101,
-    "TalkOrder": 1,
-    "TalkText": "うちにプレゼント？\nいいの～？　嬉し～♪",
-    "VoiceCode": 121028010101,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10280121012,
     "EventCode": 1028012101,
     "TalkOrder": 2,
@@ -11722,6 +12646,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10280121011,
+    "EventCode": 1028012101,
+    "TalkOrder": 1,
+    "TalkText": "うちにプレゼント？\nいいの～？　嬉し～♪",
+    "VoiceCode": 121028010101,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10280121021,
@@ -11832,18 +12768,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10290100022,
-    "EventCode": 1029010002,
-    "TalkOrder": 2,
-    "TalkText": "実はちょうどボクも、\n同じ気持ちだったんだ～。",
-    "VoiceCode": 111029010102,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10290100021,
     "EventCode": 1029010002,
     "TalkOrder": 1,
@@ -11856,13 +12780,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10290101012,
-    "EventCode": 1029010101,
+    "Code": 10290100022,
+    "EventCode": 1029010002,
     "TalkOrder": 2,
-    "TalkText": "まあまあ、のんびり\n頑張ってみるよ～。",
-    "VoiceCode": 111029010202,
+    "TalkText": "実はちょうどボクも、\n同じ気持ちだったんだ～。",
+    "VoiceCode": 111029010102,
     "Action": "",
-    "Facial": "Idle",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -11880,13 +12804,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10290101022,
-    "EventCode": 1029010102,
+    "Code": 10290101012,
+    "EventCode": 1029010101,
     "TalkOrder": 2,
     "TalkText": "まあまあ、のんびり\n頑張ってみるよ～。",
     "VoiceCode": 111029010202,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -11904,13 +12828,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10290102012,
-    "EventCode": 1029010201,
+    "Code": 10290101022,
+    "EventCode": 1029010102,
     "TalkOrder": 2,
-    "TalkText": "次はキミも一緒に行こ？\n絶対楽しいから！",
-    "VoiceCode": 111029010302,
+    "TalkText": "まあまあ、のんびり\n頑張ってみるよ～。",
+    "VoiceCode": 111029010202,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -11926,6 +12850,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290102012,
+    "EventCode": 1029010201,
+    "TalkOrder": 2,
+    "TalkText": "次はキミも一緒に行こ？\n絶対楽しいから！",
+    "VoiceCode": 111029010302,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10290102022,
@@ -11952,18 +12888,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10290103012,
-    "EventCode": 1029010301,
-    "TalkOrder": 2,
-    "TalkText": "可愛い女の子が嫌いな人\nなんて……いないよね？",
-    "VoiceCode": 111029010402,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10290103011,
     "EventCode": 1029010301,
     "TalkOrder": 1,
@@ -11974,6 +12898,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290103012,
+    "EventCode": 1029010301,
+    "TalkOrder": 2,
+    "TalkText": "可愛い女の子が嫌いな人\nなんて……いないよね？",
+    "VoiceCode": 111029010402,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10290103021,
@@ -12072,18 +13008,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10290105022,
-    "EventCode": 1029010502,
-    "TalkOrder": 2,
-    "TalkText": "はいっ、この話おしまい！",
-    "VoiceCode": 111029010602,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10290105021,
     "EventCode": 1029010502,
     "TalkOrder": 1,
@@ -12096,13 +13020,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10290106012,
-    "EventCode": 1029010601,
+    "Code": 10290105022,
+    "EventCode": 1029010502,
     "TalkOrder": 2,
-    "TalkText": "ん～、どうしようかな。\nまずはボクをよしよしして？",
-    "VoiceCode": 111029010702,
+    "TalkText": "はいっ、この話おしまい！",
+    "VoiceCode": 111029010602,
     "Action": "",
-    "Facial": "face_04",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -12120,13 +13044,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10290107012,
-    "EventCode": 1029010701,
+    "Code": 10290106012,
+    "EventCode": 1029010601,
     "TalkOrder": 2,
-    "TalkText": "寝癖とかついてたら\n恥ずかしいじゃんか～！",
-    "VoiceCode": 111029010802,
+    "TalkText": "ん～、どうしようかな。\nまずはボクをよしよしして？",
+    "VoiceCode": 111029010702,
     "Action": "",
-    "Facial": "face_05",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -12142,6 +13066,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290107012,
+    "EventCode": 1029010701,
+    "TalkOrder": 2,
+    "TalkText": "寝癖とかついてたら\n恥ずかしいじゃんか～！",
+    "VoiceCode": 111029010802,
+    "Action": "",
+    "Facial": "face_05",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10290108012,
@@ -12240,18 +13176,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10290121022,
-    "EventCode": 1029012102,
-    "TalkOrder": 2,
-    "TalkText": "ボクからも何か、お返しの\nサービスしてあげなきゃ！",
-    "VoiceCode": 121029010102,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10290121021,
     "EventCode": 1029012102,
     "TalkOrder": 1,
@@ -12262,6 +13186,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290121022,
+    "EventCode": 1029012102,
+    "TalkOrder": 2,
+    "TalkText": "ボクからも何か、お返しの\nサービスしてあげなきゃ！",
+    "VoiceCode": 121029010102,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10290122011,
@@ -12348,14 +13284,470 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10310100022,
-    "EventCode": 1031010002,
+    "Code": 10290200021,
+    "EventCode": 1029020002,
+    "TalkOrder": 1,
+    "TalkText": "２人で過ごす遊園地、\nすっごく楽しみだね♪",
+    "VoiceCode": 111029020101,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290200022,
+    "EventCode": 1029020002,
     "TalkOrder": 2,
-    "TalkText": "罰としてアジトの掃除でも\nしてもらおっかな～？",
-    "VoiceCode": 111031010102,
+    "TalkText": "ボクと過ごすんだから、\n最高の１日になるよ～。",
+    "VoiceCode": 111029020102,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290201011,
+    "EventCode": 1029020101,
+    "TalkOrder": 1,
+    "TalkText": "ふふ……ボクのこの服、\n可愛いって思ってるんだ？",
+    "VoiceCode": 111029020201,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290201012,
+    "EventCode": 1029020101,
+    "TalkOrder": 2,
+    "TalkText": "素直に言えてえらいね～♡",
+    "VoiceCode": 111029020202,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290201021,
+    "EventCode": 1029020102,
+    "TalkOrder": 1,
+    "TalkText": "ふふ……ボクのこの服、\n可愛いって思ってるんだ？",
+    "VoiceCode": 111029020201,
+    "Action": "action_01",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290201022,
+    "EventCode": 1029020102,
+    "TalkOrder": 2,
+    "TalkText": "素直に言えてえらいね～♡",
+    "VoiceCode": 111029020202,
     "Action": "",
     "Facial": "face_01",
     "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290202012,
+    "EventCode": 1029020201,
+    "TalkOrder": 2,
+    "TalkText": "案外悪くないかもね～♪",
+    "VoiceCode": 111029020302,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290202011,
+    "EventCode": 1029020201,
+    "TalkOrder": 1,
+    "TalkText": "冬に遊園地に来るなんて\n正気じゃないって\n思ってたけどさ。",
+    "VoiceCode": 111029020301,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290202022,
+    "EventCode": 1029020202,
+    "TalkOrder": 2,
+    "TalkText": "案外悪くないかもね～♪",
+    "VoiceCode": 111029020302,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290202021,
+    "EventCode": 1029020202,
+    "TalkOrder": 1,
+    "TalkText": "冬に遊園地に来るなんて\n正気じゃないって\n思ってたけどさ。",
+    "VoiceCode": 111029020301,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290203011,
+    "EventCode": 1029020301,
+    "TalkOrder": 1,
+    "TalkText": "ん～寒～い。\nこういうときは～……",
+    "VoiceCode": 111029020401,
+    "Action": "",
+    "Facial": "Worry",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290203012,
+    "EventCode": 1029020301,
+    "TalkOrder": 2,
+    "TalkText": "キミにくっついたら\nあったかくなるかな～？",
+    "VoiceCode": 111029020402,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290203021,
+    "EventCode": 1029020302,
+    "TalkOrder": 1,
+    "TalkText": "ん～寒～い。\nこういうときは～……",
+    "VoiceCode": 111029020401,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290203022,
+    "EventCode": 1029020302,
+    "TalkOrder": 2,
+    "TalkText": "キミにくっついたら\nあったかくなるかな～？",
+    "VoiceCode": 111029020402,
+    "Action": "action_02",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290204011,
+    "EventCode": 1029020401,
+    "TalkOrder": 1,
+    "TalkText": "ボクの服をじっくり\n見たいのはわかるけど～。",
+    "VoiceCode": 111029020501,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290204012,
+    "EventCode": 1029020401,
+    "TalkOrder": 2,
+    "TalkText": "服だけじゃなくて\nボクのこともよく見てよ？",
+    "VoiceCode": 111029020502,
+    "Action": "",
+    "Facial": "Worry",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290204022,
+    "EventCode": 1029020402,
+    "TalkOrder": 2,
+    "TalkText": "服だけじゃなくて\nボクのこともよく見てよ？",
+    "VoiceCode": 111029020502,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290204021,
+    "EventCode": 1029020402,
+    "TalkOrder": 1,
+    "TalkText": "ボクの服をじっくり\n見たいのはわかるけど～。",
+    "VoiceCode": 111029020501,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290205012,
+    "EventCode": 1029020501,
+    "TalkOrder": 2,
+    "TalkText": "……ボクはデートでも\n嬉しいけどね？　ふふふ♡",
+    "VoiceCode": 111029020602,
+    "Action": "action_01",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290205011,
+    "EventCode": 1029020501,
+    "TalkOrder": 1,
+    "TalkText": "これはデートじゃない。\nただのお出かけだよ～♪",
+    "VoiceCode": 111029020601,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290206012,
+    "EventCode": 1029020601,
+    "TalkOrder": 2,
+    "TalkText": "今日は夜まで\n楽しく過ごそうね～。",
+    "VoiceCode": 111029020702,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290206011,
+    "EventCode": 1029020601,
+    "TalkOrder": 1,
+    "TalkText": "寒い冬に、予定がなくて\n寂しいもの同士……",
+    "VoiceCode": 111029020701,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290207011,
+    "EventCode": 1029020701,
+    "TalkOrder": 1,
+    "TalkText": "寒いからくっつこ～っと♪",
+    "VoiceCode": 111029020801,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290207012,
+    "EventCode": 1029020701,
+    "TalkOrder": 2,
+    "TalkText": "こんなにくっついてると\nデートだって\n思われちゃうかもね～♪",
+    "VoiceCode": 111029020802,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290208011,
+    "EventCode": 1029020801,
+    "TalkOrder": 1,
+    "TalkText": "遊園地に来るなんて\nいつぶりだろ～？",
+    "VoiceCode": 111029020901,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290208012,
+    "EventCode": 1029020801,
+    "TalkOrder": 2,
+    "TalkText": "キミと一緒に来れて\n楽しいし、嬉しいよ～！",
+    "VoiceCode": 111029020902,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290209011,
+    "EventCode": 1029020901,
+    "TalkOrder": 1,
+    "TalkText": "聖なる夜に、恋人たちが\n集まる場所で２人きり……",
+    "VoiceCode": 111029021001,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290209012,
+    "EventCode": 1029020901,
+    "TalkOrder": 2,
+    "TalkText": "ふふっ♪　ちょっと\nヘンな感じだね～？",
+    "VoiceCode": 111029021002,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290210012,
+    "EventCode": 1029021001,
+    "TalkOrder": 2,
+    "TalkText": "それとも……またボクを\n独り占めしたい？♡",
+    "VoiceCode": 111029021102,
+    "Action": "action_01",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290210011,
+    "EventCode": 1029021001,
+    "TalkOrder": 1,
+    "TalkText": "次はころさんも\n一緒に来たいねぇ～。",
+    "VoiceCode": 111029021101,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290221011,
+    "EventCode": 1029022101,
+    "TalkOrder": 1,
+    "TalkText": "おお～！\nセンスいいねぇ～♪",
+    "VoiceCode": 121029020101,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290221012,
+    "EventCode": 1029022101,
+    "TalkOrder": 2,
+    "TalkText": "クリスマスプレゼントに\nピッタリじゃ～ん！",
+    "VoiceCode": 121029020102,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290221021,
+    "EventCode": 1029022102,
+    "TalkOrder": 1,
+    "TalkText": "おお～！\nセンスいいねぇ～♪",
+    "VoiceCode": 121029020101,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290221022,
+    "EventCode": 1029022102,
+    "TalkOrder": 2,
+    "TalkText": "クリスマスプレゼントに\nピッタリじゃ～ん！",
+    "VoiceCode": 121029020102,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290222011,
+    "EventCode": 1029022201,
+    "TalkOrder": 1,
+    "TalkText": "嬉しい、これ好きなんだ！",
+    "VoiceCode": 121029020201,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290222012,
+    "EventCode": 1029022201,
+    "TalkOrder": 2,
+    "TalkText": "キミってもしかして\nボクの脳内を読めるの？\nサンタさんみたいだね～！",
+    "VoiceCode": 121029020202,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290222021,
+    "EventCode": 1029022202,
+    "TalkOrder": 1,
+    "TalkText": "嬉しい、これ好きなんだ！",
+    "VoiceCode": 121029020201,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10290222022,
+    "EventCode": 1029022202,
+    "TalkOrder": 2,
+    "TalkText": "キミってもしかして\nボクの脳内を読めるの？\nサンタさんみたいだね～！",
+    "VoiceCode": 121029020202,
+    "Action": "action_01",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10290240031,
+    "EventCode": 1029024003,
+    "TalkOrder": 1,
+    "TalkText": "",
+    "VoiceCode": 0,
+    "Action": "action_01",
+    "Facial": "face_00",
+    "Mouth": false,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
   },
@@ -12372,13 +13764,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10310101012,
-    "EventCode": 1031010101,
+    "Code": 10310100022,
+    "EventCode": 1031010002,
     "TalkOrder": 2,
-    "TalkText": "優勝して、麻雀でも\nholoXに敵う者なしと\n証明してやる～！",
-    "VoiceCode": 111031010202,
+    "TalkText": "罰としてアジトの掃除でも\nしてもらおっかな～？",
+    "VoiceCode": 111031010102,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -12394,6 +13786,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10310101012,
+    "EventCode": 1031010101,
+    "TalkOrder": 2,
+    "TalkText": "優勝して、麻雀でも\nholoXに敵う者なしと\n証明してやる～！",
+    "VoiceCode": 111031010202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10310101022,
@@ -12420,18 +13824,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10310102012,
-    "EventCode": 1031010201,
-    "TalkOrder": 2,
-    "TalkText": "羨ましいでしょ！",
-    "VoiceCode": 111031010302,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10310102011,
     "EventCode": 1031010201,
     "TalkOrder": 1,
@@ -12442,6 +13834,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10310102012,
+    "EventCode": 1031010201,
+    "TalkOrder": 2,
+    "TalkText": "羨ましいでしょ！",
+    "VoiceCode": 111031010302,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10310102021,
@@ -12468,18 +13872,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10310103012,
-    "EventCode": 1031010301,
-    "TalkOrder": 2,
-    "TalkText": "そんでお姉さんたちに\n褒めてもらう！\n吾輩は天才だ！！",
-    "VoiceCode": 111031010402,
-    "Action": "",
-    "Facial": "Unique1",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10310103011,
     "EventCode": 1031010301,
     "TalkOrder": 1,
@@ -12490,6 +13882,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10310103012,
+    "EventCode": 1031010301,
+    "TalkOrder": 2,
+    "TalkText": "そんでお姉さんたちに\n褒めてもらう！\n吾輩は天才だ！！",
+    "VoiceCode": 111031010402,
+    "Action": "",
+    "Facial": "Unique1",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10310103021,
@@ -12588,18 +13992,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10310105022,
-    "EventCode": 1031010502,
-    "TalkOrder": 2,
-    "TalkText": "へへーん、すごいでしょー？\n吾輩、有名人なんだよ！",
-    "VoiceCode": 111031010602,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10310105021,
     "EventCode": 1031010502,
     "TalkOrder": 1,
@@ -12612,13 +14004,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10310106012,
-    "EventCode": 1031010601,
+    "Code": 10310105022,
+    "EventCode": 1031010502,
     "TalkOrder": 2,
-    "TalkText": "これぞ秘密基地って\n感じだよね！",
-    "VoiceCode": 111031010702,
+    "TalkText": "へへーん、すごいでしょー？\n吾輩、有名人なんだよ！",
+    "VoiceCode": 111031010602,
     "Action": "",
-    "Facial": "face_02",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -12634,6 +14026,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10310106012,
+    "EventCode": 1031010601,
+    "TalkOrder": 2,
+    "TalkText": "これぞ秘密基地って\n感じだよね！",
+    "VoiceCode": 111031010702,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10310107011,
@@ -12888,18 +14292,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10320101011,
-    "EventCode": 1032010101,
-    "TalkOrder": 1,
-    "TalkText": "麻雀なら結構得意だよ～！！！",
-    "VoiceCode": 111032010201,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10320101012,
     "EventCode": 1032010101,
     "TalkOrder": 2,
@@ -12910,6 +14302,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10320101011,
+    "EventCode": 1032010101,
+    "TalkOrder": 1,
+    "TalkText": "麻雀なら結構得意だよ～！！！",
+    "VoiceCode": 111032010201,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10320101021,
@@ -12960,18 +14364,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10320102022,
-    "EventCode": 1032010202,
-    "TalkOrder": 2,
-    "TalkText": "なんつって～！！！！\nどう？　おもろくない？",
-    "VoiceCode": 111032010302,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10320102021,
     "EventCode": 1032010202,
     "TalkOrder": 1,
@@ -12982,6 +14374,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10320102022,
+    "EventCode": 1032010202,
+    "TalkOrder": 2,
+    "TalkText": "なんつって～！！！！\nどう？　おもろくない？",
+    "VoiceCode": 111032010302,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10320103011,
@@ -13272,18 +14676,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10320122011,
-    "EventCode": 1032012201,
-    "TalkOrder": 1,
-    "TalkText": "え！？　なにこれ！\n開けていい？？？？？",
-    "VoiceCode": 121032010201,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10320122012,
     "EventCode": 1032012201,
     "TalkOrder": 2,
@@ -13294,6 +14686,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10320122011,
+    "EventCode": 1032012201,
+    "TalkOrder": 1,
+    "TalkText": "え！？　なにこれ！\n開けていい？？？？？",
+    "VoiceCode": 121032010201,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10320122021,
@@ -13380,18 +14784,6 @@
     "TalkOvertime": 0.6499999761581421
   },
   {
-    "Code": 10330101011,
-    "EventCode": 1033010101,
-    "TalkOrder": 1,
-    "TalkText": "やったぁ！　麻雀大会なら\nこよの得意分野だよ～！",
-    "VoiceCode": 111033010201,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10330101012,
     "EventCode": 1033010101,
     "TalkOrder": 2,
@@ -13404,13 +14796,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10330101021,
-    "EventCode": 1033010102,
+    "Code": 10330101011,
+    "EventCode": 1033010101,
     "TalkOrder": 1,
     "TalkText": "やったぁ！　麻雀大会なら\nこよの得意分野だよ～！",
     "VoiceCode": 111033010201,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -13426,6 +14818,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10330101021,
+    "EventCode": 1033010102,
+    "TalkOrder": 1,
+    "TalkText": "やったぁ！　麻雀大会なら\nこよの得意分野だよ～！",
+    "VoiceCode": 111033010201,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10330102012,
@@ -13620,18 +15024,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10330106011,
-    "EventCode": 1033010601,
-    "TalkOrder": 1,
-    "TalkText": "２人で何してたか\n聞かれても答えちゃダメ！",
-    "VoiceCode": 111033010701,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10330106012,
     "EventCode": 1033010601,
     "TalkOrder": 2,
@@ -13644,16 +15036,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10330107012,
-    "EventCode": 1033010701,
-    "TalkOrder": 2,
-    "TalkText": "全部記録しないとね！",
-    "VoiceCode": 111033010802,
+    "Code": 10330106011,
+    "EventCode": 1033010601,
+    "TalkOrder": 1,
+    "TalkText": "２人で何してたか\n聞かれても答えちゃダメ！",
+    "VoiceCode": 111033010701,
     "Action": "",
-    "Facial": "face_02",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10330107011,
@@ -13666,6 +15058,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10330107012,
+    "EventCode": 1033010701,
+    "TalkOrder": 2,
+    "TalkText": "全部記録しないとね！",
+    "VoiceCode": 111033010802,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10330108011,
@@ -13716,18 +15120,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10330110012,
-    "EventCode": 1033011001,
-    "TalkOrder": 2,
-    "TalkText": "まだまだ知りたいこと、\n知らないことがいっぱいだ！",
-    "VoiceCode": 111033011102,
-    "Action": "",
-    "Facial": "face_02",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10330110011,
     "EventCode": 1033011001,
     "TalkOrder": 1,
@@ -13740,16 +15132,16 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10330121011,
-    "EventCode": 1033012101,
-    "TalkOrder": 1,
-    "TalkText": "これ、もらっていいのー？\nうれし～、ありがとう～♪",
-    "VoiceCode": 121033010101,
+    "Code": 10330110012,
+    "EventCode": 1033011001,
+    "TalkOrder": 2,
+    "TalkText": "まだまだ知りたいこと、\n知らないことがいっぱいだ！",
+    "VoiceCode": 111033011102,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_02",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10330121012,
@@ -13762,6 +15154,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10330121011,
+    "EventCode": 1033012101,
+    "TalkOrder": 1,
+    "TalkText": "これ、もらっていいのー？\nうれし～、ありがとう～♪",
+    "VoiceCode": 121033010101,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10330121022,
@@ -13788,18 +15192,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10330122012,
-    "EventCode": 1033012201,
-    "TalkOrder": 2,
-    "TalkText": "最高だよ～、ありがとう♪",
-    "VoiceCode": 121033010202,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10330122011,
     "EventCode": 1033012201,
     "TalkOrder": 1,
@@ -13812,13 +15204,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10330122022,
-    "EventCode": 1033012202,
+    "Code": 10330122012,
+    "EventCode": 1033012201,
     "TalkOrder": 2,
     "TalkText": "最高だよ～、ありがとう♪",
     "VoiceCode": 121033010202,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -13834,6 +15226,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10330122022,
+    "EventCode": 1033012202,
+    "TalkOrder": 2,
+    "TalkText": "最高だよ～、ありがとう♪",
+    "VoiceCode": 121033010202,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10330140011,
@@ -13872,18 +15276,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10350100022,
-    "EventCode": 1035010002,
-    "TalkOrder": 2,
-    "TalkText": "はいっ、お水！　冷えてて\n美味しいでござるよ～！",
-    "VoiceCode": 111035010102,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10350100021,
     "EventCode": 1035010002,
     "TalkOrder": 1,
@@ -13894,6 +15286,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10350100022,
+    "EventCode": 1035010002,
+    "TalkOrder": 2,
+    "TalkText": "はいっ、お水！　冷えてて\n美味しいでござるよ～！",
+    "VoiceCode": 111035010102,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10350101011,
@@ -13920,18 +15324,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10350101021,
-    "EventCode": 1035010102,
-    "TalkOrder": 1,
-    "TalkText": "みんなが楽しめるように、\n大会を盛り上げないと！",
-    "VoiceCode": 111035010201,
-    "Action": "action_02",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.6499999761581421
-  },
-  {
     "Code": 10350101022,
     "EventCode": 1035010102,
     "TalkOrder": 2,
@@ -13942,6 +15334,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10350101021,
+    "EventCode": 1035010102,
+    "TalkOrder": 1,
+    "TalkText": "みんなが楽しめるように、\n大会を盛り上げないと！",
+    "VoiceCode": 111035010201,
+    "Action": "action_02",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.6499999761581421
   },
   {
     "Code": 10350102011,
@@ -14040,18 +15444,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10350104012,
-    "EventCode": 1035010401,
-    "TalkOrder": 2,
-    "TalkText": "楽しみながらカッコよく\n勝利するでござる！",
-    "VoiceCode": 111035010502,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10350104011,
     "EventCode": 1035010401,
     "TalkOrder": 1,
@@ -14064,13 +15456,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10350104022,
-    "EventCode": 1035010402,
+    "Code": 10350104012,
+    "EventCode": 1035010401,
     "TalkOrder": 2,
     "TalkText": "楽しみながらカッコよく\n勝利するでござる！",
     "VoiceCode": 111035010502,
-    "Action": "action_02",
-    "Facial": "face_01",
+    "Action": "",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -14086,6 +15478,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10350104022,
+    "EventCode": 1035010402,
+    "TalkOrder": 2,
+    "TalkText": "楽しみながらカッコよく\n勝利するでござる！",
+    "VoiceCode": 111035010502,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10350105011,
@@ -14256,18 +15660,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10350121011,
-    "EventCode": 1035012101,
-    "TalkOrder": 1,
-    "TalkText": "これ、かざまに\nくれるんですか？\nありがとうございます！",
-    "VoiceCode": 121035010101,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10350121012,
     "EventCode": 1035012101,
     "TalkOrder": 2,
@@ -14278,6 +15670,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10350121011,
+    "EventCode": 1035012101,
+    "TalkOrder": 1,
+    "TalkText": "これ、かざまに\nくれるんですか？\nありがとうございます！",
+    "VoiceCode": 121035010101,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10350121021,
@@ -14304,18 +15708,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10350122011,
-    "EventCode": 1035012201,
-    "TalkOrder": 1,
-    "TalkText": "こ、こんなに素敵な物、\n本当にもらって\nいいんでござるか！？",
-    "VoiceCode": 121035010201,
-    "Action": "",
-    "Facial": "Surprise",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10350122012,
     "EventCode": 1035012201,
     "TalkOrder": 2,
@@ -14328,13 +15720,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10350122021,
-    "EventCode": 1035012202,
+    "Code": 10350122011,
+    "EventCode": 1035012201,
     "TalkOrder": 1,
     "TalkText": "こ、こんなに素敵な物、\n本当にもらって\nいいんでござるか！？",
     "VoiceCode": 121035010201,
     "Action": "",
-    "Facial": "face_03",
+    "Facial": "Surprise",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -14350,6 +15742,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10350122021,
+    "EventCode": 1035012202,
+    "TalkOrder": 1,
+    "TalkText": "こ、こんなに素敵な物、\n本当にもらって\nいいんでござるか！？",
+    "VoiceCode": 121035010201,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10350140011,
@@ -14388,18 +15792,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10370100021,
-    "EventCode": 1037010002,
-    "TalkOrder": 1,
-    "TalkText": "このリコーダー気になる？",
-    "VoiceCode": 111037010101,
-    "Action": "action_03",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10370100022,
     "EventCode": 1037010002,
     "TalkOrder": 2,
@@ -14412,6 +15804,18 @@
     "TalkOvertime": 0.0
   },
   {
+    "Code": 10370100021,
+    "EventCode": 1037010002,
+    "TalkOrder": 1,
+    "TalkText": "このリコーダー気になる？",
+    "VoiceCode": 111037010101,
+    "Action": "action_03",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
     "Code": 10370101001,
     "EventCode": 1037010100,
     "TalkOrder": 1,
@@ -14419,6 +15823,18 @@
     "VoiceCode": 0,
     "Action": "action_11",
     "Facial": "face_11",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10370101012,
+    "EventCode": 1037010101,
+    "TalkOrder": 2,
+    "TalkText": "君も絶対絶対、\n応援してぇ！　応援ー！",
+    "VoiceCode": 111037010202,
+    "Action": "",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -14434,18 +15850,6 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
-  },
-  {
-    "Code": 10370101012,
-    "EventCode": 1037010101,
-    "TalkOrder": 2,
-    "TalkText": "君も絶対絶対、\n応援してぇ！　応援ー！",
-    "VoiceCode": 111037010202,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
   },
   {
     "Code": 10370101021,
@@ -14496,18 +15900,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10370102021,
-    "EventCode": 1037010202,
-    "TalkOrder": 1,
-    "TalkText": "奏にとって音楽は\n何より大切なんだ。",
-    "VoiceCode": 111037010301,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10370102022,
     "EventCode": 1037010202,
     "TalkOrder": 2,
@@ -14520,13 +15912,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10370103011,
-    "EventCode": 1037010301,
+    "Code": 10370102021,
+    "EventCode": 1037010202,
     "TalkOrder": 1,
-    "TalkText": "なんか暇だなあ。",
-    "VoiceCode": 111037010401,
+    "TalkText": "奏にとって音楽は\n何より大切なんだ。",
+    "VoiceCode": 111037010301,
     "Action": "",
-    "Facial": "Worry",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -14542,6 +15934,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10370103011,
+    "EventCode": 1037010301,
+    "TalkOrder": 1,
+    "TalkText": "なんか暇だなあ。",
+    "VoiceCode": 111037010401,
+    "Action": "",
+    "Facial": "Worry",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10370103021,
@@ -14568,18 +15972,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10370104011,
-    "EventCode": 1037010401,
-    "TalkOrder": 1,
-    "TalkText": "ククク……！\n奏、知ってるんだ。",
-    "VoiceCode": 111037010501,
-    "Action": "",
-    "Facial": "Unique1",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10370104012,
     "EventCode": 1037010401,
     "TalkOrder": 2,
@@ -14590,6 +15982,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10370104011,
+    "EventCode": 1037010401,
+    "TalkOrder": 1,
+    "TalkText": "ククク……！\n奏、知ってるんだ。",
+    "VoiceCode": 111037010501,
+    "Action": "",
+    "Facial": "Unique1",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10370104022,
@@ -14616,18 +16020,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10370105011,
-    "EventCode": 1037010501,
-    "TalkOrder": 1,
-    "TalkText": "うわ！！　麻雀大会に\nホロメンいっぱい出てる！\n当たり前だけど。",
-    "VoiceCode": 111037010601,
-    "Action": "",
-    "Facial": "Surprise",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10370105012,
     "EventCode": 1037010501,
     "TalkOrder": 2,
@@ -14640,16 +16032,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10370105022,
-    "EventCode": 1037010502,
-    "TalkOrder": 2,
-    "TalkText": "対局が楽しみだね！",
-    "VoiceCode": 111037010602,
+    "Code": 10370105011,
+    "EventCode": 1037010501,
+    "TalkOrder": 1,
+    "TalkText": "うわ！！　麻雀大会に\nホロメンいっぱい出てる！\n当たり前だけど。",
+    "VoiceCode": 111037010601,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Surprise",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10370105021,
@@ -14662,6 +16054,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10370105022,
+    "EventCode": 1037010502,
+    "TalkOrder": 2,
+    "TalkText": "対局が楽しみだね！",
+    "VoiceCode": 111037010602,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10370106012,
@@ -15228,18 +16632,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10380108011,
-    "EventCode": 1038010801,
-    "TalkOrder": 1,
-    "TalkText": "うふふふっ♪",
-    "VoiceCode": 111038010901,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10380108012,
     "EventCode": 1038010801,
     "TalkOrder": 2,
@@ -15250,6 +16642,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10380108011,
+    "EventCode": 1038010801,
+    "TalkOrder": 1,
+    "TalkText": "うふふふっ♪",
+    "VoiceCode": 111038010901,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10380109011,
@@ -15372,18 +16776,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10380122022,
-    "EventCode": 1038012202,
-    "TalkOrder": 2,
-    "TalkText": "莉々華がこれ好きだって\n知っててくれたんだ！\n最高じゃん、ありがと～♪",
-    "VoiceCode": 121038010202,
-    "Action": "action_02",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10380122021,
     "EventCode": 1038012202,
     "TalkOrder": 1,
@@ -15394,6 +16786,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10380122022,
+    "EventCode": 1038012202,
+    "TalkOrder": 2,
+    "TalkText": "莉々華がこれ好きだって\n知っててくれたんだ！\n最高じゃん、ありがと～♪",
+    "VoiceCode": 121038010202,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10380140011,
@@ -15480,18 +16884,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10390102012,
-    "EventCode": 1039010201,
-    "TalkOrder": 2,
-    "TalkText": "麻雀なんて、私の独壇場\nじゃあないですか！",
-    "VoiceCode": 111039010302,
-    "Action": "",
-    "Facial": "Smug",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10390102011,
     "EventCode": 1039010201,
     "TalkOrder": 1,
@@ -15504,13 +16896,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10390102022,
-    "EventCode": 1039010202,
+    "Code": 10390102012,
+    "EventCode": 1039010201,
     "TalkOrder": 2,
     "TalkText": "麻雀なんて、私の独壇場\nじゃあないですか！",
     "VoiceCode": 111039010302,
     "Action": "",
-    "Facial": "face_05",
+    "Facial": "Smug",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -15528,13 +16920,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10390103012,
-    "EventCode": 1039010301,
+    "Code": 10390102022,
+    "EventCode": 1039010202,
     "TalkOrder": 2,
-    "TalkText": "絶対やっちゃダメですよ？\nフリじゃないですからね？",
-    "VoiceCode": 111039010402,
+    "TalkText": "麻雀なんて、私の独壇場\nじゃあないですか！",
+    "VoiceCode": 111039010302,
     "Action": "",
-    "Facial": "Unique1",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -15550,6 +16942,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10390103012,
+    "EventCode": 1039010301,
+    "TalkOrder": 2,
+    "TalkText": "絶対やっちゃダメですよ？\nフリじゃないですからね？",
+    "VoiceCode": 111039010402,
+    "Action": "",
+    "Facial": "Unique1",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10390103022,
@@ -15672,18 +17076,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10390106012,
-    "EventCode": 1039010601,
-    "TalkOrder": 2,
-    "TalkText": "そんなに喜んでもらえると\n自信がつきますねぇ♪",
-    "VoiceCode": 111039010702,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10390106011,
     "EventCode": 1039010601,
     "TalkOrder": 1,
@@ -15696,16 +17088,16 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10390107011,
-    "EventCode": 1039010701,
-    "TalkOrder": 1,
-    "TalkText": "理想どおりに演るのは\nなかなか難しいもので……",
-    "VoiceCode": 111039010801,
+    "Code": 10390106012,
+    "EventCode": 1039010601,
+    "TalkOrder": 2,
+    "TalkText": "そんなに喜んでもらえると\n自信がつきますねぇ♪",
+    "VoiceCode": 111039010702,
     "Action": "",
-    "Facial": "face_03",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10390107012,
@@ -15718,6 +17110,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10390107011,
+    "EventCode": 1039010701,
+    "TalkOrder": 1,
+    "TalkText": "理想どおりに演るのは\nなかなか難しいもので……",
+    "VoiceCode": 111039010801,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10390108011,
@@ -15768,18 +17172,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10390110012,
-    "EventCode": 1039011001,
-    "TalkOrder": 2,
-    "TalkText": "こんなにも喜ばしいことは\nございません！",
-    "VoiceCode": 111039011102,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10390110011,
     "EventCode": 1039011001,
     "TalkOrder": 1,
@@ -15792,13 +17184,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10390121012,
-    "EventCode": 1039012101,
+    "Code": 10390110012,
+    "EventCode": 1039011001,
     "TalkOrder": 2,
-    "TalkText": "ありがとうございます♪\n感謝感激\n雨あられんぶらんとっ！",
-    "VoiceCode": 121039010102,
+    "TalkText": "こんなにも喜ばしいことは\nございません！",
+    "VoiceCode": 111039011102,
     "Action": "",
-    "Facial": "Idle",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -15816,13 +17208,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10390121022,
-    "EventCode": 1039012102,
+    "Code": 10390121012,
+    "EventCode": 1039012101,
     "TalkOrder": 2,
     "TalkText": "ありがとうございます♪\n感謝感激\n雨あられんぶらんとっ！",
     "VoiceCode": 121039010102,
-    "Action": "action_02",
-    "Facial": "face_00",
+    "Action": "",
+    "Facial": "Idle",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -15840,13 +17232,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10390122012,
-    "EventCode": 1039012201,
+    "Code": 10390121022,
+    "EventCode": 1039012102,
     "TalkOrder": 2,
-    "TalkText": "嬉しすぎますよ～っ♪",
-    "VoiceCode": 121039010202,
-    "Action": "",
-    "Facial": "Smile",
+    "TalkText": "ありがとうございます♪\n感謝感激\n雨あられんぶらんとっ！",
+    "VoiceCode": 121039010102,
+    "Action": "action_02",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -15864,13 +17256,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10390122022,
-    "EventCode": 1039012202,
+    "Code": 10390122012,
+    "EventCode": 1039012201,
     "TalkOrder": 2,
     "TalkText": "嬉しすぎますよ～っ♪",
     "VoiceCode": 121039010202,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -15886,6 +17278,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10390122022,
+    "EventCode": 1039012202,
+    "TalkOrder": 2,
+    "TalkText": "嬉しすぎますよ～っ♪",
+    "VoiceCode": 121039010202,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10390140011,
@@ -15948,18 +17352,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10400101011,
-    "EventCode": 1040010101,
-    "TalkOrder": 1,
-    "TalkText": "宇宙一の番長を目指す\n第一歩として……",
-    "VoiceCode": 111040010201,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10400101012,
     "EventCode": 1040010101,
     "TalkOrder": 2,
@@ -15970,6 +17362,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10400101011,
+    "EventCode": 1040010101,
+    "TalkOrder": 1,
+    "TalkText": "宇宙一の番長を目指す\n第一歩として……",
+    "VoiceCode": 111040010201,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10400101021,
@@ -16020,18 +17424,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10400102022,
-    "EventCode": 1040010202,
-    "TalkOrder": 2,
-    "TalkText": "青春は誰でもいつでも、\n好きな時にできるんだ！",
-    "VoiceCode": 111040010302,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10400102021,
     "EventCode": 1040010202,
     "TalkOrder": 1,
@@ -16044,13 +17436,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10400103012,
-    "EventCode": 1040010301,
+    "Code": 10400102022,
+    "EventCode": 1040010202,
     "TalkOrder": 2,
-    "TalkText": "……まぁ、君に\n伝わってるからいっか。",
-    "VoiceCode": 111040010402,
+    "TalkText": "青春は誰でもいつでも、\n好きな時にできるんだ！",
+    "VoiceCode": 111040010302,
     "Action": "",
-    "Facial": "Blush",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -16066,6 +17458,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10400103012,
+    "EventCode": 1040010301,
+    "TalkOrder": 2,
+    "TalkText": "……まぁ、君に\n伝わってるからいっか。",
+    "VoiceCode": 111040010402,
+    "Action": "",
+    "Facial": "Blush",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10400103021,
@@ -16140,18 +17544,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10400105012,
-    "EventCode": 1040010501,
-    "TalkOrder": 2,
-    "TalkText": "何事もやりさえすれば、\n下がらないからね♪",
-    "VoiceCode": 111040010602,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10400105011,
     "EventCode": 1040010501,
     "TalkOrder": 1,
@@ -16164,13 +17556,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10400105022,
-    "EventCode": 1040010502,
+    "Code": 10400105012,
+    "EventCode": 1040010501,
     "TalkOrder": 2,
     "TalkText": "何事もやりさえすれば、\n下がらないからね♪",
     "VoiceCode": 111040010602,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -16188,13 +17580,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10400106012,
-    "EventCode": 1040010601,
+    "Code": 10400105022,
+    "EventCode": 1040010502,
     "TalkOrder": 2,
-    "TalkText": "せっかくだし、感想とか\n聞かせてほしいな！",
-    "VoiceCode": 111040010702,
+    "TalkText": "何事もやりさえすれば、\n下がらないからね♪",
+    "VoiceCode": 111040010602,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -16212,13 +17604,13 @@
     "TalkOvertime": 1.0
   },
   {
-    "Code": 10400107012,
-    "EventCode": 1040010701,
+    "Code": 10400106012,
+    "EventCode": 1040010601,
     "TalkOrder": 2,
-    "TalkText": "このポーズだと、\n可愛すぎる……？",
-    "VoiceCode": 111040010802,
+    "TalkText": "せっかくだし、感想とか\n聞かせてほしいな！",
+    "VoiceCode": 111040010702,
     "Action": "",
-    "Facial": "face_02",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -16234,6 +17626,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10400107012,
+    "EventCode": 1040010701,
+    "TalkOrder": 2,
+    "TalkText": "このポーズだと、\n可愛すぎる……？",
+    "VoiceCode": 111040010802,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10400108011,
@@ -16440,18 +17844,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10410100021,
-    "EventCode": 1041010002,
-    "TalkOrder": 1,
-    "TalkText": "おかえリオナ～！",
-    "VoiceCode": 111041010101,
-    "Action": "",
-    "Facial": "face_03",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10410100022,
     "EventCode": 1041010002,
     "TalkOrder": 2,
@@ -16462,6 +17854,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10410100021,
+    "EventCode": 1041010002,
+    "TalkOrder": 1,
+    "TalkText": "おかえリオナ～！",
+    "VoiceCode": 111041010101,
+    "Action": "",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10410101011,
@@ -16512,18 +17916,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10410102012,
-    "EventCode": 1041010201,
-    "TalkOrder": 2,
-    "TalkText": "早く君にステージに立つ\n私を見せたいな♪",
-    "VoiceCode": 111041010302,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10410102011,
     "EventCode": 1041010201,
     "TalkOrder": 1,
@@ -16536,13 +17928,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10410102022,
-    "EventCode": 1041010202,
+    "Code": 10410102012,
+    "EventCode": 1041010201,
     "TalkOrder": 2,
     "TalkText": "早く君にステージに立つ\n私を見せたいな♪",
     "VoiceCode": 111041010302,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -16558,6 +17950,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10410102022,
+    "EventCode": 1041010202,
+    "TalkOrder": 2,
+    "TalkText": "早く君にステージに立つ\n私を見せたいな♪",
+    "VoiceCode": 111041010302,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10410103011,
@@ -16632,18 +18036,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10410104021,
-    "EventCode": 1041010402,
-    "TalkOrder": 1,
-    "TalkText": "どんな時でもやりたいことを\nやりたいように！",
-    "VoiceCode": 111041010501,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10410104022,
     "EventCode": 1041010402,
     "TalkOrder": 2,
@@ -16656,13 +18048,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10410105011,
-    "EventCode": 1041010501,
+    "Code": 10410104021,
+    "EventCode": 1041010402,
     "TalkOrder": 1,
-    "TalkText": "この後……猫カフェに\n行くか行かないか……\nだめだ、決められない！",
-    "VoiceCode": 111041010601,
+    "TalkText": "どんな時でもやりたいことを\nやりたいように！",
+    "VoiceCode": 111041010501,
     "Action": "",
-    "Facial": "Worry",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -16678,6 +18070,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10410105011,
+    "EventCode": 1041010501,
+    "TalkOrder": 1,
+    "TalkText": "この後……猫カフェに\n行くか行かないか……\nだめだ、決められない！",
+    "VoiceCode": 111041010601,
+    "Action": "",
+    "Facial": "Worry",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10410105021,
@@ -16752,18 +18156,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10410108011,
-    "EventCode": 1041010801,
-    "TalkOrder": 1,
-    "TalkText": "あそこはもっと上手に\nステップ踏めたかも……",
-    "VoiceCode": 111041010901,
-    "Action": "",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10410108012,
     "EventCode": 1041010801,
     "TalkOrder": 2,
@@ -16776,16 +18168,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10410109012,
-    "EventCode": 1041010901,
-    "TalkOrder": 2,
-    "TalkText": "今日は喉の調子もいいし、\nまだまだ歌えそう！",
-    "VoiceCode": 111041011002,
-    "Action": "action_02",
-    "Facial": "face_04",
+    "Code": 10410108011,
+    "EventCode": 1041010801,
+    "TalkOrder": 1,
+    "TalkText": "あそこはもっと上手に\nステップ踏めたかも……",
+    "VoiceCode": 111041010901,
+    "Action": "",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10410109011,
@@ -16800,13 +18192,13 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10410110012,
-    "EventCode": 1041011001,
+    "Code": 10410109012,
+    "EventCode": 1041010901,
     "TalkOrder": 2,
-    "TalkText": "君にも是非、\n聴いてってほしいな！",
-    "VoiceCode": 111041011102,
-    "Action": "",
-    "Facial": "face_05",
+    "TalkText": "今日は喉の調子もいいし、\nまだまだ歌えそう！",
+    "VoiceCode": 111041011002,
+    "Action": "action_02",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
@@ -16822,6 +18214,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10410110012,
+    "EventCode": 1041011001,
+    "TalkOrder": 2,
+    "TalkText": "君にも是非、\n聴いてってほしいな！",
+    "VoiceCode": 111041011102,
+    "Action": "",
+    "Facial": "face_05",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10410121011,
@@ -16848,18 +18252,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10410121022,
-    "EventCode": 1041012102,
-    "TalkOrder": 2,
-    "TalkText": "わ～、嬉しいっ！\n大切にするねっ！",
-    "VoiceCode": 121041010102,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10410121021,
     "EventCode": 1041012102,
     "TalkOrder": 1,
@@ -16870,6 +18262,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10410121022,
+    "EventCode": 1041012102,
+    "TalkOrder": 2,
+    "TalkText": "わ～、嬉しいっ！\n大切にするねっ！",
+    "VoiceCode": 121041010102,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10410122011,
@@ -17004,18 +18408,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420101022,
-    "EventCode": 1042010102,
-    "TalkOrder": 2,
-    "TalkText": "今度の麻雀大会で\nニコたんの本当の実力、\n見せてやっかー！",
-    "VoiceCode": 111042010202,
-    "Action": "action_02",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10420101021,
     "EventCode": 1042010102,
     "TalkOrder": 1,
@@ -17026,6 +18418,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10420101022,
+    "EventCode": 1042010102,
+    "TalkOrder": 2,
+    "TalkText": "今度の麻雀大会で\nニコたんの本当の実力、\n見せてやっかー！",
+    "VoiceCode": 111042010202,
+    "Action": "action_02",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10420102011,
@@ -17052,18 +18456,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420102021,
-    "EventCode": 1042010202,
-    "TalkOrder": 1,
-    "TalkText": "ニコたんもさー。\n先輩方みたいに……",
-    "VoiceCode": 111042010301,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10420102022,
     "EventCode": 1042010202,
     "TalkOrder": 2,
@@ -17076,13 +18468,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420103011,
-    "EventCode": 1042010301,
+    "Code": 10420102021,
+    "EventCode": 1042010202,
     "TalkOrder": 1,
-    "TalkText": "ちょっと、ニコたんの顔\n見過ぎだって～。",
-    "VoiceCode": 111042010401,
+    "TalkText": "ニコたんもさー。\n先輩方みたいに……",
+    "VoiceCode": 111042010301,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -17100,13 +18492,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420103021,
-    "EventCode": 1042010302,
+    "Code": 10420103011,
+    "EventCode": 1042010301,
     "TalkOrder": 1,
     "TalkText": "ちょっと、ニコたんの顔\n見過ぎだって～。",
     "VoiceCode": 111042010401,
     "Action": "",
-    "Facial": "face_01",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -17122,6 +18514,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10420103021,
+    "EventCode": 1042010302,
+    "TalkOrder": 1,
+    "TalkText": "ちょっと、ニコたんの顔\n見過ぎだって～。",
+    "VoiceCode": 111042010401,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10420104012,
@@ -17220,18 +18624,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10420106011,
-    "EventCode": 1042010601,
-    "TalkOrder": 1,
-    "TalkText": "いやー、今日の動画も\n最高の出来になりそう！",
-    "VoiceCode": 111042010701,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10420106012,
     "EventCode": 1042010601,
     "TalkOrder": 2,
@@ -17244,16 +18636,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420107012,
-    "EventCode": 1042010701,
-    "TalkOrder": 2,
-    "TalkText": "良かったらまた手貸して\nくれると嬉しいな～？",
-    "VoiceCode": 111042010802,
+    "Code": 10420106011,
+    "EventCode": 1042010601,
+    "TalkOrder": 1,
+    "TalkText": "いやー、今日の動画も\n最高の出来になりそう！",
+    "VoiceCode": 111042010701,
     "Action": "",
-    "Facial": "face_03",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10420107011,
@@ -17268,16 +18660,16 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10420108011,
-    "EventCode": 1042010801,
-    "TalkOrder": 1,
-    "TalkText": "え、虎っていうより\n猫の部屋って感じ？",
-    "VoiceCode": 111042010901,
+    "Code": 10420107012,
+    "EventCode": 1042010701,
+    "TalkOrder": 2,
+    "TalkText": "良かったらまた手貸して\nくれると嬉しいな～？",
+    "VoiceCode": 111042010802,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10420108012,
@@ -17290,6 +18682,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10420108011,
+    "EventCode": 1042010801,
+    "TalkOrder": 1,
+    "TalkText": "え、虎っていうより\n猫の部屋って感じ？",
+    "VoiceCode": 111042010901,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10420109011,
@@ -17316,18 +18720,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420110011,
-    "EventCode": 1042011001,
-    "TalkOrder": 1,
-    "TalkText": "可愛い？\nそれ、誰にでも\n言ってるんじゃないの？",
-    "VoiceCode": 111042011101,
-    "Action": "action_02",
-    "Facial": "face_05",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10420110012,
     "EventCode": 1042011001,
     "TalkOrder": 2,
@@ -17340,13 +18732,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420121011,
-    "EventCode": 1042012101,
+    "Code": 10420110011,
+    "EventCode": 1042011001,
     "TalkOrder": 1,
-    "TalkText": "わぁ～っ！\nこれ、もらっていいの？\nありがとう♪",
-    "VoiceCode": 121042010101,
-    "Action": "",
-    "Facial": "Smile",
+    "TalkText": "可愛い？\nそれ、誰にでも\n言ってるんじゃないの？",
+    "VoiceCode": 111042011101,
+    "Action": "action_02",
+    "Facial": "face_05",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -17362,6 +18754,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10420121011,
+    "EventCode": 1042012101,
+    "TalkOrder": 1,
+    "TalkText": "わぁ～っ！\nこれ、もらっていいの？\nありがとう♪",
+    "VoiceCode": 121042010101,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10420121021,
@@ -17388,18 +18792,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10420122011,
-    "EventCode": 1042012201,
-    "TalkOrder": 1,
-    "TalkText": "え、ニコたんに贈り物？",
-    "VoiceCode": 121042010201,
-    "Action": "",
-    "Facial": "Idle",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10420122012,
     "EventCode": 1042012201,
     "TalkOrder": 2,
@@ -17410,6 +18802,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10420122011,
+    "EventCode": 1042012201,
+    "TalkOrder": 1,
+    "TalkText": "え、ニコたんに贈り物？",
+    "VoiceCode": 121042010201,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10420122022,
@@ -17472,18 +18876,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10430100022,
-    "EventCode": 1043010002,
-    "TalkOrder": 2,
-    "TalkText": "今日は１日、すうに\n付き合ってもらうからね～♪",
-    "VoiceCode": 111043010102,
-    "Action": "",
-    "Facial": "face_01",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10430100021,
     "EventCode": 1043010002,
     "TalkOrder": 1,
@@ -17496,16 +18888,16 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10430101011,
-    "EventCode": 1043010101,
-    "TalkOrder": 1,
-    "TalkText": "ふーん、麻雀大会ねー。\nまー、どんな戦いでも\n結局すうが勝っちゃうよー。",
-    "VoiceCode": 111043010201,
+    "Code": 10430100022,
+    "EventCode": 1043010002,
+    "TalkOrder": 2,
+    "TalkText": "今日は１日、すうに\n付き合ってもらうからね～♪",
+    "VoiceCode": 111043010102,
     "Action": "",
-    "Facial": "Smile",
+    "Facial": "face_01",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10430101012,
@@ -17520,13 +18912,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10430101021,
-    "EventCode": 1043010102,
+    "Code": 10430101011,
+    "EventCode": 1043010101,
     "TalkOrder": 1,
     "TalkText": "ふーん、麻雀大会ねー。\nまー、どんな戦いでも\n結局すうが勝っちゃうよー。",
     "VoiceCode": 111043010201,
     "Action": "",
-    "Facial": "face_02",
+    "Facial": "Smile",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -17542,6 +18934,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10430101021,
+    "EventCode": 1043010102,
+    "TalkOrder": 1,
+    "TalkText": "ふーん、麻雀大会ねー。\nまー、どんな戦いでも\n結局すうが勝っちゃうよー。",
+    "VoiceCode": 111043010201,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10430102011,
@@ -17616,18 +19020,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10430104012,
-    "EventCode": 1043010401,
-    "TalkOrder": 2,
-    "TalkText": "そんなん急に言われても\n喋られへんて。\n緊張するんやけど、ふふっ。",
-    "VoiceCode": 111043010502,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10430104011,
     "EventCode": 1043010401,
     "TalkOrder": 1,
@@ -17638,6 +19030,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10430104012,
+    "EventCode": 1043010401,
+    "TalkOrder": 2,
+    "TalkText": "そんなん急に言われても\n喋られへんて。\n緊張するんやけど、ふふっ。",
+    "VoiceCode": 111043010502,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10430104021,
@@ -17664,18 +19068,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10430105011,
-    "EventCode": 1043010501,
-    "TalkOrder": 1,
-    "TalkText": "え、漢字の読み方が違う？",
-    "VoiceCode": 111043010601,
-    "Action": "",
-    "Facial": "Unique1",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10430105012,
     "EventCode": 1043010501,
     "TalkOrder": 2,
@@ -17688,13 +19080,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10430105021,
-    "EventCode": 1043010502,
+    "Code": 10430105011,
+    "EventCode": 1043010501,
     "TalkOrder": 1,
     "TalkText": "え、漢字の読み方が違う？",
     "VoiceCode": 111043010601,
     "Action": "",
-    "Facial": "face_04",
+    "Facial": "Unique1",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -17710,6 +19102,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10430105021,
+    "EventCode": 1043010502,
+    "TalkOrder": 1,
+    "TalkText": "え、漢字の読み方が違う？",
+    "VoiceCode": 111043010601,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10430106011,
@@ -17856,18 +19260,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10430121021,
-    "EventCode": 1043012102,
-    "TalkOrder": 1,
-    "TalkText": "え、もらっていいのー？",
-    "VoiceCode": 121043010101,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10430121022,
     "EventCode": 1043012102,
     "TalkOrder": 2,
@@ -17880,13 +19272,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10430122011,
-    "EventCode": 1043012201,
+    "Code": 10430121021,
+    "EventCode": 1043012102,
     "TalkOrder": 1,
-    "TalkText": "そ……それってすうが\nずっと欲しかったやつ！！",
-    "VoiceCode": 121043010201,
+    "TalkText": "え、もらっていいのー？",
+    "VoiceCode": 121043010101,
     "Action": "",
-    "Facial": "Idle",
+    "Facial": "face_00",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -17902,6 +19294,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10430122011,
+    "EventCode": 1043012201,
+    "TalkOrder": 1,
+    "TalkText": "そ……それってすうが\nずっと欲しかったやつ！！",
+    "VoiceCode": 121043010201,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10430122021,
@@ -18036,18 +19440,6 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10440102022,
-    "EventCode": 1044010202,
-    "TalkOrder": 2,
-    "TalkText": "あれに乗って\nドライブしたいな～！",
-    "VoiceCode": 111044010302,
-    "Action": "",
-    "Facial": "face_00",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10440102021,
     "EventCode": 1044010202,
     "TalkOrder": 1,
@@ -18058,6 +19450,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10440102022,
+    "EventCode": 1044010202,
+    "TalkOrder": 2,
+    "TalkText": "あれに乗って\nドライブしたいな～！",
+    "VoiceCode": 111044010302,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10440103012,
@@ -18156,18 +19560,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10440105011,
-    "EventCode": 1044010501,
-    "TalkOrder": 1,
-    "TalkText": "ちはに車の話をさせたら\n１日じゃ足りないよ？\nそれでもいいなら……",
-    "VoiceCode": 111044010601,
-    "Action": "",
-    "Facial": "Unique1",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10440105012,
     "EventCode": 1044010501,
     "TalkOrder": 2,
@@ -18180,16 +19572,16 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10440105022,
-    "EventCode": 1044010502,
-    "TalkOrder": 2,
-    "TalkText": "２人で車トークしよう！",
-    "VoiceCode": 111044010602,
+    "Code": 10440105011,
+    "EventCode": 1044010501,
+    "TalkOrder": 1,
+    "TalkText": "ちはに車の話をさせたら\n１日じゃ足りないよ？\nそれでもいいなら……",
+    "VoiceCode": 111044010601,
     "Action": "",
-    "Facial": "face_04",
+    "Facial": "Unique1",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10440105021,
@@ -18202,6 +19594,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10440105022,
+    "EventCode": 1044010502,
+    "TalkOrder": 2,
+    "TalkText": "２人で車トークしよう！",
+    "VoiceCode": 111044010602,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10440106011,
@@ -18528,18 +19932,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10450102012,
-    "EventCode": 1045010201,
-    "TalkOrder": 2,
-    "TalkText": "キミもヴィヴィと同じ気持ち\nやったらいいなぁ♪",
-    "VoiceCode": 111045010302,
-    "Action": "",
-    "Facial": "Smile",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10450102011,
     "EventCode": 1045010201,
     "TalkOrder": 1,
@@ -18550,6 +19942,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450102012,
+    "EventCode": 1045010201,
+    "TalkOrder": 2,
+    "TalkText": "キミもヴィヴィと同じ気持ち\nやったらいいなぁ♪",
+    "VoiceCode": 111045010302,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10450102021,
@@ -18648,18 +20052,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10450104021,
-    "EventCode": 1045010402,
-    "TalkOrder": 1,
-    "TalkText": "はあ！？\nヴィヴィ吸いがしたい？",
-    "VoiceCode": 111045010501,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10450104022,
     "EventCode": 1045010402,
     "TalkOrder": 2,
@@ -18672,13 +20064,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10450105011,
-    "EventCode": 1045010501,
+    "Code": 10450104021,
+    "EventCode": 1045010402,
     "TalkOrder": 1,
-    "TalkText": "困ったときはヴィヴィに\nぜーんぶ任しとき！",
-    "VoiceCode": 111045010601,
+    "TalkText": "はあ！？\nヴィヴィ吸いがしたい？",
+    "VoiceCode": 111045010501,
     "Action": "",
-    "Facial": "Smug",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -18694,6 +20086,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450105011,
+    "EventCode": 1045010501,
+    "TalkOrder": 1,
+    "TalkText": "困ったときはヴィヴィに\nぜーんぶ任しとき！",
+    "VoiceCode": 111045010601,
+    "Action": "",
+    "Facial": "Smug",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10450105021,
@@ -18744,18 +20148,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10450107012,
-    "EventCode": 1045010701,
-    "TalkOrder": 2,
-    "TalkText": "今はヴィヴィとおるんやし\nこっちに集中して～！",
-    "VoiceCode": 111045010802,
-    "Action": "",
-    "Facial": "face_04",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.0
-  },
-  {
     "Code": 10450107011,
     "EventCode": 1045010701,
     "TalkOrder": 1,
@@ -18768,16 +20160,16 @@
     "TalkOvertime": 0.5
   },
   {
-    "Code": 10450108011,
-    "EventCode": 1045010801,
-    "TalkOrder": 1,
-    "TalkText": "口んとこになんかついてる？",
-    "VoiceCode": 111045010901,
+    "Code": 10450107012,
+    "EventCode": 1045010701,
+    "TalkOrder": 2,
+    "TalkText": "今はヴィヴィとおるんやし\nこっちに集中して～！",
+    "VoiceCode": 111045010802,
     "Action": "",
-    "Facial": "face_00",
+    "Facial": "face_04",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
+    "TalkOvertime": 0.0
   },
   {
     "Code": 10450108012,
@@ -18790,6 +20182,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450108011,
+    "EventCode": 1045010801,
+    "TalkOrder": 1,
+    "TalkText": "口んとこになんかついてる？",
+    "VoiceCode": 111045010901,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10450109011,
@@ -18864,18 +20268,6 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10450121021,
-    "EventCode": 1045012102,
-    "TalkOrder": 1,
-    "TalkText": "わ～！　こんなええの\nヴィヴィにくれるんっ？",
-    "VoiceCode": 121045010101,
-    "Action": "",
-    "Facial": "face_03",
-    "Mouth": true,
-    "UseVoiceAnalyzer": true,
-    "TalkOvertime": 0.5
-  },
-  {
     "Code": 10450121022,
     "EventCode": 1045012102,
     "TalkOrder": 2,
@@ -18888,13 +20280,13 @@
     "TalkOvertime": 0.0
   },
   {
-    "Code": 10450122011,
-    "EventCode": 1045012201,
+    "Code": 10450121021,
+    "EventCode": 1045012102,
     "TalkOrder": 1,
-    "TalkText": "えへへ、ヴィヴィの好み\nもろバレしてるやんか～！",
-    "VoiceCode": 121045010201,
+    "TalkText": "わ～！　こんなええの\nヴィヴィにくれるんっ？",
+    "VoiceCode": 121045010101,
     "Action": "",
-    "Facial": "Blush",
+    "Facial": "face_03",
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.5
@@ -18910,6 +20302,18 @@
     "Mouth": true,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450122011,
+    "EventCode": 1045012201,
+    "TalkOrder": 1,
+    "TalkText": "えへへ、ヴィヴィの好み\nもろバレしてるやんか～！",
+    "VoiceCode": 121045010201,
+    "Action": "",
+    "Facial": "Blush",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
   },
   {
     "Code": 10450122021,
@@ -18967,6 +20371,474 @@
     "VoiceCode": 0,
     "Action": "action_01",
     "Facial": "",
+    "Mouth": false,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450200021,
+    "EventCode": 1045020002,
+    "TalkOrder": 1,
+    "TalkText": "なーなー！　次はあっちの\nアトラクション行こ～！",
+    "VoiceCode": 111045020101,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450200022,
+    "EventCode": 1045020002,
+    "TalkOrder": 2,
+    "TalkText": "のんびりしとる暇なんて\nないなーい！　やでっ♪",
+    "VoiceCode": 111045020102,
+    "Action": "action_02",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450201011,
+    "EventCode": 1045020101,
+    "TalkOrder": 1,
+    "TalkText": "そういえば、この服の感想\nまだ聞いてへんな～……？",
+    "VoiceCode": 111045020201,
+    "Action": "",
+    "Facial": "Worry",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450201012,
+    "EventCode": 1045020101,
+    "TalkOrder": 2,
+    "TalkText": "……えへへっ♪　キミの顔\n真っ赤になってるよ～？",
+    "VoiceCode": 111045020202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450201022,
+    "EventCode": 1045020102,
+    "TalkOrder": 2,
+    "TalkText": "……えへへっ♪　キミの顔\n真っ赤になってるよ～？",
+    "VoiceCode": 111045020202,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450201021,
+    "EventCode": 1045020102,
+    "TalkOrder": 1,
+    "TalkText": "そういえば、この服の感想\nまだ聞いてへんな～……？",
+    "VoiceCode": 111045020201,
+    "Action": "action_01",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450202011,
+    "EventCode": 1045020201,
+    "TalkOrder": 1,
+    "TalkText": "この時期の遊園地って\nめっちゃええな～！",
+    "VoiceCode": 111045020301,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450202012,
+    "EventCode": 1045020201,
+    "TalkOrder": 2,
+    "TalkText": "ヴィヴィ、初めて来たかも\nしれへんわ～。えへへ♪",
+    "VoiceCode": 111045020302,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450202021,
+    "EventCode": 1045020202,
+    "TalkOrder": 1,
+    "TalkText": "この時期の遊園地って\nめっちゃええな～！",
+    "VoiceCode": 111045020301,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450202022,
+    "EventCode": 1045020202,
+    "TalkOrder": 2,
+    "TalkText": "ヴィヴィ、初めて来たかも\nしれへんわ～。えへへ♪",
+    "VoiceCode": 111045020302,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450203011,
+    "EventCode": 1045020301,
+    "TalkOrder": 1,
+    "TalkText": "まわりのお客さん、\nカップルが多いね～？",
+    "VoiceCode": 111045020401,
+    "Action": "",
+    "Facial": "Surprise",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450203012,
+    "EventCode": 1045020301,
+    "TalkOrder": 2,
+    "TalkText": "ヴィヴィたちもそんな風に\n見られてんのかな……？",
+    "VoiceCode": 111045020402,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450203021,
+    "EventCode": 1045020302,
+    "TalkOrder": 1,
+    "TalkText": "まわりのお客さん、\nカップルが多いね～？",
+    "VoiceCode": 111045020401,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450203022,
+    "EventCode": 1045020302,
+    "TalkOrder": 2,
+    "TalkText": "ヴィヴィたちもそんな風に\n見られてんのかな……？",
+    "VoiceCode": 111045020402,
+    "Action": "action_01",
+    "Facial": "face_03",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450204011,
+    "EventCode": 1045020401,
+    "TalkOrder": 1,
+    "TalkText": "めっちゃいい景色やん！",
+    "VoiceCode": 111045020501,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450204012,
+    "EventCode": 1045020401,
+    "TalkOrder": 2,
+    "TalkText": "なんや、夢の世界を\n歩いてるみたいな\n感じするわ～♪",
+    "VoiceCode": 111045020502,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450204022,
+    "EventCode": 1045020402,
+    "TalkOrder": 2,
+    "TalkText": "なんや、夢の世界を\n歩いてるみたいな\n感じするわ～♪",
+    "VoiceCode": 111045020502,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450204021,
+    "EventCode": 1045020402,
+    "TalkOrder": 1,
+    "TalkText": "めっちゃいい景色やん！",
+    "VoiceCode": 111045020501,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450205011,
+    "EventCode": 1045020501,
+    "TalkOrder": 1,
+    "TalkText": "そうや！\n写真撮って、写真！",
+    "VoiceCode": 111045020601,
+    "Action": "action_01",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450205012,
+    "EventCode": 1045020501,
+    "TalkOrder": 2,
+    "TalkText": "FLOW GLOWの\nみんなに\nあとで送ろ～♪",
+    "VoiceCode": 111045020602,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450206011,
+    "EventCode": 1045020601,
+    "TalkOrder": 1,
+    "TalkText": "まずはどれから\n乗ろうかな～？",
+    "VoiceCode": 111045020701,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450206012,
+    "EventCode": 1045020601,
+    "TalkOrder": 2,
+    "TalkText": "こんなにいっぱいあると\nめっちゃ悩むわ～！",
+    "VoiceCode": 111045020702,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450207011,
+    "EventCode": 1045020701,
+    "TalkOrder": 1,
+    "TalkText": "……あ！　ヴィヴィに\n見とれてもうたんやね～？",
+    "VoiceCode": 111045020801,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450207012,
+    "EventCode": 1045020701,
+    "TalkOrder": 2,
+    "TalkText": "今日のために張り切って\n準備したんやで。可愛い？",
+    "VoiceCode": 111045020802,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450208011,
+    "EventCode": 1045020801,
+    "TalkOrder": 1,
+    "TalkText": "見て、あのお化け屋敷！\nめっちゃ並んでる～！",
+    "VoiceCode": 111045020901,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450208012,
+    "EventCode": 1045020801,
+    "TalkOrder": 2,
+    "TalkText": "行ってみたい？\nヴィヴィがホラー苦手なん\n知ってるくせに～！",
+    "VoiceCode": 111045020902,
+    "Action": "",
+    "Facial": "face_04",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450209012,
+    "EventCode": 1045020901,
+    "TalkOrder": 2,
+    "TalkText": "キレイな景色が見れそう♪\n早く乗りたいわ～。",
+    "VoiceCode": 111045021002,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450209011,
+    "EventCode": 1045020901,
+    "TalkOrder": 1,
+    "TalkText": "最後に乗るのはやっぱり\nあの観覧車ちゃう？",
+    "VoiceCode": 111045021001,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450210011,
+    "EventCode": 1045021001,
+    "TalkOrder": 1,
+    "TalkText": "今日は、\nめいっぱい楽しもうな！\n一日ノンストップや！",
+    "VoiceCode": 111045021101,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450210012,
+    "EventCode": 1045021001,
+    "TalkOrder": 2,
+    "TalkText": "キミもついてきてな♪",
+    "VoiceCode": 111045021102,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450221012,
+    "EventCode": 1045022101,
+    "TalkOrder": 2,
+    "TalkText": "心までぽかぽかに\nなった気分やわ♪",
+    "VoiceCode": 121045020102,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450221011,
+    "EventCode": 1045022101,
+    "TalkOrder": 1,
+    "TalkText": "プレゼントくれるん？\n嬉しいわ～、ありがとう！",
+    "VoiceCode": 121045020101,
+    "Action": "",
+    "Facial": "Idle",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450221022,
+    "EventCode": 1045022102,
+    "TalkOrder": 2,
+    "TalkText": "心までぽかぽかに\nなった気分やわ♪",
+    "VoiceCode": 121045020102,
+    "Action": "",
+    "Facial": "face_00",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450221021,
+    "EventCode": 1045022102,
+    "TalkOrder": 1,
+    "TalkText": "プレゼントくれるん？\n嬉しいわ～、ありがとう！",
+    "VoiceCode": 121045020101,
+    "Action": "",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450222012,
+    "EventCode": 1045022201,
+    "TalkOrder": 2,
+    "TalkText": "めっちゃええやん！\n大事にするな～♪",
+    "VoiceCode": 121045020202,
+    "Action": "",
+    "Facial": "Smile",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450222011,
+    "EventCode": 1045022201,
+    "TalkOrder": 1,
+    "TalkText": "これってもしかして……\nクリスマスプレゼント！？",
+    "VoiceCode": 121045020201,
+    "Action": "",
+    "Facial": "Surprise",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450222022,
+    "EventCode": 1045022202,
+    "TalkOrder": 2,
+    "TalkText": "めっちゃええやん！\n大事にするな～♪",
+    "VoiceCode": 121045020202,
+    "Action": "action_01",
+    "Facial": "face_01",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.0
+  },
+  {
+    "Code": 10450222021,
+    "EventCode": 1045022202,
+    "TalkOrder": 1,
+    "TalkText": "これってもしかして……\nクリスマスプレゼント！？",
+    "VoiceCode": 121045020201,
+    "Action": "",
+    "Facial": "face_02",
+    "Mouth": true,
+    "UseVoiceAnalyzer": true,
+    "TalkOvertime": 0.5
+  },
+  {
+    "Code": 10450240031,
+    "EventCode": 1045024003,
+    "TalkOrder": 1,
+    "TalkText": "",
+    "VoiceCode": 0,
+    "Action": "action_01",
+    "Facial": "face_00",
     "Mouth": false,
     "UseVoiceAnalyzer": true,
     "TalkOvertime": 0.0

@@ -1,5 +1,12 @@
 [
   {
+    "Code": 10001,
+    "Name": "ウェルカム・トゥ・牌源郷パーク",
+    "ScheduleCode": 100011,
+    "IsClose": true,
+    "Type": 0
+  },
+  {
     "Code": 30001,
     "Name": "リリース記念ログインボーナス",
     "ScheduleCode": 300011,

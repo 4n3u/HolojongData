@@ -1618,5 +1618,29 @@
     "Price": 1,
     "DisplayNewBadge": false,
     "Rate": 10000
+  },
+  {
+    "Code": 4002000101,
+    "ShopLineupCode": 40020001,
+    "InventoryType": 11,
+    "InventoryCode": 101502,
+    "Amount": 1,
+    "ConsumeInventoryType": 2,
+    "ConsumeInventoryCode": 210000002,
+    "Price": 1,
+    "DisplayNewBadge": false,
+    "Rate": 10000
+  },
+  {
+    "Code": 4002000201,
+    "ShopLineupCode": 40020002,
+    "InventoryType": 11,
+    "InventoryCode": 104502,
+    "Amount": 1,
+    "ConsumeInventoryType": 2,
+    "ConsumeInventoryCode": 210000002,
+    "Price": 1,
+    "DisplayNewBadge": false,
+    "Rate": 10000
   }
 ]

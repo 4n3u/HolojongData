@@ -1,5 +1,10 @@
 [
   {
+    "Code": 1800101,
+    "DelayStartMilliseconds": 0,
+    "SoundCode": 1800101
+  },
+  {
     "Code": 2000001,
     "DelayStartMilliseconds": 0,
     "SoundCode": 2000001
@@ -195,6 +200,11 @@
     "SoundCode": 2104501
   },
   {
+    "Code": 2800101,
+    "DelayStartMilliseconds": 0,
+    "SoundCode": 2800101
+  },
+  {
     "Code": 3000001,
     "DelayStartMilliseconds": 0,
     "SoundCode": 3000001
@@ -388,5 +398,10 @@
     "Code": 3104501,
     "DelayStartMilliseconds": 0,
     "SoundCode": 3104501
+  },
+  {
+    "Code": 3800101,
+    "DelayStartMilliseconds": 0,
+    "SoundCode": 3800101
   }
 ]

@@ -88,6 +88,28 @@
     "WaitTime": 0.0
   },
   {
+    "Code": 100202000001,
+    "CharacterCode": 1002,
+    "SortOrder": 100202000001,
+    "NameSortOrder": 694559965184001,
+    "SoundCode": 0,
+    "StampName": "PON",
+    "ResourcesAddress": "Stamp_Image_100202000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 100202000002,
+    "CharacterCode": 1002,
+    "SortOrder": 100202000002,
+    "NameSortOrder": 723829755766001,
+    "SoundCode": 0,
+    "StampName": "やっべ、逃げろ！",
+    "ResourcesAddress": "Stamp_Image_100202000002",
+    "SpineAddress": "Stamp_Spine_100202000002_stamp_100202000002_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
     "Code": 100301000001,
     "CharacterCode": 1003,
     "SortOrder": 101201000001,
@@ -481,6 +503,28 @@
     "StampName": "嘘ぺこでしょ",
     "ResourcesAddress": "Stamp_Image_101501000003",
     "SpineAddress": "Stamp_Spine_101501000003_stamp_101501000003_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 101502000001,
+    "CharacterCode": 1015,
+    "SortOrder": 101802000001,
+    "NameSortOrder": 522468042631001,
+    "SoundCode": 0,
+    "StampName": "冷めちゃった",
+    "ResourcesAddress": "Stamp_Image_101502000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 101502000002,
+    "CharacterCode": 1015,
+    "SortOrder": 101802000002,
+    "NameSortOrder": 557012723200001,
+    "SoundCode": 0,
+    "StampName": "それでも！！",
+    "ResourcesAddress": "Stamp_Image_101502000002",
+    "SpineAddress": "Stamp_Spine_101502000002_stamp_101502000002_SkeletonData",
     "WaitTime": 0.0
   },
   {
@@ -899,6 +943,28 @@
     "StampName": "テンパった？",
     "ResourcesAddress": "Stamp_Image_102901000003",
     "SpineAddress": "Stamp_Spine_102901000003_stamp_102901000003_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 102902000001,
+    "CharacterCode": 1029,
+    "SortOrder": 101502000001,
+    "NameSortOrder": 711595684782001,
+    "SoundCode": 0,
+    "StampName": "Merry Christmas",
+    "ResourcesAddress": "Stamp_Image_102902000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 102902000002,
+    "CharacterCode": 1029,
+    "SortOrder": 101502000002,
+    "NameSortOrder": 574106797160001,
+    "SoundCode": 0,
+    "StampName": "ちょーだい♡",
+    "ResourcesAddress": "Stamp_Image_102902000002",
+    "SpineAddress": "Stamp_Spine_102902000002_stamp_102902000002_SkeletonData",
     "WaitTime": 0.0
   },
   {
@@ -1383,6 +1449,28 @@
     "StampName": "ジョークですやん",
     "ResourcesAddress": "Stamp_Image_104501000003",
     "SpineAddress": "Stamp_Spine_104501000003_stamp_104501000003_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 104502000001,
+    "CharacterCode": 1045,
+    "SortOrder": 104502000001,
+    "NameSortOrder": 711595684782002,
+    "SoundCode": 0,
+    "StampName": "メリ～クリスマス！",
+    "ResourcesAddress": "Stamp_Image_104502000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 104502000002,
+    "CharacterCode": 1045,
+    "SortOrder": 104502000002,
+    "NameSortOrder": 612291808901001,
+    "SoundCode": 0,
+    "StampName": "なにかな〜？　チラッ、チラッ",
+    "ResourcesAddress": "Stamp_Image_104502000002",
+    "SpineAddress": "Stamp_Spine_104502000002_stamp_104502000002_SkeletonData",
     "WaitTime": 0.0
   }
 ]

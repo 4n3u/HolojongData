@@ -36,7 +36,15 @@
     "ItemTableType": 9
   },
   {
+    "ItemCode": 200000004,
+    "ItemTableType": 9
+  },
+  {
     "ItemCode": 210000001,
+    "ItemTableType": 9
+  },
+  {
+    "ItemCode": 210000002,
     "ItemTableType": 9
   },
   {
@@ -288,6 +296,14 @@
     "ItemTableType": 1
   },
   {
+    "ItemCode": 911110002,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911110003,
+    "ItemTableType": 1
+  },
+  {
     "ItemCode": 911110010,
     "ItemTableType": 1
   },
@@ -297,6 +313,14 @@
   },
   {
     "ItemCode": 911110012,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911210001,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911510001,
     "ItemTableType": 1
   },
   {

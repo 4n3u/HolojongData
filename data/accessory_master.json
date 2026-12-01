@@ -429,6 +429,17 @@
     "ResourceAddress": "Props_01_1_045_01_prefab_OP_01_1_045_01"
   },
   {
+    "ItemCode": 1800101,
+    "Type": 1,
+    "Name": "聖夜のハンドベル",
+    "CharacterCode": 0,
+    "SortOrder": 1800101,
+    "NameSortOrder": 547216724627001,
+    "Description": "聖なる夜に、清らかな音色を響かせるベル。\n高らかな音でリーチし、幸運を呼び込もう。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_1800101",
+    "ResourceAddress": "Props_01_8_001_01_prefab_OP_01_8_001_01"
+  },
+  {
     "ItemCode": 2000001,
     "Type": 2,
     "Name": "ホロじゃんリーチ演出",
@@ -856,6 +867,17 @@
     "Description": "勝利を引き立てる魅惑の一手。\n綺々羅々ヴィヴィにちなむリーチ演出。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_2104501",
     "ResourceAddress": "Fx_02_1045_01_Timeline_CS_02_1045_01"
+  },
+  {
+    "ItemCode": 2800101,
+    "Type": 2,
+    "Name": "サイレント・ナイト",
+    "CharacterCode": 0,
+    "SortOrder": 2800101,
+    "NameSortOrder": 521447454604001,
+    "Description": "粉雪が降る夜、\nサンタとトナカイがやってくる。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_2800101",
+    "ResourceAddress": "Fx_02_8001_01_Timeline_CS_02_8001_01"
   },
   {
     "ItemCode": 3000001,
@@ -1287,6 +1309,17 @@
     "ResourceAddress": "Fx_03_1045_01_Timeline_CS_03_1045_01"
   },
   {
+    "ItemCode": 3800101,
+    "Type": 3,
+    "Name": "プレゼント・オープン！",
+    "CharacterCode": 0,
+    "SortOrder": 3800101,
+    "NameSortOrder": 668681156492001,
+    "Description": "枕元に置かれていた素敵な箱。\n良い子のあなたに、プレゼント。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_3800101",
+    "ResourceAddress": "Fx_03_8001_01_Timeline_CS_03_8001_01"
+  },
+  {
     "ItemCode": 4000001,
     "Type": 4,
     "Name": "ホロじゃん鳴き待機演出",
@@ -1340,6 +1373,17 @@
     "Description": "高性能義手。\n意図しないところで外れる。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5100201",
     "ResourceAddress": "Props_05_1_002_01_prefab_OP_05_1_002_01"
+  },
+  {
+    "ItemCode": 5100202,
+    "Type": 5,
+    "Name": "聖なるロボ子さんの打ち手",
+    "CharacterCode": 1002,
+    "SortOrder": 5100202,
+    "NameSortOrder": 547215028145001,
+    "Description": "クリスマス仕様の高性能義手。\nオーバーヒートで白雪を溶かす。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5100202",
+    "ResourceAddress": "Props_05_1_002_02_prefab_OP_05_1_002_02"
   },
   {
     "ItemCode": 5100301,
@@ -1450,6 +1494,17 @@
     "Description": "人見知りの手。\n出してもすぐ引っ込める。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5101501",
     "ResourceAddress": "Props_05_1_015_01_prefab_OP_05_1_015_01"
+  },
+  {
+    "ItemCode": 5101502,
+    "Type": 5,
+    "Name": "聖なるぺこらの打ち手",
+    "CharacterCode": 1015,
+    "SortOrder": 5101802,
+    "NameSortOrder": 547215028126001,
+    "Description": "クリスマス仕様の人見知りの手。\n試合が終わったら\n暖かいものでも飲みに行こう。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5101502",
+    "ResourceAddress": "Props_05_1_015_02_prefab_OP_05_1_015_02"
   },
   {
     "ItemCode": 5101601,
@@ -1582,6 +1637,17 @@
     "Description": "いたずら猫の手。\nどこか憎めない。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5102901",
     "ResourceAddress": "Props_05_1_029_01_prefab_OP_05_1_029_01"
+  },
+  {
+    "ItemCode": 5102902,
+    "Type": 5,
+    "Name": "聖なるおかゆの打ち手",
+    "CharacterCode": 1029,
+    "SortOrder": 5101502,
+    "NameSortOrder": 547215028078001,
+    "Description": "クリスマス仕様のいたずら猫の手。\n寒かろうといたずらの手は止まらない。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5102902",
+    "ResourceAddress": "Props_05_1_029_02_prefab_OP_05_1_029_02"
   },
   {
     "ItemCode": 5103101,
@@ -1725,6 +1791,17 @@
     "Description": "キラキラの手。\n自分磨きに余念がない。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5104501",
     "ResourceAddress": "Props_05_1_045_01_prefab_OP_05_1_045_01"
+  },
+  {
+    "ItemCode": 5104502,
+    "Type": 5,
+    "Name": "聖なるヴィヴィの打ち手",
+    "CharacterCode": 1045,
+    "SortOrder": 5104502,
+    "NameSortOrder": 547215028152001,
+    "Description": "クリスマス仕様にデコった手。\n牌を切るたび、キラッと光る……気がする。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5104502",
+    "ResourceAddress": "Props_05_1_045_02_prefab_OP_05_1_045_02"
   },
   {
     "ItemCode": 6000001,
@@ -2200,6 +2277,17 @@
     "ResourceAddress": "UI_Textures_Images_IconFrame_UIF_06104501"
   },
   {
+    "ItemCode": 6800101,
+    "Type": 6,
+    "Name": "リボンフレーム",
+    "CharacterCode": 0,
+    "SortOrder": 6800101,
+    "NameSortOrder": 750020696496001,
+    "Description": "途切れない輪は、永遠を願うお守り。\n嬉しいツモがずっと続きますように。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_6800101",
+    "ResourceAddress": "UI_Textures_Images_IconFrame_UIF_06800101"
+  },
+  {
     "ItemCode": 7000001,
     "Type": 7,
     "Name": "hololive雀卓",
@@ -2253,6 +2341,28 @@
     "Description": "人生にゲームをプラスするメディア\nインサイドロゴ入り雀卓。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_7000103",
     "ResourceAddress": "Props_07_0_00103_prefab_OP_07_0_00103"
+  },
+  {
+    "ItemCode": 7000104,
+    "Type": 7,
+    "Name": "白上製作所雀卓",
+    "CharacterCode": 0,
+    "SortOrder": 7000104,
+    "NameSortOrder": 531190752127001,
+    "Description": "最大の難関に挑んだ、とある工房の雀卓。\n推しと卓を囲む日を信じた者たちの\n想いが詰まっている。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_7000104",
+    "ResourceAddress": "Props_07_0_00104_prefab_OP_07_0_00104"
+  },
+  {
+    "ItemCode": 7000105,
+    "Type": 7,
+    "Name": "涙の全力謝罪！雀卓",
+    "CharacterCode": 0,
+    "SortOrder": 7000105,
+    "NameSortOrder": 612628730496001,
+    "Description": "『申し訳ございませんでした！』\n社運を賭けた役満チャレンジに失敗した雀卓。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_7000105",
+    "ResourceAddress": "Props_07_0_00105_prefab_OP_07_0_00105"
   },
   {
     "ItemCode": 7100101,
@@ -2783,6 +2893,28 @@
     "ResourceAddress": "Props_07_2_00011_prefab_OP_07_2_00011"
   },
   {
+    "ItemCode": 7800101,
+    "Type": 7,
+    "Name": "クリスマス雀卓",
+    "CharacterCode": 0,
+    "SortOrder": 7800101,
+    "NameSortOrder": 496848708221001,
+    "Description": "クリスマス仕様のハッピーな雀卓。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_7800101",
+    "ResourceAddress": "Props_07_8_001_01_prefab_OP_07_8_001_01"
+  },
+  {
+    "ItemCode": 7800102,
+    "Type": 7,
+    "Name": "聖なるアイドル雀卓",
+    "CharacterCode": 0,
+    "SortOrder": 7800102,
+    "NameSortOrder": 547215028070001,
+    "Description": "2026クリスマス\nwelcome to 牌源郷パークな雀卓。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_7800102",
+    "ResourceAddress": "Props_07_8_001_02_prefab_OP_07_8_001_02"
+  },
+  {
     "ItemCode": 8000001,
     "Type": 8,
     "Name": "ホロじゃん麻雀牌",
@@ -3212,6 +3344,17 @@
     "ResourceAddress": "Props_08_1_045_tex_OT_08_1_045_01"
   },
   {
+    "ItemCode": 8800101,
+    "Type": 8,
+    "Name": "雪だるま牌",
+    "CharacterCode": 0,
+    "SortOrder": 8800101,
+    "NameSortOrder": 732048961442001,
+    "Description": "雪だるまが描かれた麻雀牌。\n寒空の下でも、心は温かく。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_8800101",
+    "ResourceAddress": "Props_08_8_001_tex_OT_08_8_001_01"
+  },
+  {
     "ItemCode": 9000001,
     "Type": 9,
     "Name": "クラシック図柄",
@@ -3344,6 +3487,28 @@
     "ResourceAddress": "71100010"
   },
   {
+    "ItemCode": 71100011,
+    "Type": 10,
+    "Name": "Merry Holy Date♡",
+    "CharacterCode": 0,
+    "SortOrder": 71100011,
+    "NameSortOrder": 711595695978001,
+    "Description": "シャッフルのリズムで弾むクリスマスのBGM。\n良いクリスマスを！",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_71100011",
+    "ResourceAddress": "71100011"
+  },
+  {
+    "ItemCode": 71100012,
+    "Type": 10,
+    "Name": "Snowy Holiday",
+    "CharacterCode": 0,
+    "SortOrder": 71100012,
+    "NameSortOrder": 539327359135001,
+    "Description": "鈴の音が鳴り響く、\n華やかで楽しいクリスマスのBGM。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_71100012",
+    "ResourceAddress": "71100012"
+  },
+  {
     "ItemCode": 72100000,
     "Type": 11,
     "Name": "ホロじゃんリーチBGM",
@@ -3452,5 +3617,27 @@
     "Description": "中華の音色はそのままに、\nさらに明るく元気に走り出す。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_72100010",
     "ResourceAddress": "72100010"
+  },
+  {
+    "ItemCode": 72100011,
+    "Type": 11,
+    "Name": "Merry Holy Date♡",
+    "CharacterCode": 0,
+    "SortOrder": 72100011,
+    "NameSortOrder": 711595695978001,
+    "Description": "ビッグバンドでもっと華やかに！\n対局を盛り上げる聖夜アレンジ。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_72100011",
+    "ResourceAddress": "72100011"
+  },
+  {
+    "ItemCode": 72100012,
+    "Type": 11,
+    "Name": "Snowy Holiday",
+    "CharacterCode": 0,
+    "SortOrder": 72100012,
+    "NameSortOrder": 539327359135001,
+    "Description": "ビッグバンドが彩る、\nにぎやかなクリスマスアレンジ。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_72100012",
+    "ResourceAddress": "72100012"
   }
 ]

@@ -60,6 +60,18 @@
     "CueName": "71100010_ridin_on_dreams"
   },
   {
+    "Code": 71100011,
+    "Address": "Sounds_Bgm_71100011_merry_holy_date",
+    "CueSheetName": "Sounds/Bgm/71100011_merry_holy_date",
+    "CueName": "71100011_merry_holy_date"
+  },
+  {
+    "Code": 71100012,
+    "Address": "Sounds_Bgm_71100012_christmas_2026_bgm",
+    "CueSheetName": "Sounds/Bgm/71100012_christmas_2026_bgm",
+    "CueName": "71100012_christmas_2026_bgm"
+  },
+  {
     "Code": 72100000,
     "Address": "Sounds_Bgm_72100000_default_reach_bgm",
     "CueSheetName": "Sounds/Bgm/72100000_default_reach_bgm",
@@ -118,6 +130,18 @@
     "Address": "Sounds_Bgm_72100010_reach_ridin_on_dreams",
     "CueSheetName": "Sounds/Bgm/72100010_reach_ridin_on_dreams",
     "CueName": "72100010_reach_ridin_on_dreams"
+  },
+  {
+    "Code": 72100011,
+    "Address": "Sounds_Bgm_72100011_reach_merry_holy_date",
+    "CueSheetName": "Sounds/Bgm/72100011_reach_merry_holy_date",
+    "CueName": "72100011_reach_merry_holy_date"
+  },
+  {
+    "Code": 72100012,
+    "Address": "Sounds_Bgm_72100012_reach_christmas_2026_bgm",
+    "CueSheetName": "Sounds/Bgm/72100012_reach_christmas_2026_bgm",
+    "CueName": "72100012_reach_christmas_2026_bgm"
   },
   {
     "Code": 73000001,

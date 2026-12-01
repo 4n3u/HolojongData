@@ -30,6 +30,21 @@
     "RewardCode": 43100201003
   },
   {
+    "CostumeCode": 100202,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 100202,
+    "LimitBreakCount": 2,
+    "RewardCode": 43100202002
+  },
+  {
+    "CostumeCode": 100202,
+    "LimitBreakCount": 3,
+    "RewardCode": 43100202003
+  },
+  {
     "CostumeCode": 100301,
     "LimitBreakCount": 1,
     "RewardCode": 0
@@ -178,6 +193,21 @@
     "CostumeCode": 101501,
     "LimitBreakCount": 3,
     "RewardCode": 43101501003
+  },
+  {
+    "CostumeCode": 101502,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 101502,
+    "LimitBreakCount": 2,
+    "RewardCode": 43101502002
+  },
+  {
+    "CostumeCode": 101502,
+    "LimitBreakCount": 3,
+    "RewardCode": 43101502003
   },
   {
     "CostumeCode": 101601,
@@ -358,6 +388,21 @@
     "CostumeCode": 102901,
     "LimitBreakCount": 3,
     "RewardCode": 43102901003
+  },
+  {
+    "CostumeCode": 102902,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 102902,
+    "LimitBreakCount": 2,
+    "RewardCode": 43102902002
+  },
+  {
+    "CostumeCode": 102902,
+    "LimitBreakCount": 3,
+    "RewardCode": 43102902003
   },
   {
     "CostumeCode": 103101,
@@ -553,5 +598,20 @@
     "CostumeCode": 104501,
     "LimitBreakCount": 3,
     "RewardCode": 43104501003
+  },
+  {
+    "CostumeCode": 104502,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 104502,
+    "LimitBreakCount": 2,
+    "RewardCode": 43104502002
+  },
+  {
+    "CostumeCode": 104502,
+    "LimitBreakCount": 3,
+    "RewardCode": 43104502003
   }
 ]

@@ -5251,6 +5251,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 910020201,
+    "Type": 200,
+    "Values": [
+      "100202"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": ""
+  },
+  {
     "Code": 910030008,
     "Type": 199,
     "Values": [
@@ -5426,6 +5435,15 @@
     "Type": 200,
     "Values": [
       "101501"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 910150201,
+    "Type": 200,
+    "Values": [
+      "101502"
     ],
     "ResetType": 0,
     "ScheduleCode": ""
@@ -5642,6 +5660,15 @@
     "Type": 200,
     "Values": [
       "102901"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 910290201,
+    "Type": 200,
+    "Values": [
+      "102902"
     ],
     "ResetType": 0,
     "ScheduleCode": ""
@@ -5876,6 +5903,15 @@
     "Type": 200,
     "Values": [
       "104501"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 910450201,
+    "Type": 200,
+    "Values": [
+      "104502"
     ],
     "ResetType": 0,
     "ScheduleCode": ""
@@ -7858,6 +7894,164 @@
     "Values": [],
     "ResetType": 0,
     "ScheduleCode": "100012"
+  },
+  {
+    "Code": 6100013101,
+    "Type": 75,
+    "Values": [
+      "Rank,Friend,Championship,Single",
+      "None",
+      "None",
+      "True",
+      "0"
+    ],
+    "ResetType": 1,
+    "ScheduleCode": "100011"
+  },
+  {
+    "Code": 6100013102,
+    "Type": 76,
+    "Values": [],
+    "ResetType": 1,
+    "ScheduleCode": "100011"
+  },
+  {
+    "Code": 6100013103,
+    "Type": 2,
+    "Values": [
+      "1899/12/31 04:00:01 +09:00",
+      "1899/12/31 04:00:00 +09:00"
+    ],
+    "ResetType": 1,
+    "ScheduleCode": "100012"
+  },
+  {
+    "Code": 6100013201,
+    "Type": 75,
+    "Values": [
+      "Rank,Friend,Championship,Single",
+      "None",
+      "None",
+      "True",
+      "0"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100011"
+  },
+  {
+    "Code": 6100013206,
+    "Type": 76,
+    "Values": [
+      "Rank",
+      "None",
+      "None",
+      "False",
+      "0"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100011"
+  },
+  {
+    "Code": 6100013209,
+    "Type": 95,
+    "Values": [
+      "Rank",
+      "None",
+      "None",
+      "False",
+      "0",
+      "1"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100011"
+  },
+  {
+    "Code": 6100013211,
+    "Type": 36,
+    "Values": [
+      "61000132"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100011"
+  },
+  {
+    "Code": 6100014101,
+    "Type": 75,
+    "Values": [
+      "Rank,Friend,Championship,Single",
+      "None",
+      "None",
+      "True",
+      "0"
+    ],
+    "ResetType": 1,
+    "ScheduleCode": "100013"
+  },
+  {
+    "Code": 6100014102,
+    "Type": 76,
+    "Values": [],
+    "ResetType": 1,
+    "ScheduleCode": "100013"
+  },
+  {
+    "Code": 6100014103,
+    "Type": 2,
+    "Values": [
+      "1899/12/31 04:00:01 +09:00",
+      "1899/12/31 04:00:00 +09:00"
+    ],
+    "ResetType": 1,
+    "ScheduleCode": "100014"
+  },
+  {
+    "Code": 6100014201,
+    "Type": 75,
+    "Values": [
+      "Rank,Friend,Championship,Single",
+      "None",
+      "None",
+      "True",
+      "0"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100013"
+  },
+  {
+    "Code": 6100014206,
+    "Type": 76,
+    "Values": [
+      "Rank",
+      "None",
+      "None",
+      "False",
+      "0"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100013"
+  },
+  {
+    "Code": 6100014209,
+    "Type": 95,
+    "Values": [
+      "Rank",
+      "None",
+      "None",
+      "False",
+      "0",
+      "1"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100013"
+  },
+  {
+    "Code": 6100014211,
+    "Type": 36,
+    "Values": [
+      "61000142"
+    ],
+    "ResetType": 0,
+    "ScheduleCode": "100013"
   },
   {
     "Code": 6300011101,

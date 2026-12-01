@@ -150,6 +150,26 @@
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
   },
   {
+    "ItemCode": 911110002,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(轟はじめ ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911110003,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(獅白ぼたん ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
     "ItemCode": 911110010,
     "ItemBehaviourType": 37,
     "Rarity": 4,
@@ -174,6 +194,26 @@
     "ItemBehaviourType": 37,
     "Rarity": 4,
     "Name": "ガチャボーナスPt(一条莉々華 ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911210001,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(クリスマス2026イベントガチャⅠ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911510001,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(百鬼あやめ誕生日記念 ピックアップガチャ)",
     "Description": "一定数集めるとガチャボーナスを獲得できる。",
     "Param": 0,
     "IsShowItemInventory": false,

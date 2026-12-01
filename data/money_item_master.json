@@ -99,6 +99,17 @@
     "ScheduleCode": ""
   },
   {
+    "ItemCode": 200000004,
+    "ItemBehaviourType": 38,
+    "Rarity": 4,
+    "Name": "クリスマス2026イベントガチャチケット",
+    "Description": "わくわくが詰まったチケット。\n使用すると対象のスクラッチを1回引ける。",
+    "IsShowItemInventory": true,
+    "IsPaidItem": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_200000004",
+    "ScheduleCode": "100110001"
+  },
+  {
     "ItemCode": 210000001,
     "ItemBehaviourType": 37,
     "Rarity": 5,
@@ -108,6 +119,17 @@
     "IsPaidItem": false,
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_210000001",
     "ScheduleCode": ""
+  },
+  {
+    "ItemCode": 210000002,
+    "ItemBehaviourType": 37,
+    "Rarity": 5,
+    "Name": "イベントキャラクター交換券Ⅰ",
+    "Description": "とても貴重な交換券。\nショップで対象のキャラクターと交換できる。",
+    "IsShowItemInventory": true,
+    "IsPaidItem": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_210000002",
+    "ScheduleCode": "100110001"
   },
   {
     "ItemCode": 300000001,

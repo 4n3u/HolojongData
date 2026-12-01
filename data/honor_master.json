@@ -333,6 +333,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 410020201,
+    "SortOrder": 410020201,
+    "Name": "その写真は、門外不出だから！",
+    "Description": "恥じらいクリスマス　ロボ子さんを\nスターランク3にした証。",
+    "CharacterCode": 1002,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410020201",
+    "ScheduleCode": ""
+  },
+  {
     "Code": 410030001,
     "SortOrder": 410120001,
     "Name": "AZKiとの出会い",
@@ -711,6 +720,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 410110006,
+    "SortOrder": 410090006,
+    "Name": "誕生日2026/12/13",
+    "Description": "百鬼あやめの誕生日を\n共にお祝いした証。",
+    "CharacterCode": 1011,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410110006",
+    "ScheduleCode": ""
+  },
+  {
     "Code": 410110101,
     "SortOrder": 410090101,
     "Name": "百鬼あやめこそが至高",
@@ -879,6 +897,15 @@
     "Description": "3期生　兎田ぺこらを\nスターランク3にした証。",
     "CharacterCode": 1015,
     "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410150101",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 410150201,
+    "SortOrder": 410180201,
+    "Name": "最高のクリスマスにするぺこ！",
+    "Description": "スノーホワイトラビット　兎田ぺこらを\nスターランク3にした証。",
+    "CharacterCode": 1015,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410150201",
     "ScheduleCode": ""
   },
   {
@@ -1536,6 +1563,15 @@
     "Description": "ゲーマーズ　猫又おかゆを\nスターランク3にした証。",
     "CharacterCode": 1029,
     "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410290101",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 410290201,
+    "SortOrder": 410150201,
+    "Name": "役得だね～？",
+    "Description": "デートじゃないよ？　猫又おかゆを\nスターランク3にした証。",
+    "CharacterCode": 1029,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410290201",
     "ScheduleCode": ""
   },
   {
@@ -2277,6 +2313,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 410450201,
+    "SortOrder": 410450201,
+    "Name": "遊園地に行きたいだけやから！",
+    "Description": "白雪ウィズミー！　綺々羅々ヴィヴィを\nスターランク3にした証。",
+    "CharacterCode": 1045,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410450201",
+    "ScheduleCode": ""
+  },
+  {
     "Code": 490000001,
     "SortOrder": 490000001,
     "Name": "スーパープレミアムサポーター",
@@ -2328,6 +2373,15 @@
     "Description": "いち早く牌源郷に足を踏み入れた証。",
     "CharacterCode": 0,
     "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_490000006",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 490000008,
+    "SortOrder": 490000007,
+    "Name": "立直！一発！コンプティーク！！",
+    "Description": "コンプティーク 2027年1月号を購読した証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_490000008",
     "ScheduleCode": ""
   }
 ]

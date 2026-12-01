@@ -1,5 +1,12 @@
 [
   {
+    "Code": 1800101,
+    "Category": 1,
+    "CueSheet": "Sounds/Se/BattleSE1001",
+    "Address": "Sounds_Se_BattleSE1001",
+    "CueName": "1800101_reachstick_christmas_2026"
+  },
+  {
     "Code": 2000001,
     "Category": 1,
     "CueSheet": "Sounds/Se/BattleSE",
@@ -273,6 +280,13 @@
     "CueName": "02104501_reach_kikirara_vivi"
   },
   {
+    "Code": 2800101,
+    "Category": 1,
+    "CueSheet": "Sounds/Se/BattleSE1001",
+    "Address": "Sounds_Se_BattleSE1001",
+    "CueName": "2800101_reach_christmasu_2026"
+  },
+  {
     "Code": 3000001,
     "Category": 1,
     "CueSheet": "Sounds/Se/BattleSE",
@@ -544,6 +558,13 @@
     "CueSheet": "Sounds/Se/BattleSE",
     "Address": "Sounds_Se_BattleSE",
     "CueName": "03104501_agari_kikirara_vivi"
+  },
+  {
+    "Code": 3800101,
+    "Category": 1,
+    "CueSheet": "Sounds/Se/BattleSE1001",
+    "Address": "Sounds_Se_BattleSE1001",
+    "CueName": "3800101_agari_christmas_2026"
   },
   {
     "Code": 51000001,
@@ -3619,6 +3640,13 @@
     "CueName": "101002010101"
   },
   {
+    "Code": 101002020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "101002020101"
+  },
+  {
     "Code": 101003010001,
     "Category": 4,
     "CueSheet": "Sounds/Voice/Home/Chara_11100301",
@@ -3757,6 +3785,13 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11101501",
     "Address": "Sounds_Voice_Home_Chara_11101501",
     "CueName": "101015010101"
+  },
+  {
+    "Code": 101015020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "101015020101"
   },
   {
     "Code": 101016010001,
@@ -3925,6 +3960,13 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11102901",
     "Address": "Sounds_Voice_Home_Chara_11102901",
     "CueName": "101029010101"
+  },
+  {
+    "Code": 101029020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "101029020101"
   },
   {
     "Code": 101031010001,
@@ -4107,6 +4149,13 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11104501",
     "Address": "Sounds_Voice_Home_Chara_11104501",
     "CueName": "101045010101"
+  },
+  {
+    "Code": 101045020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "101045020101"
   },
   {
     "Code": 111001010101,
@@ -4415,6 +4464,160 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11100201",
     "Address": "Sounds_Voice_Home_Chara_11100201",
     "CueName": "111002011102"
+  },
+  {
+    "Code": 111002020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020101"
+  },
+  {
+    "Code": 111002020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020102"
+  },
+  {
+    "Code": 111002020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020201"
+  },
+  {
+    "Code": 111002020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020202"
+  },
+  {
+    "Code": 111002020301,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020301"
+  },
+  {
+    "Code": 111002020302,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020302"
+  },
+  {
+    "Code": 111002020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020401"
+  },
+  {
+    "Code": 111002020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020402"
+  },
+  {
+    "Code": 111002020501,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020501"
+  },
+  {
+    "Code": 111002020502,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020502"
+  },
+  {
+    "Code": 111002020601,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020601"
+  },
+  {
+    "Code": 111002020602,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020602"
+  },
+  {
+    "Code": 111002020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020701"
+  },
+  {
+    "Code": 111002020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020702"
+  },
+  {
+    "Code": 111002020801,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020801"
+  },
+  {
+    "Code": 111002020802,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020802"
+  },
+  {
+    "Code": 111002020901,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020901"
+  },
+  {
+    "Code": 111002020902,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002020902"
+  },
+  {
+    "Code": 111002021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002021001"
+  },
+  {
+    "Code": 111002021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002021002"
+  },
+  {
+    "Code": 111002021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002021101"
+  },
+  {
+    "Code": 111002021102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "111002021102"
   },
   {
     "Code": 111003010101,
@@ -5948,6 +6151,160 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11101501",
     "Address": "Sounds_Voice_Home_Chara_11101501",
     "CueName": "111015011102"
+  },
+  {
+    "Code": 111015020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020101"
+  },
+  {
+    "Code": 111015020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020102"
+  },
+  {
+    "Code": 111015020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020201"
+  },
+  {
+    "Code": 111015020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020202"
+  },
+  {
+    "Code": 111015020301,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020301"
+  },
+  {
+    "Code": 111015020302,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020302"
+  },
+  {
+    "Code": 111015020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020401"
+  },
+  {
+    "Code": 111015020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020402"
+  },
+  {
+    "Code": 111015020501,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020501"
+  },
+  {
+    "Code": 111015020502,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020502"
+  },
+  {
+    "Code": 111015020601,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020601"
+  },
+  {
+    "Code": 111015020602,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020602"
+  },
+  {
+    "Code": 111015020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020701"
+  },
+  {
+    "Code": 111015020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020702"
+  },
+  {
+    "Code": 111015020801,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020801"
+  },
+  {
+    "Code": 111015020802,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020802"
+  },
+  {
+    "Code": 111015020901,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020901"
+  },
+  {
+    "Code": 111015020902,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015020902"
+  },
+  {
+    "Code": 111015021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015021001"
+  },
+  {
+    "Code": 111015021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015021002"
+  },
+  {
+    "Code": 111015021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015021101"
+  },
+  {
+    "Code": 111015021102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "111015021102"
   },
   {
     "Code": 111016010101,
@@ -7768,6 +8125,160 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11102901",
     "Address": "Sounds_Voice_Home_Chara_11102901",
     "CueName": "111029011102"
+  },
+  {
+    "Code": 111029020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020101"
+  },
+  {
+    "Code": 111029020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020102"
+  },
+  {
+    "Code": 111029020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020201"
+  },
+  {
+    "Code": 111029020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020202"
+  },
+  {
+    "Code": 111029020301,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020301"
+  },
+  {
+    "Code": 111029020302,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020302"
+  },
+  {
+    "Code": 111029020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020401"
+  },
+  {
+    "Code": 111029020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020402"
+  },
+  {
+    "Code": 111029020501,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020501"
+  },
+  {
+    "Code": 111029020502,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020502"
+  },
+  {
+    "Code": 111029020601,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020601"
+  },
+  {
+    "Code": 111029020602,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020602"
+  },
+  {
+    "Code": 111029020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020701"
+  },
+  {
+    "Code": 111029020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020702"
+  },
+  {
+    "Code": 111029020801,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020801"
+  },
+  {
+    "Code": 111029020802,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020802"
+  },
+  {
+    "Code": 111029020901,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020901"
+  },
+  {
+    "Code": 111029020902,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029020902"
+  },
+  {
+    "Code": 111029021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029021001"
+  },
+  {
+    "Code": 111029021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029021002"
+  },
+  {
+    "Code": 111029021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029021101"
+  },
+  {
+    "Code": 111029021102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "111029021102"
   },
   {
     "Code": 111031010101,
@@ -9744,6 +10255,160 @@
     "CueName": "111045011102"
   },
   {
+    "Code": 111045020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020101"
+  },
+  {
+    "Code": 111045020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020102"
+  },
+  {
+    "Code": 111045020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020201"
+  },
+  {
+    "Code": 111045020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020202"
+  },
+  {
+    "Code": 111045020301,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020301"
+  },
+  {
+    "Code": 111045020302,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020302"
+  },
+  {
+    "Code": 111045020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020401"
+  },
+  {
+    "Code": 111045020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020402"
+  },
+  {
+    "Code": 111045020501,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020501"
+  },
+  {
+    "Code": 111045020502,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020502"
+  },
+  {
+    "Code": 111045020601,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020601"
+  },
+  {
+    "Code": 111045020602,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020602"
+  },
+  {
+    "Code": 111045020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020701"
+  },
+  {
+    "Code": 111045020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020702"
+  },
+  {
+    "Code": 111045020801,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020801"
+  },
+  {
+    "Code": 111045020802,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020802"
+  },
+  {
+    "Code": 111045020901,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020901"
+  },
+  {
+    "Code": 111045020902,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045020902"
+  },
+  {
+    "Code": 111045021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045021001"
+  },
+  {
+    "Code": 111045021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045021002"
+  },
+  {
+    "Code": 111045021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045021101"
+  },
+  {
+    "Code": 111045021102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "111045021102"
+  },
+  {
     "Code": 121001010101,
     "Category": 4,
     "CueSheet": "Sounds/Voice/Home/Chara_11100101",
@@ -9798,6 +10463,34 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11100201",
     "Address": "Sounds_Voice_Home_Chara_11100201",
     "CueName": "121002010202"
+  },
+  {
+    "Code": 121002020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "121002020101"
+  },
+  {
+    "Code": 121002020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "121002020102"
+  },
+  {
+    "Code": 121002020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "121002020201"
+  },
+  {
+    "Code": 121002020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11100202",
+    "Address": "Sounds_Voice_Home_Chara_11100202",
+    "CueName": "121002020202"
   },
   {
     "Code": 121003010101,
@@ -10078,6 +10771,34 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11101501",
     "Address": "Sounds_Voice_Home_Chara_11101501",
     "CueName": "121015010202"
+  },
+  {
+    "Code": 121015020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "121015020101"
+  },
+  {
+    "Code": 121015020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "121015020102"
+  },
+  {
+    "Code": 121015020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "121015020201"
+  },
+  {
+    "Code": 121015020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11101502",
+    "Address": "Sounds_Voice_Home_Chara_11101502",
+    "CueName": "121015020202"
   },
   {
     "Code": 121016010101,
@@ -10414,6 +11135,34 @@
     "CueSheet": "Sounds/Voice/Home/Chara_11102901",
     "Address": "Sounds_Voice_Home_Chara_11102901",
     "CueName": "121029010202"
+  },
+  {
+    "Code": 121029020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "121029020101"
+  },
+  {
+    "Code": 121029020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "121029020102"
+  },
+  {
+    "Code": 121029020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "121029020201"
+  },
+  {
+    "Code": 121029020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11102902",
+    "Address": "Sounds_Voice_Home_Chara_11102902",
+    "CueName": "121029020202"
   },
   {
     "Code": 121031010101,
@@ -10780,6 +11529,34 @@
     "CueName": "121045010202"
   },
   {
+    "Code": 121045020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "121045020101"
+  },
+  {
+    "Code": 121045020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "121045020102"
+  },
+  {
+    "Code": 121045020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "121045020201"
+  },
+  {
+    "Code": 121045020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Home/Chara_11104502",
+    "Address": "Sounds_Voice_Home_Chara_11104502",
+    "CueName": "121045020202"
+  },
+  {
     "Code": 131007010101,
     "Category": 4,
     "CueSheet": "Sounds/Voice/Home/Chara_11100701",
@@ -10872,6 +11649,34 @@
   },
   {
     "Code": 151002010104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15100201",
+    "Address": "Sounds_Voice_Chara_Chara_15100201",
+    "CueName": "151002010104"
+  },
+  {
+    "Code": 151002020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15100201",
+    "Address": "Sounds_Voice_Chara_Chara_15100201",
+    "CueName": "151002010101"
+  },
+  {
+    "Code": 151002020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15100201",
+    "Address": "Sounds_Voice_Chara_Chara_15100201",
+    "CueName": "151002010102"
+  },
+  {
+    "Code": 151002020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15100201",
+    "Address": "Sounds_Voice_Chara_Chara_15100201",
+    "CueName": "151002010103"
+  },
+  {
+    "Code": 151002020104,
     "Category": 4,
     "CueSheet": "Sounds/Voice/Chara/Chara_15100201",
     "Address": "Sounds_Voice_Chara_Chara_15100201",
@@ -11152,6 +11957,34 @@
   },
   {
     "Code": 151015010104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15101501",
+    "Address": "Sounds_Voice_Chara_Chara_15101501",
+    "CueName": "151015010104"
+  },
+  {
+    "Code": 151015020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15101501",
+    "Address": "Sounds_Voice_Chara_Chara_15101501",
+    "CueName": "151015010101"
+  },
+  {
+    "Code": 151015020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15101501",
+    "Address": "Sounds_Voice_Chara_Chara_15101501",
+    "CueName": "151015010102"
+  },
+  {
+    "Code": 151015020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15101501",
+    "Address": "Sounds_Voice_Chara_Chara_15101501",
+    "CueName": "151015010103"
+  },
+  {
+    "Code": 151015020104,
     "Category": 4,
     "CueSheet": "Sounds/Voice/Chara/Chara_15101501",
     "Address": "Sounds_Voice_Chara_Chara_15101501",
@@ -11488,6 +12321,34 @@
   },
   {
     "Code": 151029010104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15102901",
+    "Address": "Sounds_Voice_Chara_Chara_15102901",
+    "CueName": "151029010104"
+  },
+  {
+    "Code": 151029020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15102901",
+    "Address": "Sounds_Voice_Chara_Chara_15102901",
+    "CueName": "151029010101"
+  },
+  {
+    "Code": 151029020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15102901",
+    "Address": "Sounds_Voice_Chara_Chara_15102901",
+    "CueName": "151029010102"
+  },
+  {
+    "Code": 151029020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15102901",
+    "Address": "Sounds_Voice_Chara_Chara_15102901",
+    "CueName": "151029010103"
+  },
+  {
+    "Code": 151029020104,
     "Category": 4,
     "CueSheet": "Sounds/Voice/Chara/Chara_15102901",
     "Address": "Sounds_Voice_Chara_Chara_15102901",
@@ -11852,6 +12713,34 @@
   },
   {
     "Code": 151045010104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15104501",
+    "Address": "Sounds_Voice_Chara_Chara_15104501",
+    "CueName": "151045010104"
+  },
+  {
+    "Code": 151045020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15104501",
+    "Address": "Sounds_Voice_Chara_Chara_15104501",
+    "CueName": "151045010101"
+  },
+  {
+    "Code": 151045020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15104501",
+    "Address": "Sounds_Voice_Chara_Chara_15104501",
+    "CueName": "151045010102"
+  },
+  {
+    "Code": 151045020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Chara/Chara_15104501",
+    "Address": "Sounds_Voice_Chara_Chara_15104501",
+    "CueName": "151045010103"
+  },
+  {
+    "Code": 151045020104,
     "Category": 4,
     "CueSheet": "Sounds/Voice/Chara/Chara_15104501",
     "Address": "Sounds_Voice_Chara_Chara_15104501",
@@ -14068,6 +14957,167 @@
     "CueSheet": "Sounds/Voice/Battle/Battle_51100201",
     "Address": "Sounds_Voice_Battle_Battle_51100201",
     "CueName": "511002011101"
+  },
+  {
+    "Code": 511002020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020101"
+  },
+  {
+    "Code": 511002020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020102"
+  },
+  {
+    "Code": 511002020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020103"
+  },
+  {
+    "Code": 511002020104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020104"
+  },
+  {
+    "Code": 511002020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020201"
+  },
+  {
+    "Code": 511002020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020202"
+  },
+  {
+    "Code": 511002020203,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020203"
+  },
+  {
+    "Code": 511002020204,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020204"
+  },
+  {
+    "Code": 511002020205,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020205"
+  },
+  {
+    "Code": 511002020206,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020206"
+  },
+  {
+    "Code": 511002020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020401"
+  },
+  {
+    "Code": 511002020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020402"
+  },
+  {
+    "Code": 511002020403,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020403"
+  },
+  {
+    "Code": 511002020404,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020404"
+  },
+  {
+    "Code": 511002020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020701"
+  },
+  {
+    "Code": 511002020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020702"
+  },
+  {
+    "Code": 511002020803,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020803"
+  },
+  {
+    "Code": 511002020804,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020804"
+  },
+  {
+    "Code": 511002020805,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020805"
+  },
+  {
+    "Code": 511002020807,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002020807"
+  },
+  {
+    "Code": 511002021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002021001"
+  },
+  {
+    "Code": 511002021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002021002"
+  },
+  {
+    "Code": 511002021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51100202",
+    "Address": "Sounds_Voice_Battle_Battle_51100202",
+    "CueName": "511002021101"
   },
   {
     "Code": 511003010101,
@@ -17358,6 +18408,167 @@
     "CueSheet": "Sounds/Voice/Battle/Battle_51101501",
     "Address": "Sounds_Voice_Battle_Battle_51101501",
     "CueName": "511015011101"
+  },
+  {
+    "Code": 511015020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020101"
+  },
+  {
+    "Code": 511015020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020102"
+  },
+  {
+    "Code": 511015020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020103"
+  },
+  {
+    "Code": 511015020104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020104"
+  },
+  {
+    "Code": 511015020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020201"
+  },
+  {
+    "Code": 511015020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020202"
+  },
+  {
+    "Code": 511015020203,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020203"
+  },
+  {
+    "Code": 511015020204,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020204"
+  },
+  {
+    "Code": 511015020205,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020205"
+  },
+  {
+    "Code": 511015020206,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020206"
+  },
+  {
+    "Code": 511015020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020401"
+  },
+  {
+    "Code": 511015020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020402"
+  },
+  {
+    "Code": 511015020403,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020403"
+  },
+  {
+    "Code": 511015020404,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020404"
+  },
+  {
+    "Code": 511015020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020701"
+  },
+  {
+    "Code": 511015020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020702"
+  },
+  {
+    "Code": 511015020803,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020803"
+  },
+  {
+    "Code": 511015020804,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020804"
+  },
+  {
+    "Code": 511015020805,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020805"
+  },
+  {
+    "Code": 511015020807,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015020807"
+  },
+  {
+    "Code": 511015021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015021001"
+  },
+  {
+    "Code": 511015021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015021002"
+  },
+  {
+    "Code": 511015021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51101502",
+    "Address": "Sounds_Voice_Battle_Battle_51101502",
+    "CueName": "511015021101"
   },
   {
     "Code": 511016010101,
@@ -21306,6 +22517,167 @@
     "CueSheet": "Sounds/Voice/Battle/Battle_51102901",
     "Address": "Sounds_Voice_Battle_Battle_51102901",
     "CueName": "511029011101"
+  },
+  {
+    "Code": 511029020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020101"
+  },
+  {
+    "Code": 511029020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020102"
+  },
+  {
+    "Code": 511029020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020103"
+  },
+  {
+    "Code": 511029020104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020104"
+  },
+  {
+    "Code": 511029020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020201"
+  },
+  {
+    "Code": 511029020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020202"
+  },
+  {
+    "Code": 511029020203,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020203"
+  },
+  {
+    "Code": 511029020204,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020204"
+  },
+  {
+    "Code": 511029020205,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020205"
+  },
+  {
+    "Code": 511029020206,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020206"
+  },
+  {
+    "Code": 511029020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020401"
+  },
+  {
+    "Code": 511029020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020402"
+  },
+  {
+    "Code": 511029020403,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020403"
+  },
+  {
+    "Code": 511029020404,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020404"
+  },
+  {
+    "Code": 511029020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020701"
+  },
+  {
+    "Code": 511029020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020702"
+  },
+  {
+    "Code": 511029020803,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020803"
+  },
+  {
+    "Code": 511029020804,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020804"
+  },
+  {
+    "Code": 511029020805,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020805"
+  },
+  {
+    "Code": 511029020807,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029020807"
+  },
+  {
+    "Code": 511029021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029021001"
+  },
+  {
+    "Code": 511029021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029021002"
+  },
+  {
+    "Code": 511029021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51102902",
+    "Address": "Sounds_Voice_Battle_Battle_51102902",
+    "CueName": "511029021101"
   },
   {
     "Code": 511031010101,
@@ -25583,6 +26955,167 @@
     "CueSheet": "Sounds/Voice/Battle/Battle_51104501",
     "Address": "Sounds_Voice_Battle_Battle_51104501",
     "CueName": "511045011101"
+  },
+  {
+    "Code": 511045020101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020101"
+  },
+  {
+    "Code": 511045020102,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020102"
+  },
+  {
+    "Code": 511045020103,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020103"
+  },
+  {
+    "Code": 511045020104,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020104"
+  },
+  {
+    "Code": 511045020201,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020201"
+  },
+  {
+    "Code": 511045020202,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020202"
+  },
+  {
+    "Code": 511045020203,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020203"
+  },
+  {
+    "Code": 511045020204,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020204"
+  },
+  {
+    "Code": 511045020205,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020205"
+  },
+  {
+    "Code": 511045020206,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020206"
+  },
+  {
+    "Code": 511045020401,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020401"
+  },
+  {
+    "Code": 511045020402,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020402"
+  },
+  {
+    "Code": 511045020403,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020403"
+  },
+  {
+    "Code": 511045020404,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020404"
+  },
+  {
+    "Code": 511045020701,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020701"
+  },
+  {
+    "Code": 511045020702,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020702"
+  },
+  {
+    "Code": 511045020803,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020803"
+  },
+  {
+    "Code": 511045020804,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020804"
+  },
+  {
+    "Code": 511045020805,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020805"
+  },
+  {
+    "Code": 511045020807,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045020807"
+  },
+  {
+    "Code": 511045021001,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045021001"
+  },
+  {
+    "Code": 511045021002,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045021002"
+  },
+  {
+    "Code": 511045021101,
+    "Category": 4,
+    "CueSheet": "Sounds/Voice/Battle/Battle_51104502",
+    "Address": "Sounds_Voice_Battle_Battle_51104502",
+    "CueName": "511045021101"
   },
   {
     "Code": 521001010101,

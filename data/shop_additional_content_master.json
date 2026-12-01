@@ -455,6 +455,69 @@
     "DisplayOrder": 2
   },
   {
+    "Code": 200300010,
+    "InventoryType": 2,
+    "InventoryCode": 100010001,
+    "Amount": 3000,
+    "DisplayOrder": 4
+  },
+  {
+    "Code": 200300010,
+    "InventoryType": 2,
+    "InventoryCode": 730010002,
+    "Amount": 5,
+    "DisplayOrder": 3
+  },
+  {
+    "Code": 200300010,
+    "InventoryType": 8,
+    "InventoryCode": 71100011,
+    "Amount": 1,
+    "DisplayOrder": 1
+  },
+  {
+    "Code": 200300010,
+    "InventoryType": 8,
+    "InventoryCode": 72100011,
+    "Amount": 1,
+    "DisplayOrder": 2
+  },
+  {
+    "Code": 200400001,
+    "InventoryType": 2,
+    "InventoryCode": 100010001,
+    "Amount": 3000,
+    "DisplayOrder": 5
+  },
+  {
+    "Code": 200400001,
+    "InventoryType": 2,
+    "InventoryCode": 730010003,
+    "Amount": 2,
+    "DisplayOrder": 4
+  },
+  {
+    "Code": 200400001,
+    "InventoryType": 8,
+    "InventoryCode": 2800101,
+    "Amount": 1,
+    "DisplayOrder": 1
+  },
+  {
+    "Code": 200400001,
+    "InventoryType": 8,
+    "InventoryCode": 3800101,
+    "Amount": 1,
+    "DisplayOrder": 2
+  },
+  {
+    "Code": 200400001,
+    "InventoryType": 8,
+    "InventoryCode": 7800102,
+    "Amount": 1,
+    "DisplayOrder": 3
+  },
+  {
     "Code": 600100001,
     "InventoryType": 2,
     "InventoryCode": 100010001,

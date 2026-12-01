@@ -1,5 +1,15 @@
 [
   {
+    "Code": 10001,
+    "DisplayOrder": 9999,
+    "ImageName": "UI_Textures_Images_EventBanner_EBA_10001",
+    "ScheduleCode": "100011",
+    "ScreenTransition1": 13,
+    "ScreenTransitionParams": [
+      10001
+    ]
+  },
+  {
     "Code": 30001,
     "DisplayOrder": 10000,
     "ImageName": "UI_Textures_Images_EventBanner_EBA_30001",
@@ -47,6 +57,36 @@
     "ScreenTransition1": 10,
     "ScreenTransitionParams": [
       110012
+    ]
+  },
+  {
+    "Code": 210001,
+    "DisplayOrder": 20,
+    "ImageName": "UI_Textures_Images_GachaBanner_GAB_210001",
+    "ScheduleCode": "100110001",
+    "ScreenTransition1": 10,
+    "ScreenTransitionParams": [
+      210001
+    ]
+  },
+  {
+    "Code": 210002,
+    "DisplayOrder": 30,
+    "ImageName": "UI_Textures_Images_GachaBanner_GAB_210002",
+    "ScheduleCode": "100110001",
+    "ScreenTransition1": 10,
+    "ScreenTransitionParams": [
+      210002
+    ]
+  },
+  {
+    "Code": 510001,
+    "DisplayOrder": 10,
+    "ImageName": "UI_Textures_Images_GachaBanner_GAB_510001",
+    "ScheduleCode": "100110004",
+    "ScreenTransition1": 10,
+    "ScreenTransitionParams": [
+      510001
     ]
   },
   {
