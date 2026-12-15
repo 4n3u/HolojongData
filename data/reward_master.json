@@ -758,6 +758,13 @@
   {
     "Code": 1002,
     "Type": 2,
+    "ItemCode": 100010001,
+    "Count": 10000,
+    "DisplayPriority": 5
+  },
+  {
+    "Code": 1002,
+    "Type": 2,
     "ItemCode": 400010008,
     "Count": 5,
     "DisplayPriority": 4
@@ -784,20 +791,6 @@
     "DisplayPriority": 1
   },
   {
-    "Code": 1002,
-    "Type": 2,
-    "ItemCode": 100010001,
-    "Count": 10000,
-    "DisplayPriority": 5
-  },
-  {
-    "Code": 1003,
-    "Type": 2,
-    "ItemCode": 500010003,
-    "Count": 2,
-    "DisplayPriority": 3
-  },
-  {
     "Code": 1003,
     "Type": 2,
     "ItemCode": 100010001,
@@ -817,6 +810,13 @@
     "ItemCode": 500010002,
     "Count": 2,
     "DisplayPriority": 2
+  },
+  {
+    "Code": 1003,
+    "Type": 2,
+    "ItemCode": 500010003,
+    "Count": 2,
+    "DisplayPriority": 3
   },
   {
     "Code": 1004,
@@ -842,9 +842,9 @@
   {
     "Code": 1005,
     "Type": 2,
-    "ItemCode": 400020002,
-    "Count": 3,
-    "DisplayPriority": 3
+    "ItemCode": 100010001,
+    "Count": 20000,
+    "DisplayPriority": 5
   },
   {
     "Code": 1005,
@@ -856,16 +856,16 @@
   {
     "Code": 1005,
     "Type": 2,
-    "ItemCode": 400020004,
+    "ItemCode": 400020002,
     "Count": 3,
-    "DisplayPriority": 4
+    "DisplayPriority": 3
   },
   {
     "Code": 1005,
     "Type": 2,
-    "ItemCode": 100010001,
-    "Count": 20000,
-    "DisplayPriority": 5
+    "ItemCode": 400020004,
+    "Count": 3,
+    "DisplayPriority": 4
   },
   {
     "Code": 1005,
@@ -975,9 +975,9 @@
   {
     "Code": 1009,
     "Type": 2,
-    "ItemCode": 400030004,
+    "ItemCode": 400030002,
     "Count": 2,
-    "DisplayPriority": 4
+    "DisplayPriority": 3
   },
   {
     "Code": 1009,
@@ -989,9 +989,9 @@
   {
     "Code": 1009,
     "Type": 2,
-    "ItemCode": 400030002,
+    "ItemCode": 400030004,
     "Count": 2,
-    "DisplayPriority": 3
+    "DisplayPriority": 4
   },
   {
     "Code": 1010,
@@ -1031,16 +1031,16 @@
   {
     "Code": 1011,
     "Type": 2,
-    "ItemCode": 720010002,
+    "ItemCode": 720010001,
     "Count": 2,
-    "DisplayPriority": 2
+    "DisplayPriority": 3
   },
   {
     "Code": 1011,
     "Type": 2,
-    "ItemCode": 720010001,
+    "ItemCode": 720010003,
     "Count": 2,
-    "DisplayPriority": 3
+    "DisplayPriority": 1
   },
   {
     "Code": 1011,
@@ -1052,9 +1052,9 @@
   {
     "Code": 1011,
     "Type": 2,
-    "ItemCode": 720010003,
+    "ItemCode": 720010002,
     "Count": 2,
-    "DisplayPriority": 1
+    "DisplayPriority": 2
   },
   {
     "Code": 1012,
@@ -1083,6 +1083,13 @@
     "ItemCode": 100010001,
     "Count": 30000,
     "DisplayPriority": 4
+  },
+  {
+    "Code": 1013,
+    "Type": 2,
+    "ItemCode": 100010001,
+    "Count": 50000,
+    "DisplayPriority": 3
   },
   {
     "Code": 1013,
@@ -1099,20 +1106,6 @@
     "DisplayPriority": 1
   },
   {
-    "Code": 1013,
-    "Type": 2,
-    "ItemCode": 100010001,
-    "Count": 50000,
-    "DisplayPriority": 3
-  },
-  {
-    "Code": 1014,
-    "Type": 2,
-    "ItemCode": 720020001,
-    "Count": 2,
-    "DisplayPriority": 3
-  },
-  {
     "Code": 1014,
     "Type": 3,
     "ItemCode": 490000001,
@@ -1125,6 +1118,13 @@
     "ItemCode": 100010001,
     "Count": 50000,
     "DisplayPriority": 4
+  },
+  {
+    "Code": 1014,
+    "Type": 2,
+    "ItemCode": 720020001,
+    "Count": 2,
+    "DisplayPriority": 3
   },
   {
     "Code": 1014,
@@ -1486,16 +1486,16 @@
   {
     "Code": 10002001,
     "Type": 2,
-    "ItemCode": 100010001,
-    "Count": 1500,
-    "DisplayPriority": 2
+    "ItemCode": 730010003,
+    "Count": 1,
+    "DisplayPriority": 1
   },
   {
     "Code": 10002001,
     "Type": 2,
-    "ItemCode": 730010003,
-    "Count": 1,
-    "DisplayPriority": 1
+    "ItemCode": 100010001,
+    "Count": 1500,
+    "DisplayPriority": 2
   },
   {
     "Code": 10002002,
@@ -2135,6 +2135,20 @@
     "DisplayPriority": 1
   },
   {
+    "Code": 11000402,
+    "Type": 11,
+    "ItemCode": 102101,
+    "Count": 1,
+    "DisplayPriority": 1
+  },
+  {
+    "Code": 11000502,
+    "Type": 11,
+    "ItemCode": 104401,
+    "Count": 1,
+    "DisplayPriority": 1
+  },
+  {
     "Code": 11001001,
     "Type": 2,
     "ItemCode": 400030004,
@@ -2184,6 +2198,20 @@
     "DisplayPriority": 1
   },
   {
+    "Code": 21000301,
+    "Type": 2,
+    "ItemCode": 720010003,
+    "Count": 1,
+    "DisplayPriority": 1
+  },
+  {
+    "Code": 21000302,
+    "Type": 2,
+    "ItemCode": 210000003,
+    "Count": 1,
+    "DisplayPriority": 1
+  },
+  {
     "Code": 51000101,
     "Type": 2,
     "ItemCode": 400030003,
@@ -2207,13 +2235,6 @@
   {
     "Code": 99000001,
     "Type": 3,
-    "ItemCode": 410379901,
-    "Count": 1,
-    "DisplayPriority": 1
-  },
-  {
-    "Code": 99000001,
-    "Type": 3,
     "ItemCode": 410389901,
     "Count": 1,
     "DisplayPriority": 2
@@ -2231,6 +2252,20 @@
     "ItemCode": 410409901,
     "Count": 1,
     "DisplayPriority": 4
+  },
+  {
+    "Code": 99000001,
+    "Type": 3,
+    "ItemCode": 410379901,
+    "Count": 1,
+    "DisplayPriority": 1
+  },
+  {
+    "Code": 99000002,
+    "Type": 3,
+    "ItemCode": 490000007,
+    "Count": 1,
+    "DisplayPriority": 1
   },
   {
     "Code": 99000003,
@@ -11299,17 +11334,17 @@
   },
   {
     "Code": 42100901001,
-    "Type": 12,
-    "ItemCode": 100901000001,
-    "Count": 1,
-    "DisplayPriority": 1
-  },
-  {
-    "Code": 42100901001,
     "Type": 15,
     "ItemCode": 1009011,
     "Count": 1,
     "DisplayPriority": 2
+  },
+  {
+    "Code": 42100901001,
+    "Type": 12,
+    "ItemCode": 100901000001,
+    "Count": 1,
+    "DisplayPriority": 1
   },
   {
     "Code": 42101101001,
@@ -11327,22 +11362,15 @@
   },
   {
     "Code": 42101201001,
-    "Type": 12,
-    "ItemCode": 101201000001,
-    "Count": 1,
-    "DisplayPriority": 1
-  },
-  {
-    "Code": 42101201001,
     "Type": 15,
     "ItemCode": 1012011,
     "Count": 1,
     "DisplayPriority": 2
   },
   {
-    "Code": 42101301001,
+    "Code": 42101201001,
     "Type": 12,
-    "ItemCode": 101301000001,
+    "ItemCode": 101201000001,
     "Count": 1,
     "DisplayPriority": 1
   },
@@ -11354,9 +11382,9 @@
     "DisplayPriority": 2
   },
   {
-    "Code": 42101501001,
+    "Code": 42101301001,
     "Type": 12,
-    "ItemCode": 101501000001,
+    "ItemCode": 101301000001,
     "Count": 1,
     "DisplayPriority": 1
   },
@@ -11366,6 +11394,13 @@
     "ItemCode": 1015011,
     "Count": 1,
     "DisplayPriority": 2
+  },
+  {
+    "Code": 42101501001,
+    "Type": 12,
+    "ItemCode": 101501000001,
+    "Count": 1,
+    "DisplayPriority": 1
   },
   {
     "Code": 42101502001,
@@ -11383,17 +11418,17 @@
   },
   {
     "Code": 42101601001,
-    "Type": 15,
-    "ItemCode": 1016011,
-    "Count": 1,
-    "DisplayPriority": 2
-  },
-  {
-    "Code": 42101601001,
     "Type": 12,
     "ItemCode": 101601000001,
     "Count": 1,
     "DisplayPriority": 1
+  },
+  {
+    "Code": 42101601001,
+    "Type": 15,
+    "ItemCode": 1016011,
+    "Count": 1,
+    "DisplayPriority": 2
   },
   {
     "Code": 42101701001,
@@ -11425,24 +11460,17 @@
   },
   {
     "Code": 42102001001,
-    "Type": 12,
-    "ItemCode": 102001000001,
-    "Count": 1,
-    "DisplayPriority": 1
-  },
-  {
-    "Code": 42102001001,
     "Type": 15,
     "ItemCode": 1020011,
     "Count": 1,
     "DisplayPriority": 2
   },
   {
-    "Code": 42102101001,
-    "Type": 15,
-    "ItemCode": 1021011,
+    "Code": 42102001001,
+    "Type": 12,
+    "ItemCode": 102001000001,
     "Count": 1,
-    "DisplayPriority": 2
+    "DisplayPriority": 1
   },
   {
     "Code": 42102101001,
@@ -11450,6 +11478,13 @@
     "ItemCode": 102101000001,
     "Count": 1,
     "DisplayPriority": 1
+  },
+  {
+    "Code": 42102101001,
+    "Type": 15,
+    "ItemCode": 1021011,
+    "Count": 1,
+    "DisplayPriority": 2
   },
   {
     "Code": 42102201001,
@@ -11523,24 +11558,17 @@
   },
   {
     "Code": 42102801001,
-    "Type": 15,
-    "ItemCode": 1028011,
-    "Count": 1,
-    "DisplayPriority": 2
-  },
-  {
-    "Code": 42102801001,
     "Type": 12,
     "ItemCode": 102801000001,
     "Count": 1,
     "DisplayPriority": 1
   },
   {
-    "Code": 42102901001,
-    "Type": 12,
-    "ItemCode": 102901000001,
+    "Code": 42102801001,
+    "Type": 15,
+    "ItemCode": 1028011,
     "Count": 1,
-    "DisplayPriority": 1
+    "DisplayPriority": 2
   },
   {
     "Code": 42102901001,
@@ -11548,6 +11576,13 @@
     "ItemCode": 1029011,
     "Count": 1,
     "DisplayPriority": 2
+  },
+  {
+    "Code": 42102901001,
+    "Type": 12,
+    "ItemCode": 102901000001,
+    "Count": 1,
+    "DisplayPriority": 1
   },
   {
     "Code": 42102902001,
@@ -11565,17 +11600,17 @@
   },
   {
     "Code": 42103101001,
-    "Type": 12,
-    "ItemCode": 103101000001,
-    "Count": 1,
-    "DisplayPriority": 1
-  },
-  {
-    "Code": 42103101001,
     "Type": 15,
     "ItemCode": 1031011,
     "Count": 1,
     "DisplayPriority": 2
+  },
+  {
+    "Code": 42103101001,
+    "Type": 12,
+    "ItemCode": 103101000001,
+    "Count": 1,
+    "DisplayPriority": 1
   },
   {
     "Code": 42103201001,
@@ -11607,22 +11642,15 @@
   },
   {
     "Code": 42103501001,
-    "Type": 12,
-    "ItemCode": 103501000001,
-    "Count": 1,
-    "DisplayPriority": 1
-  },
-  {
-    "Code": 42103501001,
     "Type": 15,
     "ItemCode": 1035011,
     "Count": 1,
     "DisplayPriority": 2
   },
   {
-    "Code": 42103701001,
+    "Code": 42103501001,
     "Type": 12,
-    "ItemCode": 103701000001,
+    "ItemCode": 103501000001,
     "Count": 1,
     "DisplayPriority": 1
   },
@@ -11634,9 +11662,9 @@
     "DisplayPriority": 2
   },
   {
-    "Code": 42103801001,
+    "Code": 42103701001,
     "Type": 12,
-    "ItemCode": 103801000001,
+    "ItemCode": 103701000001,
     "Count": 1,
     "DisplayPriority": 1
   },
@@ -11646,6 +11674,13 @@
     "ItemCode": 1038011,
     "Count": 1,
     "DisplayPriority": 2
+  },
+  {
+    "Code": 42103801001,
+    "Type": 12,
+    "ItemCode": 103801000001,
+    "Count": 1,
+    "DisplayPriority": 1
   },
   {
     "Code": 42103901001,
@@ -11719,22 +11754,15 @@
   },
   {
     "Code": 42104401001,
-    "Type": 15,
-    "ItemCode": 1044011,
-    "Count": 1,
-    "DisplayPriority": 2
-  },
-  {
-    "Code": 42104401001,
     "Type": 12,
     "ItemCode": 104401000001,
     "Count": 1,
     "DisplayPriority": 1
   },
   {
-    "Code": 42104501001,
+    "Code": 42104401001,
     "Type": 15,
-    "ItemCode": 1045011,
+    "ItemCode": 1044011,
     "Count": 1,
     "DisplayPriority": 2
   },
@@ -11744,6 +11772,13 @@
     "ItemCode": 104501000001,
     "Count": 1,
     "DisplayPriority": 1
+  },
+  {
+    "Code": 42104501001,
+    "Type": 15,
+    "ItemCode": 1045011,
+    "Count": 1,
+    "DisplayPriority": 2
   },
   {
     "Code": 42104502001,

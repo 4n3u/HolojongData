@@ -1,0 +1,6008 @@
+[
+  {
+    "Value": 0,
+    "RateNormal": "0",
+    "RateHard": "0",
+    "RewardCoefficient": "0"
+  },
+  {
+    "Value": 1,
+    "RateNormal": "0.0238",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0238"
+  },
+  {
+    "Value": 2,
+    "RateNormal": "0.036",
+    "RateHard": "0",
+    "RewardCoefficient": "0.036"
+  },
+  {
+    "Value": 3,
+    "RateNormal": "0.046",
+    "RateHard": "0",
+    "RewardCoefficient": "0.046"
+  },
+  {
+    "Value": 4,
+    "RateNormal": "0.0546",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0546"
+  },
+  {
+    "Value": 5,
+    "RateNormal": "0.0624",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0624"
+  },
+  {
+    "Value": 6,
+    "RateNormal": "0.0697",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0697"
+  },
+  {
+    "Value": 7,
+    "RateNormal": "0.0764",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0764"
+  },
+  {
+    "Value": 8,
+    "RateNormal": "0.0828",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0828"
+  },
+  {
+    "Value": 9,
+    "RateNormal": "0.0888",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0888"
+  },
+  {
+    "Value": 10,
+    "RateNormal": "0.0946",
+    "RateHard": "0",
+    "RewardCoefficient": "0.0946"
+  },
+  {
+    "Value": 11,
+    "RateNormal": "0.1002",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1002"
+  },
+  {
+    "Value": 12,
+    "RateNormal": "0.1056",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1056"
+  },
+  {
+    "Value": 13,
+    "RateNormal": "0.1108",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1108"
+  },
+  {
+    "Value": 14,
+    "RateNormal": "0.1158",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1158"
+  },
+  {
+    "Value": 15,
+    "RateNormal": "0.1207",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1207"
+  },
+  {
+    "Value": 16,
+    "RateNormal": "0.1255",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1255"
+  },
+  {
+    "Value": 17,
+    "RateNormal": "0.1301",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1301"
+  },
+  {
+    "Value": 18,
+    "RateNormal": "0.1347",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1347"
+  },
+  {
+    "Value": 19,
+    "RateNormal": "0.1391",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1391"
+  },
+  {
+    "Value": 20,
+    "RateNormal": "0.1435",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1435"
+  },
+  {
+    "Value": 21,
+    "RateNormal": "0.1477",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1477"
+  },
+  {
+    "Value": 22,
+    "RateNormal": "0.1519",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1519"
+  },
+  {
+    "Value": 23,
+    "RateNormal": "0.156",
+    "RateHard": "0",
+    "RewardCoefficient": "0.156"
+  },
+  {
+    "Value": 24,
+    "RateNormal": "0.16",
+    "RateHard": "0",
+    "RewardCoefficient": "0.16"
+  },
+  {
+    "Value": 25,
+    "RateNormal": "0.164",
+    "RateHard": "0",
+    "RewardCoefficient": "0.164"
+  },
+  {
+    "Value": 26,
+    "RateNormal": "0.1679",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1679"
+  },
+  {
+    "Value": 27,
+    "RateNormal": "0.1718",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1718"
+  },
+  {
+    "Value": 28,
+    "RateNormal": "0.1755",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1755"
+  },
+  {
+    "Value": 29,
+    "RateNormal": "0.1793",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1793"
+  },
+  {
+    "Value": 30,
+    "RateNormal": "0.183",
+    "RateHard": "0",
+    "RewardCoefficient": "0.183"
+  },
+  {
+    "Value": 31,
+    "RateNormal": "0.1866",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1866"
+  },
+  {
+    "Value": 32,
+    "RateNormal": "0.1902",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1902"
+  },
+  {
+    "Value": 33,
+    "RateNormal": "0.1937",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1937"
+  },
+  {
+    "Value": 34,
+    "RateNormal": "0.1972",
+    "RateHard": "0",
+    "RewardCoefficient": "0.1972"
+  },
+  {
+    "Value": 35,
+    "RateNormal": "0.2007",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2007"
+  },
+  {
+    "Value": 36,
+    "RateNormal": "0.2041",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2041"
+  },
+  {
+    "Value": 37,
+    "RateNormal": "0.2075",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2075"
+  },
+  {
+    "Value": 38,
+    "RateNormal": "0.2108",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2108"
+  },
+  {
+    "Value": 39,
+    "RateNormal": "0.2142",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2142"
+  },
+  {
+    "Value": 40,
+    "RateNormal": "0.2174",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2174"
+  },
+  {
+    "Value": 41,
+    "RateNormal": "0.2207",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2207"
+  },
+  {
+    "Value": 42,
+    "RateNormal": "0.2239",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2239"
+  },
+  {
+    "Value": 43,
+    "RateNormal": "0.2271",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2271"
+  },
+  {
+    "Value": 44,
+    "RateNormal": "0.2302",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2302"
+  },
+  {
+    "Value": 45,
+    "RateNormal": "0.2334",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2334"
+  },
+  {
+    "Value": 46,
+    "RateNormal": "0.2365",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2365"
+  },
+  {
+    "Value": 47,
+    "RateNormal": "0.2395",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2395"
+  },
+  {
+    "Value": 48,
+    "RateNormal": "0.2426",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2426"
+  },
+  {
+    "Value": 49,
+    "RateNormal": "0.2456",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2456"
+  },
+  {
+    "Value": 50,
+    "RateNormal": "0.2486",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2486"
+  },
+  {
+    "Value": 51,
+    "RateNormal": "0.2516",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2516"
+  },
+  {
+    "Value": 52,
+    "RateNormal": "0.2545",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2545"
+  },
+  {
+    "Value": 53,
+    "RateNormal": "0.2574",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2574"
+  },
+  {
+    "Value": 54,
+    "RateNormal": "0.2603",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2603"
+  },
+  {
+    "Value": 55,
+    "RateNormal": "0.2632",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2632"
+  },
+  {
+    "Value": 56,
+    "RateNormal": "0.2661",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2661"
+  },
+  {
+    "Value": 57,
+    "RateNormal": "0.2689",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2689"
+  },
+  {
+    "Value": 58,
+    "RateNormal": "0.2717",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2717"
+  },
+  {
+    "Value": 59,
+    "RateNormal": "0.2745",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2745"
+  },
+  {
+    "Value": 60,
+    "RateNormal": "0.2773",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2773"
+  },
+  {
+    "Value": 61,
+    "RateNormal": "0.2801",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2801"
+  },
+  {
+    "Value": 62,
+    "RateNormal": "0.2828",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2828"
+  },
+  {
+    "Value": 63,
+    "RateNormal": "0.2856",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2856"
+  },
+  {
+    "Value": 64,
+    "RateNormal": "0.2883",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2883"
+  },
+  {
+    "Value": 65,
+    "RateNormal": "0.291",
+    "RateHard": "0",
+    "RewardCoefficient": "0.291"
+  },
+  {
+    "Value": 66,
+    "RateNormal": "0.2936",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2936"
+  },
+  {
+    "Value": 67,
+    "RateNormal": "0.2963",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2963"
+  },
+  {
+    "Value": 68,
+    "RateNormal": "0.2989",
+    "RateHard": "0",
+    "RewardCoefficient": "0.2989"
+  },
+  {
+    "Value": 69,
+    "RateNormal": "0.3016",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3016"
+  },
+  {
+    "Value": 70,
+    "RateNormal": "0.3042",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3042"
+  },
+  {
+    "Value": 71,
+    "RateNormal": "0.3068",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3068"
+  },
+  {
+    "Value": 72,
+    "RateNormal": "0.3094",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3094"
+  },
+  {
+    "Value": 73,
+    "RateNormal": "0.3119",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3119"
+  },
+  {
+    "Value": 74,
+    "RateNormal": "0.3145",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3145"
+  },
+  {
+    "Value": 75,
+    "RateNormal": "0.3171",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3171"
+  },
+  {
+    "Value": 76,
+    "RateNormal": "0.3196",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3196"
+  },
+  {
+    "Value": 77,
+    "RateNormal": "0.3221",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3221"
+  },
+  {
+    "Value": 78,
+    "RateNormal": "0.3246",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3246"
+  },
+  {
+    "Value": 79,
+    "RateNormal": "0.3271",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3271"
+  },
+  {
+    "Value": 80,
+    "RateNormal": "0.3296",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3296"
+  },
+  {
+    "Value": 81,
+    "RateNormal": "0.332",
+    "RateHard": "0",
+    "RewardCoefficient": "0.332"
+  },
+  {
+    "Value": 82,
+    "RateNormal": "0.3345",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3345"
+  },
+  {
+    "Value": 83,
+    "RateNormal": "0.3369",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3369"
+  },
+  {
+    "Value": 84,
+    "RateNormal": "0.3394",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3394"
+  },
+  {
+    "Value": 85,
+    "RateNormal": "0.3418",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3418"
+  },
+  {
+    "Value": 86,
+    "RateNormal": "0.3442",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3442"
+  },
+  {
+    "Value": 87,
+    "RateNormal": "0.3466",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3466"
+  },
+  {
+    "Value": 88,
+    "RateNormal": "0.349",
+    "RateHard": "0",
+    "RewardCoefficient": "0.349"
+  },
+  {
+    "Value": 89,
+    "RateNormal": "0.3513",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3513"
+  },
+  {
+    "Value": 90,
+    "RateNormal": "0.3537",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3537"
+  },
+  {
+    "Value": 91,
+    "RateNormal": "0.3561",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3561"
+  },
+  {
+    "Value": 92,
+    "RateNormal": "0.3584",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3584"
+  },
+  {
+    "Value": 93,
+    "RateNormal": "0.3607",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3607"
+  },
+  {
+    "Value": 94,
+    "RateNormal": "0.3631",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3631"
+  },
+  {
+    "Value": 95,
+    "RateNormal": "0.3654",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3654"
+  },
+  {
+    "Value": 96,
+    "RateNormal": "0.3677",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3677"
+  },
+  {
+    "Value": 97,
+    "RateNormal": "0.37",
+    "RateHard": "0",
+    "RewardCoefficient": "0.37"
+  },
+  {
+    "Value": 98,
+    "RateNormal": "0.3722",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3722"
+  },
+  {
+    "Value": 99,
+    "RateNormal": "0.3745",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3745"
+  },
+  {
+    "Value": 100,
+    "RateNormal": "0.3768",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3768"
+  },
+  {
+    "Value": 101,
+    "RateNormal": "0.379",
+    "RateHard": "0",
+    "RewardCoefficient": "0.379"
+  },
+  {
+    "Value": 102,
+    "RateNormal": "0.3813",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3813"
+  },
+  {
+    "Value": 103,
+    "RateNormal": "0.3835",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3835"
+  },
+  {
+    "Value": 104,
+    "RateNormal": "0.3858",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3858"
+  },
+  {
+    "Value": 105,
+    "RateNormal": "0.388",
+    "RateHard": "0",
+    "RewardCoefficient": "0.388"
+  },
+  {
+    "Value": 106,
+    "RateNormal": "0.3902",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3902"
+  },
+  {
+    "Value": 107,
+    "RateNormal": "0.3924",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3924"
+  },
+  {
+    "Value": 108,
+    "RateNormal": "0.3946",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3946"
+  },
+  {
+    "Value": 109,
+    "RateNormal": "0.3968",
+    "RateHard": "0",
+    "RewardCoefficient": "0.3968"
+  },
+  {
+    "Value": 110,
+    "RateNormal": "0.399",
+    "RateHard": "0",
+    "RewardCoefficient": "0.399"
+  },
+  {
+    "Value": 111,
+    "RateNormal": "0.4011",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4011"
+  },
+  {
+    "Value": 112,
+    "RateNormal": "0.4033",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4033"
+  },
+  {
+    "Value": 113,
+    "RateNormal": "0.4055",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4055"
+  },
+  {
+    "Value": 114,
+    "RateNormal": "0.4076",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4076"
+  },
+  {
+    "Value": 115,
+    "RateNormal": "0.4097",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4097"
+  },
+  {
+    "Value": 116,
+    "RateNormal": "0.4119",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4119"
+  },
+  {
+    "Value": 117,
+    "RateNormal": "0.414",
+    "RateHard": "0",
+    "RewardCoefficient": "0.414"
+  },
+  {
+    "Value": 118,
+    "RateNormal": "0.4161",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4161"
+  },
+  {
+    "Value": 119,
+    "RateNormal": "0.4182",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4182"
+  },
+  {
+    "Value": 120,
+    "RateNormal": "0.4203",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4203"
+  },
+  {
+    "Value": 121,
+    "RateNormal": "0.4224",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4224"
+  },
+  {
+    "Value": 122,
+    "RateNormal": "0.4245",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4245"
+  },
+  {
+    "Value": 123,
+    "RateNormal": "0.4266",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4266"
+  },
+  {
+    "Value": 124,
+    "RateNormal": "0.4287",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4287"
+  },
+  {
+    "Value": 125,
+    "RateNormal": "0.4308",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4308"
+  },
+  {
+    "Value": 126,
+    "RateNormal": "0.4328",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4328"
+  },
+  {
+    "Value": 127,
+    "RateNormal": "0.4349",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4349"
+  },
+  {
+    "Value": 128,
+    "RateNormal": "0.4369",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4369"
+  },
+  {
+    "Value": 129,
+    "RateNormal": "0.439",
+    "RateHard": "0",
+    "RewardCoefficient": "0.439"
+  },
+  {
+    "Value": 130,
+    "RateNormal": "0.441",
+    "RateHard": "0",
+    "RewardCoefficient": "0.441"
+  },
+  {
+    "Value": 131,
+    "RateNormal": "0.4431",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4431"
+  },
+  {
+    "Value": 132,
+    "RateNormal": "0.4451",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4451"
+  },
+  {
+    "Value": 133,
+    "RateNormal": "0.4471",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4471"
+  },
+  {
+    "Value": 134,
+    "RateNormal": "0.4491",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4491"
+  },
+  {
+    "Value": 135,
+    "RateNormal": "0.4511",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4511"
+  },
+  {
+    "Value": 136,
+    "RateNormal": "0.4531",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4531"
+  },
+  {
+    "Value": 137,
+    "RateNormal": "0.4551",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4551"
+  },
+  {
+    "Value": 138,
+    "RateNormal": "0.4571",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4571"
+  },
+  {
+    "Value": 139,
+    "RateNormal": "0.4591",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4591"
+  },
+  {
+    "Value": 140,
+    "RateNormal": "0.4611",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4611"
+  },
+  {
+    "Value": 141,
+    "RateNormal": "0.463",
+    "RateHard": "0",
+    "RewardCoefficient": "0.463"
+  },
+  {
+    "Value": 142,
+    "RateNormal": "0.465",
+    "RateHard": "0",
+    "RewardCoefficient": "0.465"
+  },
+  {
+    "Value": 143,
+    "RateNormal": "0.467",
+    "RateHard": "0",
+    "RewardCoefficient": "0.467"
+  },
+  {
+    "Value": 144,
+    "RateNormal": "0.4689",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4689"
+  },
+  {
+    "Value": 145,
+    "RateNormal": "0.4709",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4709"
+  },
+  {
+    "Value": 146,
+    "RateNormal": "0.4728",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4728"
+  },
+  {
+    "Value": 147,
+    "RateNormal": "0.4748",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4748"
+  },
+  {
+    "Value": 148,
+    "RateNormal": "0.4767",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4767"
+  },
+  {
+    "Value": 149,
+    "RateNormal": "0.4786",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4786"
+  },
+  {
+    "Value": 150,
+    "RateNormal": "0.4806",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4806"
+  },
+  {
+    "Value": 151,
+    "RateNormal": "0.4825",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4825"
+  },
+  {
+    "Value": 152,
+    "RateNormal": "0.4844",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4844"
+  },
+  {
+    "Value": 153,
+    "RateNormal": "0.4863",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4863"
+  },
+  {
+    "Value": 154,
+    "RateNormal": "0.4882",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4882"
+  },
+  {
+    "Value": 155,
+    "RateNormal": "0.4901",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4901"
+  },
+  {
+    "Value": 156,
+    "RateNormal": "0.492",
+    "RateHard": "0",
+    "RewardCoefficient": "0.492"
+  },
+  {
+    "Value": 157,
+    "RateNormal": "0.4939",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4939"
+  },
+  {
+    "Value": 158,
+    "RateNormal": "0.4958",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4958"
+  },
+  {
+    "Value": 159,
+    "RateNormal": "0.4977",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4977"
+  },
+  {
+    "Value": 160,
+    "RateNormal": "0.4995",
+    "RateHard": "0",
+    "RewardCoefficient": "0.4995"
+  },
+  {
+    "Value": 161,
+    "RateNormal": "0.4997",
+    "RateHard": "0.0011",
+    "RewardCoefficient": "0.5014"
+  },
+  {
+    "Value": 162,
+    "RateNormal": "0.4992",
+    "RateHard": "0.0025",
+    "RewardCoefficient": "0.5033"
+  },
+  {
+    "Value": 163,
+    "RateNormal": "0.4988",
+    "RateHard": "0.0039",
+    "RewardCoefficient": "0.5051"
+  },
+  {
+    "Value": 164,
+    "RateNormal": "0.4983",
+    "RateHard": "0.0053",
+    "RewardCoefficient": "0.507"
+  },
+  {
+    "Value": 165,
+    "RateNormal": "0.4978",
+    "RateHard": "0.0066",
+    "RewardCoefficient": "0.5088"
+  },
+  {
+    "Value": 166,
+    "RateNormal": "0.4973",
+    "RateHard": "0.008",
+    "RewardCoefficient": "0.5107"
+  },
+  {
+    "Value": 167,
+    "RateNormal": "0.4968",
+    "RateHard": "0.0094",
+    "RewardCoefficient": "0.5125"
+  },
+  {
+    "Value": 168,
+    "RateNormal": "0.4964",
+    "RateHard": "0.0107",
+    "RewardCoefficient": "0.5144"
+  },
+  {
+    "Value": 169,
+    "RateNormal": "0.4959",
+    "RateHard": "0.0121",
+    "RewardCoefficient": "0.5162"
+  },
+  {
+    "Value": 170,
+    "RateNormal": "0.4955",
+    "RateHard": "0.0135",
+    "RewardCoefficient": "0.518"
+  },
+  {
+    "Value": 171,
+    "RateNormal": "0.495",
+    "RateHard": "0.0149",
+    "RewardCoefficient": "0.5199"
+  },
+  {
+    "Value": 172,
+    "RateNormal": "0.4946",
+    "RateHard": "0.0163",
+    "RewardCoefficient": "0.5217"
+  },
+  {
+    "Value": 173,
+    "RateNormal": "0.4942",
+    "RateHard": "0.0177",
+    "RewardCoefficient": "0.5235"
+  },
+  {
+    "Value": 174,
+    "RateNormal": "0.4937",
+    "RateHard": "0.019",
+    "RewardCoefficient": "0.5253"
+  },
+  {
+    "Value": 175,
+    "RateNormal": "0.4932",
+    "RateHard": "0.0204",
+    "RewardCoefficient": "0.5271"
+  },
+  {
+    "Value": 176,
+    "RateNormal": "0.4928",
+    "RateHard": "0.0217",
+    "RewardCoefficient": "0.5289"
+  },
+  {
+    "Value": 177,
+    "RateNormal": "0.4923",
+    "RateHard": "0.023",
+    "RewardCoefficient": "0.5307"
+  },
+  {
+    "Value": 178,
+    "RateNormal": "0.4918",
+    "RateHard": "0.0244",
+    "RewardCoefficient": "0.5325"
+  },
+  {
+    "Value": 179,
+    "RateNormal": "0.4914",
+    "RateHard": "0.0257",
+    "RewardCoefficient": "0.5343"
+  },
+  {
+    "Value": 180,
+    "RateNormal": "0.4909",
+    "RateHard": "0.027",
+    "RewardCoefficient": "0.5361"
+  },
+  {
+    "Value": 181,
+    "RateNormal": "0.4905",
+    "RateHard": "0.0284",
+    "RewardCoefficient": "0.5379"
+  },
+  {
+    "Value": 182,
+    "RateNormal": "0.4901",
+    "RateHard": "0.0298",
+    "RewardCoefficient": "0.5397"
+  },
+  {
+    "Value": 183,
+    "RateNormal": "0.4897",
+    "RateHard": "0.0311",
+    "RewardCoefficient": "0.5415"
+  },
+  {
+    "Value": 184,
+    "RateNormal": "0.4892",
+    "RateHard": "0.0325",
+    "RewardCoefficient": "0.5432"
+  },
+  {
+    "Value": 185,
+    "RateNormal": "0.4888",
+    "RateHard": "0.0338",
+    "RewardCoefficient": "0.545"
+  },
+  {
+    "Value": 186,
+    "RateNormal": "0.4883",
+    "RateHard": "0.0351",
+    "RewardCoefficient": "0.5468"
+  },
+  {
+    "Value": 187,
+    "RateNormal": "0.4879",
+    "RateHard": "0.0364",
+    "RewardCoefficient": "0.5485"
+  },
+  {
+    "Value": 188,
+    "RateNormal": "0.4874",
+    "RateHard": "0.0377",
+    "RewardCoefficient": "0.5503"
+  },
+  {
+    "Value": 189,
+    "RateNormal": "0.487",
+    "RateHard": "0.039",
+    "RewardCoefficient": "0.552"
+  },
+  {
+    "Value": 190,
+    "RateNormal": "0.4865",
+    "RateHard": "0.0403",
+    "RewardCoefficient": "0.5538"
+  },
+  {
+    "Value": 191,
+    "RateNormal": "0.4861",
+    "RateHard": "0.0416",
+    "RewardCoefficient": "0.5555"
+  },
+  {
+    "Value": 192,
+    "RateNormal": "0.4857",
+    "RateHard": "0.0429",
+    "RewardCoefficient": "0.5573"
+  },
+  {
+    "Value": 193,
+    "RateNormal": "0.4852",
+    "RateHard": "0.0443",
+    "RewardCoefficient": "0.559"
+  },
+  {
+    "Value": 194,
+    "RateNormal": "0.4848",
+    "RateHard": "0.0456",
+    "RewardCoefficient": "0.5608"
+  },
+  {
+    "Value": 195,
+    "RateNormal": "0.4844",
+    "RateHard": "0.0469",
+    "RewardCoefficient": "0.5625"
+  },
+  {
+    "Value": 196,
+    "RateNormal": "0.484",
+    "RateHard": "0.0482",
+    "RewardCoefficient": "0.5642"
+  },
+  {
+    "Value": 197,
+    "RateNormal": "0.4836",
+    "RateHard": "0.0495",
+    "RewardCoefficient": "0.5659"
+  },
+  {
+    "Value": 198,
+    "RateNormal": "0.4831",
+    "RateHard": "0.0508",
+    "RewardCoefficient": "0.5677"
+  },
+  {
+    "Value": 199,
+    "RateNormal": "0.4827",
+    "RateHard": "0.052",
+    "RewardCoefficient": "0.5694"
+  },
+  {
+    "Value": 200,
+    "RateNormal": "0.4822",
+    "RateHard": "0.0533",
+    "RewardCoefficient": "0.5711"
+  },
+  {
+    "Value": 201,
+    "RateNormal": "0.4818",
+    "RateHard": "0.0546",
+    "RewardCoefficient": "0.5728"
+  },
+  {
+    "Value": 202,
+    "RateNormal": "0.4813",
+    "RateHard": "0.0558",
+    "RewardCoefficient": "0.5745"
+  },
+  {
+    "Value": 203,
+    "RateNormal": "0.4809",
+    "RateHard": "0.0571",
+    "RewardCoefficient": "0.5762"
+  },
+  {
+    "Value": 204,
+    "RateNormal": "0.4805",
+    "RateHard": "0.0584",
+    "RewardCoefficient": "0.5779"
+  },
+  {
+    "Value": 205,
+    "RateNormal": "0.4801",
+    "RateHard": "0.0597",
+    "RewardCoefficient": "0.5796"
+  },
+  {
+    "Value": 206,
+    "RateNormal": "0.4797",
+    "RateHard": "0.061",
+    "RewardCoefficient": "0.5813"
+  },
+  {
+    "Value": 207,
+    "RateNormal": "0.4793",
+    "RateHard": "0.0623",
+    "RewardCoefficient": "0.583"
+  },
+  {
+    "Value": 208,
+    "RateNormal": "0.4789",
+    "RateHard": "0.0636",
+    "RewardCoefficient": "0.5847"
+  },
+  {
+    "Value": 209,
+    "RateNormal": "0.4784",
+    "RateHard": "0.0648",
+    "RewardCoefficient": "0.5864"
+  },
+  {
+    "Value": 210,
+    "RateNormal": "0.478",
+    "RateHard": "0.0661",
+    "RewardCoefficient": "0.5881"
+  },
+  {
+    "Value": 211,
+    "RateNormal": "0.4776",
+    "RateHard": "0.0673",
+    "RewardCoefficient": "0.5897"
+  },
+  {
+    "Value": 212,
+    "RateNormal": "0.4771",
+    "RateHard": "0.0685",
+    "RewardCoefficient": "0.5914"
+  },
+  {
+    "Value": 213,
+    "RateNormal": "0.4767",
+    "RateHard": "0.0698",
+    "RewardCoefficient": "0.5931"
+  },
+  {
+    "Value": 214,
+    "RateNormal": "0.4763",
+    "RateHard": "0.071",
+    "RewardCoefficient": "0.5948"
+  },
+  {
+    "Value": 215,
+    "RateNormal": "0.4759",
+    "RateHard": "0.0723",
+    "RewardCoefficient": "0.5964"
+  },
+  {
+    "Value": 216,
+    "RateNormal": "0.4755",
+    "RateHard": "0.0735",
+    "RewardCoefficient": "0.5981"
+  },
+  {
+    "Value": 217,
+    "RateNormal": "0.4751",
+    "RateHard": "0.0748",
+    "RewardCoefficient": "0.5997"
+  },
+  {
+    "Value": 218,
+    "RateNormal": "0.4747",
+    "RateHard": "0.0761",
+    "RewardCoefficient": "0.6014"
+  },
+  {
+    "Value": 219,
+    "RateNormal": "0.4743",
+    "RateHard": "0.0773",
+    "RewardCoefficient": "0.6031"
+  },
+  {
+    "Value": 220,
+    "RateNormal": "0.4739",
+    "RateHard": "0.0786",
+    "RewardCoefficient": "0.6047"
+  },
+  {
+    "Value": 221,
+    "RateNormal": "0.4734",
+    "RateHard": "0.0798",
+    "RewardCoefficient": "0.6064"
+  },
+  {
+    "Value": 222,
+    "RateNormal": "0.473",
+    "RateHard": "0.081",
+    "RewardCoefficient": "0.608"
+  },
+  {
+    "Value": 223,
+    "RateNormal": "0.4726",
+    "RateHard": "0.0822",
+    "RewardCoefficient": "0.6096"
+  },
+  {
+    "Value": 224,
+    "RateNormal": "0.4722",
+    "RateHard": "0.0834",
+    "RewardCoefficient": "0.6113"
+  },
+  {
+    "Value": 225,
+    "RateNormal": "0.4717",
+    "RateHard": "0.0847",
+    "RewardCoefficient": "0.6129"
+  },
+  {
+    "Value": 226,
+    "RateNormal": "0.4713",
+    "RateHard": "0.0859",
+    "RewardCoefficient": "0.6145"
+  },
+  {
+    "Value": 227,
+    "RateNormal": "0.4709",
+    "RateHard": "0.0871",
+    "RewardCoefficient": "0.6162"
+  },
+  {
+    "Value": 228,
+    "RateNormal": "0.4705",
+    "RateHard": "0.0883",
+    "RewardCoefficient": "0.6178"
+  },
+  {
+    "Value": 229,
+    "RateNormal": "0.4701",
+    "RateHard": "0.0896",
+    "RewardCoefficient": "0.6194"
+  },
+  {
+    "Value": 230,
+    "RateNormal": "0.4697",
+    "RateHard": "0.0908",
+    "RewardCoefficient": "0.6211"
+  },
+  {
+    "Value": 231,
+    "RateNormal": "0.4694",
+    "RateHard": "0.092",
+    "RewardCoefficient": "0.6227"
+  },
+  {
+    "Value": 232,
+    "RateNormal": "0.469",
+    "RateHard": "0.0933",
+    "RewardCoefficient": "0.6243"
+  },
+  {
+    "Value": 233,
+    "RateNormal": "0.4686",
+    "RateHard": "0.0945",
+    "RewardCoefficient": "0.6259"
+  },
+  {
+    "Value": 234,
+    "RateNormal": "0.4681",
+    "RateHard": "0.0957",
+    "RewardCoefficient": "0.6275"
+  },
+  {
+    "Value": 235,
+    "RateNormal": "0.4677",
+    "RateHard": "0.0968",
+    "RewardCoefficient": "0.6291"
+  },
+  {
+    "Value": 236,
+    "RateNormal": "0.4673",
+    "RateHard": "0.098",
+    "RewardCoefficient": "0.6307"
+  },
+  {
+    "Value": 237,
+    "RateNormal": "0.4669",
+    "RateHard": "0.0993",
+    "RewardCoefficient": "0.6323"
+  },
+  {
+    "Value": 238,
+    "RateNormal": "0.4665",
+    "RateHard": "0.1005",
+    "RewardCoefficient": "0.6339"
+  },
+  {
+    "Value": 239,
+    "RateNormal": "0.4661",
+    "RateHard": "0.1017",
+    "RewardCoefficient": "0.6355"
+  },
+  {
+    "Value": 240,
+    "RateNormal": "0.4657",
+    "RateHard": "0.1029",
+    "RewardCoefficient": "0.6371"
+  },
+  {
+    "Value": 241,
+    "RateNormal": "0.4653",
+    "RateHard": "0.104",
+    "RewardCoefficient": "0.6387"
+  },
+  {
+    "Value": 242,
+    "RateNormal": "0.4649",
+    "RateHard": "0.1052",
+    "RewardCoefficient": "0.6403"
+  },
+  {
+    "Value": 243,
+    "RateNormal": "0.4645",
+    "RateHard": "0.1064",
+    "RewardCoefficient": "0.6419"
+  },
+  {
+    "Value": 244,
+    "RateNormal": "0.4642",
+    "RateHard": "0.1076",
+    "RewardCoefficient": "0.6435"
+  },
+  {
+    "Value": 245,
+    "RateNormal": "0.4638",
+    "RateHard": "0.1088",
+    "RewardCoefficient": "0.645"
+  },
+  {
+    "Value": 246,
+    "RateNormal": "0.4634",
+    "RateHard": "0.11",
+    "RewardCoefficient": "0.6466"
+  },
+  {
+    "Value": 247,
+    "RateNormal": "0.463",
+    "RateHard": "0.1112",
+    "RewardCoefficient": "0.6482"
+  },
+  {
+    "Value": 248,
+    "RateNormal": "0.4626",
+    "RateHard": "0.1123",
+    "RewardCoefficient": "0.6498"
+  },
+  {
+    "Value": 249,
+    "RateNormal": "0.4622",
+    "RateHard": "0.1135",
+    "RewardCoefficient": "0.6513"
+  },
+  {
+    "Value": 250,
+    "RateNormal": "0.4617",
+    "RateHard": "0.1147",
+    "RewardCoefficient": "0.6529"
+  },
+  {
+    "Value": 251,
+    "RateNormal": "0.4613",
+    "RateHard": "0.1158",
+    "RewardCoefficient": "0.6545"
+  },
+  {
+    "Value": 252,
+    "RateNormal": "0.4609",
+    "RateHard": "0.117",
+    "RewardCoefficient": "0.656"
+  },
+  {
+    "Value": 253,
+    "RateNormal": "0.4606",
+    "RateHard": "0.1182",
+    "RewardCoefficient": "0.6576"
+  },
+  {
+    "Value": 254,
+    "RateNormal": "0.4602",
+    "RateHard": "0.1194",
+    "RewardCoefficient": "0.6592"
+  },
+  {
+    "Value": 255,
+    "RateNormal": "0.4598",
+    "RateHard": "0.1205",
+    "RewardCoefficient": "0.6607"
+  },
+  {
+    "Value": 256,
+    "RateNormal": "0.4595",
+    "RateHard": "0.1217",
+    "RewardCoefficient": "0.6623"
+  },
+  {
+    "Value": 257,
+    "RateNormal": "0.4591",
+    "RateHard": "0.1228",
+    "RewardCoefficient": "0.6638"
+  },
+  {
+    "Value": 258,
+    "RateNormal": "0.4587",
+    "RateHard": "0.124",
+    "RewardCoefficient": "0.6654"
+  },
+  {
+    "Value": 259,
+    "RateNormal": "0.4583",
+    "RateHard": "0.1252",
+    "RewardCoefficient": "0.6669"
+  },
+  {
+    "Value": 260,
+    "RateNormal": "0.4579",
+    "RateHard": "0.1263",
+    "RewardCoefficient": "0.6685"
+  },
+  {
+    "Value": 261,
+    "RateNormal": "0.4575",
+    "RateHard": "0.1275",
+    "RewardCoefficient": "0.67"
+  },
+  {
+    "Value": 262,
+    "RateNormal": "0.4571",
+    "RateHard": "0.1286",
+    "RewardCoefficient": "0.6715"
+  },
+  {
+    "Value": 263,
+    "RateNormal": "0.4567",
+    "RateHard": "0.1298",
+    "RewardCoefficient": "0.6731"
+  },
+  {
+    "Value": 264,
+    "RateNormal": "0.4563",
+    "RateHard": "0.1309",
+    "RewardCoefficient": "0.6746"
+  },
+  {
+    "Value": 265,
+    "RateNormal": "0.4559",
+    "RateHard": "0.1321",
+    "RewardCoefficient": "0.6761"
+  },
+  {
+    "Value": 266,
+    "RateNormal": "0.4556",
+    "RateHard": "0.1332",
+    "RewardCoefficient": "0.6777"
+  },
+  {
+    "Value": 267,
+    "RateNormal": "0.4552",
+    "RateHard": "0.1344",
+    "RewardCoefficient": "0.6792"
+  },
+  {
+    "Value": 268,
+    "RateNormal": "0.4548",
+    "RateHard": "0.1356",
+    "RewardCoefficient": "0.6807"
+  },
+  {
+    "Value": 269,
+    "RateNormal": "0.4545",
+    "RateHard": "0.1367",
+    "RewardCoefficient": "0.6822"
+  },
+  {
+    "Value": 270,
+    "RateNormal": "0.4541",
+    "RateHard": "0.1379",
+    "RewardCoefficient": "0.6838"
+  },
+  {
+    "Value": 271,
+    "RateNormal": "0.4537",
+    "RateHard": "0.139",
+    "RewardCoefficient": "0.6853"
+  },
+  {
+    "Value": 272,
+    "RateNormal": "0.4533",
+    "RateHard": "0.1401",
+    "RewardCoefficient": "0.6868"
+  },
+  {
+    "Value": 273,
+    "RateNormal": "0.4529",
+    "RateHard": "0.1413",
+    "RewardCoefficient": "0.6883"
+  },
+  {
+    "Value": 274,
+    "RateNormal": "0.4525",
+    "RateHard": "0.1424",
+    "RewardCoefficient": "0.6898"
+  },
+  {
+    "Value": 275,
+    "RateNormal": "0.4522",
+    "RateHard": "0.1435",
+    "RewardCoefficient": "0.6913"
+  },
+  {
+    "Value": 276,
+    "RateNormal": "0.4518",
+    "RateHard": "0.1446",
+    "RewardCoefficient": "0.6928"
+  },
+  {
+    "Value": 277,
+    "RateNormal": "0.4514",
+    "RateHard": "0.1457",
+    "RewardCoefficient": "0.6944"
+  },
+  {
+    "Value": 278,
+    "RateNormal": "0.451",
+    "RateHard": "0.1468",
+    "RewardCoefficient": "0.6959"
+  },
+  {
+    "Value": 279,
+    "RateNormal": "0.4506",
+    "RateHard": "0.148",
+    "RewardCoefficient": "0.6974"
+  },
+  {
+    "Value": 280,
+    "RateNormal": "0.4503",
+    "RateHard": "0.1491",
+    "RewardCoefficient": "0.6989"
+  },
+  {
+    "Value": 281,
+    "RateNormal": "0.4499",
+    "RateHard": "0.1502",
+    "RewardCoefficient": "0.7003"
+  },
+  {
+    "Value": 282,
+    "RateNormal": "0.4497",
+    "RateHard": "0.1509",
+    "RewardCoefficient": "0.7018"
+  },
+  {
+    "Value": 283,
+    "RateNormal": "0.4495",
+    "RateHard": "0.1517",
+    "RewardCoefficient": "0.7033"
+  },
+  {
+    "Value": 284,
+    "RateNormal": "0.4492",
+    "RateHard": "0.1524",
+    "RewardCoefficient": "0.7048"
+  },
+  {
+    "Value": 285,
+    "RateNormal": "0.449",
+    "RateHard": "0.1532",
+    "RewardCoefficient": "0.7063"
+  },
+  {
+    "Value": 286,
+    "RateNormal": "0.4487",
+    "RateHard": "0.1539",
+    "RewardCoefficient": "0.7078"
+  },
+  {
+    "Value": 287,
+    "RateNormal": "0.4484",
+    "RateHard": "0.1546",
+    "RewardCoefficient": "0.7093"
+  },
+  {
+    "Value": 288,
+    "RateNormal": "0.4482",
+    "RateHard": "0.1554",
+    "RewardCoefficient": "0.7108"
+  },
+  {
+    "Value": 289,
+    "RateNormal": "0.4479",
+    "RateHard": "0.1561",
+    "RewardCoefficient": "0.7122"
+  },
+  {
+    "Value": 290,
+    "RateNormal": "0.4477",
+    "RateHard": "0.1569",
+    "RewardCoefficient": "0.7137"
+  },
+  {
+    "Value": 291,
+    "RateNormal": "0.4475",
+    "RateHard": "0.1576",
+    "RewardCoefficient": "0.7152"
+  },
+  {
+    "Value": 292,
+    "RateNormal": "0.4472",
+    "RateHard": "0.1583",
+    "RewardCoefficient": "0.7167"
+  },
+  {
+    "Value": 293,
+    "RateNormal": "0.447",
+    "RateHard": "0.1591",
+    "RewardCoefficient": "0.7181"
+  },
+  {
+    "Value": 294,
+    "RateNormal": "0.4468",
+    "RateHard": "0.1598",
+    "RewardCoefficient": "0.7196"
+  },
+  {
+    "Value": 295,
+    "RateNormal": "0.4465",
+    "RateHard": "0.1605",
+    "RewardCoefficient": "0.7211"
+  },
+  {
+    "Value": 296,
+    "RateNormal": "0.4462",
+    "RateHard": "0.1613",
+    "RewardCoefficient": "0.7225"
+  },
+  {
+    "Value": 297,
+    "RateNormal": "0.446",
+    "RateHard": "0.162",
+    "RewardCoefficient": "0.724"
+  },
+  {
+    "Value": 298,
+    "RateNormal": "0.4457",
+    "RateHard": "0.1627",
+    "RewardCoefficient": "0.7255"
+  },
+  {
+    "Value": 299,
+    "RateNormal": "0.4455",
+    "RateHard": "0.1635",
+    "RewardCoefficient": "0.7269"
+  },
+  {
+    "Value": 300,
+    "RateNormal": "0.4453",
+    "RateHard": "0.1642",
+    "RewardCoefficient": "0.7284"
+  },
+  {
+    "Value": 301,
+    "RateNormal": "0.445",
+    "RateHard": "0.1649",
+    "RewardCoefficient": "0.7298"
+  },
+  {
+    "Value": 302,
+    "RateNormal": "0.4448",
+    "RateHard": "0.1656",
+    "RewardCoefficient": "0.7313"
+  },
+  {
+    "Value": 303,
+    "RateNormal": "0.4446",
+    "RateHard": "0.1664",
+    "RewardCoefficient": "0.7328"
+  },
+  {
+    "Value": 304,
+    "RateNormal": "0.4443",
+    "RateHard": "0.1671",
+    "RewardCoefficient": "0.7342"
+  },
+  {
+    "Value": 305,
+    "RateNormal": "0.4441",
+    "RateHard": "0.1678",
+    "RewardCoefficient": "0.7356"
+  },
+  {
+    "Value": 306,
+    "RateNormal": "0.4438",
+    "RateHard": "0.1685",
+    "RewardCoefficient": "0.7371"
+  },
+  {
+    "Value": 307,
+    "RateNormal": "0.4436",
+    "RateHard": "0.1693",
+    "RewardCoefficient": "0.7385"
+  },
+  {
+    "Value": 308,
+    "RateNormal": "0.4433",
+    "RateHard": "0.17",
+    "RewardCoefficient": "0.74"
+  },
+  {
+    "Value": 309,
+    "RateNormal": "0.4431",
+    "RateHard": "0.1707",
+    "RewardCoefficient": "0.7414"
+  },
+  {
+    "Value": 310,
+    "RateNormal": "0.4428",
+    "RateHard": "0.1714",
+    "RewardCoefficient": "0.7429"
+  },
+  {
+    "Value": 311,
+    "RateNormal": "0.4426",
+    "RateHard": "0.1721",
+    "RewardCoefficient": "0.7443"
+  },
+  {
+    "Value": 312,
+    "RateNormal": "0.4424",
+    "RateHard": "0.1729",
+    "RewardCoefficient": "0.7457"
+  },
+  {
+    "Value": 313,
+    "RateNormal": "0.4422",
+    "RateHard": "0.1736",
+    "RewardCoefficient": "0.7472"
+  },
+  {
+    "Value": 314,
+    "RateNormal": "0.4419",
+    "RateHard": "0.1743",
+    "RewardCoefficient": "0.7486"
+  },
+  {
+    "Value": 315,
+    "RateNormal": "0.4417",
+    "RateHard": "0.175",
+    "RewardCoefficient": "0.75"
+  },
+  {
+    "Value": 316,
+    "RateNormal": "0.4414",
+    "RateHard": "0.1757",
+    "RewardCoefficient": "0.7515"
+  },
+  {
+    "Value": 317,
+    "RateNormal": "0.4412",
+    "RateHard": "0.1764",
+    "RewardCoefficient": "0.7529"
+  },
+  {
+    "Value": 318,
+    "RateNormal": "0.4409",
+    "RateHard": "0.1772",
+    "RewardCoefficient": "0.7543"
+  },
+  {
+    "Value": 319,
+    "RateNormal": "0.4407",
+    "RateHard": "0.1779",
+    "RewardCoefficient": "0.7557"
+  },
+  {
+    "Value": 320,
+    "RateNormal": "0.4405",
+    "RateHard": "0.1786",
+    "RewardCoefficient": "0.7571"
+  },
+  {
+    "Value": 321,
+    "RateNormal": "0.4402",
+    "RateHard": "0.1793",
+    "RewardCoefficient": "0.7586"
+  },
+  {
+    "Value": 322,
+    "RateNormal": "0.44",
+    "RateHard": "0.18",
+    "RewardCoefficient": "0.76"
+  },
+  {
+    "Value": 323,
+    "RateNormal": "0.4398",
+    "RateHard": "0.1807",
+    "RewardCoefficient": "0.7614"
+  },
+  {
+    "Value": 324,
+    "RateNormal": "0.4395",
+    "RateHard": "0.1814",
+    "RewardCoefficient": "0.7628"
+  },
+  {
+    "Value": 325,
+    "RateNormal": "0.4393",
+    "RateHard": "0.1821",
+    "RewardCoefficient": "0.7642"
+  },
+  {
+    "Value": 326,
+    "RateNormal": "0.4391",
+    "RateHard": "0.1828",
+    "RewardCoefficient": "0.7656"
+  },
+  {
+    "Value": 327,
+    "RateNormal": "0.4388",
+    "RateHard": "0.1835",
+    "RewardCoefficient": "0.767"
+  },
+  {
+    "Value": 328,
+    "RateNormal": "0.4386",
+    "RateHard": "0.1842",
+    "RewardCoefficient": "0.7684"
+  },
+  {
+    "Value": 329,
+    "RateNormal": "0.4383",
+    "RateHard": "0.1849",
+    "RewardCoefficient": "0.7699"
+  },
+  {
+    "Value": 330,
+    "RateNormal": "0.4381",
+    "RateHard": "0.1856",
+    "RewardCoefficient": "0.7713"
+  },
+  {
+    "Value": 331,
+    "RateNormal": "0.4379",
+    "RateHard": "0.1863",
+    "RewardCoefficient": "0.7727"
+  },
+  {
+    "Value": 332,
+    "RateNormal": "0.4377",
+    "RateHard": "0.187",
+    "RewardCoefficient": "0.7741"
+  },
+  {
+    "Value": 333,
+    "RateNormal": "0.4374",
+    "RateHard": "0.1877",
+    "RewardCoefficient": "0.7755"
+  },
+  {
+    "Value": 334,
+    "RateNormal": "0.4372",
+    "RateHard": "0.1884",
+    "RewardCoefficient": "0.7769"
+  },
+  {
+    "Value": 335,
+    "RateNormal": "0.437",
+    "RateHard": "0.1891",
+    "RewardCoefficient": "0.7782"
+  },
+  {
+    "Value": 336,
+    "RateNormal": "0.4368",
+    "RateHard": "0.1898",
+    "RewardCoefficient": "0.7796"
+  },
+  {
+    "Value": 337,
+    "RateNormal": "0.4365",
+    "RateHard": "0.1905",
+    "RewardCoefficient": "0.781"
+  },
+  {
+    "Value": 338,
+    "RateNormal": "0.4363",
+    "RateHard": "0.1912",
+    "RewardCoefficient": "0.7824"
+  },
+  {
+    "Value": 339,
+    "RateNormal": "0.436",
+    "RateHard": "0.1919",
+    "RewardCoefficient": "0.7838"
+  },
+  {
+    "Value": 340,
+    "RateNormal": "0.4358",
+    "RateHard": "0.1926",
+    "RewardCoefficient": "0.7852"
+  },
+  {
+    "Value": 341,
+    "RateNormal": "0.4355",
+    "RateHard": "0.1933",
+    "RewardCoefficient": "0.7866"
+  },
+  {
+    "Value": 342,
+    "RateNormal": "0.4353",
+    "RateHard": "0.194",
+    "RewardCoefficient": "0.788"
+  },
+  {
+    "Value": 343,
+    "RateNormal": "0.4351",
+    "RateHard": "0.1947",
+    "RewardCoefficient": "0.7893"
+  },
+  {
+    "Value": 344,
+    "RateNormal": "0.4349",
+    "RateHard": "0.1954",
+    "RewardCoefficient": "0.7907"
+  },
+  {
+    "Value": 345,
+    "RateNormal": "0.4347",
+    "RateHard": "0.1961",
+    "RewardCoefficient": "0.7921"
+  },
+  {
+    "Value": 346,
+    "RateNormal": "0.4344",
+    "RateHard": "0.1967",
+    "RewardCoefficient": "0.7935"
+  },
+  {
+    "Value": 347,
+    "RateNormal": "0.4342",
+    "RateHard": "0.1974",
+    "RewardCoefficient": "0.7949"
+  },
+  {
+    "Value": 348,
+    "RateNormal": "0.434",
+    "RateHard": "0.1981",
+    "RewardCoefficient": "0.7962"
+  },
+  {
+    "Value": 349,
+    "RateNormal": "0.4337",
+    "RateHard": "0.1988",
+    "RewardCoefficient": "0.7976"
+  },
+  {
+    "Value": 350,
+    "RateNormal": "0.4335",
+    "RateHard": "0.1995",
+    "RewardCoefficient": "0.799"
+  },
+  {
+    "Value": 351,
+    "RateNormal": "0.4332",
+    "RateHard": "0.2002",
+    "RewardCoefficient": "0.8003"
+  },
+  {
+    "Value": 352,
+    "RateNormal": "0.433",
+    "RateHard": "0.2009",
+    "RewardCoefficient": "0.8017"
+  },
+  {
+    "Value": 353,
+    "RateNormal": "0.4328",
+    "RateHard": "0.2015",
+    "RewardCoefficient": "0.8031"
+  },
+  {
+    "Value": 354,
+    "RateNormal": "0.4326",
+    "RateHard": "0.2022",
+    "RewardCoefficient": "0.8044"
+  },
+  {
+    "Value": 355,
+    "RateNormal": "0.4324",
+    "RateHard": "0.2029",
+    "RewardCoefficient": "0.8058"
+  },
+  {
+    "Value": 356,
+    "RateNormal": "0.4322",
+    "RateHard": "0.2036",
+    "RewardCoefficient": "0.8072"
+  },
+  {
+    "Value": 357,
+    "RateNormal": "0.4319",
+    "RateHard": "0.2043",
+    "RewardCoefficient": "0.8085"
+  },
+  {
+    "Value": 358,
+    "RateNormal": "0.4317",
+    "RateHard": "0.2049",
+    "RewardCoefficient": "0.8099"
+  },
+  {
+    "Value": 359,
+    "RateNormal": "0.4315",
+    "RateHard": "0.2056",
+    "RewardCoefficient": "0.8112"
+  },
+  {
+    "Value": 360,
+    "RateNormal": "0.4312",
+    "RateHard": "0.2063",
+    "RewardCoefficient": "0.8126"
+  },
+  {
+    "Value": 361,
+    "RateNormal": "0.431",
+    "RateHard": "0.207",
+    "RewardCoefficient": "0.8139"
+  },
+  {
+    "Value": 362,
+    "RateNormal": "0.4308",
+    "RateHard": "0.2076",
+    "RewardCoefficient": "0.8153"
+  },
+  {
+    "Value": 363,
+    "RateNormal": "0.4305",
+    "RateHard": "0.2083",
+    "RewardCoefficient": "0.8166"
+  },
+  {
+    "Value": 364,
+    "RateNormal": "0.4303",
+    "RateHard": "0.209",
+    "RewardCoefficient": "0.818"
+  },
+  {
+    "Value": 365,
+    "RateNormal": "0.4301",
+    "RateHard": "0.2097",
+    "RewardCoefficient": "0.8193"
+  },
+  {
+    "Value": 366,
+    "RateNormal": "0.4299",
+    "RateHard": "0.2103",
+    "RewardCoefficient": "0.8207"
+  },
+  {
+    "Value": 367,
+    "RateNormal": "0.4297",
+    "RateHard": "0.211",
+    "RewardCoefficient": "0.822"
+  },
+  {
+    "Value": 368,
+    "RateNormal": "0.4295",
+    "RateHard": "0.2117",
+    "RewardCoefficient": "0.8234"
+  },
+  {
+    "Value": 369,
+    "RateNormal": "0.4292",
+    "RateHard": "0.2124",
+    "RewardCoefficient": "0.8247"
+  },
+  {
+    "Value": 370,
+    "RateNormal": "0.429",
+    "RateHard": "0.213",
+    "RewardCoefficient": "0.8261"
+  },
+  {
+    "Value": 371,
+    "RateNormal": "0.4288",
+    "RateHard": "0.2137",
+    "RewardCoefficient": "0.8274"
+  },
+  {
+    "Value": 372,
+    "RateNormal": "0.4285",
+    "RateHard": "0.2144",
+    "RewardCoefficient": "0.8287"
+  },
+  {
+    "Value": 373,
+    "RateNormal": "0.4283",
+    "RateHard": "0.215",
+    "RewardCoefficient": "0.8301"
+  },
+  {
+    "Value": 374,
+    "RateNormal": "0.4281",
+    "RateHard": "0.2157",
+    "RewardCoefficient": "0.8314"
+  },
+  {
+    "Value": 375,
+    "RateNormal": "0.4279",
+    "RateHard": "0.2164",
+    "RewardCoefficient": "0.8327"
+  },
+  {
+    "Value": 376,
+    "RateNormal": "0.4276",
+    "RateHard": "0.217",
+    "RewardCoefficient": "0.8341"
+  },
+  {
+    "Value": 377,
+    "RateNormal": "0.4274",
+    "RateHard": "0.2177",
+    "RewardCoefficient": "0.8354"
+  },
+  {
+    "Value": 378,
+    "RateNormal": "0.4272",
+    "RateHard": "0.2184",
+    "RewardCoefficient": "0.8367"
+  },
+  {
+    "Value": 379,
+    "RateNormal": "0.427",
+    "RateHard": "0.219",
+    "RewardCoefficient": "0.8381"
+  },
+  {
+    "Value": 380,
+    "RateNormal": "0.4268",
+    "RateHard": "0.2197",
+    "RewardCoefficient": "0.8394"
+  },
+  {
+    "Value": 381,
+    "RateNormal": "0.4266",
+    "RateHard": "0.2204",
+    "RewardCoefficient": "0.8407"
+  },
+  {
+    "Value": 382,
+    "RateNormal": "0.4263",
+    "RateHard": "0.221",
+    "RewardCoefficient": "0.842"
+  },
+  {
+    "Value": 383,
+    "RateNormal": "0.4261",
+    "RateHard": "0.2217",
+    "RewardCoefficient": "0.8434"
+  },
+  {
+    "Value": 384,
+    "RateNormal": "0.4259",
+    "RateHard": "0.2223",
+    "RewardCoefficient": "0.8447"
+  },
+  {
+    "Value": 385,
+    "RateNormal": "0.4256",
+    "RateHard": "0.223",
+    "RewardCoefficient": "0.846"
+  },
+  {
+    "Value": 386,
+    "RateNormal": "0.4254",
+    "RateHard": "0.2237",
+    "RewardCoefficient": "0.8473"
+  },
+  {
+    "Value": 387,
+    "RateNormal": "0.4252",
+    "RateHard": "0.2243",
+    "RewardCoefficient": "0.8486"
+  },
+  {
+    "Value": 388,
+    "RateNormal": "0.425",
+    "RateHard": "0.225",
+    "RewardCoefficient": "0.8499"
+  },
+  {
+    "Value": 389,
+    "RateNormal": "0.4248",
+    "RateHard": "0.2256",
+    "RewardCoefficient": "0.8513"
+  },
+  {
+    "Value": 390,
+    "RateNormal": "0.4246",
+    "RateHard": "0.2263",
+    "RewardCoefficient": "0.8526"
+  },
+  {
+    "Value": 391,
+    "RateNormal": "0.4244",
+    "RateHard": "0.2269",
+    "RewardCoefficient": "0.8539"
+  },
+  {
+    "Value": 392,
+    "RateNormal": "0.4242",
+    "RateHard": "0.2276",
+    "RewardCoefficient": "0.8552"
+  },
+  {
+    "Value": 393,
+    "RateNormal": "0.4239",
+    "RateHard": "0.2282",
+    "RewardCoefficient": "0.8565"
+  },
+  {
+    "Value": 394,
+    "RateNormal": "0.4237",
+    "RateHard": "0.2289",
+    "RewardCoefficient": "0.8578"
+  },
+  {
+    "Value": 395,
+    "RateNormal": "0.4235",
+    "RateHard": "0.2296",
+    "RewardCoefficient": "0.8591"
+  },
+  {
+    "Value": 396,
+    "RateNormal": "0.4232",
+    "RateHard": "0.2302",
+    "RewardCoefficient": "0.8604"
+  },
+  {
+    "Value": 397,
+    "RateNormal": "0.423",
+    "RateHard": "0.2309",
+    "RewardCoefficient": "0.8617"
+  },
+  {
+    "Value": 398,
+    "RateNormal": "0.4228",
+    "RateHard": "0.2315",
+    "RewardCoefficient": "0.863"
+  },
+  {
+    "Value": 399,
+    "RateNormal": "0.4226",
+    "RateHard": "0.2322",
+    "RewardCoefficient": "0.8643"
+  },
+  {
+    "Value": 400,
+    "RateNormal": "0.4224",
+    "RateHard": "0.2328",
+    "RewardCoefficient": "0.8656"
+  },
+  {
+    "Value": 401,
+    "RateNormal": "0.4222",
+    "RateHard": "0.2335",
+    "RewardCoefficient": "0.8669"
+  },
+  {
+    "Value": 402,
+    "RateNormal": "0.422",
+    "RateHard": "0.2341",
+    "RewardCoefficient": "0.8682"
+  },
+  {
+    "Value": 403,
+    "RateNormal": "0.4218",
+    "RateHard": "0.2348",
+    "RewardCoefficient": "0.8695"
+  },
+  {
+    "Value": 404,
+    "RateNormal": "0.4216",
+    "RateHard": "0.2354",
+    "RewardCoefficient": "0.8708"
+  },
+  {
+    "Value": 405,
+    "RateNormal": "0.4213",
+    "RateHard": "0.236",
+    "RewardCoefficient": "0.8721"
+  },
+  {
+    "Value": 406,
+    "RateNormal": "0.4211",
+    "RateHard": "0.2367",
+    "RewardCoefficient": "0.8734"
+  },
+  {
+    "Value": 407,
+    "RateNormal": "0.4209",
+    "RateHard": "0.2373",
+    "RewardCoefficient": "0.8747"
+  },
+  {
+    "Value": 408,
+    "RateNormal": "0.4206",
+    "RateHard": "0.238",
+    "RewardCoefficient": "0.876"
+  },
+  {
+    "Value": 409,
+    "RateNormal": "0.4204",
+    "RateHard": "0.2386",
+    "RewardCoefficient": "0.8773"
+  },
+  {
+    "Value": 410,
+    "RateNormal": "0.4202",
+    "RateHard": "0.2393",
+    "RewardCoefficient": "0.8785"
+  },
+  {
+    "Value": 411,
+    "RateNormal": "0.42",
+    "RateHard": "0.2399",
+    "RewardCoefficient": "0.8798"
+  },
+  {
+    "Value": 412,
+    "RateNormal": "0.4198",
+    "RateHard": "0.2406",
+    "RewardCoefficient": "0.8811"
+  },
+  {
+    "Value": 413,
+    "RateNormal": "0.4196",
+    "RateHard": "0.2412",
+    "RewardCoefficient": "0.8824"
+  },
+  {
+    "Value": 414,
+    "RateNormal": "0.4194",
+    "RateHard": "0.2418",
+    "RewardCoefficient": "0.8837"
+  },
+  {
+    "Value": 415,
+    "RateNormal": "0.4192",
+    "RateHard": "0.2425",
+    "RewardCoefficient": "0.885"
+  },
+  {
+    "Value": 416,
+    "RateNormal": "0.419",
+    "RateHard": "0.2431",
+    "RewardCoefficient": "0.8862"
+  },
+  {
+    "Value": 417,
+    "RateNormal": "0.4187",
+    "RateHard": "0.2438",
+    "RewardCoefficient": "0.8875"
+  },
+  {
+    "Value": 418,
+    "RateNormal": "0.4185",
+    "RateHard": "0.2444",
+    "RewardCoefficient": "0.8888"
+  },
+  {
+    "Value": 419,
+    "RateNormal": "0.4183",
+    "RateHard": "0.245",
+    "RewardCoefficient": "0.8901"
+  },
+  {
+    "Value": 420,
+    "RateNormal": "0.4181",
+    "RateHard": "0.2457",
+    "RewardCoefficient": "0.8913"
+  },
+  {
+    "Value": 421,
+    "RateNormal": "0.4179",
+    "RateHard": "0.2463",
+    "RewardCoefficient": "0.8926"
+  },
+  {
+    "Value": 422,
+    "RateNormal": "0.4177",
+    "RateHard": "0.2469",
+    "RewardCoefficient": "0.8939"
+  },
+  {
+    "Value": 423,
+    "RateNormal": "0.4175",
+    "RateHard": "0.2476",
+    "RewardCoefficient": "0.8951"
+  },
+  {
+    "Value": 424,
+    "RateNormal": "0.4173",
+    "RateHard": "0.2482",
+    "RewardCoefficient": "0.8964"
+  },
+  {
+    "Value": 425,
+    "RateNormal": "0.4171",
+    "RateHard": "0.2488",
+    "RewardCoefficient": "0.8977"
+  },
+  {
+    "Value": 426,
+    "RateNormal": "0.4169",
+    "RateHard": "0.2495",
+    "RewardCoefficient": "0.899"
+  },
+  {
+    "Value": 427,
+    "RateNormal": "0.4167",
+    "RateHard": "0.2501",
+    "RewardCoefficient": "0.9002"
+  },
+  {
+    "Value": 428,
+    "RateNormal": "0.4164",
+    "RateHard": "0.2507",
+    "RewardCoefficient": "0.9015"
+  },
+  {
+    "Value": 429,
+    "RateNormal": "0.4162",
+    "RateHard": "0.2514",
+    "RewardCoefficient": "0.9027"
+  },
+  {
+    "Value": 430,
+    "RateNormal": "0.416",
+    "RateHard": "0.252",
+    "RewardCoefficient": "0.904"
+  },
+  {
+    "Value": 431,
+    "RateNormal": "0.4158",
+    "RateHard": "0.2526",
+    "RewardCoefficient": "0.9053"
+  },
+  {
+    "Value": 432,
+    "RateNormal": "0.4156",
+    "RateHard": "0.2533",
+    "RewardCoefficient": "0.9065"
+  },
+  {
+    "Value": 433,
+    "RateNormal": "0.4154",
+    "RateHard": "0.2539",
+    "RewardCoefficient": "0.9078"
+  },
+  {
+    "Value": 434,
+    "RateNormal": "0.4152",
+    "RateHard": "0.2545",
+    "RewardCoefficient": "0.909"
+  },
+  {
+    "Value": 435,
+    "RateNormal": "0.415",
+    "RateHard": "0.2552",
+    "RewardCoefficient": "0.9103"
+  },
+  {
+    "Value": 436,
+    "RateNormal": "0.4148",
+    "RateHard": "0.2558",
+    "RewardCoefficient": "0.9116"
+  },
+  {
+    "Value": 437,
+    "RateNormal": "0.4146",
+    "RateHard": "0.2564",
+    "RewardCoefficient": "0.9128"
+  },
+  {
+    "Value": 438,
+    "RateNormal": "0.4144",
+    "RateHard": "0.257",
+    "RewardCoefficient": "0.9141"
+  },
+  {
+    "Value": 439,
+    "RateNormal": "0.4141",
+    "RateHard": "0.2577",
+    "RewardCoefficient": "0.9153"
+  },
+  {
+    "Value": 440,
+    "RateNormal": "0.4139",
+    "RateHard": "0.2583",
+    "RewardCoefficient": "0.9166"
+  },
+  {
+    "Value": 441,
+    "RateNormal": "0.4137",
+    "RateHard": "0.2589",
+    "RewardCoefficient": "0.9178"
+  },
+  {
+    "Value": 442,
+    "RateNormal": "0.4135",
+    "RateHard": "0.2595",
+    "RewardCoefficient": "0.9191"
+  },
+  {
+    "Value": 443,
+    "RateNormal": "0.4133",
+    "RateHard": "0.2602",
+    "RewardCoefficient": "0.9203"
+  },
+  {
+    "Value": 444,
+    "RateNormal": "0.4131",
+    "RateHard": "0.2608",
+    "RewardCoefficient": "0.9216"
+  },
+  {
+    "Value": 445,
+    "RateNormal": "0.4129",
+    "RateHard": "0.2614",
+    "RewardCoefficient": "0.9228"
+  },
+  {
+    "Value": 446,
+    "RateNormal": "0.4127",
+    "RateHard": "0.262",
+    "RewardCoefficient": "0.924"
+  },
+  {
+    "Value": 447,
+    "RateNormal": "0.4125",
+    "RateHard": "0.2626",
+    "RewardCoefficient": "0.9253"
+  },
+  {
+    "Value": 448,
+    "RateNormal": "0.4123",
+    "RateHard": "0.2633",
+    "RewardCoefficient": "0.9265"
+  },
+  {
+    "Value": 449,
+    "RateNormal": "0.4121",
+    "RateHard": "0.2639",
+    "RewardCoefficient": "0.9278"
+  },
+  {
+    "Value": 450,
+    "RateNormal": "0.4119",
+    "RateHard": "0.2645",
+    "RewardCoefficient": "0.929"
+  },
+  {
+    "Value": 451,
+    "RateNormal": "0.4117",
+    "RateHard": "0.2651",
+    "RewardCoefficient": "0.9302"
+  },
+  {
+    "Value": 452,
+    "RateNormal": "0.4114",
+    "RateHard": "0.2657",
+    "RewardCoefficient": "0.9315"
+  },
+  {
+    "Value": 453,
+    "RateNormal": "0.4112",
+    "RateHard": "0.2664",
+    "RewardCoefficient": "0.9327"
+  },
+  {
+    "Value": 454,
+    "RateNormal": "0.411",
+    "RateHard": "0.267",
+    "RewardCoefficient": "0.934"
+  },
+  {
+    "Value": 455,
+    "RateNormal": "0.4108",
+    "RateHard": "0.2676",
+    "RewardCoefficient": "0.9352"
+  },
+  {
+    "Value": 456,
+    "RateNormal": "0.4106",
+    "RateHard": "0.2682",
+    "RewardCoefficient": "0.9364"
+  },
+  {
+    "Value": 457,
+    "RateNormal": "0.4104",
+    "RateHard": "0.2688",
+    "RewardCoefficient": "0.9377"
+  },
+  {
+    "Value": 458,
+    "RateNormal": "0.4102",
+    "RateHard": "0.2694",
+    "RewardCoefficient": "0.9389"
+  },
+  {
+    "Value": 459,
+    "RateNormal": "0.41",
+    "RateHard": "0.2701",
+    "RewardCoefficient": "0.9401"
+  },
+  {
+    "Value": 460,
+    "RateNormal": "0.4098",
+    "RateHard": "0.2707",
+    "RewardCoefficient": "0.9413"
+  },
+  {
+    "Value": 461,
+    "RateNormal": "0.4096",
+    "RateHard": "0.2713",
+    "RewardCoefficient": "0.9426"
+  },
+  {
+    "Value": 462,
+    "RateNormal": "0.4094",
+    "RateHard": "0.2719",
+    "RewardCoefficient": "0.9438"
+  },
+  {
+    "Value": 463,
+    "RateNormal": "0.4092",
+    "RateHard": "0.2725",
+    "RewardCoefficient": "0.945"
+  },
+  {
+    "Value": 464,
+    "RateNormal": "0.409",
+    "RateHard": "0.2731",
+    "RewardCoefficient": "0.9462"
+  },
+  {
+    "Value": 465,
+    "RateNormal": "0.4088",
+    "RateHard": "0.2737",
+    "RewardCoefficient": "0.9475"
+  },
+  {
+    "Value": 466,
+    "RateNormal": "0.4085",
+    "RateHard": "0.2743",
+    "RewardCoefficient": "0.9487"
+  },
+  {
+    "Value": 467,
+    "RateNormal": "0.4083",
+    "RateHard": "0.275",
+    "RewardCoefficient": "0.9499"
+  },
+  {
+    "Value": 468,
+    "RateNormal": "0.4081",
+    "RateHard": "0.2756",
+    "RewardCoefficient": "0.9511"
+  },
+  {
+    "Value": 469,
+    "RateNormal": "0.4079",
+    "RateHard": "0.2762",
+    "RewardCoefficient": "0.9523"
+  },
+  {
+    "Value": 470,
+    "RateNormal": "0.4077",
+    "RateHard": "0.2768",
+    "RewardCoefficient": "0.9536"
+  },
+  {
+    "Value": 471,
+    "RateNormal": "0.4075",
+    "RateHard": "0.2774",
+    "RewardCoefficient": "0.9548"
+  },
+  {
+    "Value": 472,
+    "RateNormal": "0.4073",
+    "RateHard": "0.278",
+    "RewardCoefficient": "0.956"
+  },
+  {
+    "Value": 473,
+    "RateNormal": "0.4071",
+    "RateHard": "0.2786",
+    "RewardCoefficient": "0.9572"
+  },
+  {
+    "Value": 474,
+    "RateNormal": "0.407",
+    "RateHard": "0.2792",
+    "RewardCoefficient": "0.9584"
+  },
+  {
+    "Value": 475,
+    "RateNormal": "0.4068",
+    "RateHard": "0.2798",
+    "RewardCoefficient": "0.9596"
+  },
+  {
+    "Value": 476,
+    "RateNormal": "0.4065",
+    "RateHard": "0.2804",
+    "RewardCoefficient": "0.9608"
+  },
+  {
+    "Value": 477,
+    "RateNormal": "0.4063",
+    "RateHard": "0.281",
+    "RewardCoefficient": "0.9621"
+  },
+  {
+    "Value": 478,
+    "RateNormal": "0.4061",
+    "RateHard": "0.2816",
+    "RewardCoefficient": "0.9633"
+  },
+  {
+    "Value": 479,
+    "RateNormal": "0.4059",
+    "RateHard": "0.2822",
+    "RewardCoefficient": "0.9645"
+  },
+  {
+    "Value": 480,
+    "RateNormal": "0.4057",
+    "RateHard": "0.2828",
+    "RewardCoefficient": "0.9657"
+  },
+  {
+    "Value": 481,
+    "RateNormal": "0.4055",
+    "RateHard": "0.2834",
+    "RewardCoefficient": "0.9669"
+  },
+  {
+    "Value": 482,
+    "RateNormal": "0.4053",
+    "RateHard": "0.284",
+    "RewardCoefficient": "0.9681"
+  },
+  {
+    "Value": 483,
+    "RateNormal": "0.4051",
+    "RateHard": "0.2847",
+    "RewardCoefficient": "0.9693"
+  },
+  {
+    "Value": 484,
+    "RateNormal": "0.4049",
+    "RateHard": "0.2853",
+    "RewardCoefficient": "0.9705"
+  },
+  {
+    "Value": 485,
+    "RateNormal": "0.4047",
+    "RateHard": "0.2859",
+    "RewardCoefficient": "0.9717"
+  },
+  {
+    "Value": 486,
+    "RateNormal": "0.4045",
+    "RateHard": "0.2865",
+    "RewardCoefficient": "0.9729"
+  },
+  {
+    "Value": 487,
+    "RateNormal": "0.4043",
+    "RateHard": "0.2871",
+    "RewardCoefficient": "0.9741"
+  },
+  {
+    "Value": 488,
+    "RateNormal": "0.4041",
+    "RateHard": "0.2877",
+    "RewardCoefficient": "0.9753"
+  },
+  {
+    "Value": 489,
+    "RateNormal": "0.4039",
+    "RateHard": "0.2883",
+    "RewardCoefficient": "0.9765"
+  },
+  {
+    "Value": 490,
+    "RateNormal": "0.4037",
+    "RateHard": "0.2889",
+    "RewardCoefficient": "0.9777"
+  },
+  {
+    "Value": 491,
+    "RateNormal": "0.4035",
+    "RateHard": "0.2895",
+    "RewardCoefficient": "0.9789"
+  },
+  {
+    "Value": 492,
+    "RateNormal": "0.4033",
+    "RateHard": "0.29",
+    "RewardCoefficient": "0.9801"
+  },
+  {
+    "Value": 493,
+    "RateNormal": "0.4031",
+    "RateHard": "0.2906",
+    "RewardCoefficient": "0.9813"
+  },
+  {
+    "Value": 494,
+    "RateNormal": "0.4029",
+    "RateHard": "0.2912",
+    "RewardCoefficient": "0.9825"
+  },
+  {
+    "Value": 495,
+    "RateNormal": "0.4027",
+    "RateHard": "0.2918",
+    "RewardCoefficient": "0.9837"
+  },
+  {
+    "Value": 496,
+    "RateNormal": "0.4025",
+    "RateHard": "0.2924",
+    "RewardCoefficient": "0.9849"
+  },
+  {
+    "Value": 497,
+    "RateNormal": "0.4023",
+    "RateHard": "0.293",
+    "RewardCoefficient": "0.9861"
+  },
+  {
+    "Value": 498,
+    "RateNormal": "0.4021",
+    "RateHard": "0.2936",
+    "RewardCoefficient": "0.9873"
+  },
+  {
+    "Value": 499,
+    "RateNormal": "0.4019",
+    "RateHard": "0.2942",
+    "RewardCoefficient": "0.9884"
+  },
+  {
+    "Value": 500,
+    "RateNormal": "0.4018",
+    "RateHard": "0.2948",
+    "RewardCoefficient": "0.9896"
+  },
+  {
+    "Value": 501,
+    "RateNormal": "0.4016",
+    "RateHard": "0.2954",
+    "RewardCoefficient": "0.9908"
+  },
+  {
+    "Value": 502,
+    "RateNormal": "0.4013",
+    "RateHard": "0.296",
+    "RewardCoefficient": "0.992"
+  },
+  {
+    "Value": 503,
+    "RateNormal": "0.4011",
+    "RateHard": "0.2966",
+    "RewardCoefficient": "0.9932"
+  },
+  {
+    "Value": 504,
+    "RateNormal": "0.4009",
+    "RateHard": "0.2972",
+    "RewardCoefficient": "0.9944"
+  },
+  {
+    "Value": 505,
+    "RateNormal": "0.4007",
+    "RateHard": "0.2978",
+    "RewardCoefficient": "0.9956"
+  },
+  {
+    "Value": 506,
+    "RateNormal": "0.4005",
+    "RateHard": "0.2984",
+    "RewardCoefficient": "0.9967"
+  },
+  {
+    "Value": 507,
+    "RateNormal": "0.4003",
+    "RateHard": "0.299",
+    "RewardCoefficient": "0.9979"
+  },
+  {
+    "Value": 508,
+    "RateNormal": "0.4001",
+    "RateHard": "0.2996",
+    "RewardCoefficient": "0.9991"
+  },
+  {
+    "Value": 509,
+    "RateNormal": "0.4",
+    "RateHard": "0.3001",
+    "RewardCoefficient": "1.0003"
+  },
+  {
+    "Value": 510,
+    "RateNormal": "0.4",
+    "RateHard": "0.3003",
+    "RewardCoefficient": "1.0015"
+  },
+  {
+    "Value": 511,
+    "RateNormal": "0.4",
+    "RateHard": "0.3005",
+    "RewardCoefficient": "1.0026"
+  },
+  {
+    "Value": 512,
+    "RateNormal": "0.4",
+    "RateHard": "0.3008",
+    "RewardCoefficient": "1.0038"
+  },
+  {
+    "Value": 513,
+    "RateNormal": "0.4",
+    "RateHard": "0.301",
+    "RewardCoefficient": "1.005"
+  },
+  {
+    "Value": 514,
+    "RateNormal": "0.4",
+    "RateHard": "0.3012",
+    "RewardCoefficient": "1.0062"
+  },
+  {
+    "Value": 515,
+    "RateNormal": "0.4",
+    "RateHard": "0.3015",
+    "RewardCoefficient": "1.0073"
+  },
+  {
+    "Value": 516,
+    "RateNormal": "0.4",
+    "RateHard": "0.3017",
+    "RewardCoefficient": "1.0085"
+  },
+  {
+    "Value": 517,
+    "RateNormal": "0.4",
+    "RateHard": "0.3019",
+    "RewardCoefficient": "1.0097"
+  },
+  {
+    "Value": 518,
+    "RateNormal": "0.4",
+    "RateHard": "0.3022",
+    "RewardCoefficient": "1.0109"
+  },
+  {
+    "Value": 519,
+    "RateNormal": "0.4",
+    "RateHard": "0.3024",
+    "RewardCoefficient": "1.012"
+  },
+  {
+    "Value": 520,
+    "RateNormal": "0.4",
+    "RateHard": "0.3026",
+    "RewardCoefficient": "1.0132"
+  },
+  {
+    "Value": 521,
+    "RateNormal": "0.4",
+    "RateHard": "0.3029",
+    "RewardCoefficient": "1.0144"
+  },
+  {
+    "Value": 522,
+    "RateNormal": "0.4",
+    "RateHard": "0.3031",
+    "RewardCoefficient": "1.0155"
+  },
+  {
+    "Value": 523,
+    "RateNormal": "0.4",
+    "RateHard": "0.3033",
+    "RewardCoefficient": "1.0167"
+  },
+  {
+    "Value": 524,
+    "RateNormal": "0.4",
+    "RateHard": "0.3036",
+    "RewardCoefficient": "1.0179"
+  },
+  {
+    "Value": 525,
+    "RateNormal": "0.4",
+    "RateHard": "0.3038",
+    "RewardCoefficient": "1.019"
+  },
+  {
+    "Value": 526,
+    "RateNormal": "0.4",
+    "RateHard": "0.304",
+    "RewardCoefficient": "1.0202"
+  },
+  {
+    "Value": 527,
+    "RateNormal": "0.4",
+    "RateHard": "0.3043",
+    "RewardCoefficient": "1.0214"
+  },
+  {
+    "Value": 528,
+    "RateNormal": "0.4",
+    "RateHard": "0.3045",
+    "RewardCoefficient": "1.0225"
+  },
+  {
+    "Value": 529,
+    "RateNormal": "0.4",
+    "RateHard": "0.3047",
+    "RewardCoefficient": "1.0237"
+  },
+  {
+    "Value": 530,
+    "RateNormal": "0.4",
+    "RateHard": "0.305",
+    "RewardCoefficient": "1.0248"
+  },
+  {
+    "Value": 531,
+    "RateNormal": "0.4",
+    "RateHard": "0.3052",
+    "RewardCoefficient": "1.026"
+  },
+  {
+    "Value": 532,
+    "RateNormal": "0.4",
+    "RateHard": "0.3054",
+    "RewardCoefficient": "1.0272"
+  },
+  {
+    "Value": 533,
+    "RateNormal": "0.4",
+    "RateHard": "0.3057",
+    "RewardCoefficient": "1.0283"
+  },
+  {
+    "Value": 534,
+    "RateNormal": "0.4",
+    "RateHard": "0.3059",
+    "RewardCoefficient": "1.0295"
+  },
+  {
+    "Value": 535,
+    "RateNormal": "0.4",
+    "RateHard": "0.3061",
+    "RewardCoefficient": "1.0306"
+  },
+  {
+    "Value": 536,
+    "RateNormal": "0.4",
+    "RateHard": "0.3064",
+    "RewardCoefficient": "1.0318"
+  },
+  {
+    "Value": 537,
+    "RateNormal": "0.4",
+    "RateHard": "0.3066",
+    "RewardCoefficient": "1.0329"
+  },
+  {
+    "Value": 538,
+    "RateNormal": "0.4",
+    "RateHard": "0.3068",
+    "RewardCoefficient": "1.0341"
+  },
+  {
+    "Value": 539,
+    "RateNormal": "0.4",
+    "RateHard": "0.307",
+    "RewardCoefficient": "1.0352"
+  },
+  {
+    "Value": 540,
+    "RateNormal": "0.4",
+    "RateHard": "0.3073",
+    "RewardCoefficient": "1.0364"
+  },
+  {
+    "Value": 541,
+    "RateNormal": "0.4",
+    "RateHard": "0.3075",
+    "RewardCoefficient": "1.0376"
+  },
+  {
+    "Value": 542,
+    "RateNormal": "0.4",
+    "RateHard": "0.3077",
+    "RewardCoefficient": "1.0387"
+  },
+  {
+    "Value": 543,
+    "RateNormal": "0.4",
+    "RateHard": "0.308",
+    "RewardCoefficient": "1.0399"
+  },
+  {
+    "Value": 544,
+    "RateNormal": "0.4",
+    "RateHard": "0.3082",
+    "RewardCoefficient": "1.041"
+  },
+  {
+    "Value": 545,
+    "RateNormal": "0.4",
+    "RateHard": "0.3084",
+    "RewardCoefficient": "1.0421"
+  },
+  {
+    "Value": 546,
+    "RateNormal": "0.4",
+    "RateHard": "0.3087",
+    "RewardCoefficient": "1.0433"
+  },
+  {
+    "Value": 547,
+    "RateNormal": "0.4",
+    "RateHard": "0.3089",
+    "RewardCoefficient": "1.0444"
+  },
+  {
+    "Value": 548,
+    "RateNormal": "0.4",
+    "RateHard": "0.3091",
+    "RewardCoefficient": "1.0456"
+  },
+  {
+    "Value": 549,
+    "RateNormal": "0.4",
+    "RateHard": "0.3093",
+    "RewardCoefficient": "1.0467"
+  },
+  {
+    "Value": 550,
+    "RateNormal": "0.4",
+    "RateHard": "0.3096",
+    "RewardCoefficient": "1.0479"
+  },
+  {
+    "Value": 551,
+    "RateNormal": "0.4",
+    "RateHard": "0.3098",
+    "RewardCoefficient": "1.049"
+  },
+  {
+    "Value": 552,
+    "RateNormal": "0.4",
+    "RateHard": "0.31",
+    "RewardCoefficient": "1.0502"
+  },
+  {
+    "Value": 553,
+    "RateNormal": "0.4",
+    "RateHard": "0.3103",
+    "RewardCoefficient": "1.0513"
+  },
+  {
+    "Value": 554,
+    "RateNormal": "0.4",
+    "RateHard": "0.3105",
+    "RewardCoefficient": "1.0524"
+  },
+  {
+    "Value": 555,
+    "RateNormal": "0.4",
+    "RateHard": "0.3107",
+    "RewardCoefficient": "1.0536"
+  },
+  {
+    "Value": 556,
+    "RateNormal": "0.4",
+    "RateHard": "0.3109",
+    "RewardCoefficient": "1.0547"
+  },
+  {
+    "Value": 557,
+    "RateNormal": "0.4",
+    "RateHard": "0.3112",
+    "RewardCoefficient": "1.0559"
+  },
+  {
+    "Value": 558,
+    "RateNormal": "0.4",
+    "RateHard": "0.3114",
+    "RewardCoefficient": "1.057"
+  },
+  {
+    "Value": 559,
+    "RateNormal": "0.4",
+    "RateHard": "0.3116",
+    "RewardCoefficient": "1.0581"
+  },
+  {
+    "Value": 560,
+    "RateNormal": "0.4",
+    "RateHard": "0.3119",
+    "RewardCoefficient": "1.0593"
+  },
+  {
+    "Value": 561,
+    "RateNormal": "0.4",
+    "RateHard": "0.3121",
+    "RewardCoefficient": "1.0604"
+  },
+  {
+    "Value": 562,
+    "RateNormal": "0.4",
+    "RateHard": "0.3123",
+    "RewardCoefficient": "1.0615"
+  },
+  {
+    "Value": 563,
+    "RateNormal": "0.4",
+    "RateHard": "0.3125",
+    "RewardCoefficient": "1.0627"
+  },
+  {
+    "Value": 564,
+    "RateNormal": "0.4",
+    "RateHard": "0.3128",
+    "RewardCoefficient": "1.0638"
+  },
+  {
+    "Value": 565,
+    "RateNormal": "0.4",
+    "RateHard": "0.313",
+    "RewardCoefficient": "1.0649"
+  },
+  {
+    "Value": 566,
+    "RateNormal": "0.4",
+    "RateHard": "0.3132",
+    "RewardCoefficient": "1.0661"
+  },
+  {
+    "Value": 567,
+    "RateNormal": "0.4",
+    "RateHard": "0.3134",
+    "RewardCoefficient": "1.0672"
+  },
+  {
+    "Value": 568,
+    "RateNormal": "0.4",
+    "RateHard": "0.3137",
+    "RewardCoefficient": "1.0683"
+  },
+  {
+    "Value": 569,
+    "RateNormal": "0.4",
+    "RateHard": "0.3139",
+    "RewardCoefficient": "1.0694"
+  },
+  {
+    "Value": 570,
+    "RateNormal": "0.4",
+    "RateHard": "0.3141",
+    "RewardCoefficient": "1.0706"
+  },
+  {
+    "Value": 571,
+    "RateNormal": "0.4",
+    "RateHard": "0.3143",
+    "RewardCoefficient": "1.0717"
+  },
+  {
+    "Value": 572,
+    "RateNormal": "0.4",
+    "RateHard": "0.3146",
+    "RewardCoefficient": "1.0728"
+  },
+  {
+    "Value": 573,
+    "RateNormal": "0.4",
+    "RateHard": "0.3148",
+    "RewardCoefficient": "1.0739"
+  },
+  {
+    "Value": 574,
+    "RateNormal": "0.4",
+    "RateHard": "0.315",
+    "RewardCoefficient": "1.0751"
+  },
+  {
+    "Value": 575,
+    "RateNormal": "0.4",
+    "RateHard": "0.3152",
+    "RewardCoefficient": "1.0762"
+  },
+  {
+    "Value": 576,
+    "RateNormal": "0.4",
+    "RateHard": "0.3155",
+    "RewardCoefficient": "1.0773"
+  },
+  {
+    "Value": 577,
+    "RateNormal": "0.4",
+    "RateHard": "0.3157",
+    "RewardCoefficient": "1.0784"
+  },
+  {
+    "Value": 578,
+    "RateNormal": "0.4",
+    "RateHard": "0.3159",
+    "RewardCoefficient": "1.0796"
+  },
+  {
+    "Value": 579,
+    "RateNormal": "0.4",
+    "RateHard": "0.3161",
+    "RewardCoefficient": "1.0807"
+  },
+  {
+    "Value": 580,
+    "RateNormal": "0.4",
+    "RateHard": "0.3164",
+    "RewardCoefficient": "1.0818"
+  },
+  {
+    "Value": 581,
+    "RateNormal": "0.4",
+    "RateHard": "0.3166",
+    "RewardCoefficient": "1.0829"
+  },
+  {
+    "Value": 582,
+    "RateNormal": "0.4",
+    "RateHard": "0.3168",
+    "RewardCoefficient": "1.084"
+  },
+  {
+    "Value": 583,
+    "RateNormal": "0.4",
+    "RateHard": "0.317",
+    "RewardCoefficient": "1.0852"
+  },
+  {
+    "Value": 584,
+    "RateNormal": "0.4",
+    "RateHard": "0.3173",
+    "RewardCoefficient": "1.0863"
+  },
+  {
+    "Value": 585,
+    "RateNormal": "0.4",
+    "RateHard": "0.3175",
+    "RewardCoefficient": "1.0874"
+  },
+  {
+    "Value": 586,
+    "RateNormal": "0.4",
+    "RateHard": "0.3177",
+    "RewardCoefficient": "1.0885"
+  },
+  {
+    "Value": 587,
+    "RateNormal": "0.4",
+    "RateHard": "0.3179",
+    "RewardCoefficient": "1.0896"
+  },
+  {
+    "Value": 588,
+    "RateNormal": "0.4",
+    "RateHard": "0.3181",
+    "RewardCoefficient": "1.0907"
+  },
+  {
+    "Value": 589,
+    "RateNormal": "0.4",
+    "RateHard": "0.3184",
+    "RewardCoefficient": "1.0918"
+  },
+  {
+    "Value": 590,
+    "RateNormal": "0.4",
+    "RateHard": "0.3186",
+    "RewardCoefficient": "1.093"
+  },
+  {
+    "Value": 591,
+    "RateNormal": "0.4",
+    "RateHard": "0.3188",
+    "RewardCoefficient": "1.0941"
+  },
+  {
+    "Value": 592,
+    "RateNormal": "0.4",
+    "RateHard": "0.319",
+    "RewardCoefficient": "1.0952"
+  },
+  {
+    "Value": 593,
+    "RateNormal": "0.4",
+    "RateHard": "0.3193",
+    "RewardCoefficient": "1.0963"
+  },
+  {
+    "Value": 594,
+    "RateNormal": "0.4",
+    "RateHard": "0.3195",
+    "RewardCoefficient": "1.0974"
+  },
+  {
+    "Value": 595,
+    "RateNormal": "0.4",
+    "RateHard": "0.3197",
+    "RewardCoefficient": "1.0985"
+  },
+  {
+    "Value": 596,
+    "RateNormal": "0.4",
+    "RateHard": "0.3199",
+    "RewardCoefficient": "1.0996"
+  },
+  {
+    "Value": 597,
+    "RateNormal": "0.4",
+    "RateHard": "0.3201",
+    "RewardCoefficient": "1.1007"
+  },
+  {
+    "Value": 598,
+    "RateNormal": "0.4",
+    "RateHard": "0.3204",
+    "RewardCoefficient": "1.1018"
+  },
+  {
+    "Value": 599,
+    "RateNormal": "0.4",
+    "RateHard": "0.3206",
+    "RewardCoefficient": "1.1029"
+  },
+  {
+    "Value": 600,
+    "RateNormal": "0.4",
+    "RateHard": "0.3208",
+    "RewardCoefficient": "1.104"
+  },
+  {
+    "Value": 601,
+    "RateNormal": "0.4",
+    "RateHard": "0.321",
+    "RewardCoefficient": "1.1051"
+  },
+  {
+    "Value": 602,
+    "RateNormal": "0.4",
+    "RateHard": "0.3212",
+    "RewardCoefficient": "1.1062"
+  },
+  {
+    "Value": 603,
+    "RateNormal": "0.4",
+    "RateHard": "0.3215",
+    "RewardCoefficient": "1.1073"
+  },
+  {
+    "Value": 604,
+    "RateNormal": "0.4",
+    "RateHard": "0.3217",
+    "RewardCoefficient": "1.1084"
+  },
+  {
+    "Value": 605,
+    "RateNormal": "0.4",
+    "RateHard": "0.3219",
+    "RewardCoefficient": "1.1095"
+  },
+  {
+    "Value": 606,
+    "RateNormal": "0.4",
+    "RateHard": "0.3221",
+    "RewardCoefficient": "1.1106"
+  },
+  {
+    "Value": 607,
+    "RateNormal": "0.4",
+    "RateHard": "0.3223",
+    "RewardCoefficient": "1.1117"
+  },
+  {
+    "Value": 608,
+    "RateNormal": "0.4",
+    "RateHard": "0.3226",
+    "RewardCoefficient": "1.1128"
+  },
+  {
+    "Value": 609,
+    "RateNormal": "0.4",
+    "RateHard": "0.3228",
+    "RewardCoefficient": "1.1139"
+  },
+  {
+    "Value": 610,
+    "RateNormal": "0.4",
+    "RateHard": "0.323",
+    "RewardCoefficient": "1.115"
+  },
+  {
+    "Value": 611,
+    "RateNormal": "0.4",
+    "RateHard": "0.3232",
+    "RewardCoefficient": "1.1161"
+  },
+  {
+    "Value": 612,
+    "RateNormal": "0.4",
+    "RateHard": "0.3234",
+    "RewardCoefficient": "1.1172"
+  },
+  {
+    "Value": 613,
+    "RateNormal": "0.4",
+    "RateHard": "0.3237",
+    "RewardCoefficient": "1.1183"
+  },
+  {
+    "Value": 614,
+    "RateNormal": "0.4",
+    "RateHard": "0.3239",
+    "RewardCoefficient": "1.1194"
+  },
+  {
+    "Value": 615,
+    "RateNormal": "0.4",
+    "RateHard": "0.3241",
+    "RewardCoefficient": "1.1205"
+  },
+  {
+    "Value": 616,
+    "RateNormal": "0.4",
+    "RateHard": "0.3243",
+    "RewardCoefficient": "1.1216"
+  },
+  {
+    "Value": 617,
+    "RateNormal": "0.4",
+    "RateHard": "0.3245",
+    "RewardCoefficient": "1.1227"
+  },
+  {
+    "Value": 618,
+    "RateNormal": "0.4",
+    "RateHard": "0.3248",
+    "RewardCoefficient": "1.1238"
+  },
+  {
+    "Value": 619,
+    "RateNormal": "0.4",
+    "RateHard": "0.325",
+    "RewardCoefficient": "1.1249"
+  },
+  {
+    "Value": 620,
+    "RateNormal": "0.4",
+    "RateHard": "0.3252",
+    "RewardCoefficient": "1.126"
+  },
+  {
+    "Value": 621,
+    "RateNormal": "0.4",
+    "RateHard": "0.3254",
+    "RewardCoefficient": "1.1271"
+  },
+  {
+    "Value": 622,
+    "RateNormal": "0.4",
+    "RateHard": "0.3256",
+    "RewardCoefficient": "1.1281"
+  },
+  {
+    "Value": 623,
+    "RateNormal": "0.4",
+    "RateHard": "0.3258",
+    "RewardCoefficient": "1.1292"
+  },
+  {
+    "Value": 624,
+    "RateNormal": "0.4",
+    "RateHard": "0.3261",
+    "RewardCoefficient": "1.1303"
+  },
+  {
+    "Value": 625,
+    "RateNormal": "0.4",
+    "RateHard": "0.3263",
+    "RewardCoefficient": "1.1314"
+  },
+  {
+    "Value": 626,
+    "RateNormal": "0.4",
+    "RateHard": "0.3265",
+    "RewardCoefficient": "1.1325"
+  },
+  {
+    "Value": 627,
+    "RateNormal": "0.4",
+    "RateHard": "0.3267",
+    "RewardCoefficient": "1.1336"
+  },
+  {
+    "Value": 628,
+    "RateNormal": "0.4",
+    "RateHard": "0.3269",
+    "RewardCoefficient": "1.1347"
+  },
+  {
+    "Value": 629,
+    "RateNormal": "0.4",
+    "RateHard": "0.3271",
+    "RewardCoefficient": "1.1357"
+  },
+  {
+    "Value": 630,
+    "RateNormal": "0.4",
+    "RateHard": "0.3274",
+    "RewardCoefficient": "1.1368"
+  },
+  {
+    "Value": 631,
+    "RateNormal": "0.4",
+    "RateHard": "0.3276",
+    "RewardCoefficient": "1.1379"
+  },
+  {
+    "Value": 632,
+    "RateNormal": "0.4",
+    "RateHard": "0.3278",
+    "RewardCoefficient": "1.139"
+  },
+  {
+    "Value": 633,
+    "RateNormal": "0.4",
+    "RateHard": "0.328",
+    "RewardCoefficient": "1.1401"
+  },
+  {
+    "Value": 634,
+    "RateNormal": "0.4",
+    "RateHard": "0.3282",
+    "RewardCoefficient": "1.1412"
+  },
+  {
+    "Value": 635,
+    "RateNormal": "0.4",
+    "RateHard": "0.3284",
+    "RewardCoefficient": "1.1422"
+  },
+  {
+    "Value": 636,
+    "RateNormal": "0.4",
+    "RateHard": "0.3287",
+    "RewardCoefficient": "1.1433"
+  },
+  {
+    "Value": 637,
+    "RateNormal": "0.4",
+    "RateHard": "0.3289",
+    "RewardCoefficient": "1.1444"
+  },
+  {
+    "Value": 638,
+    "RateNormal": "0.4",
+    "RateHard": "0.3291",
+    "RewardCoefficient": "1.1455"
+  },
+  {
+    "Value": 639,
+    "RateNormal": "0.4",
+    "RateHard": "0.3293",
+    "RewardCoefficient": "1.1465"
+  },
+  {
+    "Value": 640,
+    "RateNormal": "0.4",
+    "RateHard": "0.3295",
+    "RewardCoefficient": "1.1476"
+  },
+  {
+    "Value": 641,
+    "RateNormal": "0.4",
+    "RateHard": "0.3297",
+    "RewardCoefficient": "1.1487"
+  },
+  {
+    "Value": 642,
+    "RateNormal": "0.4",
+    "RateHard": "0.33",
+    "RewardCoefficient": "1.1498"
+  },
+  {
+    "Value": 643,
+    "RateNormal": "0.4",
+    "RateHard": "0.3302",
+    "RewardCoefficient": "1.1508"
+  },
+  {
+    "Value": 644,
+    "RateNormal": "0.4",
+    "RateHard": "0.3304",
+    "RewardCoefficient": "1.1519"
+  },
+  {
+    "Value": 645,
+    "RateNormal": "0.4",
+    "RateHard": "0.3306",
+    "RewardCoefficient": "1.153"
+  },
+  {
+    "Value": 646,
+    "RateNormal": "0.4",
+    "RateHard": "0.3308",
+    "RewardCoefficient": "1.1541"
+  },
+  {
+    "Value": 647,
+    "RateNormal": "0.4",
+    "RateHard": "0.331",
+    "RewardCoefficient": "1.1551"
+  },
+  {
+    "Value": 648,
+    "RateNormal": "0.4",
+    "RateHard": "0.3312",
+    "RewardCoefficient": "1.1562"
+  },
+  {
+    "Value": 649,
+    "RateNormal": "0.4",
+    "RateHard": "0.3315",
+    "RewardCoefficient": "1.1573"
+  },
+  {
+    "Value": 650,
+    "RateNormal": "0.4",
+    "RateHard": "0.3317",
+    "RewardCoefficient": "1.1583"
+  },
+  {
+    "Value": 651,
+    "RateNormal": "0.4",
+    "RateHard": "0.3319",
+    "RewardCoefficient": "1.1594"
+  },
+  {
+    "Value": 652,
+    "RateNormal": "0.4",
+    "RateHard": "0.3321",
+    "RewardCoefficient": "1.1605"
+  },
+  {
+    "Value": 653,
+    "RateNormal": "0.4",
+    "RateHard": "0.3323",
+    "RewardCoefficient": "1.1616"
+  },
+  {
+    "Value": 654,
+    "RateNormal": "0.4",
+    "RateHard": "0.3325",
+    "RewardCoefficient": "1.1626"
+  },
+  {
+    "Value": 655,
+    "RateNormal": "0.4",
+    "RateHard": "0.3327",
+    "RewardCoefficient": "1.1637"
+  },
+  {
+    "Value": 656,
+    "RateNormal": "0.4",
+    "RateHard": "0.333",
+    "RewardCoefficient": "1.1648"
+  },
+  {
+    "Value": 657,
+    "RateNormal": "0.4",
+    "RateHard": "0.3332",
+    "RewardCoefficient": "1.1658"
+  },
+  {
+    "Value": 658,
+    "RateNormal": "0.4",
+    "RateHard": "0.3334",
+    "RewardCoefficient": "1.1669"
+  },
+  {
+    "Value": 659,
+    "RateNormal": "0.4",
+    "RateHard": "0.3336",
+    "RewardCoefficient": "1.1679"
+  },
+  {
+    "Value": 660,
+    "RateNormal": "0.4",
+    "RateHard": "0.3338",
+    "RewardCoefficient": "1.169"
+  },
+  {
+    "Value": 661,
+    "RateNormal": "0.4",
+    "RateHard": "0.334",
+    "RewardCoefficient": "1.1701"
+  },
+  {
+    "Value": 662,
+    "RateNormal": "0.4",
+    "RateHard": "0.3342",
+    "RewardCoefficient": "1.1711"
+  },
+  {
+    "Value": 663,
+    "RateNormal": "0.4",
+    "RateHard": "0.3344",
+    "RewardCoefficient": "1.1722"
+  },
+  {
+    "Value": 664,
+    "RateNormal": "0.4",
+    "RateHard": "0.3347",
+    "RewardCoefficient": "1.1733"
+  },
+  {
+    "Value": 665,
+    "RateNormal": "0.4",
+    "RateHard": "0.3349",
+    "RewardCoefficient": "1.1743"
+  },
+  {
+    "Value": 666,
+    "RateNormal": "0.4",
+    "RateHard": "0.3351",
+    "RewardCoefficient": "1.1754"
+  },
+  {
+    "Value": 667,
+    "RateNormal": "0.4",
+    "RateHard": "0.3353",
+    "RewardCoefficient": "1.1764"
+  },
+  {
+    "Value": 668,
+    "RateNormal": "0.4",
+    "RateHard": "0.3355",
+    "RewardCoefficient": "1.1775"
+  },
+  {
+    "Value": 669,
+    "RateNormal": "0.4",
+    "RateHard": "0.3357",
+    "RewardCoefficient": "1.1785"
+  },
+  {
+    "Value": 670,
+    "RateNormal": "0.4",
+    "RateHard": "0.3359",
+    "RewardCoefficient": "1.1796"
+  },
+  {
+    "Value": 671,
+    "RateNormal": "0.4",
+    "RateHard": "0.3361",
+    "RewardCoefficient": "1.1807"
+  },
+  {
+    "Value": 672,
+    "RateNormal": "0.4",
+    "RateHard": "0.3363",
+    "RewardCoefficient": "1.1817"
+  },
+  {
+    "Value": 673,
+    "RateNormal": "0.4",
+    "RateHard": "0.3366",
+    "RewardCoefficient": "1.1828"
+  },
+  {
+    "Value": 674,
+    "RateNormal": "0.4",
+    "RateHard": "0.3368",
+    "RewardCoefficient": "1.1838"
+  },
+  {
+    "Value": 675,
+    "RateNormal": "0.4",
+    "RateHard": "0.337",
+    "RewardCoefficient": "1.1849"
+  },
+  {
+    "Value": 676,
+    "RateNormal": "0.4",
+    "RateHard": "0.3372",
+    "RewardCoefficient": "1.1859"
+  },
+  {
+    "Value": 677,
+    "RateNormal": "0.4",
+    "RateHard": "0.3374",
+    "RewardCoefficient": "1.187"
+  },
+  {
+    "Value": 678,
+    "RateNormal": "0.4",
+    "RateHard": "0.3376",
+    "RewardCoefficient": "1.188"
+  },
+  {
+    "Value": 679,
+    "RateNormal": "0.4",
+    "RateHard": "0.3378",
+    "RewardCoefficient": "1.1891"
+  },
+  {
+    "Value": 680,
+    "RateNormal": "0.4",
+    "RateHard": "0.338",
+    "RewardCoefficient": "1.1901"
+  },
+  {
+    "Value": 681,
+    "RateNormal": "0.4",
+    "RateHard": "0.3382",
+    "RewardCoefficient": "1.1912"
+  },
+  {
+    "Value": 682,
+    "RateNormal": "0.4",
+    "RateHard": "0.3384",
+    "RewardCoefficient": "1.1922"
+  },
+  {
+    "Value": 683,
+    "RateNormal": "0.4",
+    "RateHard": "0.3387",
+    "RewardCoefficient": "1.1933"
+  },
+  {
+    "Value": 684,
+    "RateNormal": "0.4",
+    "RateHard": "0.3389",
+    "RewardCoefficient": "1.1943"
+  },
+  {
+    "Value": 685,
+    "RateNormal": "0.4",
+    "RateHard": "0.3391",
+    "RewardCoefficient": "1.1954"
+  },
+  {
+    "Value": 686,
+    "RateNormal": "0.4",
+    "RateHard": "0.3393",
+    "RewardCoefficient": "1.1964"
+  },
+  {
+    "Value": 687,
+    "RateNormal": "0.4",
+    "RateHard": "0.3395",
+    "RewardCoefficient": "1.1975"
+  },
+  {
+    "Value": 688,
+    "RateNormal": "0.4",
+    "RateHard": "0.3397",
+    "RewardCoefficient": "1.1985"
+  },
+  {
+    "Value": 689,
+    "RateNormal": "0.4",
+    "RateHard": "0.3399",
+    "RewardCoefficient": "1.1996"
+  },
+  {
+    "Value": 690,
+    "RateNormal": "0.4",
+    "RateHard": "0.3401",
+    "RewardCoefficient": "1.2006"
+  },
+  {
+    "Value": 691,
+    "RateNormal": "0.4",
+    "RateHard": "0.3403",
+    "RewardCoefficient": "1.2017"
+  },
+  {
+    "Value": 692,
+    "RateNormal": "0.4",
+    "RateHard": "0.3405",
+    "RewardCoefficient": "1.2027"
+  },
+  {
+    "Value": 693,
+    "RateNormal": "0.4",
+    "RateHard": "0.3407",
+    "RewardCoefficient": "1.2037"
+  },
+  {
+    "Value": 694,
+    "RateNormal": "0.4",
+    "RateHard": "0.341",
+    "RewardCoefficient": "1.2048"
+  },
+  {
+    "Value": 695,
+    "RateNormal": "0.4",
+    "RateHard": "0.3412",
+    "RewardCoefficient": "1.2058"
+  },
+  {
+    "Value": 696,
+    "RateNormal": "0.4",
+    "RateHard": "0.3414",
+    "RewardCoefficient": "1.2069"
+  },
+  {
+    "Value": 697,
+    "RateNormal": "0.4",
+    "RateHard": "0.3416",
+    "RewardCoefficient": "1.2079"
+  },
+  {
+    "Value": 698,
+    "RateNormal": "0.4",
+    "RateHard": "0.3418",
+    "RewardCoefficient": "1.2089"
+  },
+  {
+    "Value": 699,
+    "RateNormal": "0.4",
+    "RateHard": "0.342",
+    "RewardCoefficient": "1.21"
+  },
+  {
+    "Value": 700,
+    "RateNormal": "0.4",
+    "RateHard": "0.3422",
+    "RewardCoefficient": "1.211"
+  },
+  {
+    "Value": 701,
+    "RateNormal": "0.4",
+    "RateHard": "0.3424",
+    "RewardCoefficient": "1.2121"
+  },
+  {
+    "Value": 702,
+    "RateNormal": "0.4",
+    "RateHard": "0.3426",
+    "RewardCoefficient": "1.2131"
+  },
+  {
+    "Value": 703,
+    "RateNormal": "0.4",
+    "RateHard": "0.3428",
+    "RewardCoefficient": "1.2141"
+  },
+  {
+    "Value": 704,
+    "RateNormal": "0.4",
+    "RateHard": "0.343",
+    "RewardCoefficient": "1.2152"
+  },
+  {
+    "Value": 705,
+    "RateNormal": "0.4",
+    "RateHard": "0.3432",
+    "RewardCoefficient": "1.2162"
+  },
+  {
+    "Value": 706,
+    "RateNormal": "0.4",
+    "RateHard": "0.3434",
+    "RewardCoefficient": "1.2172"
+  },
+  {
+    "Value": 707,
+    "RateNormal": "0.4",
+    "RateHard": "0.3437",
+    "RewardCoefficient": "1.2183"
+  },
+  {
+    "Value": 708,
+    "RateNormal": "0.4",
+    "RateHard": "0.3439",
+    "RewardCoefficient": "1.2193"
+  },
+  {
+    "Value": 709,
+    "RateNormal": "0.4",
+    "RateHard": "0.3441",
+    "RewardCoefficient": "1.2203"
+  },
+  {
+    "Value": 710,
+    "RateNormal": "0.4",
+    "RateHard": "0.3443",
+    "RewardCoefficient": "1.2214"
+  },
+  {
+    "Value": 711,
+    "RateNormal": "0.4",
+    "RateHard": "0.3445",
+    "RewardCoefficient": "1.2224"
+  },
+  {
+    "Value": 712,
+    "RateNormal": "0.4",
+    "RateHard": "0.3447",
+    "RewardCoefficient": "1.2234"
+  },
+  {
+    "Value": 713,
+    "RateNormal": "0.4",
+    "RateHard": "0.3449",
+    "RewardCoefficient": "1.2245"
+  },
+  {
+    "Value": 714,
+    "RateNormal": "0.4",
+    "RateHard": "0.3451",
+    "RewardCoefficient": "1.2255"
+  },
+  {
+    "Value": 715,
+    "RateNormal": "0.4",
+    "RateHard": "0.3453",
+    "RewardCoefficient": "1.2265"
+  },
+  {
+    "Value": 716,
+    "RateNormal": "0.4",
+    "RateHard": "0.3455",
+    "RewardCoefficient": "1.2275"
+  },
+  {
+    "Value": 717,
+    "RateNormal": "0.4",
+    "RateHard": "0.3457",
+    "RewardCoefficient": "1.2286"
+  },
+  {
+    "Value": 718,
+    "RateNormal": "0.4",
+    "RateHard": "0.3459",
+    "RewardCoefficient": "1.2296"
+  },
+  {
+    "Value": 719,
+    "RateNormal": "0.4",
+    "RateHard": "0.3461",
+    "RewardCoefficient": "1.2306"
+  },
+  {
+    "Value": 720,
+    "RateNormal": "0.4",
+    "RateHard": "0.3463",
+    "RewardCoefficient": "1.2317"
+  },
+  {
+    "Value": 721,
+    "RateNormal": "0.4",
+    "RateHard": "0.3465",
+    "RewardCoefficient": "1.2327"
+  },
+  {
+    "Value": 722,
+    "RateNormal": "0.4",
+    "RateHard": "0.3467",
+    "RewardCoefficient": "1.2337"
+  },
+  {
+    "Value": 723,
+    "RateNormal": "0.4",
+    "RateHard": "0.3469",
+    "RewardCoefficient": "1.2347"
+  },
+  {
+    "Value": 724,
+    "RateNormal": "0.4",
+    "RateHard": "0.3472",
+    "RewardCoefficient": "1.2358"
+  },
+  {
+    "Value": 725,
+    "RateNormal": "0.4",
+    "RateHard": "0.3474",
+    "RewardCoefficient": "1.2368"
+  },
+  {
+    "Value": 726,
+    "RateNormal": "0.4",
+    "RateHard": "0.3476",
+    "RewardCoefficient": "1.2378"
+  },
+  {
+    "Value": 727,
+    "RateNormal": "0.4",
+    "RateHard": "0.3478",
+    "RewardCoefficient": "1.2388"
+  },
+  {
+    "Value": 728,
+    "RateNormal": "0.4",
+    "RateHard": "0.348",
+    "RewardCoefficient": "1.2399"
+  },
+  {
+    "Value": 729,
+    "RateNormal": "0.4",
+    "RateHard": "0.3482",
+    "RewardCoefficient": "1.2409"
+  },
+  {
+    "Value": 730,
+    "RateNormal": "0.4",
+    "RateHard": "0.3484",
+    "RewardCoefficient": "1.2419"
+  },
+  {
+    "Value": 731,
+    "RateNormal": "0.4",
+    "RateHard": "0.3486",
+    "RewardCoefficient": "1.2429"
+  },
+  {
+    "Value": 732,
+    "RateNormal": "0.4",
+    "RateHard": "0.3488",
+    "RewardCoefficient": "1.2439"
+  },
+  {
+    "Value": 733,
+    "RateNormal": "0.4",
+    "RateHard": "0.349",
+    "RewardCoefficient": "1.245"
+  },
+  {
+    "Value": 734,
+    "RateNormal": "0.4",
+    "RateHard": "0.3492",
+    "RewardCoefficient": "1.246"
+  },
+  {
+    "Value": 735,
+    "RateNormal": "0.4",
+    "RateHard": "0.3494",
+    "RewardCoefficient": "1.247"
+  },
+  {
+    "Value": 736,
+    "RateNormal": "0.4",
+    "RateHard": "0.3496",
+    "RewardCoefficient": "1.248"
+  },
+  {
+    "Value": 737,
+    "RateNormal": "0.4",
+    "RateHard": "0.3498",
+    "RewardCoefficient": "1.249"
+  },
+  {
+    "Value": 738,
+    "RateNormal": "0.4",
+    "RateHard": "0.35",
+    "RewardCoefficient": "1.25"
+  },
+  {
+    "Value": 739,
+    "RateNormal": "0.4",
+    "RateHard": "0.3502",
+    "RewardCoefficient": "1.2511"
+  },
+  {
+    "Value": 740,
+    "RateNormal": "0.4",
+    "RateHard": "0.3504",
+    "RewardCoefficient": "1.2521"
+  },
+  {
+    "Value": 741,
+    "RateNormal": "0.4",
+    "RateHard": "0.3506",
+    "RewardCoefficient": "1.2531"
+  },
+  {
+    "Value": 742,
+    "RateNormal": "0.4",
+    "RateHard": "0.3508",
+    "RewardCoefficient": "1.2541"
+  },
+  {
+    "Value": 743,
+    "RateNormal": "0.4",
+    "RateHard": "0.351",
+    "RewardCoefficient": "1.2551"
+  },
+  {
+    "Value": 744,
+    "RateNormal": "0.4",
+    "RateHard": "0.3512",
+    "RewardCoefficient": "1.2561"
+  },
+  {
+    "Value": 745,
+    "RateNormal": "0.4",
+    "RateHard": "0.3514",
+    "RewardCoefficient": "1.2571"
+  },
+  {
+    "Value": 746,
+    "RateNormal": "0.4",
+    "RateHard": "0.3516",
+    "RewardCoefficient": "1.2582"
+  },
+  {
+    "Value": 747,
+    "RateNormal": "0.4",
+    "RateHard": "0.3518",
+    "RewardCoefficient": "1.2592"
+  },
+  {
+    "Value": 748,
+    "RateNormal": "0.4",
+    "RateHard": "0.352",
+    "RewardCoefficient": "1.2602"
+  },
+  {
+    "Value": 749,
+    "RateNormal": "0.4",
+    "RateHard": "0.3522",
+    "RewardCoefficient": "1.2612"
+  },
+  {
+    "Value": 750,
+    "RateNormal": "0.4",
+    "RateHard": "0.3524",
+    "RewardCoefficient": "1.2622"
+  },
+  {
+    "Value": 751,
+    "RateNormal": "0.4",
+    "RateHard": "0.3526",
+    "RewardCoefficient": "1.2632"
+  },
+  {
+    "Value": 752,
+    "RateNormal": "0.4",
+    "RateHard": "0.3528",
+    "RewardCoefficient": "1.2642"
+  },
+  {
+    "Value": 753,
+    "RateNormal": "0.4",
+    "RateHard": "0.353",
+    "RewardCoefficient": "1.2652"
+  },
+  {
+    "Value": 754,
+    "RateNormal": "0.4",
+    "RateHard": "0.3532",
+    "RewardCoefficient": "1.2662"
+  },
+  {
+    "Value": 755,
+    "RateNormal": "0.4",
+    "RateHard": "0.3534",
+    "RewardCoefficient": "1.2672"
+  },
+  {
+    "Value": 756,
+    "RateNormal": "0.4",
+    "RateHard": "0.3536",
+    "RewardCoefficient": "1.2682"
+  },
+  {
+    "Value": 757,
+    "RateNormal": "0.4",
+    "RateHard": "0.3539",
+    "RewardCoefficient": "1.2693"
+  },
+  {
+    "Value": 758,
+    "RateNormal": "0.4",
+    "RateHard": "0.3541",
+    "RewardCoefficient": "1.2703"
+  },
+  {
+    "Value": 759,
+    "RateNormal": "0.4",
+    "RateHard": "0.3543",
+    "RewardCoefficient": "1.2713"
+  },
+  {
+    "Value": 760,
+    "RateNormal": "0.4",
+    "RateHard": "0.3545",
+    "RewardCoefficient": "1.2723"
+  },
+  {
+    "Value": 761,
+    "RateNormal": "0.4",
+    "RateHard": "0.3547",
+    "RewardCoefficient": "1.2733"
+  },
+  {
+    "Value": 762,
+    "RateNormal": "0.4",
+    "RateHard": "0.3549",
+    "RewardCoefficient": "1.2743"
+  },
+  {
+    "Value": 763,
+    "RateNormal": "0.4",
+    "RateHard": "0.3551",
+    "RewardCoefficient": "1.2753"
+  },
+  {
+    "Value": 764,
+    "RateNormal": "0.4",
+    "RateHard": "0.3553",
+    "RewardCoefficient": "1.2763"
+  },
+  {
+    "Value": 765,
+    "RateNormal": "0.4",
+    "RateHard": "0.3555",
+    "RewardCoefficient": "1.2773"
+  },
+  {
+    "Value": 766,
+    "RateNormal": "0.4",
+    "RateHard": "0.3557",
+    "RewardCoefficient": "1.2783"
+  },
+  {
+    "Value": 767,
+    "RateNormal": "0.4",
+    "RateHard": "0.3559",
+    "RewardCoefficient": "1.2793"
+  },
+  {
+    "Value": 768,
+    "RateNormal": "0.4",
+    "RateHard": "0.3561",
+    "RewardCoefficient": "1.2803"
+  },
+  {
+    "Value": 769,
+    "RateNormal": "0.4",
+    "RateHard": "0.3563",
+    "RewardCoefficient": "1.2813"
+  },
+  {
+    "Value": 770,
+    "RateNormal": "0.4",
+    "RateHard": "0.3565",
+    "RewardCoefficient": "1.2823"
+  },
+  {
+    "Value": 771,
+    "RateNormal": "0.4",
+    "RateHard": "0.3567",
+    "RewardCoefficient": "1.2833"
+  },
+  {
+    "Value": 772,
+    "RateNormal": "0.4",
+    "RateHard": "0.3569",
+    "RewardCoefficient": "1.2843"
+  },
+  {
+    "Value": 773,
+    "RateNormal": "0.4",
+    "RateHard": "0.3571",
+    "RewardCoefficient": "1.2853"
+  },
+  {
+    "Value": 774,
+    "RateNormal": "0.4",
+    "RateHard": "0.3573",
+    "RewardCoefficient": "1.2863"
+  },
+  {
+    "Value": 775,
+    "RateNormal": "0.4",
+    "RateHard": "0.3575",
+    "RewardCoefficient": "1.2873"
+  },
+  {
+    "Value": 776,
+    "RateNormal": "0.4",
+    "RateHard": "0.3577",
+    "RewardCoefficient": "1.2883"
+  },
+  {
+    "Value": 777,
+    "RateNormal": "0.4",
+    "RateHard": "0.3579",
+    "RewardCoefficient": "1.2893"
+  },
+  {
+    "Value": 778,
+    "RateNormal": "0.4",
+    "RateHard": "0.3581",
+    "RewardCoefficient": "1.2903"
+  },
+  {
+    "Value": 779,
+    "RateNormal": "0.4",
+    "RateHard": "0.3583",
+    "RewardCoefficient": "1.2913"
+  },
+  {
+    "Value": 780,
+    "RateNormal": "0.4",
+    "RateHard": "0.3585",
+    "RewardCoefficient": "1.2923"
+  },
+  {
+    "Value": 781,
+    "RateNormal": "0.4",
+    "RateHard": "0.3586",
+    "RewardCoefficient": "1.2932"
+  },
+  {
+    "Value": 782,
+    "RateNormal": "0.4",
+    "RateHard": "0.3588",
+    "RewardCoefficient": "1.2942"
+  },
+  {
+    "Value": 783,
+    "RateNormal": "0.4",
+    "RateHard": "0.359",
+    "RewardCoefficient": "1.2952"
+  },
+  {
+    "Value": 784,
+    "RateNormal": "0.4",
+    "RateHard": "0.3592",
+    "RewardCoefficient": "1.2962"
+  },
+  {
+    "Value": 785,
+    "RateNormal": "0.4",
+    "RateHard": "0.3594",
+    "RewardCoefficient": "1.2972"
+  },
+  {
+    "Value": 786,
+    "RateNormal": "0.4",
+    "RateHard": "0.3596",
+    "RewardCoefficient": "1.2982"
+  },
+  {
+    "Value": 787,
+    "RateNormal": "0.4",
+    "RateHard": "0.3598",
+    "RewardCoefficient": "1.2992"
+  },
+  {
+    "Value": 788,
+    "RateNormal": "0.4",
+    "RateHard": "0.36",
+    "RewardCoefficient": "1.3002"
+  },
+  {
+    "Value": 789,
+    "RateNormal": "0.4",
+    "RateHard": "0.3602",
+    "RewardCoefficient": "1.3012"
+  },
+  {
+    "Value": 790,
+    "RateNormal": "0.4",
+    "RateHard": "0.3604",
+    "RewardCoefficient": "1.3022"
+  },
+  {
+    "Value": 791,
+    "RateNormal": "0.4",
+    "RateHard": "0.3606",
+    "RewardCoefficient": "1.3032"
+  },
+  {
+    "Value": 792,
+    "RateNormal": "0.4",
+    "RateHard": "0.3608",
+    "RewardCoefficient": "1.3041"
+  },
+  {
+    "Value": 793,
+    "RateNormal": "0.4",
+    "RateHard": "0.361",
+    "RewardCoefficient": "1.3051"
+  },
+  {
+    "Value": 794,
+    "RateNormal": "0.4",
+    "RateHard": "0.3612",
+    "RewardCoefficient": "1.3061"
+  },
+  {
+    "Value": 795,
+    "RateNormal": "0.4",
+    "RateHard": "0.3614",
+    "RewardCoefficient": "1.3071"
+  },
+  {
+    "Value": 796,
+    "RateNormal": "0.4",
+    "RateHard": "0.3616",
+    "RewardCoefficient": "1.3081"
+  },
+  {
+    "Value": 797,
+    "RateNormal": "0.4",
+    "RateHard": "0.3618",
+    "RewardCoefficient": "1.3091"
+  },
+  {
+    "Value": 798,
+    "RateNormal": "0.4",
+    "RateHard": "0.362",
+    "RewardCoefficient": "1.3101"
+  },
+  {
+    "Value": 799,
+    "RateNormal": "0.4",
+    "RateHard": "0.3622",
+    "RewardCoefficient": "1.3111"
+  },
+  {
+    "Value": 800,
+    "RateNormal": "0.4",
+    "RateHard": "0.3624",
+    "RewardCoefficient": "1.312"
+  },
+  {
+    "Value": 801,
+    "RateNormal": "0.4",
+    "RateHard": "0.3626",
+    "RewardCoefficient": "1.313"
+  },
+  {
+    "Value": 802,
+    "RateNormal": "0.4",
+    "RateHard": "0.3628",
+    "RewardCoefficient": "1.314"
+  },
+  {
+    "Value": 803,
+    "RateNormal": "0.4",
+    "RateHard": "0.363",
+    "RewardCoefficient": "1.315"
+  },
+  {
+    "Value": 804,
+    "RateNormal": "0.4",
+    "RateHard": "0.3632",
+    "RewardCoefficient": "1.316"
+  },
+  {
+    "Value": 805,
+    "RateNormal": "0.4",
+    "RateHard": "0.3634",
+    "RewardCoefficient": "1.3169"
+  },
+  {
+    "Value": 806,
+    "RateNormal": "0.4",
+    "RateHard": "0.3636",
+    "RewardCoefficient": "1.3179"
+  },
+  {
+    "Value": 807,
+    "RateNormal": "0.4",
+    "RateHard": "0.3638",
+    "RewardCoefficient": "1.3189"
+  },
+  {
+    "Value": 808,
+    "RateNormal": "0.4",
+    "RateHard": "0.364",
+    "RewardCoefficient": "1.3199"
+  },
+  {
+    "Value": 809,
+    "RateNormal": "0.4",
+    "RateHard": "0.3642",
+    "RewardCoefficient": "1.3209"
+  },
+  {
+    "Value": 810,
+    "RateNormal": "0.4",
+    "RateHard": "0.3644",
+    "RewardCoefficient": "1.3219"
+  },
+  {
+    "Value": 811,
+    "RateNormal": "0.4",
+    "RateHard": "0.3646",
+    "RewardCoefficient": "1.3228"
+  },
+  {
+    "Value": 812,
+    "RateNormal": "0.4",
+    "RateHard": "0.3648",
+    "RewardCoefficient": "1.3238"
+  },
+  {
+    "Value": 813,
+    "RateNormal": "0.4",
+    "RateHard": "0.365",
+    "RewardCoefficient": "1.3248"
+  },
+  {
+    "Value": 814,
+    "RateNormal": "0.4",
+    "RateHard": "0.3652",
+    "RewardCoefficient": "1.3258"
+  },
+  {
+    "Value": 815,
+    "RateNormal": "0.4",
+    "RateHard": "0.3653",
+    "RewardCoefficient": "1.3267"
+  },
+  {
+    "Value": 816,
+    "RateNormal": "0.4",
+    "RateHard": "0.3655",
+    "RewardCoefficient": "1.3277"
+  },
+  {
+    "Value": 817,
+    "RateNormal": "0.4",
+    "RateHard": "0.3657",
+    "RewardCoefficient": "1.3287"
+  },
+  {
+    "Value": 818,
+    "RateNormal": "0.4",
+    "RateHard": "0.3659",
+    "RewardCoefficient": "1.3297"
+  },
+  {
+    "Value": 819,
+    "RateNormal": "0.4",
+    "RateHard": "0.3661",
+    "RewardCoefficient": "1.3306"
+  },
+  {
+    "Value": 820,
+    "RateNormal": "0.4",
+    "RateHard": "0.3663",
+    "RewardCoefficient": "1.3316"
+  },
+  {
+    "Value": 821,
+    "RateNormal": "0.4",
+    "RateHard": "0.3665",
+    "RewardCoefficient": "1.3326"
+  },
+  {
+    "Value": 822,
+    "RateNormal": "0.4",
+    "RateHard": "0.3667",
+    "RewardCoefficient": "1.3336"
+  },
+  {
+    "Value": 823,
+    "RateNormal": "0.4",
+    "RateHard": "0.3669",
+    "RewardCoefficient": "1.3345"
+  },
+  {
+    "Value": 824,
+    "RateNormal": "0.4",
+    "RateHard": "0.3671",
+    "RewardCoefficient": "1.3355"
+  },
+  {
+    "Value": 825,
+    "RateNormal": "0.4",
+    "RateHard": "0.3673",
+    "RewardCoefficient": "1.3365"
+  },
+  {
+    "Value": 826,
+    "RateNormal": "0.4",
+    "RateHard": "0.3675",
+    "RewardCoefficient": "1.3375"
+  },
+  {
+    "Value": 827,
+    "RateNormal": "0.4",
+    "RateHard": "0.3677",
+    "RewardCoefficient": "1.3384"
+  },
+  {
+    "Value": 828,
+    "RateNormal": "0.4",
+    "RateHard": "0.3679",
+    "RewardCoefficient": "1.3394"
+  },
+  {
+    "Value": 829,
+    "RateNormal": "0.4",
+    "RateHard": "0.3681",
+    "RewardCoefficient": "1.3404"
+  },
+  {
+    "Value": 830,
+    "RateNormal": "0.4",
+    "RateHard": "0.3683",
+    "RewardCoefficient": "1.3413"
+  },
+  {
+    "Value": 831,
+    "RateNormal": "0.4",
+    "RateHard": "0.3685",
+    "RewardCoefficient": "1.3423"
+  },
+  {
+    "Value": 832,
+    "RateNormal": "0.4",
+    "RateHard": "0.3687",
+    "RewardCoefficient": "1.3433"
+  },
+  {
+    "Value": 833,
+    "RateNormal": "0.4",
+    "RateHard": "0.3688",
+    "RewardCoefficient": "1.3442"
+  },
+  {
+    "Value": 834,
+    "RateNormal": "0.4",
+    "RateHard": "0.369",
+    "RewardCoefficient": "1.3452"
+  },
+  {
+    "Value": 835,
+    "RateNormal": "0.4",
+    "RateHard": "0.3692",
+    "RewardCoefficient": "1.3462"
+  },
+  {
+    "Value": 836,
+    "RateNormal": "0.4",
+    "RateHard": "0.3694",
+    "RewardCoefficient": "1.3471"
+  },
+  {
+    "Value": 837,
+    "RateNormal": "0.4",
+    "RateHard": "0.3696",
+    "RewardCoefficient": "1.3481"
+  },
+  {
+    "Value": 838,
+    "RateNormal": "0.4",
+    "RateHard": "0.3698",
+    "RewardCoefficient": "1.3491"
+  },
+  {
+    "Value": 839,
+    "RateNormal": "0.4",
+    "RateHard": "0.37",
+    "RewardCoefficient": "1.35"
+  },
+  {
+    "Value": 840,
+    "RateNormal": "0.4",
+    "RateHard": "0.3702",
+    "RewardCoefficient": "1.351"
+  },
+  {
+    "Value": 841,
+    "RateNormal": "0.4",
+    "RateHard": "0.3704",
+    "RewardCoefficient": "1.352"
+  },
+  {
+    "Value": 842,
+    "RateNormal": "0.4",
+    "RateHard": "0.3706",
+    "RewardCoefficient": "1.3529"
+  },
+  {
+    "Value": 843,
+    "RateNormal": "0.4",
+    "RateHard": "0.3708",
+    "RewardCoefficient": "1.3539"
+  },
+  {
+    "Value": 844,
+    "RateNormal": "0.4",
+    "RateHard": "0.371",
+    "RewardCoefficient": "1.3549"
+  },
+  {
+    "Value": 845,
+    "RateNormal": "0.4",
+    "RateHard": "0.3712",
+    "RewardCoefficient": "1.3558"
+  },
+  {
+    "Value": 846,
+    "RateNormal": "0.4",
+    "RateHard": "0.3714",
+    "RewardCoefficient": "1.3568"
+  },
+  {
+    "Value": 847,
+    "RateNormal": "0.4",
+    "RateHard": "0.3716",
+    "RewardCoefficient": "1.3578"
+  },
+  {
+    "Value": 848,
+    "RateNormal": "0.4",
+    "RateHard": "0.3717",
+    "RewardCoefficient": "1.3587"
+  },
+  {
+    "Value": 849,
+    "RateNormal": "0.4",
+    "RateHard": "0.3719",
+    "RewardCoefficient": "1.3597"
+  },
+  {
+    "Value": 850,
+    "RateNormal": "0.4",
+    "RateHard": "0.3721",
+    "RewardCoefficient": "1.3606"
+  },
+  {
+    "Value": 851,
+    "RateNormal": "0.4",
+    "RateHard": "0.3723",
+    "RewardCoefficient": "1.3616"
+  },
+  {
+    "Value": 852,
+    "RateNormal": "0.4",
+    "RateHard": "0.3725",
+    "RewardCoefficient": "1.3626"
+  },
+  {
+    "Value": 853,
+    "RateNormal": "0.4",
+    "RateHard": "0.3727",
+    "RewardCoefficient": "1.3635"
+  },
+  {
+    "Value": 854,
+    "RateNormal": "0.4",
+    "RateHard": "0.3729",
+    "RewardCoefficient": "1.3645"
+  },
+  {
+    "Value": 855,
+    "RateNormal": "0.4",
+    "RateHard": "0.3731",
+    "RewardCoefficient": "1.3654"
+  },
+  {
+    "Value": 856,
+    "RateNormal": "0.4",
+    "RateHard": "0.3733",
+    "RewardCoefficient": "1.3664"
+  },
+  {
+    "Value": 857,
+    "RateNormal": "0.4",
+    "RateHard": "0.3735",
+    "RewardCoefficient": "1.3674"
+  },
+  {
+    "Value": 858,
+    "RateNormal": "0.4",
+    "RateHard": "0.3737",
+    "RewardCoefficient": "1.3683"
+  },
+  {
+    "Value": 859,
+    "RateNormal": "0.4",
+    "RateHard": "0.3739",
+    "RewardCoefficient": "1.3693"
+  },
+  {
+    "Value": 860,
+    "RateNormal": "0.4",
+    "RateHard": "0.374",
+    "RewardCoefficient": "1.3702"
+  },
+  {
+    "Value": 861,
+    "RateNormal": "0.4",
+    "RateHard": "0.3742",
+    "RewardCoefficient": "1.3712"
+  },
+  {
+    "Value": 862,
+    "RateNormal": "0.4",
+    "RateHard": "0.3744",
+    "RewardCoefficient": "1.3721"
+  },
+  {
+    "Value": 863,
+    "RateNormal": "0.4",
+    "RateHard": "0.3746",
+    "RewardCoefficient": "1.3731"
+  },
+  {
+    "Value": 864,
+    "RateNormal": "0.4",
+    "RateHard": "0.3748",
+    "RewardCoefficient": "1.374"
+  },
+  {
+    "Value": 865,
+    "RateNormal": "0.4",
+    "RateHard": "0.375",
+    "RewardCoefficient": "1.375"
+  },
+  {
+    "Value": 866,
+    "RateNormal": "0.4",
+    "RateHard": "0.3752",
+    "RewardCoefficient": "1.3759"
+  },
+  {
+    "Value": 867,
+    "RateNormal": "0.4",
+    "RateHard": "0.3754",
+    "RewardCoefficient": "1.3769"
+  },
+  {
+    "Value": 868,
+    "RateNormal": "0.4",
+    "RateHard": "0.3756",
+    "RewardCoefficient": "1.3779"
+  },
+  {
+    "Value": 869,
+    "RateNormal": "0.4",
+    "RateHard": "0.3758",
+    "RewardCoefficient": "1.3788"
+  },
+  {
+    "Value": 870,
+    "RateNormal": "0.4",
+    "RateHard": "0.376",
+    "RewardCoefficient": "1.3798"
+  },
+  {
+    "Value": 871,
+    "RateNormal": "0.4",
+    "RateHard": "0.3761",
+    "RewardCoefficient": "1.3807"
+  },
+  {
+    "Value": 872,
+    "RateNormal": "0.4",
+    "RateHard": "0.3763",
+    "RewardCoefficient": "1.3817"
+  },
+  {
+    "Value": 873,
+    "RateNormal": "0.4",
+    "RateHard": "0.3765",
+    "RewardCoefficient": "1.3826"
+  },
+  {
+    "Value": 874,
+    "RateNormal": "0.4",
+    "RateHard": "0.3767",
+    "RewardCoefficient": "1.3836"
+  },
+  {
+    "Value": 875,
+    "RateNormal": "0.4",
+    "RateHard": "0.3769",
+    "RewardCoefficient": "1.3845"
+  },
+  {
+    "Value": 876,
+    "RateNormal": "0.4",
+    "RateHard": "0.3771",
+    "RewardCoefficient": "1.3855"
+  },
+  {
+    "Value": 877,
+    "RateNormal": "0.4",
+    "RateHard": "0.3773",
+    "RewardCoefficient": "1.3864"
+  },
+  {
+    "Value": 878,
+    "RateNormal": "0.4",
+    "RateHard": "0.3775",
+    "RewardCoefficient": "1.3874"
+  },
+  {
+    "Value": 879,
+    "RateNormal": "0.4",
+    "RateHard": "0.3777",
+    "RewardCoefficient": "1.3883"
+  },
+  {
+    "Value": 880,
+    "RateNormal": "0.4",
+    "RateHard": "0.3779",
+    "RewardCoefficient": "1.3893"
+  },
+  {
+    "Value": 881,
+    "RateNormal": "0.4",
+    "RateHard": "0.378",
+    "RewardCoefficient": "1.3902"
+  },
+  {
+    "Value": 882,
+    "RateNormal": "0.4",
+    "RateHard": "0.3782",
+    "RewardCoefficient": "1.3911"
+  },
+  {
+    "Value": 883,
+    "RateNormal": "0.4",
+    "RateHard": "0.3784",
+    "RewardCoefficient": "1.3921"
+  },
+  {
+    "Value": 884,
+    "RateNormal": "0.4",
+    "RateHard": "0.3786",
+    "RewardCoefficient": "1.393"
+  },
+  {
+    "Value": 885,
+    "RateNormal": "0.4",
+    "RateHard": "0.3788",
+    "RewardCoefficient": "1.394"
+  },
+  {
+    "Value": 886,
+    "RateNormal": "0.4",
+    "RateHard": "0.379",
+    "RewardCoefficient": "1.3949"
+  },
+  {
+    "Value": 887,
+    "RateNormal": "0.4",
+    "RateHard": "0.3792",
+    "RewardCoefficient": "1.3959"
+  },
+  {
+    "Value": 888,
+    "RateNormal": "0.4",
+    "RateHard": "0.3794",
+    "RewardCoefficient": "1.3968"
+  },
+  {
+    "Value": 889,
+    "RateNormal": "0.4",
+    "RateHard": "0.3796",
+    "RewardCoefficient": "1.3978"
+  },
+  {
+    "Value": 890,
+    "RateNormal": "0.4",
+    "RateHard": "0.3797",
+    "RewardCoefficient": "1.3987"
+  },
+  {
+    "Value": 891,
+    "RateNormal": "0.4",
+    "RateHard": "0.3799",
+    "RewardCoefficient": "1.3996"
+  },
+  {
+    "Value": 892,
+    "RateNormal": "0.4",
+    "RateHard": "0.3801",
+    "RewardCoefficient": "1.4006"
+  },
+  {
+    "Value": 893,
+    "RateNormal": "0.4",
+    "RateHard": "0.3803",
+    "RewardCoefficient": "1.4015"
+  },
+  {
+    "Value": 894,
+    "RateNormal": "0.4",
+    "RateHard": "0.3805",
+    "RewardCoefficient": "1.4025"
+  },
+  {
+    "Value": 895,
+    "RateNormal": "0.4",
+    "RateHard": "0.3807",
+    "RewardCoefficient": "1.4034"
+  },
+  {
+    "Value": 896,
+    "RateNormal": "0.4",
+    "RateHard": "0.3809",
+    "RewardCoefficient": "1.4044"
+  },
+  {
+    "Value": 897,
+    "RateNormal": "0.4",
+    "RateHard": "0.3811",
+    "RewardCoefficient": "1.4053"
+  },
+  {
+    "Value": 898,
+    "RateNormal": "0.4",
+    "RateHard": "0.3812",
+    "RewardCoefficient": "1.4062"
+  },
+  {
+    "Value": 899,
+    "RateNormal": "0.4",
+    "RateHard": "0.3814",
+    "RewardCoefficient": "1.4072"
+  },
+  {
+    "Value": 900,
+    "RateNormal": "0.4",
+    "RateHard": "0.3816",
+    "RewardCoefficient": "1.4081"
+  },
+  {
+    "Value": 901,
+    "RateNormal": "0.4",
+    "RateHard": "0.3818",
+    "RewardCoefficient": "1.409"
+  },
+  {
+    "Value": 902,
+    "RateNormal": "0.4",
+    "RateHard": "0.382",
+    "RewardCoefficient": "1.41"
+  },
+  {
+    "Value": 903,
+    "RateNormal": "0.4",
+    "RateHard": "0.3822",
+    "RewardCoefficient": "1.4109"
+  },
+  {
+    "Value": 904,
+    "RateNormal": "0.4",
+    "RateHard": "0.3824",
+    "RewardCoefficient": "1.4119"
+  },
+  {
+    "Value": 905,
+    "RateNormal": "0.4",
+    "RateHard": "0.3826",
+    "RewardCoefficient": "1.4128"
+  },
+  {
+    "Value": 906,
+    "RateNormal": "0.4",
+    "RateHard": "0.3827",
+    "RewardCoefficient": "1.4137"
+  },
+  {
+    "Value": 907,
+    "RateNormal": "0.4",
+    "RateHard": "0.3829",
+    "RewardCoefficient": "1.4147"
+  },
+  {
+    "Value": 908,
+    "RateNormal": "0.4",
+    "RateHard": "0.3831",
+    "RewardCoefficient": "1.4156"
+  },
+  {
+    "Value": 909,
+    "RateNormal": "0.4",
+    "RateHard": "0.3833",
+    "RewardCoefficient": "1.4165"
+  },
+  {
+    "Value": 910,
+    "RateNormal": "0.4",
+    "RateHard": "0.3835",
+    "RewardCoefficient": "1.4175"
+  },
+  {
+    "Value": 911,
+    "RateNormal": "0.4",
+    "RateHard": "0.3837",
+    "RewardCoefficient": "1.4184"
+  },
+  {
+    "Value": 912,
+    "RateNormal": "0.4",
+    "RateHard": "0.3839",
+    "RewardCoefficient": "1.4193"
+  },
+  {
+    "Value": 913,
+    "RateNormal": "0.4",
+    "RateHard": "0.3841",
+    "RewardCoefficient": "1.4203"
+  },
+  {
+    "Value": 914,
+    "RateNormal": "0.4",
+    "RateHard": "0.3842",
+    "RewardCoefficient": "1.4212"
+  },
+  {
+    "Value": 915,
+    "RateNormal": "0.4",
+    "RateHard": "0.3844",
+    "RewardCoefficient": "1.4221"
+  },
+  {
+    "Value": 916,
+    "RateNormal": "0.4",
+    "RateHard": "0.3846",
+    "RewardCoefficient": "1.4231"
+  },
+  {
+    "Value": 917,
+    "RateNormal": "0.4",
+    "RateHard": "0.3848",
+    "RewardCoefficient": "1.424"
+  },
+  {
+    "Value": 918,
+    "RateNormal": "0.4",
+    "RateHard": "0.385",
+    "RewardCoefficient": "1.4249"
+  },
+  {
+    "Value": 919,
+    "RateNormal": "0.4",
+    "RateHard": "0.3852",
+    "RewardCoefficient": "1.4259"
+  },
+  {
+    "Value": 920,
+    "RateNormal": "0.4",
+    "RateHard": "0.3854",
+    "RewardCoefficient": "1.4268"
+  },
+  {
+    "Value": 921,
+    "RateNormal": "0.4",
+    "RateHard": "0.3855",
+    "RewardCoefficient": "1.4277"
+  },
+  {
+    "Value": 922,
+    "RateNormal": "0.4",
+    "RateHard": "0.3857",
+    "RewardCoefficient": "1.4287"
+  },
+  {
+    "Value": 923,
+    "RateNormal": "0.4",
+    "RateHard": "0.3859",
+    "RewardCoefficient": "1.4296"
+  },
+  {
+    "Value": 924,
+    "RateNormal": "0.4",
+    "RateHard": "0.3861",
+    "RewardCoefficient": "1.4305"
+  },
+  {
+    "Value": 925,
+    "RateNormal": "0.4",
+    "RateHard": "0.3863",
+    "RewardCoefficient": "1.4315"
+  },
+  {
+    "Value": 926,
+    "RateNormal": "0.4",
+    "RateHard": "0.3865",
+    "RewardCoefficient": "1.4324"
+  },
+  {
+    "Value": 927,
+    "RateNormal": "0.4",
+    "RateHard": "0.3867",
+    "RewardCoefficient": "1.4333"
+  },
+  {
+    "Value": 928,
+    "RateNormal": "0.4",
+    "RateHard": "0.3868",
+    "RewardCoefficient": "1.4342"
+  },
+  {
+    "Value": 929,
+    "RateNormal": "0.4",
+    "RateHard": "0.387",
+    "RewardCoefficient": "1.4352"
+  },
+  {
+    "Value": 930,
+    "RateNormal": "0.4",
+    "RateHard": "0.3872",
+    "RewardCoefficient": "1.4361"
+  },
+  {
+    "Value": 931,
+    "RateNormal": "0.4",
+    "RateHard": "0.3874",
+    "RewardCoefficient": "1.437"
+  },
+  {
+    "Value": 932,
+    "RateNormal": "0.4",
+    "RateHard": "0.3876",
+    "RewardCoefficient": "1.4379"
+  },
+  {
+    "Value": 933,
+    "RateNormal": "0.4",
+    "RateHard": "0.3878",
+    "RewardCoefficient": "1.4389"
+  },
+  {
+    "Value": 934,
+    "RateNormal": "0.4",
+    "RateHard": "0.388",
+    "RewardCoefficient": "1.4398"
+  },
+  {
+    "Value": 935,
+    "RateNormal": "0.4",
+    "RateHard": "0.3881",
+    "RewardCoefficient": "1.4407"
+  },
+  {
+    "Value": 936,
+    "RateNormal": "0.4",
+    "RateHard": "0.3883",
+    "RewardCoefficient": "1.4416"
+  },
+  {
+    "Value": 937,
+    "RateNormal": "0.4",
+    "RateHard": "0.3885",
+    "RewardCoefficient": "1.4426"
+  },
+  {
+    "Value": 938,
+    "RateNormal": "0.4",
+    "RateHard": "0.3887",
+    "RewardCoefficient": "1.4435"
+  },
+  {
+    "Value": 939,
+    "RateNormal": "0.4",
+    "RateHard": "0.3889",
+    "RewardCoefficient": "1.4444"
+  },
+  {
+    "Value": 940,
+    "RateNormal": "0.4",
+    "RateHard": "0.3891",
+    "RewardCoefficient": "1.4453"
+  },
+  {
+    "Value": 941,
+    "RateNormal": "0.4",
+    "RateHard": "0.3893",
+    "RewardCoefficient": "1.4463"
+  },
+  {
+    "Value": 942,
+    "RateNormal": "0.4",
+    "RateHard": "0.3894",
+    "RewardCoefficient": "1.4472"
+  },
+  {
+    "Value": 943,
+    "RateNormal": "0.4",
+    "RateHard": "0.3896",
+    "RewardCoefficient": "1.4481"
+  },
+  {
+    "Value": 944,
+    "RateNormal": "0.4",
+    "RateHard": "0.3898",
+    "RewardCoefficient": "1.449"
+  },
+  {
+    "Value": 945,
+    "RateNormal": "0.4",
+    "RateHard": "0.39",
+    "RewardCoefficient": "1.4499"
+  },
+  {
+    "Value": 946,
+    "RateNormal": "0.4",
+    "RateHard": "0.3902",
+    "RewardCoefficient": "1.4509"
+  },
+  {
+    "Value": 947,
+    "RateNormal": "0.4",
+    "RateHard": "0.3904",
+    "RewardCoefficient": "1.4518"
+  },
+  {
+    "Value": 948,
+    "RateNormal": "0.4",
+    "RateHard": "0.3905",
+    "RewardCoefficient": "1.4527"
+  },
+  {
+    "Value": 949,
+    "RateNormal": "0.4",
+    "RateHard": "0.3907",
+    "RewardCoefficient": "1.4536"
+  },
+  {
+    "Value": 950,
+    "RateNormal": "0.4",
+    "RateHard": "0.3909",
+    "RewardCoefficient": "1.4545"
+  },
+  {
+    "Value": 951,
+    "RateNormal": "0.4",
+    "RateHard": "0.3911",
+    "RewardCoefficient": "1.4555"
+  },
+  {
+    "Value": 952,
+    "RateNormal": "0.4",
+    "RateHard": "0.3913",
+    "RewardCoefficient": "1.4564"
+  },
+  {
+    "Value": 953,
+    "RateNormal": "0.4",
+    "RateHard": "0.3915",
+    "RewardCoefficient": "1.4573"
+  },
+  {
+    "Value": 954,
+    "RateNormal": "0.4",
+    "RateHard": "0.3916",
+    "RewardCoefficient": "1.4582"
+  },
+  {
+    "Value": 955,
+    "RateNormal": "0.4",
+    "RateHard": "0.3918",
+    "RewardCoefficient": "1.4591"
+  },
+  {
+    "Value": 956,
+    "RateNormal": "0.4",
+    "RateHard": "0.392",
+    "RewardCoefficient": "1.46"
+  },
+  {
+    "Value": 957,
+    "RateNormal": "0.4",
+    "RateHard": "0.3922",
+    "RewardCoefficient": "1.461"
+  },
+  {
+    "Value": 958,
+    "RateNormal": "0.4",
+    "RateHard": "0.3924",
+    "RewardCoefficient": "1.4619"
+  },
+  {
+    "Value": 959,
+    "RateNormal": "0.4",
+    "RateHard": "0.3926",
+    "RewardCoefficient": "1.4628"
+  },
+  {
+    "Value": 960,
+    "RateNormal": "0.4",
+    "RateHard": "0.3927",
+    "RewardCoefficient": "1.4637"
+  },
+  {
+    "Value": 961,
+    "RateNormal": "0.4",
+    "RateHard": "0.3929",
+    "RewardCoefficient": "1.4646"
+  },
+  {
+    "Value": 962,
+    "RateNormal": "0.4",
+    "RateHard": "0.3931",
+    "RewardCoefficient": "1.4655"
+  },
+  {
+    "Value": 963,
+    "RateNormal": "0.4",
+    "RateHard": "0.3933",
+    "RewardCoefficient": "1.4664"
+  },
+  {
+    "Value": 964,
+    "RateNormal": "0.4",
+    "RateHard": "0.3935",
+    "RewardCoefficient": "1.4674"
+  },
+  {
+    "Value": 965,
+    "RateNormal": "0.4",
+    "RateHard": "0.3937",
+    "RewardCoefficient": "1.4683"
+  },
+  {
+    "Value": 966,
+    "RateNormal": "0.4",
+    "RateHard": "0.3938",
+    "RewardCoefficient": "1.4692"
+  },
+  {
+    "Value": 967,
+    "RateNormal": "0.4",
+    "RateHard": "0.394",
+    "RewardCoefficient": "1.4701"
+  },
+  {
+    "Value": 968,
+    "RateNormal": "0.4",
+    "RateHard": "0.3942",
+    "RewardCoefficient": "1.471"
+  },
+  {
+    "Value": 969,
+    "RateNormal": "0.4",
+    "RateHard": "0.3944",
+    "RewardCoefficient": "1.4719"
+  },
+  {
+    "Value": 970,
+    "RateNormal": "0.4",
+    "RateHard": "0.3946",
+    "RewardCoefficient": "1.4728"
+  },
+  {
+    "Value": 971,
+    "RateNormal": "0.4",
+    "RateHard": "0.3947",
+    "RewardCoefficient": "1.4737"
+  },
+  {
+    "Value": 972,
+    "RateNormal": "0.4",
+    "RateHard": "0.3949",
+    "RewardCoefficient": "1.4747"
+  },
+  {
+    "Value": 973,
+    "RateNormal": "0.4",
+    "RateHard": "0.3951",
+    "RewardCoefficient": "1.4756"
+  },
+  {
+    "Value": 974,
+    "RateNormal": "0.4",
+    "RateHard": "0.3953",
+    "RewardCoefficient": "1.4765"
+  },
+  {
+    "Value": 975,
+    "RateNormal": "0.4",
+    "RateHard": "0.3955",
+    "RewardCoefficient": "1.4774"
+  },
+  {
+    "Value": 976,
+    "RateNormal": "0.4",
+    "RateHard": "0.3957",
+    "RewardCoefficient": "1.4783"
+  },
+  {
+    "Value": 977,
+    "RateNormal": "0.4",
+    "RateHard": "0.3958",
+    "RewardCoefficient": "1.4792"
+  },
+  {
+    "Value": 978,
+    "RateNormal": "0.4",
+    "RateHard": "0.396",
+    "RewardCoefficient": "1.4801"
+  },
+  {
+    "Value": 979,
+    "RateNormal": "0.4",
+    "RateHard": "0.3962",
+    "RewardCoefficient": "1.481"
+  },
+  {
+    "Value": 980,
+    "RateNormal": "0.4",
+    "RateHard": "0.3964",
+    "RewardCoefficient": "1.4819"
+  },
+  {
+    "Value": 981,
+    "RateNormal": "0.4",
+    "RateHard": "0.3966",
+    "RewardCoefficient": "1.4828"
+  },
+  {
+    "Value": 982,
+    "RateNormal": "0.4",
+    "RateHard": "0.3967",
+    "RewardCoefficient": "1.4837"
+  },
+  {
+    "Value": 983,
+    "RateNormal": "0.4",
+    "RateHard": "0.3969",
+    "RewardCoefficient": "1.4846"
+  },
+  {
+    "Value": 984,
+    "RateNormal": "0.4",
+    "RateHard": "0.3971",
+    "RewardCoefficient": "1.4856"
+  },
+  {
+    "Value": 985,
+    "RateNormal": "0.4",
+    "RateHard": "0.3973",
+    "RewardCoefficient": "1.4865"
+  },
+  {
+    "Value": 986,
+    "RateNormal": "0.4",
+    "RateHard": "0.3975",
+    "RewardCoefficient": "1.4874"
+  },
+  {
+    "Value": 987,
+    "RateNormal": "0.4",
+    "RateHard": "0.3977",
+    "RewardCoefficient": "1.4883"
+  },
+  {
+    "Value": 988,
+    "RateNormal": "0.4",
+    "RateHard": "0.3978",
+    "RewardCoefficient": "1.4892"
+  },
+  {
+    "Value": 989,
+    "RateNormal": "0.4",
+    "RateHard": "0.398",
+    "RewardCoefficient": "1.4901"
+  },
+  {
+    "Value": 990,
+    "RateNormal": "0.4",
+    "RateHard": "0.3982",
+    "RewardCoefficient": "1.491"
+  },
+  {
+    "Value": 991,
+    "RateNormal": "0.4",
+    "RateHard": "0.3984",
+    "RewardCoefficient": "1.4919"
+  },
+  {
+    "Value": 992,
+    "RateNormal": "0.4",
+    "RateHard": "0.3986",
+    "RewardCoefficient": "1.4928"
+  },
+  {
+    "Value": 993,
+    "RateNormal": "0.4",
+    "RateHard": "0.3987",
+    "RewardCoefficient": "1.4937"
+  },
+  {
+    "Value": 994,
+    "RateNormal": "0.4",
+    "RateHard": "0.3989",
+    "RewardCoefficient": "1.4946"
+  },
+  {
+    "Value": 995,
+    "RateNormal": "0.4",
+    "RateHard": "0.3991",
+    "RewardCoefficient": "1.4955"
+  },
+  {
+    "Value": 996,
+    "RateNormal": "0.4",
+    "RateHard": "0.3993",
+    "RewardCoefficient": "1.4964"
+  },
+  {
+    "Value": 997,
+    "RateNormal": "0.4",
+    "RateHard": "0.3995",
+    "RewardCoefficient": "1.4973"
+  },
+  {
+    "Value": 998,
+    "RateNormal": "0.4",
+    "RateHard": "0.3996",
+    "RewardCoefficient": "1.4982"
+  },
+  {
+    "Value": 999,
+    "RateNormal": "0.4",
+    "RateHard": "0.3998",
+    "RewardCoefficient": "1.4991"
+  },
+  {
+    "Value": 1000,
+    "RateNormal": "0.4",
+    "RateHard": "0.4",
+    "RewardCoefficient": "1.5"
+  }
+]

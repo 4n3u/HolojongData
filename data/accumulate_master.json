@@ -5934,7 +5934,7 @@
     "Code": 1100101006,
     "Type": 104,
     "Values": [
-      "Rank,Friend,Championship",
+      "Rank,Friend,Championship,Casual",
       "None",
       "None",
       "True",
@@ -5947,7 +5947,7 @@
     "Code": 1100101007,
     "Type": 76,
     "Values": [
-      "Rank,Friend,Championship",
+      "Rank,Friend,Championship,Casual",
       "None",
       "None",
       "True",
@@ -5960,7 +5960,7 @@
     "Code": 1100201001,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -5973,7 +5973,7 @@
     "Code": 1100201002,
     "Type": 95,
     "Values": [
-      "Rank,Friend,Championship",
+      "Rank,Friend,Championship,Casual",
       "None",
       "None",
       "True",
@@ -5987,7 +5987,7 @@
     "Code": 1100201003,
     "Type": 76,
     "Values": [
-      "Rank,Friend,Championship",
+      "Rank,Friend,Championship,Casual",
       "None",
       "None",
       "True",
@@ -6016,7 +6016,7 @@
     "Code": 2100101002,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -7770,7 +7770,7 @@
     "Code": 4100101001,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -7783,7 +7783,7 @@
     "Code": 4100102001,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -7796,7 +7796,7 @@
     "Code": 4100102011,
     "Type": 76,
     "Values": [
-      "Rank,Friend,Championship",
+      "Rank,Friend,Championship,Casual",
       "None",
       "None",
       "False",
@@ -7809,7 +7809,7 @@
     "Code": 4100102016,
     "Type": 125,
     "Values": [
-      "Rank,Friend,Championship",
+      "Rank,Friend,Championship,Casual",
       "None",
       "None",
       "False",
@@ -7822,7 +7822,7 @@
     "Code": 4100102021,
     "Type": 107,
     "Values": [
-      "Rank,Friend,Championship",
+      "Rank,Friend,Championship,Casual",
       "None",
       "None",
       "False",
@@ -7899,7 +7899,7 @@
     "Code": 6100013101,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -7929,7 +7929,7 @@
     "Code": 6100013201,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -7978,7 +7978,7 @@
     "Code": 6100014101,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -8008,7 +8008,7 @@
     "Code": 6100014201,
     "Type": 75,
     "Values": [
-      "Rank,Friend,Championship,Single",
+      "Rank,Friend,Championship,Single,Casual",
       "None",
       "None",
       "True",
@@ -8052,6 +8052,13 @@
     ],
     "ResetType": 0,
     "ScheduleCode": "100013"
+  },
+  {
+    "Code": 6201012101,
+    "Type": 1,
+    "Values": [],
+    "ResetType": 0,
+    "ScheduleCode": "201012"
   },
   {
     "Code": 6300011101,

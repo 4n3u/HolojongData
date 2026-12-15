@@ -78,5 +78,15 @@
     "Code": 17,
     "DisplayLocation": 16,
     "ForceDisplay": true
+  },
+  {
+    "Code": 18,
+    "DisplayLocation": 17,
+    "ForceDisplay": true
+  },
+  {
+    "Code": 20101,
+    "DisplayLocation": 18,
+    "ForceDisplay": true
   }
 ]

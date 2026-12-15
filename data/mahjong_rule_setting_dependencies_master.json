@@ -2103,5 +2103,65 @@
     "ActionValue": "7.00:00:00",
     "Conditions": [],
     "Priority": 100
+  },
+  {
+    "Id": 203,
+    "TriggerId": 520,
+    "TriggerValue": "0",
+    "TargetId": 530,
+    "Action": 0,
+    "ActionValue": "False",
+    "Conditions": [],
+    "Priority": 100
+  },
+  {
+    "Id": 204,
+    "TriggerId": 520,
+    "TriggerValue": "0",
+    "TargetId": 530,
+    "Action": 1,
+    "ActionValue": "1",
+    "Conditions": [],
+    "Priority": 100
+  },
+  {
+    "Id": 205,
+    "TriggerId": 520,
+    "TriggerValue": "0",
+    "TargetId": 540,
+    "Action": 0,
+    "ActionValue": "False",
+    "Conditions": [],
+    "Priority": 100
+  },
+  {
+    "Id": 206,
+    "TriggerId": 520,
+    "TriggerValue": "0",
+    "TargetId": 540,
+    "Action": 1,
+    "ActionValue": "False",
+    "Conditions": [],
+    "Priority": 100
+  },
+  {
+    "Id": 207,
+    "TriggerId": 520,
+    "TriggerValue": "0",
+    "TargetId": 550,
+    "Action": 0,
+    "ActionValue": "False",
+    "Conditions": [],
+    "Priority": 100
+  },
+  {
+    "Id": 208,
+    "TriggerId": 520,
+    "TriggerValue": "0",
+    "TargetId": 550,
+    "Action": 1,
+    "ActionValue": "1",
+    "Conditions": [],
+    "Priority": 100
   }
 ]

@@ -938,6 +938,237 @@
     "CueName": "51000057_gacha_puchun"
   },
   {
+    "Code": 51000058,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000058_houchi_top_counter"
+  },
+  {
+    "Code": 51000059,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000059_huochi_top_rankup"
+  },
+  {
+    "Code": 51000060,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000060_houchi_top_winout"
+  },
+  {
+    "Code": 51000061,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000061_houchi_yakukakutoku_n"
+  },
+  {
+    "Code": 51000062,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000062_houchi_yakukakutoku_lr"
+  },
+  {
+    "Code": 51000063,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000063_houchi_yakukakutoku_lrplus"
+  },
+  {
+    "Code": 51000064,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000064_houchi_potential_up"
+  },
+  {
+    "Code": 51000065,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000065_houchi_game_start"
+  },
+  {
+    "Code": 51000066,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000066_houchi_game_result"
+  },
+  {
+    "Code": 51000067,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000067_houchi_stream_clock"
+  },
+  {
+    "Code": 51000068,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000068_houchi_game_resultlost"
+  },
+  {
+    "Code": 51000069,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000069_houchi_quiz_mobile"
+  },
+  {
+    "Code": 51000070,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000070_houchi_quiz_offer"
+  },
+  {
+    "Code": 51000071,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000071_houchi_quiz_winopen"
+  },
+  {
+    "Code": 51000072,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000072_houchi_quiz_final"
+  },
+  {
+    "Code": 51000073,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000073_houchi_dance_start"
+  },
+  {
+    "Code": 51000074,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000074_houchi_dance_tambourine"
+  },
+  {
+    "Code": 51000075,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000075_houchi_dance_finish"
+  },
+  {
+    "Code": 51000076,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000076_houchi_housyuwin"
+  },
+  {
+    "Code": 51000077,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000077_houchi_quiz_correct"
+  },
+  {
+    "Code": 51000078,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000078_houchi_dance_success"
+  },
+  {
+    "Code": 51000079,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000079_houchi_dance_fail"
+  },
+  {
+    "Code": 51000080,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000080_houchi_housyumax"
+  },
+  {
+    "Code": 51000081,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000081_houchi_quiz_incorrect"
+  },
+  {
+    "Code": 51000082,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000082_houchi_syokakusen"
+  },
+  {
+    "Code": 51000083,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000083_houchi_321start"
+  },
+  {
+    "Code": 51000084,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000084_houchi_top_auto_n"
+  },
+  {
+    "Code": 51000085,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000085_houchi_top_auto_r"
+  },
+  {
+    "Code": 51000086,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000086_houchi_top_auto_sr"
+  },
+  {
+    "Code": 51000087,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000087_houchi_top_auto_ur"
+  },
+  {
+    "Code": 51000088,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000088_houchi_top_auto_lr"
+  },
+  {
+    "Code": 51000089,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000089_houchi_top_auto_lrplus"
+  },
+  {
+    "Code": 51000090,
+    "Category": 0,
+    "CueSheet": "Sounds/Se/SystemSE",
+    "Address": "Sounds_Se_SystemSE",
+    "CueName": "51000090_houchi_housyuwin2"
+  },
+  {
     "Code": 52000001,
     "Category": 1,
     "CueSheet": "Sounds/Se/BattleSE",

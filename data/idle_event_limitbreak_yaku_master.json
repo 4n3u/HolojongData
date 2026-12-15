@@ -1,0 +1,911 @@
+[
+  {
+    "Value": 0,
+    "RateRarityN": "1",
+    "RateRarityR": "1",
+    "RateRaritySr": "1",
+    "RateRarityUr": "1",
+    "RateRarityLr": "1",
+    "RateRarityLrPlus": "1"
+  },
+  {
+    "Value": 1,
+    "RateRarityN": "1.01",
+    "RateRarityR": "1.02",
+    "RateRaritySr": "1.02",
+    "RateRarityUr": "1.03",
+    "RateRarityLr": "1.05",
+    "RateRarityLrPlus": "1.1"
+  },
+  {
+    "Value": 2,
+    "RateRarityN": "1.02",
+    "RateRarityR": "1.03",
+    "RateRaritySr": "1.04",
+    "RateRarityUr": "1.06",
+    "RateRarityLr": "1.1",
+    "RateRarityLrPlus": "1.2"
+  },
+  {
+    "Value": 3,
+    "RateRarityN": "1.03",
+    "RateRarityR": "1.05",
+    "RateRaritySr": "1.06",
+    "RateRarityUr": "1.09",
+    "RateRarityLr": "1.15",
+    "RateRarityLrPlus": "1.3"
+  },
+  {
+    "Value": 4,
+    "RateRarityN": "1.04",
+    "RateRarityR": "1.06",
+    "RateRaritySr": "1.08",
+    "RateRarityUr": "1.12",
+    "RateRarityLr": "1.2",
+    "RateRarityLrPlus": "1.4"
+  },
+  {
+    "Value": 5,
+    "RateRarityN": "1.06",
+    "RateRarityR": "1.08",
+    "RateRaritySr": "1.1",
+    "RateRarityUr": "1.15",
+    "RateRarityLr": "1.25",
+    "RateRarityLrPlus": "1.51"
+  },
+  {
+    "Value": 6,
+    "RateRarityN": "1.07",
+    "RateRarityR": "1.09",
+    "RateRaritySr": "1.12",
+    "RateRarityUr": "1.18",
+    "RateRarityLr": "1.3",
+    "RateRarityLrPlus": "1.61"
+  },
+  {
+    "Value": 7,
+    "RateRarityN": "1.08",
+    "RateRarityR": "1.11",
+    "RateRaritySr": "1.14",
+    "RateRarityUr": "1.21",
+    "RateRarityLr": "1.35",
+    "RateRarityLrPlus": "1.71"
+  },
+  {
+    "Value": 8,
+    "RateRarityN": "1.09",
+    "RateRarityR": "1.12",
+    "RateRaritySr": "1.16",
+    "RateRarityUr": "1.24",
+    "RateRarityLr": "1.4",
+    "RateRarityLrPlus": "1.81"
+  },
+  {
+    "Value": 9,
+    "RateRarityN": "1.1",
+    "RateRarityR": "1.14",
+    "RateRaritySr": "1.18",
+    "RateRarityUr": "1.27",
+    "RateRarityLr": "1.45",
+    "RateRarityLrPlus": "1.91"
+  },
+  {
+    "Value": 10,
+    "RateRarityN": "1.11",
+    "RateRarityR": "1.15",
+    "RateRaritySr": "1.2",
+    "RateRarityUr": "1.3",
+    "RateRarityLr": "1.51",
+    "RateRarityLrPlus": "2.01"
+  },
+  {
+    "Value": 11,
+    "RateRarityN": "1.12",
+    "RateRarityR": "1.17",
+    "RateRaritySr": "1.22",
+    "RateRarityUr": "1.33",
+    "RateRarityLr": "1.56",
+    "RateRarityLrPlus": "2.11"
+  },
+  {
+    "Value": 12,
+    "RateRarityN": "1.13",
+    "RateRarityR": "1.18",
+    "RateRaritySr": "1.24",
+    "RateRarityUr": "1.36",
+    "RateRarityLr": "1.61",
+    "RateRarityLrPlus": "2.21"
+  },
+  {
+    "Value": 13,
+    "RateRarityN": "1.14",
+    "RateRarityR": "1.2",
+    "RateRaritySr": "1.26",
+    "RateRarityUr": "1.39",
+    "RateRarityLr": "1.66",
+    "RateRarityLrPlus": "2.31"
+  },
+  {
+    "Value": 14,
+    "RateRarityN": "1.16",
+    "RateRarityR": "1.21",
+    "RateRaritySr": "1.28",
+    "RateRarityUr": "1.42",
+    "RateRarityLr": "1.71",
+    "RateRarityLrPlus": "2.41"
+  },
+  {
+    "Value": 15,
+    "RateRarityN": "1.17",
+    "RateRarityR": "1.23",
+    "RateRaritySr": "1.3",
+    "RateRarityUr": "1.45",
+    "RateRarityLr": "1.76",
+    "RateRarityLrPlus": "2.52"
+  },
+  {
+    "Value": 16,
+    "RateRarityN": "1.18",
+    "RateRarityR": "1.24",
+    "RateRaritySr": "1.32",
+    "RateRarityUr": "1.48",
+    "RateRarityLr": "1.81",
+    "RateRarityLrPlus": "2.62"
+  },
+  {
+    "Value": 17,
+    "RateRarityN": "1.19",
+    "RateRarityR": "1.26",
+    "RateRaritySr": "1.34",
+    "RateRarityUr": "1.52",
+    "RateRarityLr": "1.86",
+    "RateRarityLrPlus": "2.72"
+  },
+  {
+    "Value": 18,
+    "RateRarityN": "1.2",
+    "RateRarityR": "1.27",
+    "RateRaritySr": "1.36",
+    "RateRarityUr": "1.55",
+    "RateRarityLr": "1.91",
+    "RateRarityLrPlus": "2.82"
+  },
+  {
+    "Value": 19,
+    "RateRarityN": "1.21",
+    "RateRarityR": "1.29",
+    "RateRaritySr": "1.38",
+    "RateRarityUr": "1.58",
+    "RateRarityLr": "1.96",
+    "RateRarityLrPlus": "2.92"
+  },
+  {
+    "Value": 20,
+    "RateRarityN": "1.22",
+    "RateRarityR": "1.3",
+    "RateRaritySr": "1.4",
+    "RateRarityUr": "1.61",
+    "RateRarityLr": "2.01",
+    "RateRarityLrPlus": "3.02"
+  },
+  {
+    "Value": 21,
+    "RateRarityN": "1.23",
+    "RateRarityR": "1.32",
+    "RateRaritySr": "1.42",
+    "RateRarityUr": "1.64",
+    "RateRarityLr": "2.06",
+    "RateRarityLrPlus": "3.12"
+  },
+  {
+    "Value": 22,
+    "RateRarityN": "1.24",
+    "RateRarityR": "1.33",
+    "RateRaritySr": "1.44",
+    "RateRarityUr": "1.67",
+    "RateRarityLr": "2.11",
+    "RateRarityLrPlus": "3.22"
+  },
+  {
+    "Value": 23,
+    "RateRarityN": "1.26",
+    "RateRarityR": "1.35",
+    "RateRaritySr": "1.46",
+    "RateRarityUr": "1.7",
+    "RateRarityLr": "2.16",
+    "RateRarityLrPlus": "3.32"
+  },
+  {
+    "Value": 24,
+    "RateRarityN": "1.27",
+    "RateRarityR": "1.36",
+    "RateRaritySr": "1.48",
+    "RateRarityUr": "1.73",
+    "RateRarityLr": "2.21",
+    "RateRarityLrPlus": "3.42"
+  },
+  {
+    "Value": 25,
+    "RateRarityN": "1.28",
+    "RateRarityR": "1.38",
+    "RateRaritySr": "1.51",
+    "RateRarityUr": "1.76",
+    "RateRarityLr": "2.26",
+    "RateRarityLrPlus": "3.53"
+  },
+  {
+    "Value": 26,
+    "RateRarityN": "1.29",
+    "RateRarityR": "1.39",
+    "RateRaritySr": "1.53",
+    "RateRarityUr": "1.79",
+    "RateRarityLr": "2.31",
+    "RateRarityLrPlus": "3.63"
+  },
+  {
+    "Value": 27,
+    "RateRarityN": "1.3",
+    "RateRarityR": "1.41",
+    "RateRaritySr": "1.55",
+    "RateRarityUr": "1.82",
+    "RateRarityLr": "2.36",
+    "RateRarityLrPlus": "3.73"
+  },
+  {
+    "Value": 28,
+    "RateRarityN": "1.31",
+    "RateRarityR": "1.42",
+    "RateRaritySr": "1.57",
+    "RateRarityUr": "1.85",
+    "RateRarityLr": "2.41",
+    "RateRarityLrPlus": "3.83"
+  },
+  {
+    "Value": 29,
+    "RateRarityN": "1.32",
+    "RateRarityR": "1.44",
+    "RateRaritySr": "1.59",
+    "RateRarityUr": "1.88",
+    "RateRarityLr": "2.46",
+    "RateRarityLrPlus": "3.93"
+  },
+  {
+    "Value": 30,
+    "RateRarityN": "1.33",
+    "RateRarityR": "1.45",
+    "RateRaritySr": "1.61",
+    "RateRarityUr": "1.91",
+    "RateRarityLr": "2.52",
+    "RateRarityLrPlus": "4.03"
+  },
+  {
+    "Value": 31,
+    "RateRarityN": "1.34",
+    "RateRarityR": "1.47",
+    "RateRaritySr": "1.63",
+    "RateRarityUr": "1.94",
+    "RateRarityLr": "2.57",
+    "RateRarityLrPlus": "4.13"
+  },
+  {
+    "Value": 32,
+    "RateRarityN": "1.36",
+    "RateRarityR": "1.48",
+    "RateRaritySr": "1.65",
+    "RateRarityUr": "1.97",
+    "RateRarityLr": "2.62",
+    "RateRarityLrPlus": "4.23"
+  },
+  {
+    "Value": 33,
+    "RateRarityN": "1.37",
+    "RateRarityR": "1.5",
+    "RateRaritySr": "1.67",
+    "RateRarityUr": "2",
+    "RateRarityLr": "2.67",
+    "RateRarityLrPlus": "4.33"
+  },
+  {
+    "Value": 34,
+    "RateRarityN": "1.38",
+    "RateRarityR": "1.52",
+    "RateRaritySr": "1.69",
+    "RateRarityUr": "2.03",
+    "RateRarityLr": "2.72",
+    "RateRarityLrPlus": "4.43"
+  },
+  {
+    "Value": 35,
+    "RateRarityN": "1.39",
+    "RateRarityR": "1.53",
+    "RateRaritySr": "1.71",
+    "RateRarityUr": "2.06",
+    "RateRarityLr": "2.77",
+    "RateRarityLrPlus": "4.54"
+  },
+  {
+    "Value": 36,
+    "RateRarityN": "1.4",
+    "RateRarityR": "1.55",
+    "RateRaritySr": "1.73",
+    "RateRarityUr": "2.09",
+    "RateRarityLr": "2.82",
+    "RateRarityLrPlus": "4.64"
+  },
+  {
+    "Value": 37,
+    "RateRarityN": "1.41",
+    "RateRarityR": "1.56",
+    "RateRaritySr": "1.75",
+    "RateRarityUr": "2.12",
+    "RateRarityLr": "2.87",
+    "RateRarityLrPlus": "4.74"
+  },
+  {
+    "Value": 38,
+    "RateRarityN": "1.42",
+    "RateRarityR": "1.58",
+    "RateRaritySr": "1.77",
+    "RateRarityUr": "2.15",
+    "RateRarityLr": "2.92",
+    "RateRarityLrPlus": "4.84"
+  },
+  {
+    "Value": 39,
+    "RateRarityN": "1.43",
+    "RateRarityR": "1.59",
+    "RateRaritySr": "1.79",
+    "RateRarityUr": "2.18",
+    "RateRarityLr": "2.97",
+    "RateRarityLrPlus": "4.94"
+  },
+  {
+    "Value": 40,
+    "RateRarityN": "1.44",
+    "RateRarityR": "1.61",
+    "RateRaritySr": "1.81",
+    "RateRarityUr": "2.21",
+    "RateRarityLr": "3.02",
+    "RateRarityLrPlus": "5.04"
+  },
+  {
+    "Value": 41,
+    "RateRarityN": "1.46",
+    "RateRarityR": "1.62",
+    "RateRaritySr": "1.83",
+    "RateRarityUr": "2.24",
+    "RateRarityLr": "3.07",
+    "RateRarityLrPlus": "5.14"
+  },
+  {
+    "Value": 42,
+    "RateRarityN": "1.47",
+    "RateRarityR": "1.64",
+    "RateRaritySr": "1.85",
+    "RateRarityUr": "2.27",
+    "RateRarityLr": "3.12",
+    "RateRarityLrPlus": "5.24"
+  },
+  {
+    "Value": 43,
+    "RateRarityN": "1.48",
+    "RateRarityR": "1.65",
+    "RateRaritySr": "1.87",
+    "RateRarityUr": "2.3",
+    "RateRarityLr": "3.17",
+    "RateRarityLrPlus": "5.34"
+  },
+  {
+    "Value": 44,
+    "RateRarityN": "1.49",
+    "RateRarityR": "1.67",
+    "RateRaritySr": "1.89",
+    "RateRarityUr": "2.33",
+    "RateRarityLr": "3.22",
+    "RateRarityLrPlus": "5.44"
+  },
+  {
+    "Value": 45,
+    "RateRarityN": "1.5",
+    "RateRarityR": "1.68",
+    "RateRaritySr": "1.91",
+    "RateRarityUr": "2.36",
+    "RateRarityLr": "3.27",
+    "RateRarityLrPlus": "5.55"
+  },
+  {
+    "Value": 46,
+    "RateRarityN": "1.51",
+    "RateRarityR": "1.7",
+    "RateRaritySr": "1.93",
+    "RateRarityUr": "2.39",
+    "RateRarityLr": "3.32",
+    "RateRarityLrPlus": "5.65"
+  },
+  {
+    "Value": 47,
+    "RateRarityN": "1.52",
+    "RateRarityR": "1.71",
+    "RateRaritySr": "1.95",
+    "RateRarityUr": "2.42",
+    "RateRarityLr": "3.37",
+    "RateRarityLrPlus": "5.75"
+  },
+  {
+    "Value": 48,
+    "RateRarityN": "1.53",
+    "RateRarityR": "1.73",
+    "RateRaritySr": "1.97",
+    "RateRarityUr": "2.45",
+    "RateRarityLr": "3.42",
+    "RateRarityLrPlus": "5.85"
+  },
+  {
+    "Value": 49,
+    "RateRarityN": "1.54",
+    "RateRarityR": "1.74",
+    "RateRaritySr": "1.99",
+    "RateRarityUr": "2.48",
+    "RateRarityLr": "3.47",
+    "RateRarityLrPlus": "5.95"
+  },
+  {
+    "Value": 50,
+    "RateRarityN": "1.56",
+    "RateRarityR": "1.76",
+    "RateRaritySr": "2.01",
+    "RateRarityUr": "2.52",
+    "RateRarityLr": "3.53",
+    "RateRarityLrPlus": "6.05"
+  },
+  {
+    "Value": 51,
+    "RateRarityN": "1.57",
+    "RateRarityR": "1.77",
+    "RateRaritySr": "2.03",
+    "RateRarityUr": "2.55",
+    "RateRarityLr": "3.58",
+    "RateRarityLrPlus": "6.15"
+  },
+  {
+    "Value": 52,
+    "RateRarityN": "1.58",
+    "RateRarityR": "1.79",
+    "RateRaritySr": "2.05",
+    "RateRarityUr": "2.58",
+    "RateRarityLr": "3.63",
+    "RateRarityLrPlus": "6.25"
+  },
+  {
+    "Value": 53,
+    "RateRarityN": "1.59",
+    "RateRarityR": "1.8",
+    "RateRaritySr": "2.07",
+    "RateRarityUr": "2.61",
+    "RateRarityLr": "3.68",
+    "RateRarityLrPlus": "6.35"
+  },
+  {
+    "Value": 54,
+    "RateRarityN": "1.6",
+    "RateRarityR": "1.82",
+    "RateRaritySr": "2.09",
+    "RateRarityUr": "2.64",
+    "RateRarityLr": "3.73",
+    "RateRarityLrPlus": "6.45"
+  },
+  {
+    "Value": 55,
+    "RateRarityN": "1.61",
+    "RateRarityR": "1.83",
+    "RateRaritySr": "2.11",
+    "RateRarityUr": "2.67",
+    "RateRarityLr": "3.78",
+    "RateRarityLrPlus": "6.56"
+  },
+  {
+    "Value": 56,
+    "RateRarityN": "1.62",
+    "RateRarityR": "1.85",
+    "RateRaritySr": "2.13",
+    "RateRarityUr": "2.7",
+    "RateRarityLr": "3.83",
+    "RateRarityLrPlus": "6.66"
+  },
+  {
+    "Value": 57,
+    "RateRarityN": "1.63",
+    "RateRarityR": "1.86",
+    "RateRaritySr": "2.15",
+    "RateRarityUr": "2.73",
+    "RateRarityLr": "3.88",
+    "RateRarityLrPlus": "6.76"
+  },
+  {
+    "Value": 58,
+    "RateRarityN": "1.64",
+    "RateRarityR": "1.88",
+    "RateRaritySr": "2.17",
+    "RateRarityUr": "2.76",
+    "RateRarityLr": "3.93",
+    "RateRarityLrPlus": "6.86"
+  },
+  {
+    "Value": 59,
+    "RateRarityN": "1.66",
+    "RateRarityR": "1.89",
+    "RateRaritySr": "2.19",
+    "RateRarityUr": "2.79",
+    "RateRarityLr": "3.98",
+    "RateRarityLrPlus": "6.96"
+  },
+  {
+    "Value": 60,
+    "RateRarityN": "1.67",
+    "RateRarityR": "1.91",
+    "RateRaritySr": "2.21",
+    "RateRarityUr": "2.82",
+    "RateRarityLr": "4.03",
+    "RateRarityLrPlus": "7.06"
+  },
+  {
+    "Value": 61,
+    "RateRarityN": "1.68",
+    "RateRarityR": "1.92",
+    "RateRaritySr": "2.23",
+    "RateRarityUr": "2.85",
+    "RateRarityLr": "4.08",
+    "RateRarityLrPlus": "7.16"
+  },
+  {
+    "Value": 62,
+    "RateRarityN": "1.69",
+    "RateRarityR": "1.94",
+    "RateRaritySr": "2.25",
+    "RateRarityUr": "2.88",
+    "RateRarityLr": "4.13",
+    "RateRarityLrPlus": "7.26"
+  },
+  {
+    "Value": 63,
+    "RateRarityN": "1.7",
+    "RateRarityR": "1.95",
+    "RateRaritySr": "2.27",
+    "RateRarityUr": "2.91",
+    "RateRarityLr": "4.18",
+    "RateRarityLrPlus": "7.36"
+  },
+  {
+    "Value": 64,
+    "RateRarityN": "1.71",
+    "RateRarityR": "1.97",
+    "RateRaritySr": "2.29",
+    "RateRarityUr": "2.94",
+    "RateRarityLr": "4.23",
+    "RateRarityLrPlus": "7.46"
+  },
+  {
+    "Value": 65,
+    "RateRarityN": "1.72",
+    "RateRarityR": "1.98",
+    "RateRaritySr": "2.31",
+    "RateRarityUr": "2.97",
+    "RateRarityLr": "4.28",
+    "RateRarityLrPlus": "7.57"
+  },
+  {
+    "Value": 66,
+    "RateRarityN": "1.73",
+    "RateRarityR": "2",
+    "RateRaritySr": "2.33",
+    "RateRarityUr": "3",
+    "RateRarityLr": "4.33",
+    "RateRarityLrPlus": "7.67"
+  },
+  {
+    "Value": 67,
+    "RateRarityN": "1.74",
+    "RateRarityR": "2.02",
+    "RateRaritySr": "2.35",
+    "RateRarityUr": "3.03",
+    "RateRarityLr": "4.38",
+    "RateRarityLrPlus": "7.77"
+  },
+  {
+    "Value": 68,
+    "RateRarityN": "1.76",
+    "RateRarityR": "2.03",
+    "RateRaritySr": "2.37",
+    "RateRarityUr": "3.06",
+    "RateRarityLr": "4.43",
+    "RateRarityLrPlus": "7.87"
+  },
+  {
+    "Value": 69,
+    "RateRarityN": "1.77",
+    "RateRarityR": "2.05",
+    "RateRaritySr": "2.39",
+    "RateRarityUr": "3.09",
+    "RateRarityLr": "4.48",
+    "RateRarityLrPlus": "7.97"
+  },
+  {
+    "Value": 70,
+    "RateRarityN": "1.78",
+    "RateRarityR": "2.06",
+    "RateRaritySr": "2.41",
+    "RateRarityUr": "3.12",
+    "RateRarityLr": "4.54",
+    "RateRarityLrPlus": "8.07"
+  },
+  {
+    "Value": 71,
+    "RateRarityN": "1.79",
+    "RateRarityR": "2.08",
+    "RateRaritySr": "2.43",
+    "RateRarityUr": "3.15",
+    "RateRarityLr": "4.59",
+    "RateRarityLrPlus": "8.17"
+  },
+  {
+    "Value": 72,
+    "RateRarityN": "1.8",
+    "RateRarityR": "2.09",
+    "RateRaritySr": "2.45",
+    "RateRarityUr": "3.18",
+    "RateRarityLr": "4.64",
+    "RateRarityLrPlus": "8.27"
+  },
+  {
+    "Value": 73,
+    "RateRarityN": "1.81",
+    "RateRarityR": "2.11",
+    "RateRaritySr": "2.47",
+    "RateRarityUr": "3.21",
+    "RateRarityLr": "4.69",
+    "RateRarityLrPlus": "8.37"
+  },
+  {
+    "Value": 74,
+    "RateRarityN": "1.82",
+    "RateRarityR": "2.12",
+    "RateRaritySr": "2.49",
+    "RateRarityUr": "3.24",
+    "RateRarityLr": "4.74",
+    "RateRarityLrPlus": "8.47"
+  },
+  {
+    "Value": 75,
+    "RateRarityN": "1.83",
+    "RateRarityR": "2.14",
+    "RateRaritySr": "2.52",
+    "RateRarityUr": "3.27",
+    "RateRarityLr": "4.79",
+    "RateRarityLrPlus": "8.58"
+  },
+  {
+    "Value": 76,
+    "RateRarityN": "1.84",
+    "RateRarityR": "2.15",
+    "RateRaritySr": "2.54",
+    "RateRarityUr": "3.3",
+    "RateRarityLr": "4.84",
+    "RateRarityLrPlus": "8.68"
+  },
+  {
+    "Value": 77,
+    "RateRarityN": "1.86",
+    "RateRarityR": "2.17",
+    "RateRaritySr": "2.56",
+    "RateRarityUr": "3.33",
+    "RateRarityLr": "4.89",
+    "RateRarityLrPlus": "8.78"
+  },
+  {
+    "Value": 78,
+    "RateRarityN": "1.87",
+    "RateRarityR": "2.18",
+    "RateRaritySr": "2.58",
+    "RateRarityUr": "3.36",
+    "RateRarityLr": "4.94",
+    "RateRarityLrPlus": "8.88"
+  },
+  {
+    "Value": 79,
+    "RateRarityN": "1.88",
+    "RateRarityR": "2.2",
+    "RateRaritySr": "2.6",
+    "RateRarityUr": "3.39",
+    "RateRarityLr": "4.99",
+    "RateRarityLrPlus": "8.98"
+  },
+  {
+    "Value": 80,
+    "RateRarityN": "1.89",
+    "RateRarityR": "2.21",
+    "RateRaritySr": "2.62",
+    "RateRarityUr": "3.42",
+    "RateRarityLr": "5.04",
+    "RateRarityLrPlus": "9.08"
+  },
+  {
+    "Value": 81,
+    "RateRarityN": "1.9",
+    "RateRarityR": "2.23",
+    "RateRaritySr": "2.64",
+    "RateRarityUr": "3.45",
+    "RateRarityLr": "5.09",
+    "RateRarityLrPlus": "9.18"
+  },
+  {
+    "Value": 82,
+    "RateRarityN": "1.91",
+    "RateRarityR": "2.24",
+    "RateRaritySr": "2.66",
+    "RateRarityUr": "3.48",
+    "RateRarityLr": "5.14",
+    "RateRarityLrPlus": "9.28"
+  },
+  {
+    "Value": 83,
+    "RateRarityN": "1.92",
+    "RateRarityR": "2.26",
+    "RateRaritySr": "2.68",
+    "RateRarityUr": "3.52",
+    "RateRarityLr": "5.19",
+    "RateRarityLrPlus": "9.38"
+  },
+  {
+    "Value": 84,
+    "RateRarityN": "1.93",
+    "RateRarityR": "2.27",
+    "RateRaritySr": "2.7",
+    "RateRarityUr": "3.55",
+    "RateRarityLr": "5.24",
+    "RateRarityLrPlus": "9.48"
+  },
+  {
+    "Value": 85,
+    "RateRarityN": "1.94",
+    "RateRarityR": "2.29",
+    "RateRaritySr": "2.72",
+    "RateRarityUr": "3.58",
+    "RateRarityLr": "5.29",
+    "RateRarityLrPlus": "9.59"
+  },
+  {
+    "Value": 86,
+    "RateRarityN": "1.96",
+    "RateRarityR": "2.3",
+    "RateRaritySr": "2.74",
+    "RateRarityUr": "3.61",
+    "RateRarityLr": "5.34",
+    "RateRarityLrPlus": "9.69"
+  },
+  {
+    "Value": 87,
+    "RateRarityN": "1.97",
+    "RateRarityR": "2.32",
+    "RateRaritySr": "2.76",
+    "RateRarityUr": "3.64",
+    "RateRarityLr": "5.39",
+    "RateRarityLrPlus": "9.79"
+  },
+  {
+    "Value": 88,
+    "RateRarityN": "1.98",
+    "RateRarityR": "2.33",
+    "RateRaritySr": "2.78",
+    "RateRarityUr": "3.67",
+    "RateRarityLr": "5.44",
+    "RateRarityLrPlus": "9.89"
+  },
+  {
+    "Value": 89,
+    "RateRarityN": "1.99",
+    "RateRarityR": "2.35",
+    "RateRaritySr": "2.8",
+    "RateRarityUr": "3.7",
+    "RateRarityLr": "5.49",
+    "RateRarityLrPlus": "9.99"
+  },
+  {
+    "Value": 90,
+    "RateRarityN": "2",
+    "RateRarityR": "2.36",
+    "RateRaritySr": "2.82",
+    "RateRarityUr": "3.73",
+    "RateRarityLr": "5.55",
+    "RateRarityLrPlus": "10.09"
+  },
+  {
+    "Value": 91,
+    "RateRarityN": "2.01",
+    "RateRarityR": "2.38",
+    "RateRaritySr": "2.84",
+    "RateRarityUr": "3.76",
+    "RateRarityLr": "5.6",
+    "RateRarityLrPlus": "10.19"
+  },
+  {
+    "Value": 92,
+    "RateRarityN": "2.02",
+    "RateRarityR": "2.39",
+    "RateRaritySr": "2.86",
+    "RateRarityUr": "3.79",
+    "RateRarityLr": "5.65",
+    "RateRarityLrPlus": "10.29"
+  },
+  {
+    "Value": 93,
+    "RateRarityN": "2.03",
+    "RateRarityR": "2.41",
+    "RateRaritySr": "2.88",
+    "RateRarityUr": "3.82",
+    "RateRarityLr": "5.7",
+    "RateRarityLrPlus": "10.39"
+  },
+  {
+    "Value": 94,
+    "RateRarityN": "2.04",
+    "RateRarityR": "2.42",
+    "RateRaritySr": "2.9",
+    "RateRarityUr": "3.85",
+    "RateRarityLr": "5.75",
+    "RateRarityLrPlus": "10.49"
+  },
+  {
+    "Value": 95,
+    "RateRarityN": "2.06",
+    "RateRarityR": "2.44",
+    "RateRaritySr": "2.92",
+    "RateRarityUr": "3.88",
+    "RateRarityLr": "5.8",
+    "RateRarityLrPlus": "10.6"
+  },
+  {
+    "Value": 96,
+    "RateRarityN": "2.07",
+    "RateRarityR": "2.45",
+    "RateRaritySr": "2.94",
+    "RateRarityUr": "3.91",
+    "RateRarityLr": "5.85",
+    "RateRarityLrPlus": "10.7"
+  },
+  {
+    "Value": 97,
+    "RateRarityN": "2.08",
+    "RateRarityR": "2.47",
+    "RateRaritySr": "2.96",
+    "RateRarityUr": "3.94",
+    "RateRarityLr": "5.9",
+    "RateRarityLrPlus": "10.8"
+  },
+  {
+    "Value": 98,
+    "RateRarityN": "2.09",
+    "RateRarityR": "2.48",
+    "RateRaritySr": "2.98",
+    "RateRarityUr": "3.97",
+    "RateRarityLr": "5.95",
+    "RateRarityLrPlus": "10.9"
+  },
+  {
+    "Value": 99,
+    "RateRarityN": "2.1",
+    "RateRarityR": "2.5",
+    "RateRaritySr": "3",
+    "RateRarityUr": "4",
+    "RateRarityLr": "6",
+    "RateRarityLrPlus": "11"
+  },
+  {
+    "Value": 100,
+    "RateRarityN": "2.1",
+    "RateRarityR": "2.5",
+    "RateRaritySr": "3",
+    "RateRarityUr": "4",
+    "RateRarityLr": "6",
+    "RateRarityLrPlus": "11"
+  }
+]

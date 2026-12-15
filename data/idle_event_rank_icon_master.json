@@ -1,0 +1,26 @@
+[
+  {
+    "RankMin": 1,
+    "RankResourceAddress": "UI_Textures_Images_IdleEvent_IdleRankIcon_Icon_IdolRankD"
+  },
+  {
+    "RankMin": 100,
+    "RankResourceAddress": "UI_Textures_Images_IdleEvent_IdleRankIcon_Icon_IdolRankC"
+  },
+  {
+    "RankMin": 199,
+    "RankResourceAddress": "UI_Textures_Images_IdleEvent_IdleRankIcon_Icon_IdolRankB"
+  },
+  {
+    "RankMin": 298,
+    "RankResourceAddress": "UI_Textures_Images_IdleEvent_IdleRankIcon_Icon_IdolRankA"
+  },
+  {
+    "RankMin": 397,
+    "RankResourceAddress": "UI_Textures_Images_IdleEvent_IdleRankIcon_Icon_IdolRankS"
+  },
+  {
+    "RankMin": 496,
+    "RankResourceAddress": "UI_Textures_Images_IdleEvent_IdleRankIcon_Icon_IdolRankL"
+  }
+]

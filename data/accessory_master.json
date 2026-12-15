@@ -3509,6 +3509,17 @@
     "ResourceAddress": "71100012"
   },
   {
+    "ItemCode": 71100017,
+    "Type": 10,
+    "Name": "あやふぶみ　極楽ごきげん縁日和",
+    "CharacterCode": 0,
+    "SortOrder": 71100017,
+    "NameSortOrder": 440915303075002,
+    "Description": "アコギが奏でる軽やかなメロディ。\n明るい気分でごきげんな対局を！",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_71100017",
+    "ResourceAddress": "71100017"
+  },
+  {
     "ItemCode": 72100000,
     "Type": 11,
     "Name": "ホロじゃんリーチBGM",
@@ -3639,5 +3650,16 @@
     "Description": "ビッグバンドが彩る、\nにぎやかなクリスマスアレンジ。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_72100012",
     "ResourceAddress": "72100012"
+  },
+  {
+    "ItemCode": 72100017,
+    "Type": 11,
+    "Name": "あやふぶみ　極楽ごきげん縁日和",
+    "CharacterCode": 0,
+    "SortOrder": 72100017,
+    "NameSortOrder": 440915303075002,
+    "Description": "エレキギターが主役に躍り出る！\nブラスも加わってお祭り騒ぎ！",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_72100017",
+    "ResourceAddress": "72100017"
   }
 ]

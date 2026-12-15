@@ -15,6 +15,16 @@
     "IsAllowed": false
   },
   {
+    "UserAccountType": 10,
+    "UserAccountPermissionType": 4,
+    "IsAllowed": false
+  },
+  {
+    "UserAccountType": 10,
+    "UserAccountPermissionType": 5,
+    "IsAllowed": false
+  },
+  {
     "UserAccountType": 20,
     "UserAccountPermissionType": 1,
     "IsAllowed": false
@@ -27,6 +37,16 @@
   {
     "UserAccountType": 20,
     "UserAccountPermissionType": 3,
+    "IsAllowed": false
+  },
+  {
+    "UserAccountType": 20,
+    "UserAccountPermissionType": 4,
+    "IsAllowed": false
+  },
+  {
+    "UserAccountType": 20,
+    "UserAccountPermissionType": 5,
     "IsAllowed": false
   },
   {
@@ -45,6 +65,16 @@
     "IsAllowed": false
   },
   {
+    "UserAccountType": 21,
+    "UserAccountPermissionType": 4,
+    "IsAllowed": false
+  },
+  {
+    "UserAccountType": 21,
+    "UserAccountPermissionType": 5,
+    "IsAllowed": false
+  },
+  {
     "UserAccountType": 30,
     "UserAccountPermissionType": 1,
     "IsAllowed": false
@@ -57,6 +87,16 @@
   {
     "UserAccountType": 30,
     "UserAccountPermissionType": 3,
+    "IsAllowed": false
+  },
+  {
+    "UserAccountType": 30,
+    "UserAccountPermissionType": 4,
+    "IsAllowed": false
+  },
+  {
+    "UserAccountType": 30,
+    "UserAccountPermissionType": 5,
     "IsAllowed": false
   },
   {
@@ -75,6 +115,16 @@
     "IsAllowed": true
   },
   {
+    "UserAccountType": 40,
+    "UserAccountPermissionType": 4,
+    "IsAllowed": false
+  },
+  {
+    "UserAccountType": 40,
+    "UserAccountPermissionType": 5,
+    "IsAllowed": false
+  },
+  {
     "UserAccountType": 99,
     "UserAccountPermissionType": 1,
     "IsAllowed": true
@@ -87,6 +137,16 @@
   {
     "UserAccountType": 99,
     "UserAccountPermissionType": 3,
+    "IsAllowed": true
+  },
+  {
+    "UserAccountType": 99,
+    "UserAccountPermissionType": 4,
+    "IsAllowed": true
+  },
+  {
+    "UserAccountType": 99,
+    "UserAccountPermissionType": 5,
     "IsAllowed": true
   }
 ]

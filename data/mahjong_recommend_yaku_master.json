@@ -193,7 +193,7 @@
     "YakuMasterCode": 31,
     "Priority": 30,
     "Group": 1,
-    "RecommendThreshold": 3
+    "RecommendThreshold": 2
   },
   {
     "Code": 1,
@@ -543,7 +543,7 @@
     "YakuMasterCode": 31,
     "Priority": 30,
     "Group": 1,
-    "RecommendThreshold": 3
+    "RecommendThreshold": 2
   },
   {
     "Code": 2,

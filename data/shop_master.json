@@ -273,6 +273,27 @@
     "IsBannerStyle": false
   },
   {
+    "Code": 4003,
+    "Name": "イベントキャラクター交換券Ⅱ",
+    "Category": 3,
+    "ConsumeInventoryType": 2,
+    "ConsumeInventoryCode": 210000003,
+    "ItemCodeForUpdate": 0,
+    "ResetCycleType": 0,
+    "TabCode": 400,
+    "IsMultiSelectable": false,
+    "IsBulkPurchasable": false,
+    "DisplayOrder": 5040,
+    "ScheduleCodeForDisplay": "110010001",
+    "ScheduleCode": "",
+    "UserDataForDisplay": null,
+    "TargetCountForDisplay": 0,
+    "UserDataForUnlock": null,
+    "TargetCountForUnlock": 0,
+    "LotteryLineupCount": 0,
+    "IsBannerStyle": false
+  },
+  {
     "Code": 6001,
     "Name": "シーズンパス",
     "Category": 9,

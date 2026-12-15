@@ -170,6 +170,26 @@
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
   },
   {
+    "ItemCode": 911110004,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(常闇トワ ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911110005,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(輪堂千速 ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
     "ItemCode": 911110010,
     "ItemBehaviourType": 37,
     "Rarity": 4,
@@ -210,6 +230,16 @@
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
   },
   {
+    "ItemCode": 911210003,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(クリスマス2026イベントガチャⅡ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
     "ItemCode": 911510001,
     "ItemBehaviourType": 37,
     "Rarity": 4,
@@ -238,5 +268,15 @@
     "Param": 0,
     "IsShowItemInventory": false,
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_921000001"
+  },
+  {
+    "ItemCode": 940001001,
+    "ItemBehaviourType": 52,
+    "Rarity": 4,
+    "Name": "かつどうPt",
+    "Description": "かつどうに出かけるための元気のもと。\n疲れたときは、ゆっくり休もう。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_940001001"
   }
 ]

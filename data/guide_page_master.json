@@ -201,5 +201,54 @@
     "Title": "スクラッチで絵柄を3つ揃えよう！",
     "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content1702",
     "Text": "ガチャは、スクラッチの形式で行われます。\n同じ絵柄が3つ揃うと、絵柄に沿った\nキャラクターやアイテムを獲得できます。"
+  },
+  {
+    "GuideCode": 18,
+    "Page": 1,
+    "Title": "遊びたいモードを選ぼう！",
+    "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content1801",
+    "Text": "大会：新規で大会を作成したり、開催中の大会に参加できます。\nフレンドマッチ：フレンド同士で好きなルールでの対局ができます。\nカジュアルマッチ：四人一局戦限定、ランク無制限のマッチング対局です。"
+  },
+  {
+    "GuideCode": 18,
+    "Page": 2,
+    "Title": "遊びたいモードを選ぼう！",
+    "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content1801",
+    "Text": "シングルモード：制限時間なし、CPUと対局できるモードです。\n観戦：現在行われているランクマッチを観戦できます。\n牌譜：自分が行った過去の対局を再生・確認ができます。"
+  },
+  {
+    "GuideCode": 20101,
+    "Page": 1,
+    "Title": "【仮】推しのチャンネルを盛り上げよう！",
+    "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content2010101",
+    "Text": "【仮】推しをサポートして、麻雀ランクと登録者数を伸ばしましょう！\n対局は自動で進行し、結果に応じたランクPtを獲得できます。\n一定のランクPtが貯まると、麻雀ランクがアップします。"
+  },
+  {
+    "GuideCode": 20101,
+    "Page": 2,
+    "Title": "【仮】役習得で、麻雀がより強く！",
+    "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content2010102",
+    "Text": "【仮】役ガチャチケットで、ランダムな役を習得できます。\n役を習得すると、対局において習得した役でアガれるようになります。\n同じ役を習得すると強化され、その役のランクPtが増加します。"
+  },
+  {
+    "GuideCode": 20101,
+    "Page": 3,
+    "Title": "【仮】ポテンシャルを上げて推しを強化！",
+    "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content2010103",
+    "Text": "【仮】ポテンシャルPtを使用すると、ポテンシャルを上げることができます。\nポテンシャルを上げると、対局でのアガり確率上昇や\n登録者が増えやすくなるといった効果が得られます。"
+  },
+  {
+    "GuideCode": 20101,
+    "Page": 4,
+    "Title": "【仮】かつどうと神対局切り抜きで報酬GET！",
+    "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content2010104",
+    "Text": "かつどうで登録者を増やせるほか、役ガチャチケットなどを獲得できます。\nかつどうPtは、日付変更やランクマッチを行うことで回復します。\n時間の経過で、神対局切り抜き報酬が貯まります（最大5時間分）。"
+  },
+  {
+    "GuideCode": 20101,
+    "Page": 5,
+    "Title": "【仮】昇格戦に勝利し、次のランクへ！",
+    "ImageAddress": "UI_Textures_Images_TutorialTips_Guide_Tips_Content2010105",
+    "Text": "【仮】ランクの区切りでは、昇格戦に勝つとランクアップできます。\n4回の対局の合計点数が目標点数以上の場合、昇格できます。\n敗北しても、何度でも再挑戦することができます。"
   }
 ]

@@ -2376,6 +2376,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 490000007,
+    "SortOrder": 490000008,
+    "Name": "V雀士",
+    "Description": "Vジャンプ 2027年2月号を購読した証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_490000007",
+    "ScheduleCode": "110080001"
+  },
+  {
     "Code": 490000008,
     "SortOrder": 490000007,
     "Name": "立直！一発！コンプティーク！！",

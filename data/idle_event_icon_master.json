@@ -1,0 +1,22 @@
+[
+  {
+    "Type": 1,
+    "Name": "役ガチャチケット",
+    "MiniIconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Small_StudyPoint"
+  },
+  {
+    "Type": 2,
+    "Name": "ポテンシャルPt",
+    "MiniIconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Small_PotentialPoint"
+  },
+  {
+    "Type": 3,
+    "Name": "登録者",
+    "MiniIconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Small_Subscriber"
+  },
+  {
+    "Type": 4,
+    "Name": "ランクPt",
+    "MiniIconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Small_RankPoint"
+  }
+]

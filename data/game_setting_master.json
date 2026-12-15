@@ -203,6 +203,12 @@
     ]
   },
   {
+    "Key": "CHAMPIONSHIP_INVITATION_EXPIRE_DAYS",
+    "Value": [
+      "14"
+    ]
+  },
+  {
     "Key": "CHAMPIONSHIP_KAZE_SEAT_UI_ADDRESSABLE_KEY",
     "Value": [
       "UI_Textures_Sprites_Championship_Kaze_Championship_KazeIcon_01",
@@ -859,6 +865,202 @@
     ]
   },
   {
+    "Key": "IDLE_EVENT_ACCUMULATE_UNIT_SECONDS",
+    "Value": [
+      "1500",
+      "1500",
+      "1500",
+      "1500",
+      "3600"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_AP_LIMIT",
+    "Value": [
+      "5"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_AP_OVERFLOW_LIMIT",
+    "Value": [
+      "0"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_DATA_COUNT",
+    "Value": [
+      "10"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_IGNORE_RESULT_SECONDS",
+    "Value": [
+      "0"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_RATE_IS_PARENT",
+    "Value": [
+      "30%"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_RESULT_SECONDS",
+    "Value": [
+      "2",
+      "2",
+      "2",
+      "4"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_BUZZ_MULTIPLIER_BASE_PER_UNIT",
+    "Value": [
+      "10.4"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_BUZZ_MULTIPLIER_VARIANCE_RATE",
+    "Value": [
+      "0.5"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_CHANNEL_NAME_LIMIT",
+    "Value": [
+      "8"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_EARN_RANK_POINT_IN_AUTO_MAHJONG",
+    "Value": [
+      "3",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_FOLLOWERS_MAX_PER_UNIT",
+    "Value": [
+      "2400"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_FOLLOWERS_MIN_PER_UNIT",
+    "Value": [
+      "160"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_INITIAL_YAKU_CODE",
+    "Value": [
+      "1"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_DAILY_LIMIT",
+    "Value": [
+      "2"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_MAX_ACCUMULATE_SECONDS",
+    "Value": [
+      "18000"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_MAX_STACK_LIMIT",
+    "Value": [
+      "99999",
+      "100",
+      "50",
+      "100000000"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_PER_UNIT",
+    "Value": [
+      "400",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_SHOW_SPAWN_RATE_MAIN",
+    "Value": [
+      "60%"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_SHOW_SPAWN_RATE_STREAMING",
+    "Value": [
+      "35%"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_DAILY_LIMIT",
+    "Value": [
+      "2"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_FOLLOWERS_MAX",
+    "Value": [
+      "24000"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_FOLLOWERS_MIN",
+    "Value": [
+      "1300"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_NEAR_MULTIPLIER",
+    "Value": [
+      "1.5"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_NEAR_THRESHOLD_SECONDS",
+    "Value": [
+      "1"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_PERFECT_MULTIPLIER",
+    "Value": [
+      "2"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_PERFECT_THRESHOLD_SECONDS",
+    "Value": [
+      "0.01"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_PP_REWARD",
+    "Value": [
+      "2"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_STOP_SECONDS",
+    "Value": [
+      "10"
+    ]
+  },
+  {
+    "Key": "IDLE_EVENT_SUBSCRIBER_ICON_THRESHOLDS",
+    "Value": [
+      "500000",
+      "1000000",
+      "100000000"
+    ]
+  },
+  {
     "Key": "INITIAL_ACCESSORY_ARM",
     "Value": [
       "5000001"
@@ -1259,12 +1461,6 @@
     ]
   },
   {
-    "Key": "NO_PRODUCTION_SCORE_RESULT_WAIT_MILLISECOND",
-    "Value": [
-      "5000"
-    ]
-  },
-  {
     "Key": "OFFICIAL_MARK_ADDRESS",
     "Value": [
       "UI_Textures_Images_FanMark_2000001"
@@ -1422,13 +1618,13 @@
   {
     "Key": "SCORE_ADD_START_WAIT_MILLISECOND",
     "Value": [
-      "1000"
+      "500"
     ]
   },
   {
     "Key": "SCORE_MOVE_START_WAIT_MILLISECOND",
     "Value": [
-      "600"
+      "400"
     ]
   },
   {

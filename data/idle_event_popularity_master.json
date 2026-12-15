@@ -1,0 +1,4006 @@
+[
+  {
+    "Value": 0,
+    "FollowersMinCoefficient": "1"
+  },
+  {
+    "Value": 1,
+    "FollowersMinCoefficient": "1.8833"
+  },
+  {
+    "Value": 2,
+    "FollowersMinCoefficient": "2.1656"
+  },
+  {
+    "Value": 3,
+    "FollowersMinCoefficient": "2.3708"
+  },
+  {
+    "Value": 4,
+    "FollowersMinCoefficient": "2.538"
+  },
+  {
+    "Value": 5,
+    "FollowersMinCoefficient": "2.6816"
+  },
+  {
+    "Value": 6,
+    "FollowersMinCoefficient": "2.8088"
+  },
+  {
+    "Value": 7,
+    "FollowersMinCoefficient": "2.9238"
+  },
+  {
+    "Value": 8,
+    "FollowersMinCoefficient": "3.0294"
+  },
+  {
+    "Value": 9,
+    "FollowersMinCoefficient": "3.1273"
+  },
+  {
+    "Value": 10,
+    "FollowersMinCoefficient": "3.2189"
+  },
+  {
+    "Value": 11,
+    "FollowersMinCoefficient": "3.3051"
+  },
+  {
+    "Value": 12,
+    "FollowersMinCoefficient": "3.3867"
+  },
+  {
+    "Value": 13,
+    "FollowersMinCoefficient": "3.4644"
+  },
+  {
+    "Value": 14,
+    "FollowersMinCoefficient": "3.5385"
+  },
+  {
+    "Value": 15,
+    "FollowersMinCoefficient": "3.6095"
+  },
+  {
+    "Value": 16,
+    "FollowersMinCoefficient": "3.6778"
+  },
+  {
+    "Value": 17,
+    "FollowersMinCoefficient": "3.7435"
+  },
+  {
+    "Value": 18,
+    "FollowersMinCoefficient": "3.807"
+  },
+  {
+    "Value": 19,
+    "FollowersMinCoefficient": "3.8683"
+  },
+  {
+    "Value": 20,
+    "FollowersMinCoefficient": "3.9278"
+  },
+  {
+    "Value": 21,
+    "FollowersMinCoefficient": "3.9855"
+  },
+  {
+    "Value": 22,
+    "FollowersMinCoefficient": "4.0416"
+  },
+  {
+    "Value": 23,
+    "FollowersMinCoefficient": "4.0961"
+  },
+  {
+    "Value": 24,
+    "FollowersMinCoefficient": "4.1493"
+  },
+  {
+    "Value": 25,
+    "FollowersMinCoefficient": "4.2011"
+  },
+  {
+    "Value": 26,
+    "FollowersMinCoefficient": "4.2518"
+  },
+  {
+    "Value": 27,
+    "FollowersMinCoefficient": "4.3012"
+  },
+  {
+    "Value": 28,
+    "FollowersMinCoefficient": "4.3496"
+  },
+  {
+    "Value": 29,
+    "FollowersMinCoefficient": "4.3969"
+  },
+  {
+    "Value": 30,
+    "FollowersMinCoefficient": "4.4433"
+  },
+  {
+    "Value": 31,
+    "FollowersMinCoefficient": "4.4888"
+  },
+  {
+    "Value": 32,
+    "FollowersMinCoefficient": "4.5334"
+  },
+  {
+    "Value": 33,
+    "FollowersMinCoefficient": "4.5771"
+  },
+  {
+    "Value": 34,
+    "FollowersMinCoefficient": "4.6201"
+  },
+  {
+    "Value": 35,
+    "FollowersMinCoefficient": "4.6623"
+  },
+  {
+    "Value": 36,
+    "FollowersMinCoefficient": "4.7038"
+  },
+  {
+    "Value": 37,
+    "FollowersMinCoefficient": "4.7446"
+  },
+  {
+    "Value": 38,
+    "FollowersMinCoefficient": "4.7848"
+  },
+  {
+    "Value": 39,
+    "FollowersMinCoefficient": "4.8243"
+  },
+  {
+    "Value": 40,
+    "FollowersMinCoefficient": "4.8632"
+  },
+  {
+    "Value": 41,
+    "FollowersMinCoefficient": "4.9016"
+  },
+  {
+    "Value": 42,
+    "FollowersMinCoefficient": "4.9394"
+  },
+  {
+    "Value": 43,
+    "FollowersMinCoefficient": "4.9766"
+  },
+  {
+    "Value": 44,
+    "FollowersMinCoefficient": "5.0134"
+  },
+  {
+    "Value": 45,
+    "FollowersMinCoefficient": "5.0496"
+  },
+  {
+    "Value": 46,
+    "FollowersMinCoefficient": "5.0854"
+  },
+  {
+    "Value": 47,
+    "FollowersMinCoefficient": "5.1207"
+  },
+  {
+    "Value": 48,
+    "FollowersMinCoefficient": "5.1555"
+  },
+  {
+    "Value": 49,
+    "FollowersMinCoefficient": "5.1899"
+  },
+  {
+    "Value": 50,
+    "FollowersMinCoefficient": "5.2239"
+  },
+  {
+    "Value": 51,
+    "FollowersMinCoefficient": "5.2575"
+  },
+  {
+    "Value": 52,
+    "FollowersMinCoefficient": "5.2907"
+  },
+  {
+    "Value": 53,
+    "FollowersMinCoefficient": "5.3235"
+  },
+  {
+    "Value": 54,
+    "FollowersMinCoefficient": "5.356"
+  },
+  {
+    "Value": 55,
+    "FollowersMinCoefficient": "5.3881"
+  },
+  {
+    "Value": 56,
+    "FollowersMinCoefficient": "5.4198"
+  },
+  {
+    "Value": 57,
+    "FollowersMinCoefficient": "5.4512"
+  },
+  {
+    "Value": 58,
+    "FollowersMinCoefficient": "5.4823"
+  },
+  {
+    "Value": 59,
+    "FollowersMinCoefficient": "5.513"
+  },
+  {
+    "Value": 60,
+    "FollowersMinCoefficient": "5.5435"
+  },
+  {
+    "Value": 61,
+    "FollowersMinCoefficient": "5.5736"
+  },
+  {
+    "Value": 62,
+    "FollowersMinCoefficient": "5.6035"
+  },
+  {
+    "Value": 63,
+    "FollowersMinCoefficient": "5.633"
+  },
+  {
+    "Value": 64,
+    "FollowersMinCoefficient": "5.6623"
+  },
+  {
+    "Value": 65,
+    "FollowersMinCoefficient": "5.6913"
+  },
+  {
+    "Value": 66,
+    "FollowersMinCoefficient": "5.72"
+  },
+  {
+    "Value": 67,
+    "FollowersMinCoefficient": "5.7485"
+  },
+  {
+    "Value": 68,
+    "FollowersMinCoefficient": "5.7767"
+  },
+  {
+    "Value": 69,
+    "FollowersMinCoefficient": "5.8047"
+  },
+  {
+    "Value": 70,
+    "FollowersMinCoefficient": "5.8324"
+  },
+  {
+    "Value": 71,
+    "FollowersMinCoefficient": "5.8599"
+  },
+  {
+    "Value": 72,
+    "FollowersMinCoefficient": "5.8872"
+  },
+  {
+    "Value": 73,
+    "FollowersMinCoefficient": "5.9142"
+  },
+  {
+    "Value": 74,
+    "FollowersMinCoefficient": "5.9411"
+  },
+  {
+    "Value": 75,
+    "FollowersMinCoefficient": "5.9677"
+  },
+  {
+    "Value": 76,
+    "FollowersMinCoefficient": "5.9941"
+  },
+  {
+    "Value": 77,
+    "FollowersMinCoefficient": "6.0202"
+  },
+  {
+    "Value": 78,
+    "FollowersMinCoefficient": "6.0462"
+  },
+  {
+    "Value": 79,
+    "FollowersMinCoefficient": "6.072"
+  },
+  {
+    "Value": 80,
+    "FollowersMinCoefficient": "6.0976"
+  },
+  {
+    "Value": 81,
+    "FollowersMinCoefficient": "6.123"
+  },
+  {
+    "Value": 82,
+    "FollowersMinCoefficient": "6.1482"
+  },
+  {
+    "Value": 83,
+    "FollowersMinCoefficient": "6.1732"
+  },
+  {
+    "Value": 84,
+    "FollowersMinCoefficient": "6.198"
+  },
+  {
+    "Value": 85,
+    "FollowersMinCoefficient": "6.2227"
+  },
+  {
+    "Value": 86,
+    "FollowersMinCoefficient": "6.2472"
+  },
+  {
+    "Value": 87,
+    "FollowersMinCoefficient": "6.2715"
+  },
+  {
+    "Value": 88,
+    "FollowersMinCoefficient": "6.2957"
+  },
+  {
+    "Value": 89,
+    "FollowersMinCoefficient": "6.3197"
+  },
+  {
+    "Value": 90,
+    "FollowersMinCoefficient": "6.3435"
+  },
+  {
+    "Value": 91,
+    "FollowersMinCoefficient": "6.3672"
+  },
+  {
+    "Value": 92,
+    "FollowersMinCoefficient": "6.3907"
+  },
+  {
+    "Value": 93,
+    "FollowersMinCoefficient": "6.414"
+  },
+  {
+    "Value": 94,
+    "FollowersMinCoefficient": "6.4372"
+  },
+  {
+    "Value": 95,
+    "FollowersMinCoefficient": "6.4603"
+  },
+  {
+    "Value": 96,
+    "FollowersMinCoefficient": "6.4832"
+  },
+  {
+    "Value": 97,
+    "FollowersMinCoefficient": "6.506"
+  },
+  {
+    "Value": 98,
+    "FollowersMinCoefficient": "6.5286"
+  },
+  {
+    "Value": 99,
+    "FollowersMinCoefficient": "6.5511"
+  },
+  {
+    "Value": 100,
+    "FollowersMinCoefficient": "6.5735"
+  },
+  {
+    "Value": 101,
+    "FollowersMinCoefficient": "6.5957"
+  },
+  {
+    "Value": 102,
+    "FollowersMinCoefficient": "6.6178"
+  },
+  {
+    "Value": 103,
+    "FollowersMinCoefficient": "6.6398"
+  },
+  {
+    "Value": 104,
+    "FollowersMinCoefficient": "6.6616"
+  },
+  {
+    "Value": 105,
+    "FollowersMinCoefficient": "6.6833"
+  },
+  {
+    "Value": 106,
+    "FollowersMinCoefficient": "6.7049"
+  },
+  {
+    "Value": 107,
+    "FollowersMinCoefficient": "6.7264"
+  },
+  {
+    "Value": 108,
+    "FollowersMinCoefficient": "6.7477"
+  },
+  {
+    "Value": 109,
+    "FollowersMinCoefficient": "6.769"
+  },
+  {
+    "Value": 110,
+    "FollowersMinCoefficient": "6.7901"
+  },
+  {
+    "Value": 111,
+    "FollowersMinCoefficient": "6.8111"
+  },
+  {
+    "Value": 112,
+    "FollowersMinCoefficient": "6.832"
+  },
+  {
+    "Value": 113,
+    "FollowersMinCoefficient": "6.8527"
+  },
+  {
+    "Value": 114,
+    "FollowersMinCoefficient": "6.8734"
+  },
+  {
+    "Value": 115,
+    "FollowersMinCoefficient": "6.894"
+  },
+  {
+    "Value": 116,
+    "FollowersMinCoefficient": "6.9144"
+  },
+  {
+    "Value": 117,
+    "FollowersMinCoefficient": "6.9347"
+  },
+  {
+    "Value": 118,
+    "FollowersMinCoefficient": "6.955"
+  },
+  {
+    "Value": 119,
+    "FollowersMinCoefficient": "6.9751"
+  },
+  {
+    "Value": 120,
+    "FollowersMinCoefficient": "6.9952"
+  },
+  {
+    "Value": 121,
+    "FollowersMinCoefficient": "7.0151"
+  },
+  {
+    "Value": 122,
+    "FollowersMinCoefficient": "7.0349"
+  },
+  {
+    "Value": 123,
+    "FollowersMinCoefficient": "7.0547"
+  },
+  {
+    "Value": 124,
+    "FollowersMinCoefficient": "7.0743"
+  },
+  {
+    "Value": 125,
+    "FollowersMinCoefficient": "7.0939"
+  },
+  {
+    "Value": 126,
+    "FollowersMinCoefficient": "7.1133"
+  },
+  {
+    "Value": 127,
+    "FollowersMinCoefficient": "7.1327"
+  },
+  {
+    "Value": 128,
+    "FollowersMinCoefficient": "7.1519"
+  },
+  {
+    "Value": 129,
+    "FollowersMinCoefficient": "7.1711"
+  },
+  {
+    "Value": 130,
+    "FollowersMinCoefficient": "7.1902"
+  },
+  {
+    "Value": 131,
+    "FollowersMinCoefficient": "7.2092"
+  },
+  {
+    "Value": 132,
+    "FollowersMinCoefficient": "7.2281"
+  },
+  {
+    "Value": 133,
+    "FollowersMinCoefficient": "7.247"
+  },
+  {
+    "Value": 134,
+    "FollowersMinCoefficient": "7.2657"
+  },
+  {
+    "Value": 135,
+    "FollowersMinCoefficient": "7.2844"
+  },
+  {
+    "Value": 136,
+    "FollowersMinCoefficient": "7.3029"
+  },
+  {
+    "Value": 137,
+    "FollowersMinCoefficient": "7.3214"
+  },
+  {
+    "Value": 138,
+    "FollowersMinCoefficient": "7.3399"
+  },
+  {
+    "Value": 139,
+    "FollowersMinCoefficient": "7.3582"
+  },
+  {
+    "Value": 140,
+    "FollowersMinCoefficient": "7.3765"
+  },
+  {
+    "Value": 141,
+    "FollowersMinCoefficient": "7.3946"
+  },
+  {
+    "Value": 142,
+    "FollowersMinCoefficient": "7.4127"
+  },
+  {
+    "Value": 143,
+    "FollowersMinCoefficient": "7.4308"
+  },
+  {
+    "Value": 144,
+    "FollowersMinCoefficient": "7.4487"
+  },
+  {
+    "Value": 145,
+    "FollowersMinCoefficient": "7.4666"
+  },
+  {
+    "Value": 146,
+    "FollowersMinCoefficient": "7.4844"
+  },
+  {
+    "Value": 147,
+    "FollowersMinCoefficient": "7.5021"
+  },
+  {
+    "Value": 148,
+    "FollowersMinCoefficient": "7.5198"
+  },
+  {
+    "Value": 149,
+    "FollowersMinCoefficient": "7.5374"
+  },
+  {
+    "Value": 150,
+    "FollowersMinCoefficient": "7.5549"
+  },
+  {
+    "Value": 151,
+    "FollowersMinCoefficient": "7.5723"
+  },
+  {
+    "Value": 152,
+    "FollowersMinCoefficient": "7.5897"
+  },
+  {
+    "Value": 153,
+    "FollowersMinCoefficient": "7.607"
+  },
+  {
+    "Value": 154,
+    "FollowersMinCoefficient": "7.6242"
+  },
+  {
+    "Value": 155,
+    "FollowersMinCoefficient": "7.6414"
+  },
+  {
+    "Value": 156,
+    "FollowersMinCoefficient": "7.6585"
+  },
+  {
+    "Value": 157,
+    "FollowersMinCoefficient": "7.6756"
+  },
+  {
+    "Value": 158,
+    "FollowersMinCoefficient": "7.6925"
+  },
+  {
+    "Value": 159,
+    "FollowersMinCoefficient": "7.7094"
+  },
+  {
+    "Value": 160,
+    "FollowersMinCoefficient": "7.7263"
+  },
+  {
+    "Value": 161,
+    "FollowersMinCoefficient": "7.7431"
+  },
+  {
+    "Value": 162,
+    "FollowersMinCoefficient": "7.7598"
+  },
+  {
+    "Value": 163,
+    "FollowersMinCoefficient": "7.7765"
+  },
+  {
+    "Value": 164,
+    "FollowersMinCoefficient": "7.7931"
+  },
+  {
+    "Value": 165,
+    "FollowersMinCoefficient": "7.8096"
+  },
+  {
+    "Value": 166,
+    "FollowersMinCoefficient": "7.8261"
+  },
+  {
+    "Value": 167,
+    "FollowersMinCoefficient": "7.8425"
+  },
+  {
+    "Value": 168,
+    "FollowersMinCoefficient": "7.8589"
+  },
+  {
+    "Value": 169,
+    "FollowersMinCoefficient": "7.8752"
+  },
+  {
+    "Value": 170,
+    "FollowersMinCoefficient": "7.8914"
+  },
+  {
+    "Value": 171,
+    "FollowersMinCoefficient": "7.9076"
+  },
+  {
+    "Value": 172,
+    "FollowersMinCoefficient": "7.9237"
+  },
+  {
+    "Value": 173,
+    "FollowersMinCoefficient": "7.9398"
+  },
+  {
+    "Value": 174,
+    "FollowersMinCoefficient": "7.9558"
+  },
+  {
+    "Value": 175,
+    "FollowersMinCoefficient": "7.9718"
+  },
+  {
+    "Value": 176,
+    "FollowersMinCoefficient": "7.9877"
+  },
+  {
+    "Value": 177,
+    "FollowersMinCoefficient": "8.0035"
+  },
+  {
+    "Value": 178,
+    "FollowersMinCoefficient": "8.0193"
+  },
+  {
+    "Value": 179,
+    "FollowersMinCoefficient": "8.0351"
+  },
+  {
+    "Value": 180,
+    "FollowersMinCoefficient": "8.0508"
+  },
+  {
+    "Value": 181,
+    "FollowersMinCoefficient": "8.0664"
+  },
+  {
+    "Value": 182,
+    "FollowersMinCoefficient": "8.082"
+  },
+  {
+    "Value": 183,
+    "FollowersMinCoefficient": "8.0976"
+  },
+  {
+    "Value": 184,
+    "FollowersMinCoefficient": "8.113"
+  },
+  {
+    "Value": 185,
+    "FollowersMinCoefficient": "8.1285"
+  },
+  {
+    "Value": 186,
+    "FollowersMinCoefficient": "8.1439"
+  },
+  {
+    "Value": 187,
+    "FollowersMinCoefficient": "8.1592"
+  },
+  {
+    "Value": 188,
+    "FollowersMinCoefficient": "8.1745"
+  },
+  {
+    "Value": 189,
+    "FollowersMinCoefficient": "8.1897"
+  },
+  {
+    "Value": 190,
+    "FollowersMinCoefficient": "8.2049"
+  },
+  {
+    "Value": 191,
+    "FollowersMinCoefficient": "8.2201"
+  },
+  {
+    "Value": 192,
+    "FollowersMinCoefficient": "8.2352"
+  },
+  {
+    "Value": 193,
+    "FollowersMinCoefficient": "8.2502"
+  },
+  {
+    "Value": 194,
+    "FollowersMinCoefficient": "8.2652"
+  },
+  {
+    "Value": 195,
+    "FollowersMinCoefficient": "8.2802"
+  },
+  {
+    "Value": 196,
+    "FollowersMinCoefficient": "8.2951"
+  },
+  {
+    "Value": 197,
+    "FollowersMinCoefficient": "8.31"
+  },
+  {
+    "Value": 198,
+    "FollowersMinCoefficient": "8.3248"
+  },
+  {
+    "Value": 199,
+    "FollowersMinCoefficient": "8.3395"
+  },
+  {
+    "Value": 200,
+    "FollowersMinCoefficient": "8.3543"
+  },
+  {
+    "Value": 201,
+    "FollowersMinCoefficient": "8.369"
+  },
+  {
+    "Value": 202,
+    "FollowersMinCoefficient": "8.3836"
+  },
+  {
+    "Value": 203,
+    "FollowersMinCoefficient": "8.3982"
+  },
+  {
+    "Value": 204,
+    "FollowersMinCoefficient": "8.4128"
+  },
+  {
+    "Value": 205,
+    "FollowersMinCoefficient": "8.4273"
+  },
+  {
+    "Value": 206,
+    "FollowersMinCoefficient": "8.4417"
+  },
+  {
+    "Value": 207,
+    "FollowersMinCoefficient": "8.4562"
+  },
+  {
+    "Value": 208,
+    "FollowersMinCoefficient": "8.4706"
+  },
+  {
+    "Value": 209,
+    "FollowersMinCoefficient": "8.4849"
+  },
+  {
+    "Value": 210,
+    "FollowersMinCoefficient": "8.4992"
+  },
+  {
+    "Value": 211,
+    "FollowersMinCoefficient": "8.5135"
+  },
+  {
+    "Value": 212,
+    "FollowersMinCoefficient": "8.5277"
+  },
+  {
+    "Value": 213,
+    "FollowersMinCoefficient": "8.5419"
+  },
+  {
+    "Value": 214,
+    "FollowersMinCoefficient": "8.556"
+  },
+  {
+    "Value": 215,
+    "FollowersMinCoefficient": "8.5701"
+  },
+  {
+    "Value": 216,
+    "FollowersMinCoefficient": "8.5842"
+  },
+  {
+    "Value": 217,
+    "FollowersMinCoefficient": "8.5982"
+  },
+  {
+    "Value": 218,
+    "FollowersMinCoefficient": "8.6122"
+  },
+  {
+    "Value": 219,
+    "FollowersMinCoefficient": "8.6262"
+  },
+  {
+    "Value": 220,
+    "FollowersMinCoefficient": "8.6401"
+  },
+  {
+    "Value": 221,
+    "FollowersMinCoefficient": "8.6539"
+  },
+  {
+    "Value": 222,
+    "FollowersMinCoefficient": "8.6678"
+  },
+  {
+    "Value": 223,
+    "FollowersMinCoefficient": "8.6816"
+  },
+  {
+    "Value": 224,
+    "FollowersMinCoefficient": "8.6953"
+  },
+  {
+    "Value": 225,
+    "FollowersMinCoefficient": "8.7091"
+  },
+  {
+    "Value": 226,
+    "FollowersMinCoefficient": "8.7227"
+  },
+  {
+    "Value": 227,
+    "FollowersMinCoefficient": "8.7364"
+  },
+  {
+    "Value": 228,
+    "FollowersMinCoefficient": "8.75"
+  },
+  {
+    "Value": 229,
+    "FollowersMinCoefficient": "8.7636"
+  },
+  {
+    "Value": 230,
+    "FollowersMinCoefficient": "8.7771"
+  },
+  {
+    "Value": 231,
+    "FollowersMinCoefficient": "8.7906"
+  },
+  {
+    "Value": 232,
+    "FollowersMinCoefficient": "8.8041"
+  },
+  {
+    "Value": 233,
+    "FollowersMinCoefficient": "8.8175"
+  },
+  {
+    "Value": 234,
+    "FollowersMinCoefficient": "8.8309"
+  },
+  {
+    "Value": 235,
+    "FollowersMinCoefficient": "8.8443"
+  },
+  {
+    "Value": 236,
+    "FollowersMinCoefficient": "8.8577"
+  },
+  {
+    "Value": 237,
+    "FollowersMinCoefficient": "8.871"
+  },
+  {
+    "Value": 238,
+    "FollowersMinCoefficient": "8.8842"
+  },
+  {
+    "Value": 239,
+    "FollowersMinCoefficient": "8.8975"
+  },
+  {
+    "Value": 240,
+    "FollowersMinCoefficient": "8.9107"
+  },
+  {
+    "Value": 241,
+    "FollowersMinCoefficient": "8.9238"
+  },
+  {
+    "Value": 242,
+    "FollowersMinCoefficient": "8.937"
+  },
+  {
+    "Value": 243,
+    "FollowersMinCoefficient": "8.9501"
+  },
+  {
+    "Value": 244,
+    "FollowersMinCoefficient": "8.9631"
+  },
+  {
+    "Value": 245,
+    "FollowersMinCoefficient": "8.9762"
+  },
+  {
+    "Value": 246,
+    "FollowersMinCoefficient": "8.9892"
+  },
+  {
+    "Value": 247,
+    "FollowersMinCoefficient": "9.0022"
+  },
+  {
+    "Value": 248,
+    "FollowersMinCoefficient": "9.0151"
+  },
+  {
+    "Value": 249,
+    "FollowersMinCoefficient": "9.028"
+  },
+  {
+    "Value": 250,
+    "FollowersMinCoefficient": "9.0409"
+  },
+  {
+    "Value": 251,
+    "FollowersMinCoefficient": "9.0537"
+  },
+  {
+    "Value": 252,
+    "FollowersMinCoefficient": "9.0666"
+  },
+  {
+    "Value": 253,
+    "FollowersMinCoefficient": "9.0793"
+  },
+  {
+    "Value": 254,
+    "FollowersMinCoefficient": "9.0921"
+  },
+  {
+    "Value": 255,
+    "FollowersMinCoefficient": "9.1048"
+  },
+  {
+    "Value": 256,
+    "FollowersMinCoefficient": "9.1175"
+  },
+  {
+    "Value": 257,
+    "FollowersMinCoefficient": "9.1302"
+  },
+  {
+    "Value": 258,
+    "FollowersMinCoefficient": "9.1428"
+  },
+  {
+    "Value": 259,
+    "FollowersMinCoefficient": "9.1555"
+  },
+  {
+    "Value": 260,
+    "FollowersMinCoefficient": "9.168"
+  },
+  {
+    "Value": 261,
+    "FollowersMinCoefficient": "9.1806"
+  },
+  {
+    "Value": 262,
+    "FollowersMinCoefficient": "9.1931"
+  },
+  {
+    "Value": 263,
+    "FollowersMinCoefficient": "9.2056"
+  },
+  {
+    "Value": 264,
+    "FollowersMinCoefficient": "9.2181"
+  },
+  {
+    "Value": 265,
+    "FollowersMinCoefficient": "9.2305"
+  },
+  {
+    "Value": 266,
+    "FollowersMinCoefficient": "9.2429"
+  },
+  {
+    "Value": 267,
+    "FollowersMinCoefficient": "9.2553"
+  },
+  {
+    "Value": 268,
+    "FollowersMinCoefficient": "9.2676"
+  },
+  {
+    "Value": 269,
+    "FollowersMinCoefficient": "9.28"
+  },
+  {
+    "Value": 270,
+    "FollowersMinCoefficient": "9.2923"
+  },
+  {
+    "Value": 271,
+    "FollowersMinCoefficient": "9.3045"
+  },
+  {
+    "Value": 272,
+    "FollowersMinCoefficient": "9.3168"
+  },
+  {
+    "Value": 273,
+    "FollowersMinCoefficient": "9.329"
+  },
+  {
+    "Value": 274,
+    "FollowersMinCoefficient": "9.3412"
+  },
+  {
+    "Value": 275,
+    "FollowersMinCoefficient": "9.3534"
+  },
+  {
+    "Value": 276,
+    "FollowersMinCoefficient": "9.3655"
+  },
+  {
+    "Value": 277,
+    "FollowersMinCoefficient": "9.3776"
+  },
+  {
+    "Value": 278,
+    "FollowersMinCoefficient": "9.3897"
+  },
+  {
+    "Value": 279,
+    "FollowersMinCoefficient": "9.4017"
+  },
+  {
+    "Value": 280,
+    "FollowersMinCoefficient": "9.4138"
+  },
+  {
+    "Value": 281,
+    "FollowersMinCoefficient": "9.4258"
+  },
+  {
+    "Value": 282,
+    "FollowersMinCoefficient": "9.4378"
+  },
+  {
+    "Value": 283,
+    "FollowersMinCoefficient": "9.4497"
+  },
+  {
+    "Value": 284,
+    "FollowersMinCoefficient": "9.4617"
+  },
+  {
+    "Value": 285,
+    "FollowersMinCoefficient": "9.4736"
+  },
+  {
+    "Value": 286,
+    "FollowersMinCoefficient": "9.4854"
+  },
+  {
+    "Value": 287,
+    "FollowersMinCoefficient": "9.4973"
+  },
+  {
+    "Value": 288,
+    "FollowersMinCoefficient": "9.5091"
+  },
+  {
+    "Value": 289,
+    "FollowersMinCoefficient": "9.5209"
+  },
+  {
+    "Value": 290,
+    "FollowersMinCoefficient": "9.5327"
+  },
+  {
+    "Value": 291,
+    "FollowersMinCoefficient": "9.5445"
+  },
+  {
+    "Value": 292,
+    "FollowersMinCoefficient": "9.5562"
+  },
+  {
+    "Value": 293,
+    "FollowersMinCoefficient": "9.5679"
+  },
+  {
+    "Value": 294,
+    "FollowersMinCoefficient": "9.5796"
+  },
+  {
+    "Value": 295,
+    "FollowersMinCoefficient": "9.5913"
+  },
+  {
+    "Value": 296,
+    "FollowersMinCoefficient": "9.6029"
+  },
+  {
+    "Value": 297,
+    "FollowersMinCoefficient": "9.6145"
+  },
+  {
+    "Value": 298,
+    "FollowersMinCoefficient": "9.6261"
+  },
+  {
+    "Value": 299,
+    "FollowersMinCoefficient": "9.6377"
+  },
+  {
+    "Value": 300,
+    "FollowersMinCoefficient": "9.6492"
+  },
+  {
+    "Value": 301,
+    "FollowersMinCoefficient": "9.6607"
+  },
+  {
+    "Value": 302,
+    "FollowersMinCoefficient": "9.6722"
+  },
+  {
+    "Value": 303,
+    "FollowersMinCoefficient": "9.6837"
+  },
+  {
+    "Value": 304,
+    "FollowersMinCoefficient": "9.6952"
+  },
+  {
+    "Value": 305,
+    "FollowersMinCoefficient": "9.7066"
+  },
+  {
+    "Value": 306,
+    "FollowersMinCoefficient": "9.718"
+  },
+  {
+    "Value": 307,
+    "FollowersMinCoefficient": "9.7294"
+  },
+  {
+    "Value": 308,
+    "FollowersMinCoefficient": "9.7407"
+  },
+  {
+    "Value": 309,
+    "FollowersMinCoefficient": "9.7521"
+  },
+  {
+    "Value": 310,
+    "FollowersMinCoefficient": "9.7634"
+  },
+  {
+    "Value": 311,
+    "FollowersMinCoefficient": "9.7747"
+  },
+  {
+    "Value": 312,
+    "FollowersMinCoefficient": "9.786"
+  },
+  {
+    "Value": 313,
+    "FollowersMinCoefficient": "9.7972"
+  },
+  {
+    "Value": 314,
+    "FollowersMinCoefficient": "9.8085"
+  },
+  {
+    "Value": 315,
+    "FollowersMinCoefficient": "9.8197"
+  },
+  {
+    "Value": 316,
+    "FollowersMinCoefficient": "9.8309"
+  },
+  {
+    "Value": 317,
+    "FollowersMinCoefficient": "9.842"
+  },
+  {
+    "Value": 318,
+    "FollowersMinCoefficient": "9.8532"
+  },
+  {
+    "Value": 319,
+    "FollowersMinCoefficient": "9.8643"
+  },
+  {
+    "Value": 320,
+    "FollowersMinCoefficient": "9.8754"
+  },
+  {
+    "Value": 321,
+    "FollowersMinCoefficient": "9.8865"
+  },
+  {
+    "Value": 322,
+    "FollowersMinCoefficient": "9.8975"
+  },
+  {
+    "Value": 323,
+    "FollowersMinCoefficient": "9.9086"
+  },
+  {
+    "Value": 324,
+    "FollowersMinCoefficient": "9.9196"
+  },
+  {
+    "Value": 325,
+    "FollowersMinCoefficient": "9.9306"
+  },
+  {
+    "Value": 326,
+    "FollowersMinCoefficient": "9.9416"
+  },
+  {
+    "Value": 327,
+    "FollowersMinCoefficient": "9.9526"
+  },
+  {
+    "Value": 328,
+    "FollowersMinCoefficient": "9.9635"
+  },
+  {
+    "Value": 329,
+    "FollowersMinCoefficient": "9.9744"
+  },
+  {
+    "Value": 330,
+    "FollowersMinCoefficient": "9.9853"
+  },
+  {
+    "Value": 331,
+    "FollowersMinCoefficient": "9.9962"
+  },
+  {
+    "Value": 332,
+    "FollowersMinCoefficient": "10.0071"
+  },
+  {
+    "Value": 333,
+    "FollowersMinCoefficient": "10.0179"
+  },
+  {
+    "Value": 334,
+    "FollowersMinCoefficient": "10.0287"
+  },
+  {
+    "Value": 335,
+    "FollowersMinCoefficient": "10.0395"
+  },
+  {
+    "Value": 336,
+    "FollowersMinCoefficient": "10.0503"
+  },
+  {
+    "Value": 337,
+    "FollowersMinCoefficient": "10.0611"
+  },
+  {
+    "Value": 338,
+    "FollowersMinCoefficient": "10.0718"
+  },
+  {
+    "Value": 339,
+    "FollowersMinCoefficient": "10.0826"
+  },
+  {
+    "Value": 340,
+    "FollowersMinCoefficient": "10.0933"
+  },
+  {
+    "Value": 341,
+    "FollowersMinCoefficient": "10.1039"
+  },
+  {
+    "Value": 342,
+    "FollowersMinCoefficient": "10.1146"
+  },
+  {
+    "Value": 343,
+    "FollowersMinCoefficient": "10.1253"
+  },
+  {
+    "Value": 344,
+    "FollowersMinCoefficient": "10.1359"
+  },
+  {
+    "Value": 345,
+    "FollowersMinCoefficient": "10.1465"
+  },
+  {
+    "Value": 346,
+    "FollowersMinCoefficient": "10.1571"
+  },
+  {
+    "Value": 347,
+    "FollowersMinCoefficient": "10.1677"
+  },
+  {
+    "Value": 348,
+    "FollowersMinCoefficient": "10.1782"
+  },
+  {
+    "Value": 349,
+    "FollowersMinCoefficient": "10.1888"
+  },
+  {
+    "Value": 350,
+    "FollowersMinCoefficient": "10.1993"
+  },
+  {
+    "Value": 351,
+    "FollowersMinCoefficient": "10.2098"
+  },
+  {
+    "Value": 352,
+    "FollowersMinCoefficient": "10.2203"
+  },
+  {
+    "Value": 353,
+    "FollowersMinCoefficient": "10.2308"
+  },
+  {
+    "Value": 354,
+    "FollowersMinCoefficient": "10.2412"
+  },
+  {
+    "Value": 355,
+    "FollowersMinCoefficient": "10.2517"
+  },
+  {
+    "Value": 356,
+    "FollowersMinCoefficient": "10.2621"
+  },
+  {
+    "Value": 357,
+    "FollowersMinCoefficient": "10.2725"
+  },
+  {
+    "Value": 358,
+    "FollowersMinCoefficient": "10.2828"
+  },
+  {
+    "Value": 359,
+    "FollowersMinCoefficient": "10.2932"
+  },
+  {
+    "Value": 360,
+    "FollowersMinCoefficient": "10.3036"
+  },
+  {
+    "Value": 361,
+    "FollowersMinCoefficient": "10.3139"
+  },
+  {
+    "Value": 362,
+    "FollowersMinCoefficient": "10.3242"
+  },
+  {
+    "Value": 363,
+    "FollowersMinCoefficient": "10.3345"
+  },
+  {
+    "Value": 364,
+    "FollowersMinCoefficient": "10.3448"
+  },
+  {
+    "Value": 365,
+    "FollowersMinCoefficient": "10.355"
+  },
+  {
+    "Value": 366,
+    "FollowersMinCoefficient": "10.3653"
+  },
+  {
+    "Value": 367,
+    "FollowersMinCoefficient": "10.3755"
+  },
+  {
+    "Value": 368,
+    "FollowersMinCoefficient": "10.3857"
+  },
+  {
+    "Value": 369,
+    "FollowersMinCoefficient": "10.3959"
+  },
+  {
+    "Value": 370,
+    "FollowersMinCoefficient": "10.4061"
+  },
+  {
+    "Value": 371,
+    "FollowersMinCoefficient": "10.4162"
+  },
+  {
+    "Value": 372,
+    "FollowersMinCoefficient": "10.4264"
+  },
+  {
+    "Value": 373,
+    "FollowersMinCoefficient": "10.4365"
+  },
+  {
+    "Value": 374,
+    "FollowersMinCoefficient": "10.4466"
+  },
+  {
+    "Value": 375,
+    "FollowersMinCoefficient": "10.4567"
+  },
+  {
+    "Value": 376,
+    "FollowersMinCoefficient": "10.4668"
+  },
+  {
+    "Value": 377,
+    "FollowersMinCoefficient": "10.4769"
+  },
+  {
+    "Value": 378,
+    "FollowersMinCoefficient": "10.4869"
+  },
+  {
+    "Value": 379,
+    "FollowersMinCoefficient": "10.4969"
+  },
+  {
+    "Value": 380,
+    "FollowersMinCoefficient": "10.507"
+  },
+  {
+    "Value": 381,
+    "FollowersMinCoefficient": "10.517"
+  },
+  {
+    "Value": 382,
+    "FollowersMinCoefficient": "10.5269"
+  },
+  {
+    "Value": 383,
+    "FollowersMinCoefficient": "10.5369"
+  },
+  {
+    "Value": 384,
+    "FollowersMinCoefficient": "10.5469"
+  },
+  {
+    "Value": 385,
+    "FollowersMinCoefficient": "10.5568"
+  },
+  {
+    "Value": 386,
+    "FollowersMinCoefficient": "10.5667"
+  },
+  {
+    "Value": 387,
+    "FollowersMinCoefficient": "10.5766"
+  },
+  {
+    "Value": 388,
+    "FollowersMinCoefficient": "10.5865"
+  },
+  {
+    "Value": 389,
+    "FollowersMinCoefficient": "10.5964"
+  },
+  {
+    "Value": 390,
+    "FollowersMinCoefficient": "10.6062"
+  },
+  {
+    "Value": 391,
+    "FollowersMinCoefficient": "10.6161"
+  },
+  {
+    "Value": 392,
+    "FollowersMinCoefficient": "10.6259"
+  },
+  {
+    "Value": 393,
+    "FollowersMinCoefficient": "10.6357"
+  },
+  {
+    "Value": 394,
+    "FollowersMinCoefficient": "10.6455"
+  },
+  {
+    "Value": 395,
+    "FollowersMinCoefficient": "10.6553"
+  },
+  {
+    "Value": 396,
+    "FollowersMinCoefficient": "10.6651"
+  },
+  {
+    "Value": 397,
+    "FollowersMinCoefficient": "10.6748"
+  },
+  {
+    "Value": 398,
+    "FollowersMinCoefficient": "10.6846"
+  },
+  {
+    "Value": 399,
+    "FollowersMinCoefficient": "10.6943"
+  },
+  {
+    "Value": 400,
+    "FollowersMinCoefficient": "10.704"
+  },
+  {
+    "Value": 401,
+    "FollowersMinCoefficient": "10.7137"
+  },
+  {
+    "Value": 402,
+    "FollowersMinCoefficient": "10.7234"
+  },
+  {
+    "Value": 403,
+    "FollowersMinCoefficient": "10.7331"
+  },
+  {
+    "Value": 404,
+    "FollowersMinCoefficient": "10.7427"
+  },
+  {
+    "Value": 405,
+    "FollowersMinCoefficient": "10.7524"
+  },
+  {
+    "Value": 406,
+    "FollowersMinCoefficient": "10.762"
+  },
+  {
+    "Value": 407,
+    "FollowersMinCoefficient": "10.7716"
+  },
+  {
+    "Value": 408,
+    "FollowersMinCoefficient": "10.7812"
+  },
+  {
+    "Value": 409,
+    "FollowersMinCoefficient": "10.7908"
+  },
+  {
+    "Value": 410,
+    "FollowersMinCoefficient": "10.8003"
+  },
+  {
+    "Value": 411,
+    "FollowersMinCoefficient": "10.8099"
+  },
+  {
+    "Value": 412,
+    "FollowersMinCoefficient": "10.8194"
+  },
+  {
+    "Value": 413,
+    "FollowersMinCoefficient": "10.829"
+  },
+  {
+    "Value": 414,
+    "FollowersMinCoefficient": "10.8385"
+  },
+  {
+    "Value": 415,
+    "FollowersMinCoefficient": "10.848"
+  },
+  {
+    "Value": 416,
+    "FollowersMinCoefficient": "10.8575"
+  },
+  {
+    "Value": 417,
+    "FollowersMinCoefficient": "10.8669"
+  },
+  {
+    "Value": 418,
+    "FollowersMinCoefficient": "10.8764"
+  },
+  {
+    "Value": 419,
+    "FollowersMinCoefficient": "10.8858"
+  },
+  {
+    "Value": 420,
+    "FollowersMinCoefficient": "10.8953"
+  },
+  {
+    "Value": 421,
+    "FollowersMinCoefficient": "10.9047"
+  },
+  {
+    "Value": 422,
+    "FollowersMinCoefficient": "10.9141"
+  },
+  {
+    "Value": 423,
+    "FollowersMinCoefficient": "10.9235"
+  },
+  {
+    "Value": 424,
+    "FollowersMinCoefficient": "10.9329"
+  },
+  {
+    "Value": 425,
+    "FollowersMinCoefficient": "10.9422"
+  },
+  {
+    "Value": 426,
+    "FollowersMinCoefficient": "10.9516"
+  },
+  {
+    "Value": 427,
+    "FollowersMinCoefficient": "10.9609"
+  },
+  {
+    "Value": 428,
+    "FollowersMinCoefficient": "10.9702"
+  },
+  {
+    "Value": 429,
+    "FollowersMinCoefficient": "10.9795"
+  },
+  {
+    "Value": 430,
+    "FollowersMinCoefficient": "10.9888"
+  },
+  {
+    "Value": 431,
+    "FollowersMinCoefficient": "10.9981"
+  },
+  {
+    "Value": 432,
+    "FollowersMinCoefficient": "11.0074"
+  },
+  {
+    "Value": 433,
+    "FollowersMinCoefficient": "11.0167"
+  },
+  {
+    "Value": 434,
+    "FollowersMinCoefficient": "11.0259"
+  },
+  {
+    "Value": 435,
+    "FollowersMinCoefficient": "11.0351"
+  },
+  {
+    "Value": 436,
+    "FollowersMinCoefficient": "11.0444"
+  },
+  {
+    "Value": 437,
+    "FollowersMinCoefficient": "11.0536"
+  },
+  {
+    "Value": 438,
+    "FollowersMinCoefficient": "11.0628"
+  },
+  {
+    "Value": 439,
+    "FollowersMinCoefficient": "11.072"
+  },
+  {
+    "Value": 440,
+    "FollowersMinCoefficient": "11.0811"
+  },
+  {
+    "Value": 441,
+    "FollowersMinCoefficient": "11.0903"
+  },
+  {
+    "Value": 442,
+    "FollowersMinCoefficient": "11.0994"
+  },
+  {
+    "Value": 443,
+    "FollowersMinCoefficient": "11.1086"
+  },
+  {
+    "Value": 444,
+    "FollowersMinCoefficient": "11.1177"
+  },
+  {
+    "Value": 445,
+    "FollowersMinCoefficient": "11.1268"
+  },
+  {
+    "Value": 446,
+    "FollowersMinCoefficient": "11.1359"
+  },
+  {
+    "Value": 447,
+    "FollowersMinCoefficient": "11.145"
+  },
+  {
+    "Value": 448,
+    "FollowersMinCoefficient": "11.154"
+  },
+  {
+    "Value": 449,
+    "FollowersMinCoefficient": "11.1631"
+  },
+  {
+    "Value": 450,
+    "FollowersMinCoefficient": "11.1722"
+  },
+  {
+    "Value": 451,
+    "FollowersMinCoefficient": "11.1812"
+  },
+  {
+    "Value": 452,
+    "FollowersMinCoefficient": "11.1902"
+  },
+  {
+    "Value": 453,
+    "FollowersMinCoefficient": "11.1992"
+  },
+  {
+    "Value": 454,
+    "FollowersMinCoefficient": "11.2082"
+  },
+  {
+    "Value": 455,
+    "FollowersMinCoefficient": "11.2172"
+  },
+  {
+    "Value": 456,
+    "FollowersMinCoefficient": "11.2262"
+  },
+  {
+    "Value": 457,
+    "FollowersMinCoefficient": "11.2352"
+  },
+  {
+    "Value": 458,
+    "FollowersMinCoefficient": "11.2441"
+  },
+  {
+    "Value": 459,
+    "FollowersMinCoefficient": "11.2531"
+  },
+  {
+    "Value": 460,
+    "FollowersMinCoefficient": "11.262"
+  },
+  {
+    "Value": 461,
+    "FollowersMinCoefficient": "11.2709"
+  },
+  {
+    "Value": 462,
+    "FollowersMinCoefficient": "11.2798"
+  },
+  {
+    "Value": 463,
+    "FollowersMinCoefficient": "11.2887"
+  },
+  {
+    "Value": 464,
+    "FollowersMinCoefficient": "11.2976"
+  },
+  {
+    "Value": 465,
+    "FollowersMinCoefficient": "11.3065"
+  },
+  {
+    "Value": 466,
+    "FollowersMinCoefficient": "11.3153"
+  },
+  {
+    "Value": 467,
+    "FollowersMinCoefficient": "11.3242"
+  },
+  {
+    "Value": 468,
+    "FollowersMinCoefficient": "11.333"
+  },
+  {
+    "Value": 469,
+    "FollowersMinCoefficient": "11.3418"
+  },
+  {
+    "Value": 470,
+    "FollowersMinCoefficient": "11.3506"
+  },
+  {
+    "Value": 471,
+    "FollowersMinCoefficient": "11.3594"
+  },
+  {
+    "Value": 472,
+    "FollowersMinCoefficient": "11.3682"
+  },
+  {
+    "Value": 473,
+    "FollowersMinCoefficient": "11.377"
+  },
+  {
+    "Value": 474,
+    "FollowersMinCoefficient": "11.3858"
+  },
+  {
+    "Value": 475,
+    "FollowersMinCoefficient": "11.3945"
+  },
+  {
+    "Value": 476,
+    "FollowersMinCoefficient": "11.4033"
+  },
+  {
+    "Value": 477,
+    "FollowersMinCoefficient": "11.412"
+  },
+  {
+    "Value": 478,
+    "FollowersMinCoefficient": "11.4208"
+  },
+  {
+    "Value": 479,
+    "FollowersMinCoefficient": "11.4295"
+  },
+  {
+    "Value": 480,
+    "FollowersMinCoefficient": "11.4382"
+  },
+  {
+    "Value": 481,
+    "FollowersMinCoefficient": "11.4469"
+  },
+  {
+    "Value": 482,
+    "FollowersMinCoefficient": "11.4555"
+  },
+  {
+    "Value": 483,
+    "FollowersMinCoefficient": "11.4642"
+  },
+  {
+    "Value": 484,
+    "FollowersMinCoefficient": "11.4729"
+  },
+  {
+    "Value": 485,
+    "FollowersMinCoefficient": "11.4815"
+  },
+  {
+    "Value": 486,
+    "FollowersMinCoefficient": "11.4902"
+  },
+  {
+    "Value": 487,
+    "FollowersMinCoefficient": "11.4988"
+  },
+  {
+    "Value": 488,
+    "FollowersMinCoefficient": "11.5074"
+  },
+  {
+    "Value": 489,
+    "FollowersMinCoefficient": "11.516"
+  },
+  {
+    "Value": 490,
+    "FollowersMinCoefficient": "11.5246"
+  },
+  {
+    "Value": 491,
+    "FollowersMinCoefficient": "11.5332"
+  },
+  {
+    "Value": 492,
+    "FollowersMinCoefficient": "11.5418"
+  },
+  {
+    "Value": 493,
+    "FollowersMinCoefficient": "11.5503"
+  },
+  {
+    "Value": 494,
+    "FollowersMinCoefficient": "11.5589"
+  },
+  {
+    "Value": 495,
+    "FollowersMinCoefficient": "11.5674"
+  },
+  {
+    "Value": 496,
+    "FollowersMinCoefficient": "11.576"
+  },
+  {
+    "Value": 497,
+    "FollowersMinCoefficient": "11.5845"
+  },
+  {
+    "Value": 498,
+    "FollowersMinCoefficient": "11.593"
+  },
+  {
+    "Value": 499,
+    "FollowersMinCoefficient": "11.6015"
+  },
+  {
+    "Value": 500,
+    "FollowersMinCoefficient": "11.61"
+  },
+  {
+    "Value": 501,
+    "FollowersMinCoefficient": "11.6185"
+  },
+  {
+    "Value": 502,
+    "FollowersMinCoefficient": "11.627"
+  },
+  {
+    "Value": 503,
+    "FollowersMinCoefficient": "11.6354"
+  },
+  {
+    "Value": 504,
+    "FollowersMinCoefficient": "11.6439"
+  },
+  {
+    "Value": 505,
+    "FollowersMinCoefficient": "11.6523"
+  },
+  {
+    "Value": 506,
+    "FollowersMinCoefficient": "11.6608"
+  },
+  {
+    "Value": 507,
+    "FollowersMinCoefficient": "11.6692"
+  },
+  {
+    "Value": 508,
+    "FollowersMinCoefficient": "11.6776"
+  },
+  {
+    "Value": 509,
+    "FollowersMinCoefficient": "11.686"
+  },
+  {
+    "Value": 510,
+    "FollowersMinCoefficient": "11.6944"
+  },
+  {
+    "Value": 511,
+    "FollowersMinCoefficient": "11.7028"
+  },
+  {
+    "Value": 512,
+    "FollowersMinCoefficient": "11.7111"
+  },
+  {
+    "Value": 513,
+    "FollowersMinCoefficient": "11.7195"
+  },
+  {
+    "Value": 514,
+    "FollowersMinCoefficient": "11.7279"
+  },
+  {
+    "Value": 515,
+    "FollowersMinCoefficient": "11.7362"
+  },
+  {
+    "Value": 516,
+    "FollowersMinCoefficient": "11.7445"
+  },
+  {
+    "Value": 517,
+    "FollowersMinCoefficient": "11.7529"
+  },
+  {
+    "Value": 518,
+    "FollowersMinCoefficient": "11.7612"
+  },
+  {
+    "Value": 519,
+    "FollowersMinCoefficient": "11.7695"
+  },
+  {
+    "Value": 520,
+    "FollowersMinCoefficient": "11.7778"
+  },
+  {
+    "Value": 521,
+    "FollowersMinCoefficient": "11.7861"
+  },
+  {
+    "Value": 522,
+    "FollowersMinCoefficient": "11.7943"
+  },
+  {
+    "Value": 523,
+    "FollowersMinCoefficient": "11.8026"
+  },
+  {
+    "Value": 524,
+    "FollowersMinCoefficient": "11.8109"
+  },
+  {
+    "Value": 525,
+    "FollowersMinCoefficient": "11.8191"
+  },
+  {
+    "Value": 526,
+    "FollowersMinCoefficient": "11.8274"
+  },
+  {
+    "Value": 527,
+    "FollowersMinCoefficient": "11.8356"
+  },
+  {
+    "Value": 528,
+    "FollowersMinCoefficient": "11.8438"
+  },
+  {
+    "Value": 529,
+    "FollowersMinCoefficient": "11.852"
+  },
+  {
+    "Value": 530,
+    "FollowersMinCoefficient": "11.8602"
+  },
+  {
+    "Value": 531,
+    "FollowersMinCoefficient": "11.8684"
+  },
+  {
+    "Value": 532,
+    "FollowersMinCoefficient": "11.8766"
+  },
+  {
+    "Value": 533,
+    "FollowersMinCoefficient": "11.8848"
+  },
+  {
+    "Value": 534,
+    "FollowersMinCoefficient": "11.8929"
+  },
+  {
+    "Value": 535,
+    "FollowersMinCoefficient": "11.9011"
+  },
+  {
+    "Value": 536,
+    "FollowersMinCoefficient": "11.9092"
+  },
+  {
+    "Value": 537,
+    "FollowersMinCoefficient": "11.9174"
+  },
+  {
+    "Value": 538,
+    "FollowersMinCoefficient": "11.9255"
+  },
+  {
+    "Value": 539,
+    "FollowersMinCoefficient": "11.9336"
+  },
+  {
+    "Value": 540,
+    "FollowersMinCoefficient": "11.9417"
+  },
+  {
+    "Value": 541,
+    "FollowersMinCoefficient": "11.9498"
+  },
+  {
+    "Value": 542,
+    "FollowersMinCoefficient": "11.9579"
+  },
+  {
+    "Value": 543,
+    "FollowersMinCoefficient": "11.966"
+  },
+  {
+    "Value": 544,
+    "FollowersMinCoefficient": "11.9741"
+  },
+  {
+    "Value": 545,
+    "FollowersMinCoefficient": "11.9821"
+  },
+  {
+    "Value": 546,
+    "FollowersMinCoefficient": "11.9902"
+  },
+  {
+    "Value": 547,
+    "FollowersMinCoefficient": "11.9982"
+  },
+  {
+    "Value": 548,
+    "FollowersMinCoefficient": "12.0063"
+  },
+  {
+    "Value": 549,
+    "FollowersMinCoefficient": "12.0143"
+  },
+  {
+    "Value": 550,
+    "FollowersMinCoefficient": "12.0223"
+  },
+  {
+    "Value": 551,
+    "FollowersMinCoefficient": "12.0303"
+  },
+  {
+    "Value": 552,
+    "FollowersMinCoefficient": "12.0383"
+  },
+  {
+    "Value": 553,
+    "FollowersMinCoefficient": "12.0463"
+  },
+  {
+    "Value": 554,
+    "FollowersMinCoefficient": "12.0543"
+  },
+  {
+    "Value": 555,
+    "FollowersMinCoefficient": "12.0623"
+  },
+  {
+    "Value": 556,
+    "FollowersMinCoefficient": "12.0703"
+  },
+  {
+    "Value": 557,
+    "FollowersMinCoefficient": "12.0782"
+  },
+  {
+    "Value": 558,
+    "FollowersMinCoefficient": "12.0862"
+  },
+  {
+    "Value": 559,
+    "FollowersMinCoefficient": "12.0941"
+  },
+  {
+    "Value": 560,
+    "FollowersMinCoefficient": "12.1021"
+  },
+  {
+    "Value": 561,
+    "FollowersMinCoefficient": "12.11"
+  },
+  {
+    "Value": 562,
+    "FollowersMinCoefficient": "12.1179"
+  },
+  {
+    "Value": 563,
+    "FollowersMinCoefficient": "12.1258"
+  },
+  {
+    "Value": 564,
+    "FollowersMinCoefficient": "12.1337"
+  },
+  {
+    "Value": 565,
+    "FollowersMinCoefficient": "12.1416"
+  },
+  {
+    "Value": 566,
+    "FollowersMinCoefficient": "12.1495"
+  },
+  {
+    "Value": 567,
+    "FollowersMinCoefficient": "12.1574"
+  },
+  {
+    "Value": 568,
+    "FollowersMinCoefficient": "12.1652"
+  },
+  {
+    "Value": 569,
+    "FollowersMinCoefficient": "12.1731"
+  },
+  {
+    "Value": 570,
+    "FollowersMinCoefficient": "12.1809"
+  },
+  {
+    "Value": 571,
+    "FollowersMinCoefficient": "12.1888"
+  },
+  {
+    "Value": 572,
+    "FollowersMinCoefficient": "12.1966"
+  },
+  {
+    "Value": 573,
+    "FollowersMinCoefficient": "12.2044"
+  },
+  {
+    "Value": 574,
+    "FollowersMinCoefficient": "12.2123"
+  },
+  {
+    "Value": 575,
+    "FollowersMinCoefficient": "12.2201"
+  },
+  {
+    "Value": 576,
+    "FollowersMinCoefficient": "12.2279"
+  },
+  {
+    "Value": 577,
+    "FollowersMinCoefficient": "12.2357"
+  },
+  {
+    "Value": 578,
+    "FollowersMinCoefficient": "12.2434"
+  },
+  {
+    "Value": 579,
+    "FollowersMinCoefficient": "12.2512"
+  },
+  {
+    "Value": 580,
+    "FollowersMinCoefficient": "12.259"
+  },
+  {
+    "Value": 581,
+    "FollowersMinCoefficient": "12.2667"
+  },
+  {
+    "Value": 582,
+    "FollowersMinCoefficient": "12.2745"
+  },
+  {
+    "Value": 583,
+    "FollowersMinCoefficient": "12.2822"
+  },
+  {
+    "Value": 584,
+    "FollowersMinCoefficient": "12.29"
+  },
+  {
+    "Value": 585,
+    "FollowersMinCoefficient": "12.2977"
+  },
+  {
+    "Value": 586,
+    "FollowersMinCoefficient": "12.3054"
+  },
+  {
+    "Value": 587,
+    "FollowersMinCoefficient": "12.3131"
+  },
+  {
+    "Value": 588,
+    "FollowersMinCoefficient": "12.3208"
+  },
+  {
+    "Value": 589,
+    "FollowersMinCoefficient": "12.3285"
+  },
+  {
+    "Value": 590,
+    "FollowersMinCoefficient": "12.3362"
+  },
+  {
+    "Value": 591,
+    "FollowersMinCoefficient": "12.3439"
+  },
+  {
+    "Value": 592,
+    "FollowersMinCoefficient": "12.3516"
+  },
+  {
+    "Value": 593,
+    "FollowersMinCoefficient": "12.3593"
+  },
+  {
+    "Value": 594,
+    "FollowersMinCoefficient": "12.3669"
+  },
+  {
+    "Value": 595,
+    "FollowersMinCoefficient": "12.3746"
+  },
+  {
+    "Value": 596,
+    "FollowersMinCoefficient": "12.3822"
+  },
+  {
+    "Value": 597,
+    "FollowersMinCoefficient": "12.3898"
+  },
+  {
+    "Value": 598,
+    "FollowersMinCoefficient": "12.3975"
+  },
+  {
+    "Value": 599,
+    "FollowersMinCoefficient": "12.4051"
+  },
+  {
+    "Value": 600,
+    "FollowersMinCoefficient": "12.4127"
+  },
+  {
+    "Value": 601,
+    "FollowersMinCoefficient": "12.4203"
+  },
+  {
+    "Value": 602,
+    "FollowersMinCoefficient": "12.4279"
+  },
+  {
+    "Value": 603,
+    "FollowersMinCoefficient": "12.4355"
+  },
+  {
+    "Value": 604,
+    "FollowersMinCoefficient": "12.4431"
+  },
+  {
+    "Value": 605,
+    "FollowersMinCoefficient": "12.4507"
+  },
+  {
+    "Value": 606,
+    "FollowersMinCoefficient": "12.4582"
+  },
+  {
+    "Value": 607,
+    "FollowersMinCoefficient": "12.4658"
+  },
+  {
+    "Value": 608,
+    "FollowersMinCoefficient": "12.4733"
+  },
+  {
+    "Value": 609,
+    "FollowersMinCoefficient": "12.4809"
+  },
+  {
+    "Value": 610,
+    "FollowersMinCoefficient": "12.4884"
+  },
+  {
+    "Value": 611,
+    "FollowersMinCoefficient": "12.4959"
+  },
+  {
+    "Value": 612,
+    "FollowersMinCoefficient": "12.5035"
+  },
+  {
+    "Value": 613,
+    "FollowersMinCoefficient": "12.511"
+  },
+  {
+    "Value": 614,
+    "FollowersMinCoefficient": "12.5185"
+  },
+  {
+    "Value": 615,
+    "FollowersMinCoefficient": "12.526"
+  },
+  {
+    "Value": 616,
+    "FollowersMinCoefficient": "12.5335"
+  },
+  {
+    "Value": 617,
+    "FollowersMinCoefficient": "12.541"
+  },
+  {
+    "Value": 618,
+    "FollowersMinCoefficient": "12.5484"
+  },
+  {
+    "Value": 619,
+    "FollowersMinCoefficient": "12.5559"
+  },
+  {
+    "Value": 620,
+    "FollowersMinCoefficient": "12.5634"
+  },
+  {
+    "Value": 621,
+    "FollowersMinCoefficient": "12.5708"
+  },
+  {
+    "Value": 622,
+    "FollowersMinCoefficient": "12.5783"
+  },
+  {
+    "Value": 623,
+    "FollowersMinCoefficient": "12.5857"
+  },
+  {
+    "Value": 624,
+    "FollowersMinCoefficient": "12.5932"
+  },
+  {
+    "Value": 625,
+    "FollowersMinCoefficient": "12.6006"
+  },
+  {
+    "Value": 626,
+    "FollowersMinCoefficient": "12.608"
+  },
+  {
+    "Value": 627,
+    "FollowersMinCoefficient": "12.6154"
+  },
+  {
+    "Value": 628,
+    "FollowersMinCoefficient": "12.6228"
+  },
+  {
+    "Value": 629,
+    "FollowersMinCoefficient": "12.6302"
+  },
+  {
+    "Value": 630,
+    "FollowersMinCoefficient": "12.6376"
+  },
+  {
+    "Value": 631,
+    "FollowersMinCoefficient": "12.645"
+  },
+  {
+    "Value": 632,
+    "FollowersMinCoefficient": "12.6524"
+  },
+  {
+    "Value": 633,
+    "FollowersMinCoefficient": "12.6598"
+  },
+  {
+    "Value": 634,
+    "FollowersMinCoefficient": "12.6671"
+  },
+  {
+    "Value": 635,
+    "FollowersMinCoefficient": "12.6745"
+  },
+  {
+    "Value": 636,
+    "FollowersMinCoefficient": "12.6818"
+  },
+  {
+    "Value": 637,
+    "FollowersMinCoefficient": "12.6892"
+  },
+  {
+    "Value": 638,
+    "FollowersMinCoefficient": "12.6965"
+  },
+  {
+    "Value": 639,
+    "FollowersMinCoefficient": "12.7038"
+  },
+  {
+    "Value": 640,
+    "FollowersMinCoefficient": "12.7112"
+  },
+  {
+    "Value": 641,
+    "FollowersMinCoefficient": "12.7185"
+  },
+  {
+    "Value": 642,
+    "FollowersMinCoefficient": "12.7258"
+  },
+  {
+    "Value": 643,
+    "FollowersMinCoefficient": "12.7331"
+  },
+  {
+    "Value": 644,
+    "FollowersMinCoefficient": "12.7404"
+  },
+  {
+    "Value": 645,
+    "FollowersMinCoefficient": "12.7477"
+  },
+  {
+    "Value": 646,
+    "FollowersMinCoefficient": "12.755"
+  },
+  {
+    "Value": 647,
+    "FollowersMinCoefficient": "12.7622"
+  },
+  {
+    "Value": 648,
+    "FollowersMinCoefficient": "12.7695"
+  },
+  {
+    "Value": 649,
+    "FollowersMinCoefficient": "12.7768"
+  },
+  {
+    "Value": 650,
+    "FollowersMinCoefficient": "12.784"
+  },
+  {
+    "Value": 651,
+    "FollowersMinCoefficient": "12.7913"
+  },
+  {
+    "Value": 652,
+    "FollowersMinCoefficient": "12.7985"
+  },
+  {
+    "Value": 653,
+    "FollowersMinCoefficient": "12.8057"
+  },
+  {
+    "Value": 654,
+    "FollowersMinCoefficient": "12.813"
+  },
+  {
+    "Value": 655,
+    "FollowersMinCoefficient": "12.8202"
+  },
+  {
+    "Value": 656,
+    "FollowersMinCoefficient": "12.8274"
+  },
+  {
+    "Value": 657,
+    "FollowersMinCoefficient": "12.8346"
+  },
+  {
+    "Value": 658,
+    "FollowersMinCoefficient": "12.8418"
+  },
+  {
+    "Value": 659,
+    "FollowersMinCoefficient": "12.849"
+  },
+  {
+    "Value": 660,
+    "FollowersMinCoefficient": "12.8562"
+  },
+  {
+    "Value": 661,
+    "FollowersMinCoefficient": "12.8634"
+  },
+  {
+    "Value": 662,
+    "FollowersMinCoefficient": "12.8706"
+  },
+  {
+    "Value": 663,
+    "FollowersMinCoefficient": "12.8777"
+  },
+  {
+    "Value": 664,
+    "FollowersMinCoefficient": "12.8849"
+  },
+  {
+    "Value": 665,
+    "FollowersMinCoefficient": "12.892"
+  },
+  {
+    "Value": 666,
+    "FollowersMinCoefficient": "12.8992"
+  },
+  {
+    "Value": 667,
+    "FollowersMinCoefficient": "12.9063"
+  },
+  {
+    "Value": 668,
+    "FollowersMinCoefficient": "12.9135"
+  },
+  {
+    "Value": 669,
+    "FollowersMinCoefficient": "12.9206"
+  },
+  {
+    "Value": 670,
+    "FollowersMinCoefficient": "12.9277"
+  },
+  {
+    "Value": 671,
+    "FollowersMinCoefficient": "12.9349"
+  },
+  {
+    "Value": 672,
+    "FollowersMinCoefficient": "12.942"
+  },
+  {
+    "Value": 673,
+    "FollowersMinCoefficient": "12.9491"
+  },
+  {
+    "Value": 674,
+    "FollowersMinCoefficient": "12.9562"
+  },
+  {
+    "Value": 675,
+    "FollowersMinCoefficient": "12.9633"
+  },
+  {
+    "Value": 676,
+    "FollowersMinCoefficient": "12.9703"
+  },
+  {
+    "Value": 677,
+    "FollowersMinCoefficient": "12.9774"
+  },
+  {
+    "Value": 678,
+    "FollowersMinCoefficient": "12.9845"
+  },
+  {
+    "Value": 679,
+    "FollowersMinCoefficient": "12.9916"
+  },
+  {
+    "Value": 680,
+    "FollowersMinCoefficient": "12.9986"
+  },
+  {
+    "Value": 681,
+    "FollowersMinCoefficient": "13.0057"
+  },
+  {
+    "Value": 682,
+    "FollowersMinCoefficient": "13.0127"
+  },
+  {
+    "Value": 683,
+    "FollowersMinCoefficient": "13.0198"
+  },
+  {
+    "Value": 684,
+    "FollowersMinCoefficient": "13.0268"
+  },
+  {
+    "Value": 685,
+    "FollowersMinCoefficient": "13.0338"
+  },
+  {
+    "Value": 686,
+    "FollowersMinCoefficient": "13.0409"
+  },
+  {
+    "Value": 687,
+    "FollowersMinCoefficient": "13.0479"
+  },
+  {
+    "Value": 688,
+    "FollowersMinCoefficient": "13.0549"
+  },
+  {
+    "Value": 689,
+    "FollowersMinCoefficient": "13.0619"
+  },
+  {
+    "Value": 690,
+    "FollowersMinCoefficient": "13.0689"
+  },
+  {
+    "Value": 691,
+    "FollowersMinCoefficient": "13.0759"
+  },
+  {
+    "Value": 692,
+    "FollowersMinCoefficient": "13.0829"
+  },
+  {
+    "Value": 693,
+    "FollowersMinCoefficient": "13.0899"
+  },
+  {
+    "Value": 694,
+    "FollowersMinCoefficient": "13.0968"
+  },
+  {
+    "Value": 695,
+    "FollowersMinCoefficient": "13.1038"
+  },
+  {
+    "Value": 696,
+    "FollowersMinCoefficient": "13.1108"
+  },
+  {
+    "Value": 697,
+    "FollowersMinCoefficient": "13.1177"
+  },
+  {
+    "Value": 698,
+    "FollowersMinCoefficient": "13.1247"
+  },
+  {
+    "Value": 699,
+    "FollowersMinCoefficient": "13.1316"
+  },
+  {
+    "Value": 700,
+    "FollowersMinCoefficient": "13.1386"
+  },
+  {
+    "Value": 701,
+    "FollowersMinCoefficient": "13.1455"
+  },
+  {
+    "Value": 702,
+    "FollowersMinCoefficient": "13.1524"
+  },
+  {
+    "Value": 703,
+    "FollowersMinCoefficient": "13.1593"
+  },
+  {
+    "Value": 704,
+    "FollowersMinCoefficient": "13.1663"
+  },
+  {
+    "Value": 705,
+    "FollowersMinCoefficient": "13.1732"
+  },
+  {
+    "Value": 706,
+    "FollowersMinCoefficient": "13.1801"
+  },
+  {
+    "Value": 707,
+    "FollowersMinCoefficient": "13.187"
+  },
+  {
+    "Value": 708,
+    "FollowersMinCoefficient": "13.1939"
+  },
+  {
+    "Value": 709,
+    "FollowersMinCoefficient": "13.2008"
+  },
+  {
+    "Value": 710,
+    "FollowersMinCoefficient": "13.2076"
+  },
+  {
+    "Value": 711,
+    "FollowersMinCoefficient": "13.2145"
+  },
+  {
+    "Value": 712,
+    "FollowersMinCoefficient": "13.2214"
+  },
+  {
+    "Value": 713,
+    "FollowersMinCoefficient": "13.2282"
+  },
+  {
+    "Value": 714,
+    "FollowersMinCoefficient": "13.2351"
+  },
+  {
+    "Value": 715,
+    "FollowersMinCoefficient": "13.2419"
+  },
+  {
+    "Value": 716,
+    "FollowersMinCoefficient": "13.2488"
+  },
+  {
+    "Value": 717,
+    "FollowersMinCoefficient": "13.2556"
+  },
+  {
+    "Value": 718,
+    "FollowersMinCoefficient": "13.2625"
+  },
+  {
+    "Value": 719,
+    "FollowersMinCoefficient": "13.2693"
+  },
+  {
+    "Value": 720,
+    "FollowersMinCoefficient": "13.2761"
+  },
+  {
+    "Value": 721,
+    "FollowersMinCoefficient": "13.2829"
+  },
+  {
+    "Value": 722,
+    "FollowersMinCoefficient": "13.2897"
+  },
+  {
+    "Value": 723,
+    "FollowersMinCoefficient": "13.2966"
+  },
+  {
+    "Value": 724,
+    "FollowersMinCoefficient": "13.3034"
+  },
+  {
+    "Value": 725,
+    "FollowersMinCoefficient": "13.3101"
+  },
+  {
+    "Value": 726,
+    "FollowersMinCoefficient": "13.3169"
+  },
+  {
+    "Value": 727,
+    "FollowersMinCoefficient": "13.3237"
+  },
+  {
+    "Value": 728,
+    "FollowersMinCoefficient": "13.3305"
+  },
+  {
+    "Value": 729,
+    "FollowersMinCoefficient": "13.3373"
+  },
+  {
+    "Value": 730,
+    "FollowersMinCoefficient": "13.344"
+  },
+  {
+    "Value": 731,
+    "FollowersMinCoefficient": "13.3508"
+  },
+  {
+    "Value": 732,
+    "FollowersMinCoefficient": "13.3576"
+  },
+  {
+    "Value": 733,
+    "FollowersMinCoefficient": "13.3643"
+  },
+  {
+    "Value": 734,
+    "FollowersMinCoefficient": "13.371"
+  },
+  {
+    "Value": 735,
+    "FollowersMinCoefficient": "13.3778"
+  },
+  {
+    "Value": 736,
+    "FollowersMinCoefficient": "13.3845"
+  },
+  {
+    "Value": 737,
+    "FollowersMinCoefficient": "13.3912"
+  },
+  {
+    "Value": 738,
+    "FollowersMinCoefficient": "13.398"
+  },
+  {
+    "Value": 739,
+    "FollowersMinCoefficient": "13.4047"
+  },
+  {
+    "Value": 740,
+    "FollowersMinCoefficient": "13.4114"
+  },
+  {
+    "Value": 741,
+    "FollowersMinCoefficient": "13.4181"
+  },
+  {
+    "Value": 742,
+    "FollowersMinCoefficient": "13.4248"
+  },
+  {
+    "Value": 743,
+    "FollowersMinCoefficient": "13.4315"
+  },
+  {
+    "Value": 744,
+    "FollowersMinCoefficient": "13.4382"
+  },
+  {
+    "Value": 745,
+    "FollowersMinCoefficient": "13.4449"
+  },
+  {
+    "Value": 746,
+    "FollowersMinCoefficient": "13.4516"
+  },
+  {
+    "Value": 747,
+    "FollowersMinCoefficient": "13.4582"
+  },
+  {
+    "Value": 748,
+    "FollowersMinCoefficient": "13.4649"
+  },
+  {
+    "Value": 749,
+    "FollowersMinCoefficient": "13.4716"
+  },
+  {
+    "Value": 750,
+    "FollowersMinCoefficient": "13.4782"
+  },
+  {
+    "Value": 751,
+    "FollowersMinCoefficient": "13.4849"
+  },
+  {
+    "Value": 752,
+    "FollowersMinCoefficient": "13.4915"
+  },
+  {
+    "Value": 753,
+    "FollowersMinCoefficient": "13.4982"
+  },
+  {
+    "Value": 754,
+    "FollowersMinCoefficient": "13.5048"
+  },
+  {
+    "Value": 755,
+    "FollowersMinCoefficient": "13.5114"
+  },
+  {
+    "Value": 756,
+    "FollowersMinCoefficient": "13.5181"
+  },
+  {
+    "Value": 757,
+    "FollowersMinCoefficient": "13.5247"
+  },
+  {
+    "Value": 758,
+    "FollowersMinCoefficient": "13.5313"
+  },
+  {
+    "Value": 759,
+    "FollowersMinCoefficient": "13.5379"
+  },
+  {
+    "Value": 760,
+    "FollowersMinCoefficient": "13.5445"
+  },
+  {
+    "Value": 761,
+    "FollowersMinCoefficient": "13.5511"
+  },
+  {
+    "Value": 762,
+    "FollowersMinCoefficient": "13.5577"
+  },
+  {
+    "Value": 763,
+    "FollowersMinCoefficient": "13.5643"
+  },
+  {
+    "Value": 764,
+    "FollowersMinCoefficient": "13.5709"
+  },
+  {
+    "Value": 765,
+    "FollowersMinCoefficient": "13.5775"
+  },
+  {
+    "Value": 766,
+    "FollowersMinCoefficient": "13.584"
+  },
+  {
+    "Value": 767,
+    "FollowersMinCoefficient": "13.5906"
+  },
+  {
+    "Value": 768,
+    "FollowersMinCoefficient": "13.5972"
+  },
+  {
+    "Value": 769,
+    "FollowersMinCoefficient": "13.6037"
+  },
+  {
+    "Value": 770,
+    "FollowersMinCoefficient": "13.6103"
+  },
+  {
+    "Value": 771,
+    "FollowersMinCoefficient": "13.6168"
+  },
+  {
+    "Value": 772,
+    "FollowersMinCoefficient": "13.6234"
+  },
+  {
+    "Value": 773,
+    "FollowersMinCoefficient": "13.6299"
+  },
+  {
+    "Value": 774,
+    "FollowersMinCoefficient": "13.6364"
+  },
+  {
+    "Value": 775,
+    "FollowersMinCoefficient": "13.643"
+  },
+  {
+    "Value": 776,
+    "FollowersMinCoefficient": "13.6495"
+  },
+  {
+    "Value": 777,
+    "FollowersMinCoefficient": "13.656"
+  },
+  {
+    "Value": 778,
+    "FollowersMinCoefficient": "13.6625"
+  },
+  {
+    "Value": 779,
+    "FollowersMinCoefficient": "13.669"
+  },
+  {
+    "Value": 780,
+    "FollowersMinCoefficient": "13.6755"
+  },
+  {
+    "Value": 781,
+    "FollowersMinCoefficient": "13.682"
+  },
+  {
+    "Value": 782,
+    "FollowersMinCoefficient": "13.6885"
+  },
+  {
+    "Value": 783,
+    "FollowersMinCoefficient": "13.695"
+  },
+  {
+    "Value": 784,
+    "FollowersMinCoefficient": "13.7015"
+  },
+  {
+    "Value": 785,
+    "FollowersMinCoefficient": "13.708"
+  },
+  {
+    "Value": 786,
+    "FollowersMinCoefficient": "13.7144"
+  },
+  {
+    "Value": 787,
+    "FollowersMinCoefficient": "13.7209"
+  },
+  {
+    "Value": 788,
+    "FollowersMinCoefficient": "13.7274"
+  },
+  {
+    "Value": 789,
+    "FollowersMinCoefficient": "13.7338"
+  },
+  {
+    "Value": 790,
+    "FollowersMinCoefficient": "13.7403"
+  },
+  {
+    "Value": 791,
+    "FollowersMinCoefficient": "13.7467"
+  },
+  {
+    "Value": 792,
+    "FollowersMinCoefficient": "13.7532"
+  },
+  {
+    "Value": 793,
+    "FollowersMinCoefficient": "13.7596"
+  },
+  {
+    "Value": 794,
+    "FollowersMinCoefficient": "13.766"
+  },
+  {
+    "Value": 795,
+    "FollowersMinCoefficient": "13.7725"
+  },
+  {
+    "Value": 796,
+    "FollowersMinCoefficient": "13.7789"
+  },
+  {
+    "Value": 797,
+    "FollowersMinCoefficient": "13.7853"
+  },
+  {
+    "Value": 798,
+    "FollowersMinCoefficient": "13.7917"
+  },
+  {
+    "Value": 799,
+    "FollowersMinCoefficient": "13.7981"
+  },
+  {
+    "Value": 800,
+    "FollowersMinCoefficient": "13.8045"
+  },
+  {
+    "Value": 801,
+    "FollowersMinCoefficient": "13.8109"
+  },
+  {
+    "Value": 802,
+    "FollowersMinCoefficient": "13.8173"
+  },
+  {
+    "Value": 803,
+    "FollowersMinCoefficient": "13.8237"
+  },
+  {
+    "Value": 804,
+    "FollowersMinCoefficient": "13.8301"
+  },
+  {
+    "Value": 805,
+    "FollowersMinCoefficient": "13.8365"
+  },
+  {
+    "Value": 806,
+    "FollowersMinCoefficient": "13.8429"
+  },
+  {
+    "Value": 807,
+    "FollowersMinCoefficient": "13.8492"
+  },
+  {
+    "Value": 808,
+    "FollowersMinCoefficient": "13.8556"
+  },
+  {
+    "Value": 809,
+    "FollowersMinCoefficient": "13.862"
+  },
+  {
+    "Value": 810,
+    "FollowersMinCoefficient": "13.8683"
+  },
+  {
+    "Value": 811,
+    "FollowersMinCoefficient": "13.8747"
+  },
+  {
+    "Value": 812,
+    "FollowersMinCoefficient": "13.881"
+  },
+  {
+    "Value": 813,
+    "FollowersMinCoefficient": "13.8874"
+  },
+  {
+    "Value": 814,
+    "FollowersMinCoefficient": "13.8937"
+  },
+  {
+    "Value": 815,
+    "FollowersMinCoefficient": "13.9"
+  },
+  {
+    "Value": 816,
+    "FollowersMinCoefficient": "13.9064"
+  },
+  {
+    "Value": 817,
+    "FollowersMinCoefficient": "13.9127"
+  },
+  {
+    "Value": 818,
+    "FollowersMinCoefficient": "13.919"
+  },
+  {
+    "Value": 819,
+    "FollowersMinCoefficient": "13.9253"
+  },
+  {
+    "Value": 820,
+    "FollowersMinCoefficient": "13.9316"
+  },
+  {
+    "Value": 821,
+    "FollowersMinCoefficient": "13.9379"
+  },
+  {
+    "Value": 822,
+    "FollowersMinCoefficient": "13.9442"
+  },
+  {
+    "Value": 823,
+    "FollowersMinCoefficient": "13.9505"
+  },
+  {
+    "Value": 824,
+    "FollowersMinCoefficient": "13.9568"
+  },
+  {
+    "Value": 825,
+    "FollowersMinCoefficient": "13.9631"
+  },
+  {
+    "Value": 826,
+    "FollowersMinCoefficient": "13.9694"
+  },
+  {
+    "Value": 827,
+    "FollowersMinCoefficient": "13.9757"
+  },
+  {
+    "Value": 828,
+    "FollowersMinCoefficient": "13.982"
+  },
+  {
+    "Value": 829,
+    "FollowersMinCoefficient": "13.9882"
+  },
+  {
+    "Value": 830,
+    "FollowersMinCoefficient": "13.9945"
+  },
+  {
+    "Value": 831,
+    "FollowersMinCoefficient": "14.0008"
+  },
+  {
+    "Value": 832,
+    "FollowersMinCoefficient": "14.007"
+  },
+  {
+    "Value": 833,
+    "FollowersMinCoefficient": "14.0133"
+  },
+  {
+    "Value": 834,
+    "FollowersMinCoefficient": "14.0195"
+  },
+  {
+    "Value": 835,
+    "FollowersMinCoefficient": "14.0257"
+  },
+  {
+    "Value": 836,
+    "FollowersMinCoefficient": "14.032"
+  },
+  {
+    "Value": 837,
+    "FollowersMinCoefficient": "14.0382"
+  },
+  {
+    "Value": 838,
+    "FollowersMinCoefficient": "14.0444"
+  },
+  {
+    "Value": 839,
+    "FollowersMinCoefficient": "14.0507"
+  },
+  {
+    "Value": 840,
+    "FollowersMinCoefficient": "14.0569"
+  },
+  {
+    "Value": 841,
+    "FollowersMinCoefficient": "14.0631"
+  },
+  {
+    "Value": 842,
+    "FollowersMinCoefficient": "14.0693"
+  },
+  {
+    "Value": 843,
+    "FollowersMinCoefficient": "14.0755"
+  },
+  {
+    "Value": 844,
+    "FollowersMinCoefficient": "14.0817"
+  },
+  {
+    "Value": 845,
+    "FollowersMinCoefficient": "14.0879"
+  },
+  {
+    "Value": 846,
+    "FollowersMinCoefficient": "14.0941"
+  },
+  {
+    "Value": 847,
+    "FollowersMinCoefficient": "14.1003"
+  },
+  {
+    "Value": 848,
+    "FollowersMinCoefficient": "14.1065"
+  },
+  {
+    "Value": 849,
+    "FollowersMinCoefficient": "14.1127"
+  },
+  {
+    "Value": 850,
+    "FollowersMinCoefficient": "14.1188"
+  },
+  {
+    "Value": 851,
+    "FollowersMinCoefficient": "14.125"
+  },
+  {
+    "Value": 852,
+    "FollowersMinCoefficient": "14.1312"
+  },
+  {
+    "Value": 853,
+    "FollowersMinCoefficient": "14.1373"
+  },
+  {
+    "Value": 854,
+    "FollowersMinCoefficient": "14.1435"
+  },
+  {
+    "Value": 855,
+    "FollowersMinCoefficient": "14.1497"
+  },
+  {
+    "Value": 856,
+    "FollowersMinCoefficient": "14.1558"
+  },
+  {
+    "Value": 857,
+    "FollowersMinCoefficient": "14.162"
+  },
+  {
+    "Value": 858,
+    "FollowersMinCoefficient": "14.1681"
+  },
+  {
+    "Value": 859,
+    "FollowersMinCoefficient": "14.1742"
+  },
+  {
+    "Value": 860,
+    "FollowersMinCoefficient": "14.1804"
+  },
+  {
+    "Value": 861,
+    "FollowersMinCoefficient": "14.1865"
+  },
+  {
+    "Value": 862,
+    "FollowersMinCoefficient": "14.1926"
+  },
+  {
+    "Value": 863,
+    "FollowersMinCoefficient": "14.1987"
+  },
+  {
+    "Value": 864,
+    "FollowersMinCoefficient": "14.2049"
+  },
+  {
+    "Value": 865,
+    "FollowersMinCoefficient": "14.211"
+  },
+  {
+    "Value": 866,
+    "FollowersMinCoefficient": "14.2171"
+  },
+  {
+    "Value": 867,
+    "FollowersMinCoefficient": "14.2232"
+  },
+  {
+    "Value": 868,
+    "FollowersMinCoefficient": "14.2293"
+  },
+  {
+    "Value": 869,
+    "FollowersMinCoefficient": "14.2354"
+  },
+  {
+    "Value": 870,
+    "FollowersMinCoefficient": "14.2415"
+  },
+  {
+    "Value": 871,
+    "FollowersMinCoefficient": "14.2475"
+  },
+  {
+    "Value": 872,
+    "FollowersMinCoefficient": "14.2536"
+  },
+  {
+    "Value": 873,
+    "FollowersMinCoefficient": "14.2597"
+  },
+  {
+    "Value": 874,
+    "FollowersMinCoefficient": "14.2658"
+  },
+  {
+    "Value": 875,
+    "FollowersMinCoefficient": "14.2718"
+  },
+  {
+    "Value": 876,
+    "FollowersMinCoefficient": "14.2779"
+  },
+  {
+    "Value": 877,
+    "FollowersMinCoefficient": "14.284"
+  },
+  {
+    "Value": 878,
+    "FollowersMinCoefficient": "14.29"
+  },
+  {
+    "Value": 879,
+    "FollowersMinCoefficient": "14.2961"
+  },
+  {
+    "Value": 880,
+    "FollowersMinCoefficient": "14.3021"
+  },
+  {
+    "Value": 881,
+    "FollowersMinCoefficient": "14.3082"
+  },
+  {
+    "Value": 882,
+    "FollowersMinCoefficient": "14.3142"
+  },
+  {
+    "Value": 883,
+    "FollowersMinCoefficient": "14.3202"
+  },
+  {
+    "Value": 884,
+    "FollowersMinCoefficient": "14.3263"
+  },
+  {
+    "Value": 885,
+    "FollowersMinCoefficient": "14.3323"
+  },
+  {
+    "Value": 886,
+    "FollowersMinCoefficient": "14.3383"
+  },
+  {
+    "Value": 887,
+    "FollowersMinCoefficient": "14.3444"
+  },
+  {
+    "Value": 888,
+    "FollowersMinCoefficient": "14.3504"
+  },
+  {
+    "Value": 889,
+    "FollowersMinCoefficient": "14.3564"
+  },
+  {
+    "Value": 890,
+    "FollowersMinCoefficient": "14.3624"
+  },
+  {
+    "Value": 891,
+    "FollowersMinCoefficient": "14.3684"
+  },
+  {
+    "Value": 892,
+    "FollowersMinCoefficient": "14.3744"
+  },
+  {
+    "Value": 893,
+    "FollowersMinCoefficient": "14.3804"
+  },
+  {
+    "Value": 894,
+    "FollowersMinCoefficient": "14.3864"
+  },
+  {
+    "Value": 895,
+    "FollowersMinCoefficient": "14.3924"
+  },
+  {
+    "Value": 896,
+    "FollowersMinCoefficient": "14.3983"
+  },
+  {
+    "Value": 897,
+    "FollowersMinCoefficient": "14.4043"
+  },
+  {
+    "Value": 898,
+    "FollowersMinCoefficient": "14.4103"
+  },
+  {
+    "Value": 899,
+    "FollowersMinCoefficient": "14.4163"
+  },
+  {
+    "Value": 900,
+    "FollowersMinCoefficient": "14.4222"
+  },
+  {
+    "Value": 901,
+    "FollowersMinCoefficient": "14.4282"
+  },
+  {
+    "Value": 902,
+    "FollowersMinCoefficient": "14.4342"
+  },
+  {
+    "Value": 903,
+    "FollowersMinCoefficient": "14.4401"
+  },
+  {
+    "Value": 904,
+    "FollowersMinCoefficient": "14.4461"
+  },
+  {
+    "Value": 905,
+    "FollowersMinCoefficient": "14.452"
+  },
+  {
+    "Value": 906,
+    "FollowersMinCoefficient": "14.458"
+  },
+  {
+    "Value": 907,
+    "FollowersMinCoefficient": "14.4639"
+  },
+  {
+    "Value": 908,
+    "FollowersMinCoefficient": "14.4698"
+  },
+  {
+    "Value": 909,
+    "FollowersMinCoefficient": "14.4758"
+  },
+  {
+    "Value": 910,
+    "FollowersMinCoefficient": "14.4817"
+  },
+  {
+    "Value": 911,
+    "FollowersMinCoefficient": "14.4876"
+  },
+  {
+    "Value": 912,
+    "FollowersMinCoefficient": "14.4935"
+  },
+  {
+    "Value": 913,
+    "FollowersMinCoefficient": "14.4995"
+  },
+  {
+    "Value": 914,
+    "FollowersMinCoefficient": "14.5054"
+  },
+  {
+    "Value": 915,
+    "FollowersMinCoefficient": "14.5113"
+  },
+  {
+    "Value": 916,
+    "FollowersMinCoefficient": "14.5172"
+  },
+  {
+    "Value": 917,
+    "FollowersMinCoefficient": "14.5231"
+  },
+  {
+    "Value": 918,
+    "FollowersMinCoefficient": "14.529"
+  },
+  {
+    "Value": 919,
+    "FollowersMinCoefficient": "14.5349"
+  },
+  {
+    "Value": 920,
+    "FollowersMinCoefficient": "14.5408"
+  },
+  {
+    "Value": 921,
+    "FollowersMinCoefficient": "14.5466"
+  },
+  {
+    "Value": 922,
+    "FollowersMinCoefficient": "14.5525"
+  },
+  {
+    "Value": 923,
+    "FollowersMinCoefficient": "14.5584"
+  },
+  {
+    "Value": 924,
+    "FollowersMinCoefficient": "14.5643"
+  },
+  {
+    "Value": 925,
+    "FollowersMinCoefficient": "14.5702"
+  },
+  {
+    "Value": 926,
+    "FollowersMinCoefficient": "14.576"
+  },
+  {
+    "Value": 927,
+    "FollowersMinCoefficient": "14.5819"
+  },
+  {
+    "Value": 928,
+    "FollowersMinCoefficient": "14.5877"
+  },
+  {
+    "Value": 929,
+    "FollowersMinCoefficient": "14.5936"
+  },
+  {
+    "Value": 930,
+    "FollowersMinCoefficient": "14.5994"
+  },
+  {
+    "Value": 931,
+    "FollowersMinCoefficient": "14.6053"
+  },
+  {
+    "Value": 932,
+    "FollowersMinCoefficient": "14.6111"
+  },
+  {
+    "Value": 933,
+    "FollowersMinCoefficient": "14.617"
+  },
+  {
+    "Value": 934,
+    "FollowersMinCoefficient": "14.6228"
+  },
+  {
+    "Value": 935,
+    "FollowersMinCoefficient": "14.6286"
+  },
+  {
+    "Value": 936,
+    "FollowersMinCoefficient": "14.6345"
+  },
+  {
+    "Value": 937,
+    "FollowersMinCoefficient": "14.6403"
+  },
+  {
+    "Value": 938,
+    "FollowersMinCoefficient": "14.6461"
+  },
+  {
+    "Value": 939,
+    "FollowersMinCoefficient": "14.6519"
+  },
+  {
+    "Value": 940,
+    "FollowersMinCoefficient": "14.6578"
+  },
+  {
+    "Value": 941,
+    "FollowersMinCoefficient": "14.6636"
+  },
+  {
+    "Value": 942,
+    "FollowersMinCoefficient": "14.6694"
+  },
+  {
+    "Value": 943,
+    "FollowersMinCoefficient": "14.6752"
+  },
+  {
+    "Value": 944,
+    "FollowersMinCoefficient": "14.681"
+  },
+  {
+    "Value": 945,
+    "FollowersMinCoefficient": "14.6868"
+  },
+  {
+    "Value": 946,
+    "FollowersMinCoefficient": "14.6926"
+  },
+  {
+    "Value": 947,
+    "FollowersMinCoefficient": "14.6983"
+  },
+  {
+    "Value": 948,
+    "FollowersMinCoefficient": "14.7041"
+  },
+  {
+    "Value": 949,
+    "FollowersMinCoefficient": "14.7099"
+  },
+  {
+    "Value": 950,
+    "FollowersMinCoefficient": "14.7157"
+  },
+  {
+    "Value": 951,
+    "FollowersMinCoefficient": "14.7215"
+  },
+  {
+    "Value": 952,
+    "FollowersMinCoefficient": "14.7272"
+  },
+  {
+    "Value": 953,
+    "FollowersMinCoefficient": "14.733"
+  },
+  {
+    "Value": 954,
+    "FollowersMinCoefficient": "14.7388"
+  },
+  {
+    "Value": 955,
+    "FollowersMinCoefficient": "14.7445"
+  },
+  {
+    "Value": 956,
+    "FollowersMinCoefficient": "14.7503"
+  },
+  {
+    "Value": 957,
+    "FollowersMinCoefficient": "14.756"
+  },
+  {
+    "Value": 958,
+    "FollowersMinCoefficient": "14.7618"
+  },
+  {
+    "Value": 959,
+    "FollowersMinCoefficient": "14.7675"
+  },
+  {
+    "Value": 960,
+    "FollowersMinCoefficient": "14.7733"
+  },
+  {
+    "Value": 961,
+    "FollowersMinCoefficient": "14.779"
+  },
+  {
+    "Value": 962,
+    "FollowersMinCoefficient": "14.7847"
+  },
+  {
+    "Value": 963,
+    "FollowersMinCoefficient": "14.7905"
+  },
+  {
+    "Value": 964,
+    "FollowersMinCoefficient": "14.7962"
+  },
+  {
+    "Value": 965,
+    "FollowersMinCoefficient": "14.8019"
+  },
+  {
+    "Value": 966,
+    "FollowersMinCoefficient": "14.8076"
+  },
+  {
+    "Value": 967,
+    "FollowersMinCoefficient": "14.8133"
+  },
+  {
+    "Value": 968,
+    "FollowersMinCoefficient": "14.819"
+  },
+  {
+    "Value": 969,
+    "FollowersMinCoefficient": "14.8248"
+  },
+  {
+    "Value": 970,
+    "FollowersMinCoefficient": "14.8305"
+  },
+  {
+    "Value": 971,
+    "FollowersMinCoefficient": "14.8362"
+  },
+  {
+    "Value": 972,
+    "FollowersMinCoefficient": "14.8419"
+  },
+  {
+    "Value": 973,
+    "FollowersMinCoefficient": "14.8476"
+  },
+  {
+    "Value": 974,
+    "FollowersMinCoefficient": "14.8532"
+  },
+  {
+    "Value": 975,
+    "FollowersMinCoefficient": "14.8589"
+  },
+  {
+    "Value": 976,
+    "FollowersMinCoefficient": "14.8646"
+  },
+  {
+    "Value": 977,
+    "FollowersMinCoefficient": "14.8703"
+  },
+  {
+    "Value": 978,
+    "FollowersMinCoefficient": "14.876"
+  },
+  {
+    "Value": 979,
+    "FollowersMinCoefficient": "14.8817"
+  },
+  {
+    "Value": 980,
+    "FollowersMinCoefficient": "14.8873"
+  },
+  {
+    "Value": 981,
+    "FollowersMinCoefficient": "14.893"
+  },
+  {
+    "Value": 982,
+    "FollowersMinCoefficient": "14.8987"
+  },
+  {
+    "Value": 983,
+    "FollowersMinCoefficient": "14.9043"
+  },
+  {
+    "Value": 984,
+    "FollowersMinCoefficient": "14.91"
+  },
+  {
+    "Value": 985,
+    "FollowersMinCoefficient": "14.9156"
+  },
+  {
+    "Value": 986,
+    "FollowersMinCoefficient": "14.9213"
+  },
+  {
+    "Value": 987,
+    "FollowersMinCoefficient": "14.9269"
+  },
+  {
+    "Value": 988,
+    "FollowersMinCoefficient": "14.9326"
+  },
+  {
+    "Value": 989,
+    "FollowersMinCoefficient": "14.9382"
+  },
+  {
+    "Value": 990,
+    "FollowersMinCoefficient": "14.9438"
+  },
+  {
+    "Value": 991,
+    "FollowersMinCoefficient": "14.9495"
+  },
+  {
+    "Value": 992,
+    "FollowersMinCoefficient": "14.9551"
+  },
+  {
+    "Value": 993,
+    "FollowersMinCoefficient": "14.9607"
+  },
+  {
+    "Value": 994,
+    "FollowersMinCoefficient": "14.9663"
+  },
+  {
+    "Value": 995,
+    "FollowersMinCoefficient": "14.972"
+  },
+  {
+    "Value": 996,
+    "FollowersMinCoefficient": "14.9776"
+  },
+  {
+    "Value": 997,
+    "FollowersMinCoefficient": "14.9832"
+  },
+  {
+    "Value": 998,
+    "FollowersMinCoefficient": "14.9888"
+  },
+  {
+    "Value": 999,
+    "FollowersMinCoefficient": "14.9944"
+  },
+  {
+    "Value": 1000,
+    "FollowersMinCoefficient": "15"
+  }
+]

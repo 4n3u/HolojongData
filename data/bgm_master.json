@@ -72,6 +72,12 @@
     "CueName": "71100012_christmas_2026_bgm"
   },
   {
+    "Code": 71100017,
+    "Address": "Sounds_Bgm_71100017_gokuraku_gokigen_enbiyori",
+    "CueSheetName": "Sounds/Bgm/71100017_gokuraku_gokigen_enbiyori",
+    "CueName": "71100017_gokuraku_gokigen_enbiyori"
+  },
+  {
     "Code": 72100000,
     "Address": "Sounds_Bgm_72100000_default_reach_bgm",
     "CueSheetName": "Sounds/Bgm/72100000_default_reach_bgm",
@@ -144,6 +150,12 @@
     "CueName": "72100012_reach_christmas_2026_bgm"
   },
   {
+    "Code": 72100017,
+    "Address": "Sounds_Bgm_72100017_gokuraku_gokigen_enbiyori",
+    "CueSheetName": "Sounds/Bgm/72100017_gokuraku_gokigen_enbiyori",
+    "CueName": "72100017_gokuraku_gokigen_enbiyori"
+  },
+  {
     "Code": 73000001,
     "Address": "",
     "CueSheetName": "Sounds/Bgm/73000001_maintheme",
@@ -184,6 +196,18 @@
     "Address": "Sounds_Bgm_73000008_gacha_kakutei",
     "CueSheetName": "Sounds/Bgm/73000008_gacha_kakutei",
     "CueName": "73000008_gacha_kakutei"
+  },
+  {
+    "Code": 73000009,
+    "Address": "Sounds_Bgm_73000009_syukyoku_result",
+    "CueSheetName": "Sounds/Bgm/73000009_syukyoku_result",
+    "CueName": "73000009_syukyoku_result"
+  },
+  {
+    "Code": 73800001,
+    "Address": "Sounds_Bgm_73800001_event_odekake",
+    "CueSheetName": "Sounds/Bgm/73800001_event_odekake",
+    "CueName": "73800001_event_odekake"
   },
   {
     "Code": 74000001,

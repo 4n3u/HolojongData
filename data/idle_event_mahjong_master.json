@@ -1,0 +1,7009 @@
+[
+  {
+    "Value": 0,
+    "RateAgari": "0.3146",
+    "RateEnemyTsumo": "0.2401",
+    "RateHoju": "0.1641",
+    "RateRyukyoku": "0.2812"
+  },
+  {
+    "Value": 1,
+    "RateAgari": "0.3208",
+    "RateEnemyTsumo": "0.2379",
+    "RateHoju": "0.1627",
+    "RateRyukyoku": "0.2786"
+  },
+  {
+    "Value": 2,
+    "RateAgari": "0.3239",
+    "RateEnemyTsumo": "0.2367",
+    "RateHoju": "0.1621",
+    "RateRyukyoku": "0.2773"
+  },
+  {
+    "Value": 3,
+    "RateAgari": "0.3265",
+    "RateEnemyTsumo": "0.2358",
+    "RateHoju": "0.1615",
+    "RateRyukyoku": "0.2762"
+  },
+  {
+    "Value": 4,
+    "RateAgari": "0.3286",
+    "RateEnemyTsumo": "0.235",
+    "RateHoju": "0.1611",
+    "RateRyukyoku": "0.2753"
+  },
+  {
+    "Value": 5,
+    "RateAgari": "0.3306",
+    "RateEnemyTsumo": "0.2343",
+    "RateHoju": "0.1606",
+    "RateRyukyoku": "0.2745"
+  },
+  {
+    "Value": 6,
+    "RateAgari": "0.3326",
+    "RateEnemyTsumo": "0.2336",
+    "RateHoju": "0.1601",
+    "RateRyukyoku": "0.2737"
+  },
+  {
+    "Value": 7,
+    "RateAgari": "0.3342",
+    "RateEnemyTsumo": "0.233",
+    "RateHoju": "0.1598",
+    "RateRyukyoku": "0.273"
+  },
+  {
+    "Value": 8,
+    "RateAgari": "0.3359",
+    "RateEnemyTsumo": "0.2324",
+    "RateHoju": "0.1594",
+    "RateRyukyoku": "0.2723"
+  },
+  {
+    "Value": 9,
+    "RateAgari": "0.3375",
+    "RateEnemyTsumo": "0.2318",
+    "RateHoju": "0.1591",
+    "RateRyukyoku": "0.2716"
+  },
+  {
+    "Value": 10,
+    "RateAgari": "0.3389",
+    "RateEnemyTsumo": "0.2313",
+    "RateHoju": "0.1588",
+    "RateRyukyoku": "0.271"
+  },
+  {
+    "Value": 11,
+    "RateAgari": "0.3404",
+    "RateEnemyTsumo": "0.2307",
+    "RateHoju": "0.1585",
+    "RateRyukyoku": "0.2704"
+  },
+  {
+    "Value": 12,
+    "RateAgari": "0.3418",
+    "RateEnemyTsumo": "0.2302",
+    "RateHoju": "0.1582",
+    "RateRyukyoku": "0.2698"
+  },
+  {
+    "Value": 13,
+    "RateAgari": "0.3431",
+    "RateEnemyTsumo": "0.2298",
+    "RateHoju": "0.1578",
+    "RateRyukyoku": "0.2693"
+  },
+  {
+    "Value": 14,
+    "RateAgari": "0.3444",
+    "RateEnemyTsumo": "0.2293",
+    "RateHoju": "0.1576",
+    "RateRyukyoku": "0.2687"
+  },
+  {
+    "Value": 15,
+    "RateAgari": "0.3456",
+    "RateEnemyTsumo": "0.2288",
+    "RateHoju": "0.1574",
+    "RateRyukyoku": "0.2682"
+  },
+  {
+    "Value": 16,
+    "RateAgari": "0.3469",
+    "RateEnemyTsumo": "0.2284",
+    "RateHoju": "0.157",
+    "RateRyukyoku": "0.2677"
+  },
+  {
+    "Value": 17,
+    "RateAgari": "0.348",
+    "RateEnemyTsumo": "0.228",
+    "RateHoju": "0.1568",
+    "RateRyukyoku": "0.2672"
+  },
+  {
+    "Value": 18,
+    "RateAgari": "0.3493",
+    "RateEnemyTsumo": "0.2275",
+    "RateHoju": "0.1565",
+    "RateRyukyoku": "0.2667"
+  },
+  {
+    "Value": 19,
+    "RateAgari": "0.3504",
+    "RateEnemyTsumo": "0.2271",
+    "RateHoju": "0.1563",
+    "RateRyukyoku": "0.2662"
+  },
+  {
+    "Value": 20,
+    "RateAgari": "0.3514",
+    "RateEnemyTsumo": "0.2267",
+    "RateHoju": "0.1561",
+    "RateRyukyoku": "0.2658"
+  },
+  {
+    "Value": 21,
+    "RateAgari": "0.3526",
+    "RateEnemyTsumo": "0.2263",
+    "RateHoju": "0.1558",
+    "RateRyukyoku": "0.2653"
+  },
+  {
+    "Value": 22,
+    "RateAgari": "0.3537",
+    "RateEnemyTsumo": "0.2259",
+    "RateHoju": "0.1556",
+    "RateRyukyoku": "0.2648"
+  },
+  {
+    "Value": 23,
+    "RateAgari": "0.3548",
+    "RateEnemyTsumo": "0.2255",
+    "RateHoju": "0.1553",
+    "RateRyukyoku": "0.2644"
+  },
+  {
+    "Value": 24,
+    "RateAgari": "0.3557",
+    "RateEnemyTsumo": "0.2252",
+    "RateHoju": "0.1551",
+    "RateRyukyoku": "0.264"
+  },
+  {
+    "Value": 25,
+    "RateAgari": "0.3567",
+    "RateEnemyTsumo": "0.2248",
+    "RateHoju": "0.1549",
+    "RateRyukyoku": "0.2636"
+  },
+  {
+    "Value": 26,
+    "RateAgari": "0.3578",
+    "RateEnemyTsumo": "0.2244",
+    "RateHoju": "0.1547",
+    "RateRyukyoku": "0.2631"
+  },
+  {
+    "Value": 27,
+    "RateAgari": "0.3587",
+    "RateEnemyTsumo": "0.2241",
+    "RateHoju": "0.1545",
+    "RateRyukyoku": "0.2627"
+  },
+  {
+    "Value": 28,
+    "RateAgari": "0.3598",
+    "RateEnemyTsumo": "0.2237",
+    "RateHoju": "0.1542",
+    "RateRyukyoku": "0.2623"
+  },
+  {
+    "Value": 29,
+    "RateAgari": "0.3607",
+    "RateEnemyTsumo": "0.2234",
+    "RateHoju": "0.154",
+    "RateRyukyoku": "0.2619"
+  },
+  {
+    "Value": 30,
+    "RateAgari": "0.3616",
+    "RateEnemyTsumo": "0.223",
+    "RateHoju": "0.1539",
+    "RateRyukyoku": "0.2615"
+  },
+  {
+    "Value": 31,
+    "RateAgari": "0.3626",
+    "RateEnemyTsumo": "0.2227",
+    "RateHoju": "0.1536",
+    "RateRyukyoku": "0.2611"
+  },
+  {
+    "Value": 32,
+    "RateAgari": "0.3636",
+    "RateEnemyTsumo": "0.2223",
+    "RateHoju": "0.1534",
+    "RateRyukyoku": "0.2607"
+  },
+  {
+    "Value": 33,
+    "RateAgari": "0.3645",
+    "RateEnemyTsumo": "0.222",
+    "RateHoju": "0.1532",
+    "RateRyukyoku": "0.2603"
+  },
+  {
+    "Value": 34,
+    "RateAgari": "0.3653",
+    "RateEnemyTsumo": "0.2217",
+    "RateHoju": "0.153",
+    "RateRyukyoku": "0.26"
+  },
+  {
+    "Value": 35,
+    "RateAgari": "0.3662",
+    "RateEnemyTsumo": "0.2214",
+    "RateHoju": "0.1528",
+    "RateRyukyoku": "0.2596"
+  },
+  {
+    "Value": 36,
+    "RateAgari": "0.3671",
+    "RateEnemyTsumo": "0.221",
+    "RateHoju": "0.1527",
+    "RateRyukyoku": "0.2592"
+  },
+  {
+    "Value": 37,
+    "RateAgari": "0.3679",
+    "RateEnemyTsumo": "0.2207",
+    "RateHoju": "0.1525",
+    "RateRyukyoku": "0.2589"
+  },
+  {
+    "Value": 38,
+    "RateAgari": "0.3688",
+    "RateEnemyTsumo": "0.2204",
+    "RateHoju": "0.1523",
+    "RateRyukyoku": "0.2585"
+  },
+  {
+    "Value": 39,
+    "RateAgari": "0.3697",
+    "RateEnemyTsumo": "0.2201",
+    "RateHoju": "0.1521",
+    "RateRyukyoku": "0.2581"
+  },
+  {
+    "Value": 40,
+    "RateAgari": "0.3705",
+    "RateEnemyTsumo": "0.2198",
+    "RateHoju": "0.1519",
+    "RateRyukyoku": "0.2578"
+  },
+  {
+    "Value": 41,
+    "RateAgari": "0.3713",
+    "RateEnemyTsumo": "0.2195",
+    "RateHoju": "0.1517",
+    "RateRyukyoku": "0.2575"
+  },
+  {
+    "Value": 42,
+    "RateAgari": "0.3721",
+    "RateEnemyTsumo": "0.2192",
+    "RateHoju": "0.1516",
+    "RateRyukyoku": "0.2571"
+  },
+  {
+    "Value": 43,
+    "RateAgari": "0.3729",
+    "RateEnemyTsumo": "0.2189",
+    "RateHoju": "0.1514",
+    "RateRyukyoku": "0.2568"
+  },
+  {
+    "Value": 44,
+    "RateAgari": "0.3738",
+    "RateEnemyTsumo": "0.2186",
+    "RateHoju": "0.1512",
+    "RateRyukyoku": "0.2564"
+  },
+  {
+    "Value": 45,
+    "RateAgari": "0.3746",
+    "RateEnemyTsumo": "0.2183",
+    "RateHoju": "0.151",
+    "RateRyukyoku": "0.2561"
+  },
+  {
+    "Value": 46,
+    "RateAgari": "0.3755",
+    "RateEnemyTsumo": "0.218",
+    "RateHoju": "0.1508",
+    "RateRyukyoku": "0.2557"
+  },
+  {
+    "Value": 47,
+    "RateAgari": "0.3763",
+    "RateEnemyTsumo": "0.2177",
+    "RateHoju": "0.1506",
+    "RateRyukyoku": "0.2554"
+  },
+  {
+    "Value": 48,
+    "RateAgari": "0.3769",
+    "RateEnemyTsumo": "0.2175",
+    "RateHoju": "0.1505",
+    "RateRyukyoku": "0.2551"
+  },
+  {
+    "Value": 49,
+    "RateAgari": "0.3777",
+    "RateEnemyTsumo": "0.2172",
+    "RateHoju": "0.1503",
+    "RateRyukyoku": "0.2548"
+  },
+  {
+    "Value": 50,
+    "RateAgari": "0.3784",
+    "RateEnemyTsumo": "0.2169",
+    "RateHoju": "0.1502",
+    "RateRyukyoku": "0.2545"
+  },
+  {
+    "Value": 51,
+    "RateAgari": "0.3792",
+    "RateEnemyTsumo": "0.2166",
+    "RateHoju": "0.15",
+    "RateRyukyoku": "0.2542"
+  },
+  {
+    "Value": 52,
+    "RateAgari": "0.3801",
+    "RateEnemyTsumo": "0.2163",
+    "RateHoju": "0.1498",
+    "RateRyukyoku": "0.2538"
+  },
+  {
+    "Value": 53,
+    "RateAgari": "0.3807",
+    "RateEnemyTsumo": "0.2161",
+    "RateHoju": "0.1497",
+    "RateRyukyoku": "0.2535"
+  },
+  {
+    "Value": 54,
+    "RateAgari": "0.3815",
+    "RateEnemyTsumo": "0.2158",
+    "RateHoju": "0.1495",
+    "RateRyukyoku": "0.2532"
+  },
+  {
+    "Value": 55,
+    "RateAgari": "0.3823",
+    "RateEnemyTsumo": "0.2155",
+    "RateHoju": "0.1493",
+    "RateRyukyoku": "0.2529"
+  },
+  {
+    "Value": 56,
+    "RateAgari": "0.3829",
+    "RateEnemyTsumo": "0.2153",
+    "RateHoju": "0.1492",
+    "RateRyukyoku": "0.2526"
+  },
+  {
+    "Value": 57,
+    "RateAgari": "0.3837",
+    "RateEnemyTsumo": "0.215",
+    "RateHoju": "0.149",
+    "RateRyukyoku": "0.2523"
+  },
+  {
+    "Value": 58,
+    "RateAgari": "0.3845",
+    "RateEnemyTsumo": "0.2147",
+    "RateHoju": "0.1488",
+    "RateRyukyoku": "0.252"
+  },
+  {
+    "Value": 59,
+    "RateAgari": "0.3851",
+    "RateEnemyTsumo": "0.2145",
+    "RateHoju": "0.1487",
+    "RateRyukyoku": "0.2517"
+  },
+  {
+    "Value": 60,
+    "RateAgari": "0.3859",
+    "RateEnemyTsumo": "0.2142",
+    "RateHoju": "0.1486",
+    "RateRyukyoku": "0.2513"
+  },
+  {
+    "Value": 61,
+    "RateAgari": "0.3865",
+    "RateEnemyTsumo": "0.214",
+    "RateHoju": "0.1484",
+    "RateRyukyoku": "0.2511"
+  },
+  {
+    "Value": 62,
+    "RateAgari": "0.3873",
+    "RateEnemyTsumo": "0.2137",
+    "RateHoju": "0.1482",
+    "RateRyukyoku": "0.2508"
+  },
+  {
+    "Value": 63,
+    "RateAgari": "0.388",
+    "RateEnemyTsumo": "0.2134",
+    "RateHoju": "0.1481",
+    "RateRyukyoku": "0.2505"
+  },
+  {
+    "Value": 64,
+    "RateAgari": "0.3887",
+    "RateEnemyTsumo": "0.2132",
+    "RateHoju": "0.1479",
+    "RateRyukyoku": "0.2502"
+  },
+  {
+    "Value": 65,
+    "RateAgari": "0.3895",
+    "RateEnemyTsumo": "0.2129",
+    "RateHoju": "0.1477",
+    "RateRyukyoku": "0.2499"
+  },
+  {
+    "Value": 66,
+    "RateAgari": "0.3901",
+    "RateEnemyTsumo": "0.2127",
+    "RateHoju": "0.1476",
+    "RateRyukyoku": "0.2496"
+  },
+  {
+    "Value": 67,
+    "RateAgari": "0.3908",
+    "RateEnemyTsumo": "0.2124",
+    "RateHoju": "0.1475",
+    "RateRyukyoku": "0.2493"
+  },
+  {
+    "Value": 68,
+    "RateAgari": "0.3915",
+    "RateEnemyTsumo": "0.2122",
+    "RateHoju": "0.1473",
+    "RateRyukyoku": "0.249"
+  },
+  {
+    "Value": 69,
+    "RateAgari": "0.392",
+    "RateEnemyTsumo": "0.212",
+    "RateHoju": "0.1472",
+    "RateRyukyoku": "0.2488"
+  },
+  {
+    "Value": 70,
+    "RateAgari": "0.3928",
+    "RateEnemyTsumo": "0.2117",
+    "RateHoju": "0.147",
+    "RateRyukyoku": "0.2485"
+  },
+  {
+    "Value": 71,
+    "RateAgari": "0.3934",
+    "RateEnemyTsumo": "0.2115",
+    "RateHoju": "0.1469",
+    "RateRyukyoku": "0.2482"
+  },
+  {
+    "Value": 72,
+    "RateAgari": "0.3942",
+    "RateEnemyTsumo": "0.2112",
+    "RateHoju": "0.1467",
+    "RateRyukyoku": "0.2479"
+  },
+  {
+    "Value": 73,
+    "RateAgari": "0.3948",
+    "RateEnemyTsumo": "0.211",
+    "RateHoju": "0.1466",
+    "RateRyukyoku": "0.2476"
+  },
+  {
+    "Value": 74,
+    "RateAgari": "0.3956",
+    "RateEnemyTsumo": "0.2107",
+    "RateHoju": "0.1464",
+    "RateRyukyoku": "0.2473"
+  },
+  {
+    "Value": 75,
+    "RateAgari": "0.3961",
+    "RateEnemyTsumo": "0.2105",
+    "RateHoju": "0.1463",
+    "RateRyukyoku": "0.2471"
+  },
+  {
+    "Value": 76,
+    "RateAgari": "0.3967",
+    "RateEnemyTsumo": "0.2103",
+    "RateHoju": "0.1462",
+    "RateRyukyoku": "0.2468"
+  },
+  {
+    "Value": 77,
+    "RateAgari": "0.3974",
+    "RateEnemyTsumo": "0.21",
+    "RateHoju": "0.1461",
+    "RateRyukyoku": "0.2465"
+  },
+  {
+    "Value": 78,
+    "RateAgari": "0.398",
+    "RateEnemyTsumo": "0.2098",
+    "RateHoju": "0.1459",
+    "RateRyukyoku": "0.2463"
+  },
+  {
+    "Value": 79,
+    "RateAgari": "0.3987",
+    "RateEnemyTsumo": "0.2096",
+    "RateHoju": "0.1457",
+    "RateRyukyoku": "0.246"
+  },
+  {
+    "Value": 80,
+    "RateAgari": "0.3993",
+    "RateEnemyTsumo": "0.2093",
+    "RateHoju": "0.1456",
+    "RateRyukyoku": "0.2458"
+  },
+  {
+    "Value": 81,
+    "RateAgari": "0.3999",
+    "RateEnemyTsumo": "0.2091",
+    "RateHoju": "0.1455",
+    "RateRyukyoku": "0.2455"
+  },
+  {
+    "Value": 82,
+    "RateAgari": "0.4006",
+    "RateEnemyTsumo": "0.2089",
+    "RateHoju": "0.1453",
+    "RateRyukyoku": "0.2452"
+  },
+  {
+    "Value": 83,
+    "RateAgari": "0.4011",
+    "RateEnemyTsumo": "0.2087",
+    "RateHoju": "0.1452",
+    "RateRyukyoku": "0.245"
+  },
+  {
+    "Value": 84,
+    "RateAgari": "0.4018",
+    "RateEnemyTsumo": "0.2084",
+    "RateHoju": "0.1451",
+    "RateRyukyoku": "0.2447"
+  },
+  {
+    "Value": 85,
+    "RateAgari": "0.4024",
+    "RateEnemyTsumo": "0.2082",
+    "RateHoju": "0.145",
+    "RateRyukyoku": "0.2444"
+  },
+  {
+    "Value": 86,
+    "RateAgari": "0.403",
+    "RateEnemyTsumo": "0.208",
+    "RateHoju": "0.1448",
+    "RateRyukyoku": "0.2442"
+  },
+  {
+    "Value": 87,
+    "RateAgari": "0.4036",
+    "RateEnemyTsumo": "0.2078",
+    "RateHoju": "0.1446",
+    "RateRyukyoku": "0.244"
+  },
+  {
+    "Value": 88,
+    "RateAgari": "0.4043",
+    "RateEnemyTsumo": "0.2075",
+    "RateHoju": "0.1445",
+    "RateRyukyoku": "0.2437"
+  },
+  {
+    "Value": 89,
+    "RateAgari": "0.4049",
+    "RateEnemyTsumo": "0.2073",
+    "RateHoju": "0.1444",
+    "RateRyukyoku": "0.2434"
+  },
+  {
+    "Value": 90,
+    "RateAgari": "0.4056",
+    "RateEnemyTsumo": "0.2071",
+    "RateHoju": "0.1442",
+    "RateRyukyoku": "0.2431"
+  },
+  {
+    "Value": 91,
+    "RateAgari": "0.4061",
+    "RateEnemyTsumo": "0.2069",
+    "RateHoju": "0.1441",
+    "RateRyukyoku": "0.2429"
+  },
+  {
+    "Value": 92,
+    "RateAgari": "0.4068",
+    "RateEnemyTsumo": "0.2066",
+    "RateHoju": "0.144",
+    "RateRyukyoku": "0.2426"
+  },
+  {
+    "Value": 93,
+    "RateAgari": "0.4073",
+    "RateEnemyTsumo": "0.2064",
+    "RateHoju": "0.1439",
+    "RateRyukyoku": "0.2424"
+  },
+  {
+    "Value": 94,
+    "RateAgari": "0.4079",
+    "RateEnemyTsumo": "0.2062",
+    "RateHoju": "0.1438",
+    "RateRyukyoku": "0.2421"
+  },
+  {
+    "Value": 95,
+    "RateAgari": "0.4085",
+    "RateEnemyTsumo": "0.206",
+    "RateHoju": "0.1436",
+    "RateRyukyoku": "0.2419"
+  },
+  {
+    "Value": 96,
+    "RateAgari": "0.409",
+    "RateEnemyTsumo": "0.2058",
+    "RateHoju": "0.1435",
+    "RateRyukyoku": "0.2417"
+  },
+  {
+    "Value": 97,
+    "RateAgari": "0.4097",
+    "RateEnemyTsumo": "0.2056",
+    "RateHoju": "0.1433",
+    "RateRyukyoku": "0.2414"
+  },
+  {
+    "Value": 98,
+    "RateAgari": "0.4102",
+    "RateEnemyTsumo": "0.2054",
+    "RateHoju": "0.1432",
+    "RateRyukyoku": "0.2412"
+  },
+  {
+    "Value": 99,
+    "RateAgari": "0.4109",
+    "RateEnemyTsumo": "0.2051",
+    "RateHoju": "0.1431",
+    "RateRyukyoku": "0.2409"
+  },
+  {
+    "Value": 100,
+    "RateAgari": "0.4116",
+    "RateEnemyTsumo": "0.2049",
+    "RateHoju": "0.1429",
+    "RateRyukyoku": "0.2406"
+  },
+  {
+    "Value": 101,
+    "RateAgari": "0.4121",
+    "RateEnemyTsumo": "0.2047",
+    "RateHoju": "0.1428",
+    "RateRyukyoku": "0.2404"
+  },
+  {
+    "Value": 102,
+    "RateAgari": "0.4126",
+    "RateEnemyTsumo": "0.2045",
+    "RateHoju": "0.1427",
+    "RateRyukyoku": "0.2402"
+  },
+  {
+    "Value": 103,
+    "RateAgari": "0.4131",
+    "RateEnemyTsumo": "0.2043",
+    "RateHoju": "0.1426",
+    "RateRyukyoku": "0.24"
+  },
+  {
+    "Value": 104,
+    "RateAgari": "0.4137",
+    "RateEnemyTsumo": "0.2041",
+    "RateHoju": "0.1425",
+    "RateRyukyoku": "0.2397"
+  },
+  {
+    "Value": 105,
+    "RateAgari": "0.4143",
+    "RateEnemyTsumo": "0.2039",
+    "RateHoju": "0.1423",
+    "RateRyukyoku": "0.2395"
+  },
+  {
+    "Value": 106,
+    "RateAgari": "0.4148",
+    "RateEnemyTsumo": "0.2037",
+    "RateHoju": "0.1422",
+    "RateRyukyoku": "0.2393"
+  },
+  {
+    "Value": 107,
+    "RateAgari": "0.4154",
+    "RateEnemyTsumo": "0.2035",
+    "RateHoju": "0.1421",
+    "RateRyukyoku": "0.239"
+  },
+  {
+    "Value": 108,
+    "RateAgari": "0.4159",
+    "RateEnemyTsumo": "0.2033",
+    "RateHoju": "0.142",
+    "RateRyukyoku": "0.2388"
+  },
+  {
+    "Value": 109,
+    "RateAgari": "0.4166",
+    "RateEnemyTsumo": "0.2031",
+    "RateHoju": "0.1418",
+    "RateRyukyoku": "0.2385"
+  },
+  {
+    "Value": 110,
+    "RateAgari": "0.4171",
+    "RateEnemyTsumo": "0.2029",
+    "RateHoju": "0.1417",
+    "RateRyukyoku": "0.2383"
+  },
+  {
+    "Value": 111,
+    "RateAgari": "0.4176",
+    "RateEnemyTsumo": "0.2027",
+    "RateHoju": "0.1416",
+    "RateRyukyoku": "0.2381"
+  },
+  {
+    "Value": 112,
+    "RateAgari": "0.4182",
+    "RateEnemyTsumo": "0.2025",
+    "RateHoju": "0.1415",
+    "RateRyukyoku": "0.2378"
+  },
+  {
+    "Value": 113,
+    "RateAgari": "0.4187",
+    "RateEnemyTsumo": "0.2023",
+    "RateHoju": "0.1414",
+    "RateRyukyoku": "0.2376"
+  },
+  {
+    "Value": 114,
+    "RateAgari": "0.4192",
+    "RateEnemyTsumo": "0.2021",
+    "RateHoju": "0.1413",
+    "RateRyukyoku": "0.2374"
+  },
+  {
+    "Value": 115,
+    "RateAgari": "0.4198",
+    "RateEnemyTsumo": "0.2019",
+    "RateHoju": "0.1411",
+    "RateRyukyoku": "0.2372"
+  },
+  {
+    "Value": 116,
+    "RateAgari": "0.4204",
+    "RateEnemyTsumo": "0.2017",
+    "RateHoju": "0.141",
+    "RateRyukyoku": "0.2369"
+  },
+  {
+    "Value": 117,
+    "RateAgari": "0.4209",
+    "RateEnemyTsumo": "0.2015",
+    "RateHoju": "0.1409",
+    "RateRyukyoku": "0.2367"
+  },
+  {
+    "Value": 118,
+    "RateAgari": "0.4214",
+    "RateEnemyTsumo": "0.2013",
+    "RateHoju": "0.1408",
+    "RateRyukyoku": "0.2365"
+  },
+  {
+    "Value": 119,
+    "RateAgari": "0.4221",
+    "RateEnemyTsumo": "0.2011",
+    "RateHoju": "0.1406",
+    "RateRyukyoku": "0.2362"
+  },
+  {
+    "Value": 120,
+    "RateAgari": "0.4226",
+    "RateEnemyTsumo": "0.2009",
+    "RateHoju": "0.1405",
+    "RateRyukyoku": "0.236"
+  },
+  {
+    "Value": 121,
+    "RateAgari": "0.4231",
+    "RateEnemyTsumo": "0.2007",
+    "RateHoju": "0.1404",
+    "RateRyukyoku": "0.2358"
+  },
+  {
+    "Value": 122,
+    "RateAgari": "0.4236",
+    "RateEnemyTsumo": "0.2005",
+    "RateHoju": "0.1403",
+    "RateRyukyoku": "0.2356"
+  },
+  {
+    "Value": 123,
+    "RateAgari": "0.4242",
+    "RateEnemyTsumo": "0.2003",
+    "RateHoju": "0.1402",
+    "RateRyukyoku": "0.2353"
+  },
+  {
+    "Value": 124,
+    "RateAgari": "0.4247",
+    "RateEnemyTsumo": "0.2001",
+    "RateHoju": "0.1401",
+    "RateRyukyoku": "0.2351"
+  },
+  {
+    "Value": 125,
+    "RateAgari": "0.4253",
+    "RateEnemyTsumo": "0.1999",
+    "RateHoju": "0.1399",
+    "RateRyukyoku": "0.2349"
+  },
+  {
+    "Value": 126,
+    "RateAgari": "0.4258",
+    "RateEnemyTsumo": "0.1997",
+    "RateHoju": "0.1398",
+    "RateRyukyoku": "0.2347"
+  },
+  {
+    "Value": 127,
+    "RateAgari": "0.4263",
+    "RateEnemyTsumo": "0.1995",
+    "RateHoju": "0.1397",
+    "RateRyukyoku": "0.2345"
+  },
+  {
+    "Value": 128,
+    "RateAgari": "0.4269",
+    "RateEnemyTsumo": "0.1993",
+    "RateHoju": "0.1396",
+    "RateRyukyoku": "0.2342"
+  },
+  {
+    "Value": 129,
+    "RateAgari": "0.4274",
+    "RateEnemyTsumo": "0.1991",
+    "RateHoju": "0.1395",
+    "RateRyukyoku": "0.234"
+  },
+  {
+    "Value": 130,
+    "RateAgari": "0.4281",
+    "RateEnemyTsumo": "0.1989",
+    "RateHoju": "0.1393",
+    "RateRyukyoku": "0.2337"
+  },
+  {
+    "Value": 131,
+    "RateAgari": "0.4286",
+    "RateEnemyTsumo": "0.1987",
+    "RateHoju": "0.1392",
+    "RateRyukyoku": "0.2335"
+  },
+  {
+    "Value": 132,
+    "RateAgari": "0.4289",
+    "RateEnemyTsumo": "0.1986",
+    "RateHoju": "0.1391",
+    "RateRyukyoku": "0.2334"
+  },
+  {
+    "Value": 133,
+    "RateAgari": "0.4295",
+    "RateEnemyTsumo": "0.1984",
+    "RateHoju": "0.139",
+    "RateRyukyoku": "0.2331"
+  },
+  {
+    "Value": 134,
+    "RateAgari": "0.43",
+    "RateEnemyTsumo": "0.1982",
+    "RateHoju": "0.1389",
+    "RateRyukyoku": "0.2329"
+  },
+  {
+    "Value": 135,
+    "RateAgari": "0.4305",
+    "RateEnemyTsumo": "0.198",
+    "RateHoju": "0.1388",
+    "RateRyukyoku": "0.2327"
+  },
+  {
+    "Value": 136,
+    "RateAgari": "0.431",
+    "RateEnemyTsumo": "0.1978",
+    "RateHoju": "0.1387",
+    "RateRyukyoku": "0.2325"
+  },
+  {
+    "Value": 137,
+    "RateAgari": "0.4315",
+    "RateEnemyTsumo": "0.1976",
+    "RateHoju": "0.1386",
+    "RateRyukyoku": "0.2323"
+  },
+  {
+    "Value": 138,
+    "RateAgari": "0.432",
+    "RateEnemyTsumo": "0.1974",
+    "RateHoju": "0.1385",
+    "RateRyukyoku": "0.2321"
+  },
+  {
+    "Value": 139,
+    "RateAgari": "0.4325",
+    "RateEnemyTsumo": "0.1973",
+    "RateHoju": "0.1384",
+    "RateRyukyoku": "0.2318"
+  },
+  {
+    "Value": 140,
+    "RateAgari": "0.4331",
+    "RateEnemyTsumo": "0.1971",
+    "RateHoju": "0.1382",
+    "RateRyukyoku": "0.2316"
+  },
+  {
+    "Value": 141,
+    "RateAgari": "0.4336",
+    "RateEnemyTsumo": "0.1969",
+    "RateHoju": "0.1381",
+    "RateRyukyoku": "0.2314"
+  },
+  {
+    "Value": 142,
+    "RateAgari": "0.4341",
+    "RateEnemyTsumo": "0.1967",
+    "RateHoju": "0.138",
+    "RateRyukyoku": "0.2312"
+  },
+  {
+    "Value": 143,
+    "RateAgari": "0.4346",
+    "RateEnemyTsumo": "0.1965",
+    "RateHoju": "0.1379",
+    "RateRyukyoku": "0.231"
+  },
+  {
+    "Value": 144,
+    "RateAgari": "0.4351",
+    "RateEnemyTsumo": "0.1963",
+    "RateHoju": "0.1378",
+    "RateRyukyoku": "0.2308"
+  },
+  {
+    "Value": 145,
+    "RateAgari": "0.4355",
+    "RateEnemyTsumo": "0.1962",
+    "RateHoju": "0.1377",
+    "RateRyukyoku": "0.2306"
+  },
+  {
+    "Value": 146,
+    "RateAgari": "0.436",
+    "RateEnemyTsumo": "0.196",
+    "RateHoju": "0.1376",
+    "RateRyukyoku": "0.2304"
+  },
+  {
+    "Value": 147,
+    "RateAgari": "0.4365",
+    "RateEnemyTsumo": "0.1958",
+    "RateHoju": "0.1375",
+    "RateRyukyoku": "0.2302"
+  },
+  {
+    "Value": 148,
+    "RateAgari": "0.437",
+    "RateEnemyTsumo": "0.1956",
+    "RateHoju": "0.1374",
+    "RateRyukyoku": "0.23"
+  },
+  {
+    "Value": 149,
+    "RateAgari": "0.4375",
+    "RateEnemyTsumo": "0.1954",
+    "RateHoju": "0.1373",
+    "RateRyukyoku": "0.2298"
+  },
+  {
+    "Value": 150,
+    "RateAgari": "0.4381",
+    "RateEnemyTsumo": "0.1952",
+    "RateHoju": "0.1372",
+    "RateRyukyoku": "0.2295"
+  },
+  {
+    "Value": 151,
+    "RateAgari": "0.4386",
+    "RateEnemyTsumo": "0.1951",
+    "RateHoju": "0.137",
+    "RateRyukyoku": "0.2293"
+  },
+  {
+    "Value": 152,
+    "RateAgari": "0.4391",
+    "RateEnemyTsumo": "0.1949",
+    "RateHoju": "0.1369",
+    "RateRyukyoku": "0.2291"
+  },
+  {
+    "Value": 153,
+    "RateAgari": "0.4396",
+    "RateEnemyTsumo": "0.1947",
+    "RateHoju": "0.1368",
+    "RateRyukyoku": "0.2289"
+  },
+  {
+    "Value": 154,
+    "RateAgari": "0.4401",
+    "RateEnemyTsumo": "0.1945",
+    "RateHoju": "0.1367",
+    "RateRyukyoku": "0.2287"
+  },
+  {
+    "Value": 155,
+    "RateAgari": "0.4405",
+    "RateEnemyTsumo": "0.1944",
+    "RateHoju": "0.1366",
+    "RateRyukyoku": "0.2285"
+  },
+  {
+    "Value": 156,
+    "RateAgari": "0.441",
+    "RateEnemyTsumo": "0.1942",
+    "RateHoju": "0.1365",
+    "RateRyukyoku": "0.2283"
+  },
+  {
+    "Value": 157,
+    "RateAgari": "0.4415",
+    "RateEnemyTsumo": "0.194",
+    "RateHoju": "0.1364",
+    "RateRyukyoku": "0.2281"
+  },
+  {
+    "Value": 158,
+    "RateAgari": "0.442",
+    "RateEnemyTsumo": "0.1938",
+    "RateHoju": "0.1363",
+    "RateRyukyoku": "0.2279"
+  },
+  {
+    "Value": 159,
+    "RateAgari": "0.4424",
+    "RateEnemyTsumo": "0.1937",
+    "RateHoju": "0.1362",
+    "RateRyukyoku": "0.2277"
+  },
+  {
+    "Value": 160,
+    "RateAgari": "0.4429",
+    "RateEnemyTsumo": "0.1935",
+    "RateHoju": "0.1361",
+    "RateRyukyoku": "0.2275"
+  },
+  {
+    "Value": 161,
+    "RateAgari": "0.4434",
+    "RateEnemyTsumo": "0.1933",
+    "RateHoju": "0.136",
+    "RateRyukyoku": "0.2273"
+  },
+  {
+    "Value": 162,
+    "RateAgari": "0.4439",
+    "RateEnemyTsumo": "0.1931",
+    "RateHoju": "0.1359",
+    "RateRyukyoku": "0.2271"
+  },
+  {
+    "Value": 163,
+    "RateAgari": "0.4444",
+    "RateEnemyTsumo": "0.193",
+    "RateHoju": "0.1357",
+    "RateRyukyoku": "0.2269"
+  },
+  {
+    "Value": 164,
+    "RateAgari": "0.4449",
+    "RateEnemyTsumo": "0.1928",
+    "RateHoju": "0.1356",
+    "RateRyukyoku": "0.2267"
+  },
+  {
+    "Value": 165,
+    "RateAgari": "0.4453",
+    "RateEnemyTsumo": "0.1926",
+    "RateHoju": "0.1356",
+    "RateRyukyoku": "0.2265"
+  },
+  {
+    "Value": 166,
+    "RateAgari": "0.4458",
+    "RateEnemyTsumo": "0.1924",
+    "RateHoju": "0.1355",
+    "RateRyukyoku": "0.2263"
+  },
+  {
+    "Value": 167,
+    "RateAgari": "0.4462",
+    "RateEnemyTsumo": "0.1923",
+    "RateHoju": "0.1354",
+    "RateRyukyoku": "0.2261"
+  },
+  {
+    "Value": 168,
+    "RateAgari": "0.4467",
+    "RateEnemyTsumo": "0.1921",
+    "RateHoju": "0.1353",
+    "RateRyukyoku": "0.2259"
+  },
+  {
+    "Value": 169,
+    "RateAgari": "0.4472",
+    "RateEnemyTsumo": "0.1919",
+    "RateHoju": "0.1352",
+    "RateRyukyoku": "0.2257"
+  },
+  {
+    "Value": 170,
+    "RateAgari": "0.4478",
+    "RateEnemyTsumo": "0.1917",
+    "RateHoju": "0.135",
+    "RateRyukyoku": "0.2255"
+  },
+  {
+    "Value": 171,
+    "RateAgari": "0.4482",
+    "RateEnemyTsumo": "0.1916",
+    "RateHoju": "0.1349",
+    "RateRyukyoku": "0.2253"
+  },
+  {
+    "Value": 172,
+    "RateAgari": "0.4486",
+    "RateEnemyTsumo": "0.1914",
+    "RateHoju": "0.1349",
+    "RateRyukyoku": "0.2251"
+  },
+  {
+    "Value": 173,
+    "RateAgari": "0.4491",
+    "RateEnemyTsumo": "0.1912",
+    "RateHoju": "0.1348",
+    "RateRyukyoku": "0.2249"
+  },
+  {
+    "Value": 174,
+    "RateAgari": "0.4496",
+    "RateEnemyTsumo": "0.1911",
+    "RateHoju": "0.1346",
+    "RateRyukyoku": "0.2247"
+  },
+  {
+    "Value": 175,
+    "RateAgari": "0.4501",
+    "RateEnemyTsumo": "0.1909",
+    "RateHoju": "0.1345",
+    "RateRyukyoku": "0.2245"
+  },
+  {
+    "Value": 176,
+    "RateAgari": "0.4506",
+    "RateEnemyTsumo": "0.1907",
+    "RateHoju": "0.1344",
+    "RateRyukyoku": "0.2243"
+  },
+  {
+    "Value": 177,
+    "RateAgari": "0.4509",
+    "RateEnemyTsumo": "0.1906",
+    "RateHoju": "0.1343",
+    "RateRyukyoku": "0.2242"
+  },
+  {
+    "Value": 178,
+    "RateAgari": "0.4514",
+    "RateEnemyTsumo": "0.1904",
+    "RateHoju": "0.1342",
+    "RateRyukyoku": "0.224"
+  },
+  {
+    "Value": 179,
+    "RateAgari": "0.4518",
+    "RateEnemyTsumo": "0.1902",
+    "RateHoju": "0.1342",
+    "RateRyukyoku": "0.2238"
+  },
+  {
+    "Value": 180,
+    "RateAgari": "0.4522",
+    "RateEnemyTsumo": "0.1901",
+    "RateHoju": "0.1341",
+    "RateRyukyoku": "0.2236"
+  },
+  {
+    "Value": 181,
+    "RateAgari": "0.4529",
+    "RateEnemyTsumo": "0.1899",
+    "RateHoju": "0.1339",
+    "RateRyukyoku": "0.2233"
+  },
+  {
+    "Value": 182,
+    "RateAgari": "0.4534",
+    "RateEnemyTsumo": "0.1897",
+    "RateHoju": "0.1338",
+    "RateRyukyoku": "0.2231"
+  },
+  {
+    "Value": 183,
+    "RateAgari": "0.4537",
+    "RateEnemyTsumo": "0.1896",
+    "RateHoju": "0.1337",
+    "RateRyukyoku": "0.223"
+  },
+  {
+    "Value": 184,
+    "RateAgari": "0.4542",
+    "RateEnemyTsumo": "0.1894",
+    "RateHoju": "0.1336",
+    "RateRyukyoku": "0.2228"
+  },
+  {
+    "Value": 185,
+    "RateAgari": "0.4546",
+    "RateEnemyTsumo": "0.1892",
+    "RateHoju": "0.1336",
+    "RateRyukyoku": "0.2226"
+  },
+  {
+    "Value": 186,
+    "RateAgari": "0.4551",
+    "RateEnemyTsumo": "0.1891",
+    "RateHoju": "0.1334",
+    "RateRyukyoku": "0.2224"
+  },
+  {
+    "Value": 187,
+    "RateAgari": "0.4556",
+    "RateEnemyTsumo": "0.1889",
+    "RateHoju": "0.1333",
+    "RateRyukyoku": "0.2222"
+  },
+  {
+    "Value": 188,
+    "RateAgari": "0.4561",
+    "RateEnemyTsumo": "0.1887",
+    "RateHoju": "0.1332",
+    "RateRyukyoku": "0.222"
+  },
+  {
+    "Value": 189,
+    "RateAgari": "0.4564",
+    "RateEnemyTsumo": "0.1886",
+    "RateHoju": "0.1331",
+    "RateRyukyoku": "0.2219"
+  },
+  {
+    "Value": 190,
+    "RateAgari": "0.4568",
+    "RateEnemyTsumo": "0.1884",
+    "RateHoju": "0.1331",
+    "RateRyukyoku": "0.2217"
+  },
+  {
+    "Value": 191,
+    "RateAgari": "0.4572",
+    "RateEnemyTsumo": "0.1883",
+    "RateHoju": "0.133",
+    "RateRyukyoku": "0.2215"
+  },
+  {
+    "Value": 192,
+    "RateAgari": "0.4577",
+    "RateEnemyTsumo": "0.1881",
+    "RateHoju": "0.1329",
+    "RateRyukyoku": "0.2213"
+  },
+  {
+    "Value": 193,
+    "RateAgari": "0.4582",
+    "RateEnemyTsumo": "0.1879",
+    "RateHoju": "0.1328",
+    "RateRyukyoku": "0.2211"
+  },
+  {
+    "Value": 194,
+    "RateAgari": "0.4587",
+    "RateEnemyTsumo": "0.1878",
+    "RateHoju": "0.1326",
+    "RateRyukyoku": "0.2209"
+  },
+  {
+    "Value": 195,
+    "RateAgari": "0.4591",
+    "RateEnemyTsumo": "0.1876",
+    "RateHoju": "0.1326",
+    "RateRyukyoku": "0.2207"
+  },
+  {
+    "Value": 196,
+    "RateAgari": "0.4596",
+    "RateEnemyTsumo": "0.1874",
+    "RateHoju": "0.1325",
+    "RateRyukyoku": "0.2205"
+  },
+  {
+    "Value": 197,
+    "RateAgari": "0.4599",
+    "RateEnemyTsumo": "0.1873",
+    "RateHoju": "0.1324",
+    "RateRyukyoku": "0.2204"
+  },
+  {
+    "Value": 198,
+    "RateAgari": "0.4604",
+    "RateEnemyTsumo": "0.1871",
+    "RateHoju": "0.1323",
+    "RateRyukyoku": "0.2202"
+  },
+  {
+    "Value": 199,
+    "RateAgari": "0.4609",
+    "RateEnemyTsumo": "0.187",
+    "RateHoju": "0.1321",
+    "RateRyukyoku": "0.22"
+  },
+  {
+    "Value": 200,
+    "RateAgari": "0.4614",
+    "RateEnemyTsumo": "0.1868",
+    "RateHoju": "0.132",
+    "RateRyukyoku": "0.2198"
+  },
+  {
+    "Value": 201,
+    "RateAgari": "0.4618",
+    "RateEnemyTsumo": "0.1866",
+    "RateHoju": "0.132",
+    "RateRyukyoku": "0.2196"
+  },
+  {
+    "Value": 202,
+    "RateAgari": "0.4621",
+    "RateEnemyTsumo": "0.1865",
+    "RateHoju": "0.1319",
+    "RateRyukyoku": "0.2195"
+  },
+  {
+    "Value": 203,
+    "RateAgari": "0.4626",
+    "RateEnemyTsumo": "0.1863",
+    "RateHoju": "0.1318",
+    "RateRyukyoku": "0.2193"
+  },
+  {
+    "Value": 204,
+    "RateAgari": "0.463",
+    "RateEnemyTsumo": "0.1862",
+    "RateHoju": "0.1317",
+    "RateRyukyoku": "0.2191"
+  },
+  {
+    "Value": 205,
+    "RateAgari": "0.4635",
+    "RateEnemyTsumo": "0.186",
+    "RateHoju": "0.1316",
+    "RateRyukyoku": "0.2189"
+  },
+  {
+    "Value": 206,
+    "RateAgari": "0.464",
+    "RateEnemyTsumo": "0.1858",
+    "RateHoju": "0.1315",
+    "RateRyukyoku": "0.2187"
+  },
+  {
+    "Value": 207,
+    "RateAgari": "0.4644",
+    "RateEnemyTsumo": "0.1857",
+    "RateHoju": "0.1314",
+    "RateRyukyoku": "0.2185"
+  },
+  {
+    "Value": 208,
+    "RateAgari": "0.4649",
+    "RateEnemyTsumo": "0.1855",
+    "RateHoju": "0.1313",
+    "RateRyukyoku": "0.2183"
+  },
+  {
+    "Value": 209,
+    "RateAgari": "0.4652",
+    "RateEnemyTsumo": "0.1854",
+    "RateHoju": "0.1312",
+    "RateRyukyoku": "0.2182"
+  },
+  {
+    "Value": 210,
+    "RateAgari": "0.4657",
+    "RateEnemyTsumo": "0.1852",
+    "RateHoju": "0.1311",
+    "RateRyukyoku": "0.218"
+  },
+  {
+    "Value": 211,
+    "RateAgari": "0.4661",
+    "RateEnemyTsumo": "0.1851",
+    "RateHoju": "0.131",
+    "RateRyukyoku": "0.2178"
+  },
+  {
+    "Value": 212,
+    "RateAgari": "0.4666",
+    "RateEnemyTsumo": "0.1849",
+    "RateHoju": "0.1309",
+    "RateRyukyoku": "0.2176"
+  },
+  {
+    "Value": 213,
+    "RateAgari": "0.4671",
+    "RateEnemyTsumo": "0.1847",
+    "RateHoju": "0.1308",
+    "RateRyukyoku": "0.2174"
+  },
+  {
+    "Value": 214,
+    "RateAgari": "0.4674",
+    "RateEnemyTsumo": "0.1846",
+    "RateHoju": "0.1307",
+    "RateRyukyoku": "0.2173"
+  },
+  {
+    "Value": 215,
+    "RateAgari": "0.4678",
+    "RateEnemyTsumo": "0.1844",
+    "RateHoju": "0.1307",
+    "RateRyukyoku": "0.2171"
+  },
+  {
+    "Value": 216,
+    "RateAgari": "0.4682",
+    "RateEnemyTsumo": "0.1843",
+    "RateHoju": "0.1306",
+    "RateRyukyoku": "0.2169"
+  },
+  {
+    "Value": 217,
+    "RateAgari": "0.4687",
+    "RateEnemyTsumo": "0.1841",
+    "RateHoju": "0.1305",
+    "RateRyukyoku": "0.2167"
+  },
+  {
+    "Value": 218,
+    "RateAgari": "0.4691",
+    "RateEnemyTsumo": "0.184",
+    "RateHoju": "0.1304",
+    "RateRyukyoku": "0.2165"
+  },
+  {
+    "Value": 219,
+    "RateAgari": "0.4696",
+    "RateEnemyTsumo": "0.1838",
+    "RateHoju": "0.1303",
+    "RateRyukyoku": "0.2163"
+  },
+  {
+    "Value": 220,
+    "RateAgari": "0.4699",
+    "RateEnemyTsumo": "0.1837",
+    "RateHoju": "0.1302",
+    "RateRyukyoku": "0.2162"
+  },
+  {
+    "Value": 221,
+    "RateAgari": "0.4704",
+    "RateEnemyTsumo": "0.1835",
+    "RateHoju": "0.1301",
+    "RateRyukyoku": "0.216"
+  },
+  {
+    "Value": 222,
+    "RateAgari": "0.4707",
+    "RateEnemyTsumo": "0.1834",
+    "RateHoju": "0.13",
+    "RateRyukyoku": "0.2159"
+  },
+  {
+    "Value": 223,
+    "RateAgari": "0.4712",
+    "RateEnemyTsumo": "0.1832",
+    "RateHoju": "0.1299",
+    "RateRyukyoku": "0.2157"
+  },
+  {
+    "Value": 224,
+    "RateAgari": "0.4717",
+    "RateEnemyTsumo": "0.183",
+    "RateHoju": "0.1298",
+    "RateRyukyoku": "0.2155"
+  },
+  {
+    "Value": 225,
+    "RateAgari": "0.4721",
+    "RateEnemyTsumo": "0.1829",
+    "RateHoju": "0.1297",
+    "RateRyukyoku": "0.2153"
+  },
+  {
+    "Value": 226,
+    "RateAgari": "0.4726",
+    "RateEnemyTsumo": "0.1827",
+    "RateHoju": "0.1296",
+    "RateRyukyoku": "0.2151"
+  },
+  {
+    "Value": 227,
+    "RateAgari": "0.4729",
+    "RateEnemyTsumo": "0.1826",
+    "RateHoju": "0.1295",
+    "RateRyukyoku": "0.215"
+  },
+  {
+    "Value": 228,
+    "RateAgari": "0.4733",
+    "RateEnemyTsumo": "0.1824",
+    "RateHoju": "0.1295",
+    "RateRyukyoku": "0.2148"
+  },
+  {
+    "Value": 229,
+    "RateAgari": "0.4738",
+    "RateEnemyTsumo": "0.1823",
+    "RateHoju": "0.1293",
+    "RateRyukyoku": "0.2146"
+  },
+  {
+    "Value": 230,
+    "RateAgari": "0.4743",
+    "RateEnemyTsumo": "0.1821",
+    "RateHoju": "0.1292",
+    "RateRyukyoku": "0.2144"
+  },
+  {
+    "Value": 231,
+    "RateAgari": "0.4746",
+    "RateEnemyTsumo": "0.182",
+    "RateHoju": "0.1291",
+    "RateRyukyoku": "0.2143"
+  },
+  {
+    "Value": 232,
+    "RateAgari": "0.475",
+    "RateEnemyTsumo": "0.1818",
+    "RateHoju": "0.1291",
+    "RateRyukyoku": "0.2141"
+  },
+  {
+    "Value": 233,
+    "RateAgari": "0.4754",
+    "RateEnemyTsumo": "0.1817",
+    "RateHoju": "0.129",
+    "RateRyukyoku": "0.2139"
+  },
+  {
+    "Value": 234,
+    "RateAgari": "0.4759",
+    "RateEnemyTsumo": "0.1815",
+    "RateHoju": "0.1289",
+    "RateRyukyoku": "0.2137"
+  },
+  {
+    "Value": 235,
+    "RateAgari": "0.4762",
+    "RateEnemyTsumo": "0.1814",
+    "RateHoju": "0.1288",
+    "RateRyukyoku": "0.2136"
+  },
+  {
+    "Value": 236,
+    "RateAgari": "0.4767",
+    "RateEnemyTsumo": "0.1812",
+    "RateHoju": "0.1287",
+    "RateRyukyoku": "0.2134"
+  },
+  {
+    "Value": 237,
+    "RateAgari": "0.4771",
+    "RateEnemyTsumo": "0.1811",
+    "RateHoju": "0.1286",
+    "RateRyukyoku": "0.2132"
+  },
+  {
+    "Value": 238,
+    "RateAgari": "0.4776",
+    "RateEnemyTsumo": "0.1809",
+    "RateHoju": "0.1285",
+    "RateRyukyoku": "0.213"
+  },
+  {
+    "Value": 239,
+    "RateAgari": "0.4779",
+    "RateEnemyTsumo": "0.1808",
+    "RateHoju": "0.1284",
+    "RateRyukyoku": "0.2129"
+  },
+  {
+    "Value": 240,
+    "RateAgari": "0.4783",
+    "RateEnemyTsumo": "0.1806",
+    "RateHoju": "0.1284",
+    "RateRyukyoku": "0.2127"
+  },
+  {
+    "Value": 241,
+    "RateAgari": "0.4786",
+    "RateEnemyTsumo": "0.1805",
+    "RateHoju": "0.1283",
+    "RateRyukyoku": "0.2126"
+  },
+  {
+    "Value": 242,
+    "RateAgari": "0.4791",
+    "RateEnemyTsumo": "0.1803",
+    "RateHoju": "0.1282",
+    "RateRyukyoku": "0.2124"
+  },
+  {
+    "Value": 243,
+    "RateAgari": "0.4795",
+    "RateEnemyTsumo": "0.1802",
+    "RateHoju": "0.1281",
+    "RateRyukyoku": "0.2122"
+  },
+  {
+    "Value": 244,
+    "RateAgari": "0.48",
+    "RateEnemyTsumo": "0.18",
+    "RateHoju": "0.128",
+    "RateRyukyoku": "0.212"
+  },
+  {
+    "Value": 245,
+    "RateAgari": "0.4804",
+    "RateEnemyTsumo": "0.1799",
+    "RateHoju": "0.1279",
+    "RateRyukyoku": "0.2118"
+  },
+  {
+    "Value": 246,
+    "RateAgari": "0.4808",
+    "RateEnemyTsumo": "0.1797",
+    "RateHoju": "0.1278",
+    "RateRyukyoku": "0.2117"
+  },
+  {
+    "Value": 247,
+    "RateAgari": "0.4811",
+    "RateEnemyTsumo": "0.1796",
+    "RateHoju": "0.1278",
+    "RateRyukyoku": "0.2115"
+  },
+  {
+    "Value": 248,
+    "RateAgari": "0.4814",
+    "RateEnemyTsumo": "0.1795",
+    "RateHoju": "0.1277",
+    "RateRyukyoku": "0.2114"
+  },
+  {
+    "Value": 249,
+    "RateAgari": "0.4819",
+    "RateEnemyTsumo": "0.1793",
+    "RateHoju": "0.1276",
+    "RateRyukyoku": "0.2112"
+  },
+  {
+    "Value": 250,
+    "RateAgari": "0.4823",
+    "RateEnemyTsumo": "0.1792",
+    "RateHoju": "0.1275",
+    "RateRyukyoku": "0.211"
+  },
+  {
+    "Value": 251,
+    "RateAgari": "0.4828",
+    "RateEnemyTsumo": "0.179",
+    "RateHoju": "0.1274",
+    "RateRyukyoku": "0.2108"
+  },
+  {
+    "Value": 252,
+    "RateAgari": "0.4831",
+    "RateEnemyTsumo": "0.1789",
+    "RateHoju": "0.1273",
+    "RateRyukyoku": "0.2107"
+  },
+  {
+    "Value": 253,
+    "RateAgari": "0.4836",
+    "RateEnemyTsumo": "0.1787",
+    "RateHoju": "0.1272",
+    "RateRyukyoku": "0.2105"
+  },
+  {
+    "Value": 254,
+    "RateAgari": "0.4839",
+    "RateEnemyTsumo": "0.1786",
+    "RateHoju": "0.1271",
+    "RateRyukyoku": "0.2104"
+  },
+  {
+    "Value": 255,
+    "RateAgari": "0.4844",
+    "RateEnemyTsumo": "0.1784",
+    "RateHoju": "0.127",
+    "RateRyukyoku": "0.2102"
+  },
+  {
+    "Value": 256,
+    "RateAgari": "0.4848",
+    "RateEnemyTsumo": "0.1783",
+    "RateHoju": "0.1269",
+    "RateRyukyoku": "0.21"
+  },
+  {
+    "Value": 257,
+    "RateAgari": "0.4852",
+    "RateEnemyTsumo": "0.1781",
+    "RateHoju": "0.1268",
+    "RateRyukyoku": "0.2099"
+  },
+  {
+    "Value": 258,
+    "RateAgari": "0.4856",
+    "RateEnemyTsumo": "0.178",
+    "RateHoju": "0.1267",
+    "RateRyukyoku": "0.2097"
+  },
+  {
+    "Value": 259,
+    "RateAgari": "0.4859",
+    "RateEnemyTsumo": "0.1779",
+    "RateHoju": "0.1267",
+    "RateRyukyoku": "0.2095"
+  },
+  {
+    "Value": 260,
+    "RateAgari": "0.4864",
+    "RateEnemyTsumo": "0.1777",
+    "RateHoju": "0.1266",
+    "RateRyukyoku": "0.2093"
+  },
+  {
+    "Value": 261,
+    "RateAgari": "0.4867",
+    "RateEnemyTsumo": "0.1776",
+    "RateHoju": "0.1265",
+    "RateRyukyoku": "0.2092"
+  },
+  {
+    "Value": 262,
+    "RateAgari": "0.4871",
+    "RateEnemyTsumo": "0.1774",
+    "RateHoju": "0.1265",
+    "RateRyukyoku": "0.209"
+  },
+  {
+    "Value": 263,
+    "RateAgari": "0.4874",
+    "RateEnemyTsumo": "0.1773",
+    "RateHoju": "0.1264",
+    "RateRyukyoku": "0.2089"
+  },
+  {
+    "Value": 264,
+    "RateAgari": "0.4879",
+    "RateEnemyTsumo": "0.1771",
+    "RateHoju": "0.1263",
+    "RateRyukyoku": "0.2087"
+  },
+  {
+    "Value": 265,
+    "RateAgari": "0.4883",
+    "RateEnemyTsumo": "0.177",
+    "RateHoju": "0.1262",
+    "RateRyukyoku": "0.2085"
+  },
+  {
+    "Value": 266,
+    "RateAgari": "0.4887",
+    "RateEnemyTsumo": "0.1769",
+    "RateHoju": "0.1261",
+    "RateRyukyoku": "0.2083"
+  },
+  {
+    "Value": 267,
+    "RateAgari": "0.4891",
+    "RateEnemyTsumo": "0.1767",
+    "RateHoju": "0.126",
+    "RateRyukyoku": "0.2082"
+  },
+  {
+    "Value": 268,
+    "RateAgari": "0.4895",
+    "RateEnemyTsumo": "0.1766",
+    "RateHoju": "0.1259",
+    "RateRyukyoku": "0.208"
+  },
+  {
+    "Value": 269,
+    "RateAgari": "0.49",
+    "RateEnemyTsumo": "0.1764",
+    "RateHoju": "0.1258",
+    "RateRyukyoku": "0.2078"
+  },
+  {
+    "Value": 270,
+    "RateAgari": "0.4903",
+    "RateEnemyTsumo": "0.1763",
+    "RateHoju": "0.1257",
+    "RateRyukyoku": "0.2077"
+  },
+  {
+    "Value": 271,
+    "RateAgari": "0.4908",
+    "RateEnemyTsumo": "0.1761",
+    "RateHoju": "0.1256",
+    "RateRyukyoku": "0.2075"
+  },
+  {
+    "Value": 272,
+    "RateAgari": "0.4911",
+    "RateEnemyTsumo": "0.176",
+    "RateHoju": "0.1255",
+    "RateRyukyoku": "0.2074"
+  },
+  {
+    "Value": 273,
+    "RateAgari": "0.4914",
+    "RateEnemyTsumo": "0.1759",
+    "RateHoju": "0.1255",
+    "RateRyukyoku": "0.2072"
+  },
+  {
+    "Value": 274,
+    "RateAgari": "0.4919",
+    "RateEnemyTsumo": "0.1757",
+    "RateHoju": "0.1254",
+    "RateRyukyoku": "0.207"
+  },
+  {
+    "Value": 275,
+    "RateAgari": "0.4922",
+    "RateEnemyTsumo": "0.1756",
+    "RateHoju": "0.1253",
+    "RateRyukyoku": "0.2069"
+  },
+  {
+    "Value": 276,
+    "RateAgari": "0.4926",
+    "RateEnemyTsumo": "0.1754",
+    "RateHoju": "0.1253",
+    "RateRyukyoku": "0.2067"
+  },
+  {
+    "Value": 277,
+    "RateAgari": "0.4929",
+    "RateEnemyTsumo": "0.1753",
+    "RateHoju": "0.1252",
+    "RateRyukyoku": "0.2066"
+  },
+  {
+    "Value": 278,
+    "RateAgari": "0.4933",
+    "RateEnemyTsumo": "0.1752",
+    "RateHoju": "0.1251",
+    "RateRyukyoku": "0.2064"
+  },
+  {
+    "Value": 279,
+    "RateAgari": "0.4938",
+    "RateEnemyTsumo": "0.175",
+    "RateHoju": "0.125",
+    "RateRyukyoku": "0.2062"
+  },
+  {
+    "Value": 280,
+    "RateAgari": "0.4941",
+    "RateEnemyTsumo": "0.1749",
+    "RateHoju": "0.1249",
+    "RateRyukyoku": "0.2061"
+  },
+  {
+    "Value": 281,
+    "RateAgari": "0.4946",
+    "RateEnemyTsumo": "0.1747",
+    "RateHoju": "0.1248",
+    "RateRyukyoku": "0.2059"
+  },
+  {
+    "Value": 282,
+    "RateAgari": "0.495",
+    "RateEnemyTsumo": "0.1746",
+    "RateHoju": "0.1247",
+    "RateRyukyoku": "0.2057"
+  },
+  {
+    "Value": 283,
+    "RateAgari": "0.4952",
+    "RateEnemyTsumo": "0.1745",
+    "RateHoju": "0.1247",
+    "RateRyukyoku": "0.2056"
+  },
+  {
+    "Value": 284,
+    "RateAgari": "0.4957",
+    "RateEnemyTsumo": "0.1743",
+    "RateHoju": "0.1246",
+    "RateRyukyoku": "0.2054"
+  },
+  {
+    "Value": 285,
+    "RateAgari": "0.496",
+    "RateEnemyTsumo": "0.1742",
+    "RateHoju": "0.1245",
+    "RateRyukyoku": "0.2053"
+  },
+  {
+    "Value": 286,
+    "RateAgari": "0.4965",
+    "RateEnemyTsumo": "0.174",
+    "RateHoju": "0.1244",
+    "RateRyukyoku": "0.2051"
+  },
+  {
+    "Value": 287,
+    "RateAgari": "0.4968",
+    "RateEnemyTsumo": "0.1739",
+    "RateHoju": "0.1243",
+    "RateRyukyoku": "0.205"
+  },
+  {
+    "Value": 288,
+    "RateAgari": "0.4972",
+    "RateEnemyTsumo": "0.1738",
+    "RateHoju": "0.1242",
+    "RateRyukyoku": "0.2048"
+  },
+  {
+    "Value": 289,
+    "RateAgari": "0.4976",
+    "RateEnemyTsumo": "0.1736",
+    "RateHoju": "0.1242",
+    "RateRyukyoku": "0.2046"
+  },
+  {
+    "Value": 290,
+    "RateAgari": "0.4979",
+    "RateEnemyTsumo": "0.1735",
+    "RateHoju": "0.1241",
+    "RateRyukyoku": "0.2045"
+  },
+  {
+    "Value": 291,
+    "RateAgari": "0.4984",
+    "RateEnemyTsumo": "0.1733",
+    "RateHoju": "0.124",
+    "RateRyukyoku": "0.2043"
+  },
+  {
+    "Value": 292,
+    "RateAgari": "0.4987",
+    "RateEnemyTsumo": "0.1732",
+    "RateHoju": "0.1239",
+    "RateRyukyoku": "0.2042"
+  },
+  {
+    "Value": 293,
+    "RateAgari": "0.4991",
+    "RateEnemyTsumo": "0.1731",
+    "RateHoju": "0.1238",
+    "RateRyukyoku": "0.204"
+  },
+  {
+    "Value": 294,
+    "RateAgari": "0.4996",
+    "RateEnemyTsumo": "0.1729",
+    "RateHoju": "0.1237",
+    "RateRyukyoku": "0.2038"
+  },
+  {
+    "Value": 295,
+    "RateAgari": "0.4999",
+    "RateEnemyTsumo": "0.1728",
+    "RateHoju": "0.1236",
+    "RateRyukyoku": "0.2037"
+  },
+  {
+    "Value": 296,
+    "RateAgari": "0.5002",
+    "RateEnemyTsumo": "0.1727",
+    "RateHoju": "0.1236",
+    "RateRyukyoku": "0.2035"
+  },
+  {
+    "Value": 297,
+    "RateAgari": "0.5007",
+    "RateEnemyTsumo": "0.1725",
+    "RateHoju": "0.1235",
+    "RateRyukyoku": "0.2033"
+  },
+  {
+    "Value": 298,
+    "RateAgari": "0.501",
+    "RateEnemyTsumo": "0.1724",
+    "RateHoju": "0.1234",
+    "RateRyukyoku": "0.2032"
+  },
+  {
+    "Value": 299,
+    "RateAgari": "0.5013",
+    "RateEnemyTsumo": "0.1723",
+    "RateHoju": "0.1233",
+    "RateRyukyoku": "0.2031"
+  },
+  {
+    "Value": 300,
+    "RateAgari": "0.5018",
+    "RateEnemyTsumo": "0.1721",
+    "RateHoju": "0.1232",
+    "RateRyukyoku": "0.2029"
+  },
+  {
+    "Value": 301,
+    "RateAgari": "0.5021",
+    "RateEnemyTsumo": "0.172",
+    "RateHoju": "0.1231",
+    "RateRyukyoku": "0.2028"
+  },
+  {
+    "Value": 302,
+    "RateAgari": "0.5025",
+    "RateEnemyTsumo": "0.1718",
+    "RateHoju": "0.1231",
+    "RateRyukyoku": "0.2026"
+  },
+  {
+    "Value": 303,
+    "RateAgari": "0.5029",
+    "RateEnemyTsumo": "0.1717",
+    "RateHoju": "0.123",
+    "RateRyukyoku": "0.2024"
+  },
+  {
+    "Value": 304,
+    "RateAgari": "0.5032",
+    "RateEnemyTsumo": "0.1716",
+    "RateHoju": "0.1229",
+    "RateRyukyoku": "0.2023"
+  },
+  {
+    "Value": 305,
+    "RateAgari": "0.5036",
+    "RateEnemyTsumo": "0.1714",
+    "RateHoju": "0.1229",
+    "RateRyukyoku": "0.2021"
+  },
+  {
+    "Value": 306,
+    "RateAgari": "0.5039",
+    "RateEnemyTsumo": "0.1713",
+    "RateHoju": "0.1228",
+    "RateRyukyoku": "0.202"
+  },
+  {
+    "Value": 307,
+    "RateAgari": "0.5043",
+    "RateEnemyTsumo": "0.1712",
+    "RateHoju": "0.1227",
+    "RateRyukyoku": "0.2018"
+  },
+  {
+    "Value": 308,
+    "RateAgari": "0.5047",
+    "RateEnemyTsumo": "0.171",
+    "RateHoju": "0.1226",
+    "RateRyukyoku": "0.2017"
+  },
+  {
+    "Value": 309,
+    "RateAgari": "0.5051",
+    "RateEnemyTsumo": "0.1709",
+    "RateHoju": "0.1225",
+    "RateRyukyoku": "0.2015"
+  },
+  {
+    "Value": 310,
+    "RateAgari": "0.5055",
+    "RateEnemyTsumo": "0.1708",
+    "RateHoju": "0.1224",
+    "RateRyukyoku": "0.2013"
+  },
+  {
+    "Value": 311,
+    "RateAgari": "0.5058",
+    "RateEnemyTsumo": "0.1706",
+    "RateHoju": "0.1224",
+    "RateRyukyoku": "0.2012"
+  },
+  {
+    "Value": 312,
+    "RateAgari": "0.5062",
+    "RateEnemyTsumo": "0.1705",
+    "RateHoju": "0.1223",
+    "RateRyukyoku": "0.201"
+  },
+  {
+    "Value": 313,
+    "RateAgari": "0.5065",
+    "RateEnemyTsumo": "0.1704",
+    "RateHoju": "0.1222",
+    "RateRyukyoku": "0.2009"
+  },
+  {
+    "Value": 314,
+    "RateAgari": "0.507",
+    "RateEnemyTsumo": "0.1702",
+    "RateHoju": "0.1221",
+    "RateRyukyoku": "0.2007"
+  },
+  {
+    "Value": 315,
+    "RateAgari": "0.5073",
+    "RateEnemyTsumo": "0.1701",
+    "RateHoju": "0.122",
+    "RateRyukyoku": "0.2006"
+  },
+  {
+    "Value": 316,
+    "RateAgari": "0.5077",
+    "RateEnemyTsumo": "0.17",
+    "RateHoju": "0.1219",
+    "RateRyukyoku": "0.2004"
+  },
+  {
+    "Value": 317,
+    "RateAgari": "0.508",
+    "RateEnemyTsumo": "0.1698",
+    "RateHoju": "0.1219",
+    "RateRyukyoku": "0.2003"
+  },
+  {
+    "Value": 318,
+    "RateAgari": "0.5084",
+    "RateEnemyTsumo": "0.1697",
+    "RateHoju": "0.1218",
+    "RateRyukyoku": "0.2001"
+  },
+  {
+    "Value": 319,
+    "RateAgari": "0.5087",
+    "RateEnemyTsumo": "0.1696",
+    "RateHoju": "0.1217",
+    "RateRyukyoku": "0.2"
+  },
+  {
+    "Value": 320,
+    "RateAgari": "0.5091",
+    "RateEnemyTsumo": "0.1694",
+    "RateHoju": "0.1217",
+    "RateRyukyoku": "0.1998"
+  },
+  {
+    "Value": 321,
+    "RateAgari": "0.5094",
+    "RateEnemyTsumo": "0.1693",
+    "RateHoju": "0.1216",
+    "RateRyukyoku": "0.1997"
+  },
+  {
+    "Value": 322,
+    "RateAgari": "0.5098",
+    "RateEnemyTsumo": "0.1692",
+    "RateHoju": "0.1215",
+    "RateRyukyoku": "0.1995"
+  },
+  {
+    "Value": 323,
+    "RateAgari": "0.5102",
+    "RateEnemyTsumo": "0.169",
+    "RateHoju": "0.1214",
+    "RateRyukyoku": "0.1994"
+  },
+  {
+    "Value": 324,
+    "RateAgari": "0.5106",
+    "RateEnemyTsumo": "0.1689",
+    "RateHoju": "0.1213",
+    "RateRyukyoku": "0.1992"
+  },
+  {
+    "Value": 325,
+    "RateAgari": "0.511",
+    "RateEnemyTsumo": "0.1688",
+    "RateHoju": "0.1212",
+    "RateRyukyoku": "0.199"
+  },
+  {
+    "Value": 326,
+    "RateAgari": "0.5113",
+    "RateEnemyTsumo": "0.1686",
+    "RateHoju": "0.1212",
+    "RateRyukyoku": "0.1989"
+  },
+  {
+    "Value": 327,
+    "RateAgari": "0.5117",
+    "RateEnemyTsumo": "0.1685",
+    "RateHoju": "0.1211",
+    "RateRyukyoku": "0.1987"
+  },
+  {
+    "Value": 328,
+    "RateAgari": "0.512",
+    "RateEnemyTsumo": "0.1684",
+    "RateHoju": "0.121",
+    "RateRyukyoku": "0.1986"
+  },
+  {
+    "Value": 329,
+    "RateAgari": "0.5125",
+    "RateEnemyTsumo": "0.1682",
+    "RateHoju": "0.1209",
+    "RateRyukyoku": "0.1984"
+  },
+  {
+    "Value": 330,
+    "RateAgari": "0.5128",
+    "RateEnemyTsumo": "0.1681",
+    "RateHoju": "0.1208",
+    "RateRyukyoku": "0.1983"
+  },
+  {
+    "Value": 331,
+    "RateAgari": "0.5131",
+    "RateEnemyTsumo": "0.168",
+    "RateHoju": "0.1207",
+    "RateRyukyoku": "0.1982"
+  },
+  {
+    "Value": 332,
+    "RateAgari": "0.5134",
+    "RateEnemyTsumo": "0.1679",
+    "RateHoju": "0.1207",
+    "RateRyukyoku": "0.198"
+  },
+  {
+    "Value": 333,
+    "RateAgari": "0.5139",
+    "RateEnemyTsumo": "0.1677",
+    "RateHoju": "0.1206",
+    "RateRyukyoku": "0.1978"
+  },
+  {
+    "Value": 334,
+    "RateAgari": "0.5142",
+    "RateEnemyTsumo": "0.1676",
+    "RateHoju": "0.1205",
+    "RateRyukyoku": "0.1977"
+  },
+  {
+    "Value": 335,
+    "RateAgari": "0.5144",
+    "RateEnemyTsumo": "0.1675",
+    "RateHoju": "0.1205",
+    "RateRyukyoku": "0.1976"
+  },
+  {
+    "Value": 336,
+    "RateAgari": "0.5149",
+    "RateEnemyTsumo": "0.1673",
+    "RateHoju": "0.1204",
+    "RateRyukyoku": "0.1974"
+  },
+  {
+    "Value": 337,
+    "RateAgari": "0.5152",
+    "RateEnemyTsumo": "0.1672",
+    "RateHoju": "0.1203",
+    "RateRyukyoku": "0.1973"
+  },
+  {
+    "Value": 338,
+    "RateAgari": "0.5156",
+    "RateEnemyTsumo": "0.1671",
+    "RateHoju": "0.1202",
+    "RateRyukyoku": "0.1971"
+  },
+  {
+    "Value": 339,
+    "RateAgari": "0.516",
+    "RateEnemyTsumo": "0.1669",
+    "RateHoju": "0.1201",
+    "RateRyukyoku": "0.197"
+  },
+  {
+    "Value": 340,
+    "RateAgari": "0.5163",
+    "RateEnemyTsumo": "0.1668",
+    "RateHoju": "0.1201",
+    "RateRyukyoku": "0.1968"
+  },
+  {
+    "Value": 341,
+    "RateAgari": "0.5167",
+    "RateEnemyTsumo": "0.1667",
+    "RateHoju": "0.12",
+    "RateRyukyoku": "0.1966"
+  },
+  {
+    "Value": 342,
+    "RateAgari": "0.517",
+    "RateEnemyTsumo": "0.1666",
+    "RateHoju": "0.1199",
+    "RateRyukyoku": "0.1965"
+  },
+  {
+    "Value": 343,
+    "RateAgari": "0.5175",
+    "RateEnemyTsumo": "0.1664",
+    "RateHoju": "0.1198",
+    "RateRyukyoku": "0.1963"
+  },
+  {
+    "Value": 344,
+    "RateAgari": "0.5178",
+    "RateEnemyTsumo": "0.1663",
+    "RateHoju": "0.1197",
+    "RateRyukyoku": "0.1962"
+  },
+  {
+    "Value": 345,
+    "RateAgari": "0.518",
+    "RateEnemyTsumo": "0.1662",
+    "RateHoju": "0.1197",
+    "RateRyukyoku": "0.1961"
+  },
+  {
+    "Value": 346,
+    "RateAgari": "0.5185",
+    "RateEnemyTsumo": "0.166",
+    "RateHoju": "0.1196",
+    "RateRyukyoku": "0.1959"
+  },
+  {
+    "Value": 347,
+    "RateAgari": "0.5188",
+    "RateEnemyTsumo": "0.1659",
+    "RateHoju": "0.1195",
+    "RateRyukyoku": "0.1958"
+  },
+  {
+    "Value": 348,
+    "RateAgari": "0.5192",
+    "RateEnemyTsumo": "0.1658",
+    "RateHoju": "0.1194",
+    "RateRyukyoku": "0.1956"
+  },
+  {
+    "Value": 349,
+    "RateAgari": "0.5194",
+    "RateEnemyTsumo": "0.1657",
+    "RateHoju": "0.1194",
+    "RateRyukyoku": "0.1955"
+  },
+  {
+    "Value": 350,
+    "RateAgari": "0.5199",
+    "RateEnemyTsumo": "0.1655",
+    "RateHoju": "0.1193",
+    "RateRyukyoku": "0.1953"
+  },
+  {
+    "Value": 351,
+    "RateAgari": "0.5201",
+    "RateEnemyTsumo": "0.1654",
+    "RateHoju": "0.1193",
+    "RateRyukyoku": "0.1952"
+  },
+  {
+    "Value": 352,
+    "RateAgari": "0.5204",
+    "RateEnemyTsumo": "0.1653",
+    "RateHoju": "0.1192",
+    "RateRyukyoku": "0.1951"
+  },
+  {
+    "Value": 353,
+    "RateAgari": "0.5209",
+    "RateEnemyTsumo": "0.1651",
+    "RateHoju": "0.1191",
+    "RateRyukyoku": "0.1949"
+  },
+  {
+    "Value": 354,
+    "RateAgari": "0.5213",
+    "RateEnemyTsumo": "0.165",
+    "RateHoju": "0.119",
+    "RateRyukyoku": "0.1947"
+  },
+  {
+    "Value": 355,
+    "RateAgari": "0.5216",
+    "RateEnemyTsumo": "0.1649",
+    "RateHoju": "0.1189",
+    "RateRyukyoku": "0.1946"
+  },
+  {
+    "Value": 356,
+    "RateAgari": "0.522",
+    "RateEnemyTsumo": "0.1648",
+    "RateHoju": "0.1188",
+    "RateRyukyoku": "0.1944"
+  },
+  {
+    "Value": 357,
+    "RateAgari": "0.5223",
+    "RateEnemyTsumo": "0.1646",
+    "RateHoju": "0.1188",
+    "RateRyukyoku": "0.1943"
+  },
+  {
+    "Value": 358,
+    "RateAgari": "0.5227",
+    "RateEnemyTsumo": "0.1645",
+    "RateHoju": "0.1187",
+    "RateRyukyoku": "0.1941"
+  },
+  {
+    "Value": 359,
+    "RateAgari": "0.523",
+    "RateEnemyTsumo": "0.1644",
+    "RateHoju": "0.1186",
+    "RateRyukyoku": "0.194"
+  },
+  {
+    "Value": 360,
+    "RateAgari": "0.5233",
+    "RateEnemyTsumo": "0.1643",
+    "RateHoju": "0.1185",
+    "RateRyukyoku": "0.1939"
+  },
+  {
+    "Value": 361,
+    "RateAgari": "0.5238",
+    "RateEnemyTsumo": "0.1641",
+    "RateHoju": "0.1184",
+    "RateRyukyoku": "0.1937"
+  },
+  {
+    "Value": 362,
+    "RateAgari": "0.524",
+    "RateEnemyTsumo": "0.164",
+    "RateHoju": "0.1184",
+    "RateRyukyoku": "0.1936"
+  },
+  {
+    "Value": 363,
+    "RateAgari": "0.5244",
+    "RateEnemyTsumo": "0.1639",
+    "RateHoju": "0.1183",
+    "RateRyukyoku": "0.1934"
+  },
+  {
+    "Value": 364,
+    "RateAgari": "0.5247",
+    "RateEnemyTsumo": "0.1638",
+    "RateHoju": "0.1182",
+    "RateRyukyoku": "0.1933"
+  },
+  {
+    "Value": 365,
+    "RateAgari": "0.5251",
+    "RateEnemyTsumo": "0.1636",
+    "RateHoju": "0.1182",
+    "RateRyukyoku": "0.1931"
+  },
+  {
+    "Value": 366,
+    "RateAgari": "0.5254",
+    "RateEnemyTsumo": "0.1635",
+    "RateHoju": "0.1181",
+    "RateRyukyoku": "0.193"
+  },
+  {
+    "Value": 367,
+    "RateAgari": "0.5257",
+    "RateEnemyTsumo": "0.1634",
+    "RateHoju": "0.118",
+    "RateRyukyoku": "0.1929"
+  },
+  {
+    "Value": 368,
+    "RateAgari": "0.526",
+    "RateEnemyTsumo": "0.1633",
+    "RateHoju": "0.118",
+    "RateRyukyoku": "0.1927"
+  },
+  {
+    "Value": 369,
+    "RateAgari": "0.5264",
+    "RateEnemyTsumo": "0.1631",
+    "RateHoju": "0.1179",
+    "RateRyukyoku": "0.1926"
+  },
+  {
+    "Value": 370,
+    "RateAgari": "0.5268",
+    "RateEnemyTsumo": "0.163",
+    "RateHoju": "0.1178",
+    "RateRyukyoku": "0.1924"
+  },
+  {
+    "Value": 371,
+    "RateAgari": "0.5271",
+    "RateEnemyTsumo": "0.1629",
+    "RateHoju": "0.1177",
+    "RateRyukyoku": "0.1923"
+  },
+  {
+    "Value": 372,
+    "RateAgari": "0.5275",
+    "RateEnemyTsumo": "0.1628",
+    "RateHoju": "0.1176",
+    "RateRyukyoku": "0.1921"
+  },
+  {
+    "Value": 373,
+    "RateAgari": "0.5278",
+    "RateEnemyTsumo": "0.1626",
+    "RateHoju": "0.1176",
+    "RateRyukyoku": "0.192"
+  },
+  {
+    "Value": 374,
+    "RateAgari": "0.5282",
+    "RateEnemyTsumo": "0.1625",
+    "RateHoju": "0.1175",
+    "RateRyukyoku": "0.1918"
+  },
+  {
+    "Value": 375,
+    "RateAgari": "0.5285",
+    "RateEnemyTsumo": "0.1624",
+    "RateHoju": "0.1174",
+    "RateRyukyoku": "0.1917"
+  },
+  {
+    "Value": 376,
+    "RateAgari": "0.5288",
+    "RateEnemyTsumo": "0.1623",
+    "RateHoju": "0.1173",
+    "RateRyukyoku": "0.1916"
+  },
+  {
+    "Value": 377,
+    "RateAgari": "0.5293",
+    "RateEnemyTsumo": "0.1621",
+    "RateHoju": "0.1172",
+    "RateRyukyoku": "0.1914"
+  },
+  {
+    "Value": 378,
+    "RateAgari": "0.5295",
+    "RateEnemyTsumo": "0.162",
+    "RateHoju": "0.1172",
+    "RateRyukyoku": "0.1913"
+  },
+  {
+    "Value": 379,
+    "RateAgari": "0.5299",
+    "RateEnemyTsumo": "0.1619",
+    "RateHoju": "0.1171",
+    "RateRyukyoku": "0.1911"
+  },
+  {
+    "Value": 380,
+    "RateAgari": "0.5302",
+    "RateEnemyTsumo": "0.1618",
+    "RateHoju": "0.117",
+    "RateRyukyoku": "0.191"
+  },
+  {
+    "Value": 381,
+    "RateAgari": "0.5306",
+    "RateEnemyTsumo": "0.1616",
+    "RateHoju": "0.117",
+    "RateRyukyoku": "0.1908"
+  },
+  {
+    "Value": 382,
+    "RateAgari": "0.5309",
+    "RateEnemyTsumo": "0.1615",
+    "RateHoju": "0.1169",
+    "RateRyukyoku": "0.1907"
+  },
+  {
+    "Value": 383,
+    "RateAgari": "0.5312",
+    "RateEnemyTsumo": "0.1614",
+    "RateHoju": "0.1168",
+    "RateRyukyoku": "0.1906"
+  },
+  {
+    "Value": 384,
+    "RateAgari": "0.5314",
+    "RateEnemyTsumo": "0.1613",
+    "RateHoju": "0.1168",
+    "RateRyukyoku": "0.1905"
+  },
+  {
+    "Value": 385,
+    "RateAgari": "0.5319",
+    "RateEnemyTsumo": "0.1611",
+    "RateHoju": "0.1167",
+    "RateRyukyoku": "0.1903"
+  },
+  {
+    "Value": 386,
+    "RateAgari": "0.5323",
+    "RateEnemyTsumo": "0.161",
+    "RateHoju": "0.1166",
+    "RateRyukyoku": "0.1901"
+  },
+  {
+    "Value": 387,
+    "RateAgari": "0.5326",
+    "RateEnemyTsumo": "0.1609",
+    "RateHoju": "0.1165",
+    "RateRyukyoku": "0.19"
+  },
+  {
+    "Value": 388,
+    "RateAgari": "0.533",
+    "RateEnemyTsumo": "0.1608",
+    "RateHoju": "0.1164",
+    "RateRyukyoku": "0.1898"
+  },
+  {
+    "Value": 389,
+    "RateAgari": "0.5333",
+    "RateEnemyTsumo": "0.1606",
+    "RateHoju": "0.1164",
+    "RateRyukyoku": "0.1897"
+  },
+  {
+    "Value": 390,
+    "RateAgari": "0.5337",
+    "RateEnemyTsumo": "0.1605",
+    "RateHoju": "0.1163",
+    "RateRyukyoku": "0.1895"
+  },
+  {
+    "Value": 391,
+    "RateAgari": "0.534",
+    "RateEnemyTsumo": "0.1604",
+    "RateHoju": "0.1162",
+    "RateRyukyoku": "0.1894"
+  },
+  {
+    "Value": 392,
+    "RateAgari": "0.5343",
+    "RateEnemyTsumo": "0.1603",
+    "RateHoju": "0.1161",
+    "RateRyukyoku": "0.1893"
+  },
+  {
+    "Value": 393,
+    "RateAgari": "0.5346",
+    "RateEnemyTsumo": "0.1602",
+    "RateHoju": "0.116",
+    "RateRyukyoku": "0.1892"
+  },
+  {
+    "Value": 394,
+    "RateAgari": "0.535",
+    "RateEnemyTsumo": "0.16",
+    "RateHoju": "0.116",
+    "RateRyukyoku": "0.189"
+  },
+  {
+    "Value": 395,
+    "RateAgari": "0.5353",
+    "RateEnemyTsumo": "0.1599",
+    "RateHoju": "0.1159",
+    "RateRyukyoku": "0.1889"
+  },
+  {
+    "Value": 396,
+    "RateAgari": "0.5357",
+    "RateEnemyTsumo": "0.1598",
+    "RateHoju": "0.1158",
+    "RateRyukyoku": "0.1887"
+  },
+  {
+    "Value": 397,
+    "RateAgari": "0.5359",
+    "RateEnemyTsumo": "0.1597",
+    "RateHoju": "0.1158",
+    "RateRyukyoku": "0.1886"
+  },
+  {
+    "Value": 398,
+    "RateAgari": "0.5363",
+    "RateEnemyTsumo": "0.1596",
+    "RateHoju": "0.1157",
+    "RateRyukyoku": "0.1884"
+  },
+  {
+    "Value": 399,
+    "RateAgari": "0.5366",
+    "RateEnemyTsumo": "0.1594",
+    "RateHoju": "0.1157",
+    "RateRyukyoku": "0.1883"
+  },
+  {
+    "Value": 400,
+    "RateAgari": "0.537",
+    "RateEnemyTsumo": "0.1593",
+    "RateHoju": "0.1156",
+    "RateRyukyoku": "0.1881"
+  },
+  {
+    "Value": 401,
+    "RateAgari": "0.5373",
+    "RateEnemyTsumo": "0.1592",
+    "RateHoju": "0.1155",
+    "RateRyukyoku": "0.188"
+  },
+  {
+    "Value": 402,
+    "RateAgari": "0.5376",
+    "RateEnemyTsumo": "0.1591",
+    "RateHoju": "0.1154",
+    "RateRyukyoku": "0.1879"
+  },
+  {
+    "Value": 403,
+    "RateAgari": "0.5381",
+    "RateEnemyTsumo": "0.1589",
+    "RateHoju": "0.1153",
+    "RateRyukyoku": "0.1877"
+  },
+  {
+    "Value": 404,
+    "RateAgari": "0.5383",
+    "RateEnemyTsumo": "0.1588",
+    "RateHoju": "0.1153",
+    "RateRyukyoku": "0.1876"
+  },
+  {
+    "Value": 405,
+    "RateAgari": "0.5386",
+    "RateEnemyTsumo": "0.1587",
+    "RateHoju": "0.1152",
+    "RateRyukyoku": "0.1875"
+  },
+  {
+    "Value": 406,
+    "RateAgari": "0.539",
+    "RateEnemyTsumo": "0.1586",
+    "RateHoju": "0.1151",
+    "RateRyukyoku": "0.1873"
+  },
+  {
+    "Value": 407,
+    "RateAgari": "0.5392",
+    "RateEnemyTsumo": "0.1585",
+    "RateHoju": "0.1151",
+    "RateRyukyoku": "0.1872"
+  },
+  {
+    "Value": 408,
+    "RateAgari": "0.5397",
+    "RateEnemyTsumo": "0.1583",
+    "RateHoju": "0.115",
+    "RateRyukyoku": "0.187"
+  },
+  {
+    "Value": 409,
+    "RateAgari": "0.54",
+    "RateEnemyTsumo": "0.1582",
+    "RateHoju": "0.1149",
+    "RateRyukyoku": "0.1869"
+  },
+  {
+    "Value": 410,
+    "RateAgari": "0.5403",
+    "RateEnemyTsumo": "0.1581",
+    "RateHoju": "0.1148",
+    "RateRyukyoku": "0.1868"
+  },
+  {
+    "Value": 411,
+    "RateAgari": "0.5406",
+    "RateEnemyTsumo": "0.158",
+    "RateHoju": "0.1147",
+    "RateRyukyoku": "0.1867"
+  },
+  {
+    "Value": 412,
+    "RateAgari": "0.5409",
+    "RateEnemyTsumo": "0.1579",
+    "RateHoju": "0.1147",
+    "RateRyukyoku": "0.1865"
+  },
+  {
+    "Value": 413,
+    "RateAgari": "0.5413",
+    "RateEnemyTsumo": "0.1577",
+    "RateHoju": "0.1146",
+    "RateRyukyoku": "0.1864"
+  },
+  {
+    "Value": 414,
+    "RateAgari": "0.5416",
+    "RateEnemyTsumo": "0.1576",
+    "RateHoju": "0.1146",
+    "RateRyukyoku": "0.1862"
+  },
+  {
+    "Value": 415,
+    "RateAgari": "0.5419",
+    "RateEnemyTsumo": "0.1575",
+    "RateHoju": "0.1145",
+    "RateRyukyoku": "0.1861"
+  },
+  {
+    "Value": 416,
+    "RateAgari": "0.5423",
+    "RateEnemyTsumo": "0.1574",
+    "RateHoju": "0.1144",
+    "RateRyukyoku": "0.1859"
+  },
+  {
+    "Value": 417,
+    "RateAgari": "0.5425",
+    "RateEnemyTsumo": "0.1573",
+    "RateHoju": "0.1144",
+    "RateRyukyoku": "0.1858"
+  },
+  {
+    "Value": 418,
+    "RateAgari": "0.543",
+    "RateEnemyTsumo": "0.1571",
+    "RateHoju": "0.1143",
+    "RateRyukyoku": "0.1856"
+  },
+  {
+    "Value": 419,
+    "RateAgari": "0.5433",
+    "RateEnemyTsumo": "0.157",
+    "RateHoju": "0.1142",
+    "RateRyukyoku": "0.1855"
+  },
+  {
+    "Value": 420,
+    "RateAgari": "0.5436",
+    "RateEnemyTsumo": "0.1569",
+    "RateHoju": "0.1141",
+    "RateRyukyoku": "0.1854"
+  },
+  {
+    "Value": 421,
+    "RateAgari": "0.5439",
+    "RateEnemyTsumo": "0.1568",
+    "RateHoju": "0.114",
+    "RateRyukyoku": "0.1853"
+  },
+  {
+    "Value": 422,
+    "RateAgari": "0.5442",
+    "RateEnemyTsumo": "0.1567",
+    "RateHoju": "0.114",
+    "RateRyukyoku": "0.1851"
+  },
+  {
+    "Value": 423,
+    "RateAgari": "0.5445",
+    "RateEnemyTsumo": "0.1566",
+    "RateHoju": "0.1139",
+    "RateRyukyoku": "0.185"
+  },
+  {
+    "Value": 424,
+    "RateAgari": "0.5449",
+    "RateEnemyTsumo": "0.1564",
+    "RateHoju": "0.1139",
+    "RateRyukyoku": "0.1848"
+  },
+  {
+    "Value": 425,
+    "RateAgari": "0.5452",
+    "RateEnemyTsumo": "0.1563",
+    "RateHoju": "0.1138",
+    "RateRyukyoku": "0.1847"
+  },
+  {
+    "Value": 426,
+    "RateAgari": "0.5455",
+    "RateEnemyTsumo": "0.1562",
+    "RateHoju": "0.1137",
+    "RateRyukyoku": "0.1846"
+  },
+  {
+    "Value": 427,
+    "RateAgari": "0.5458",
+    "RateEnemyTsumo": "0.1561",
+    "RateHoju": "0.1136",
+    "RateRyukyoku": "0.1845"
+  },
+  {
+    "Value": 428,
+    "RateAgari": "0.5462",
+    "RateEnemyTsumo": "0.156",
+    "RateHoju": "0.1135",
+    "RateRyukyoku": "0.1843"
+  },
+  {
+    "Value": 429,
+    "RateAgari": "0.5465",
+    "RateEnemyTsumo": "0.1558",
+    "RateHoju": "0.1135",
+    "RateRyukyoku": "0.1842"
+  },
+  {
+    "Value": 430,
+    "RateAgari": "0.5469",
+    "RateEnemyTsumo": "0.1557",
+    "RateHoju": "0.1134",
+    "RateRyukyoku": "0.184"
+  },
+  {
+    "Value": 431,
+    "RateAgari": "0.5471",
+    "RateEnemyTsumo": "0.1556",
+    "RateHoju": "0.1134",
+    "RateRyukyoku": "0.1839"
+  },
+  {
+    "Value": 432,
+    "RateAgari": "0.5475",
+    "RateEnemyTsumo": "0.1555",
+    "RateHoju": "0.1133",
+    "RateRyukyoku": "0.1837"
+  },
+  {
+    "Value": 433,
+    "RateAgari": "0.5478",
+    "RateEnemyTsumo": "0.1554",
+    "RateHoju": "0.1132",
+    "RateRyukyoku": "0.1836"
+  },
+  {
+    "Value": 434,
+    "RateAgari": "0.548",
+    "RateEnemyTsumo": "0.1553",
+    "RateHoju": "0.1132",
+    "RateRyukyoku": "0.1835"
+  },
+  {
+    "Value": 435,
+    "RateAgari": "0.5485",
+    "RateEnemyTsumo": "0.1551",
+    "RateHoju": "0.1131",
+    "RateRyukyoku": "0.1833"
+  },
+  {
+    "Value": 436,
+    "RateAgari": "0.5488",
+    "RateEnemyTsumo": "0.155",
+    "RateHoju": "0.113",
+    "RateRyukyoku": "0.1832"
+  },
+  {
+    "Value": 437,
+    "RateAgari": "0.5491",
+    "RateEnemyTsumo": "0.1549",
+    "RateHoju": "0.1129",
+    "RateRyukyoku": "0.1831"
+  },
+  {
+    "Value": 438,
+    "RateAgari": "0.5494",
+    "RateEnemyTsumo": "0.1548",
+    "RateHoju": "0.1128",
+    "RateRyukyoku": "0.183"
+  },
+  {
+    "Value": 439,
+    "RateAgari": "0.5497",
+    "RateEnemyTsumo": "0.1547",
+    "RateHoju": "0.1128",
+    "RateRyukyoku": "0.1828"
+  },
+  {
+    "Value": 440,
+    "RateAgari": "0.55",
+    "RateEnemyTsumo": "0.1546",
+    "RateHoju": "0.1127",
+    "RateRyukyoku": "0.1827"
+  },
+  {
+    "Value": 441,
+    "RateAgari": "0.5504",
+    "RateEnemyTsumo": "0.1544",
+    "RateHoju": "0.1127",
+    "RateRyukyoku": "0.1825"
+  },
+  {
+    "Value": 442,
+    "RateAgari": "0.5507",
+    "RateEnemyTsumo": "0.1543",
+    "RateHoju": "0.1126",
+    "RateRyukyoku": "0.1824"
+  },
+  {
+    "Value": 443,
+    "RateAgari": "0.551",
+    "RateEnemyTsumo": "0.1542",
+    "RateHoju": "0.1125",
+    "RateRyukyoku": "0.1823"
+  },
+  {
+    "Value": 444,
+    "RateAgari": "0.5513",
+    "RateEnemyTsumo": "0.1541",
+    "RateHoju": "0.1124",
+    "RateRyukyoku": "0.1822"
+  },
+  {
+    "Value": 445,
+    "RateAgari": "0.5517",
+    "RateEnemyTsumo": "0.154",
+    "RateHoju": "0.1123",
+    "RateRyukyoku": "0.182"
+  },
+  {
+    "Value": 446,
+    "RateAgari": "0.5519",
+    "RateEnemyTsumo": "0.1539",
+    "RateHoju": "0.1123",
+    "RateRyukyoku": "0.1819"
+  },
+  {
+    "Value": 447,
+    "RateAgari": "0.5523",
+    "RateEnemyTsumo": "0.1537",
+    "RateHoju": "0.1122",
+    "RateRyukyoku": "0.1818"
+  },
+  {
+    "Value": 448,
+    "RateAgari": "0.5526",
+    "RateEnemyTsumo": "0.1536",
+    "RateHoju": "0.1122",
+    "RateRyukyoku": "0.1816"
+  },
+  {
+    "Value": 449,
+    "RateAgari": "0.5529",
+    "RateEnemyTsumo": "0.1535",
+    "RateHoju": "0.1121",
+    "RateRyukyoku": "0.1815"
+  },
+  {
+    "Value": 450,
+    "RateAgari": "0.5533",
+    "RateEnemyTsumo": "0.1534",
+    "RateHoju": "0.112",
+    "RateRyukyoku": "0.1813"
+  },
+  {
+    "Value": 451,
+    "RateAgari": "0.5535",
+    "RateEnemyTsumo": "0.1533",
+    "RateHoju": "0.112",
+    "RateRyukyoku": "0.1812"
+  },
+  {
+    "Value": 452,
+    "RateAgari": "0.5538",
+    "RateEnemyTsumo": "0.1532",
+    "RateHoju": "0.1119",
+    "RateRyukyoku": "0.1811"
+  },
+  {
+    "Value": 453,
+    "RateAgari": "0.5543",
+    "RateEnemyTsumo": "0.153",
+    "RateHoju": "0.1118",
+    "RateRyukyoku": "0.1809"
+  },
+  {
+    "Value": 454,
+    "RateAgari": "0.5546",
+    "RateEnemyTsumo": "0.1529",
+    "RateHoju": "0.1117",
+    "RateRyukyoku": "0.1808"
+  },
+  {
+    "Value": 455,
+    "RateAgari": "0.5548",
+    "RateEnemyTsumo": "0.1528",
+    "RateHoju": "0.1117",
+    "RateRyukyoku": "0.1807"
+  },
+  {
+    "Value": 456,
+    "RateAgari": "0.5551",
+    "RateEnemyTsumo": "0.1527",
+    "RateHoju": "0.1116",
+    "RateRyukyoku": "0.1806"
+  },
+  {
+    "Value": 457,
+    "RateAgari": "0.5555",
+    "RateEnemyTsumo": "0.1526",
+    "RateHoju": "0.1115",
+    "RateRyukyoku": "0.1804"
+  },
+  {
+    "Value": 458,
+    "RateAgari": "0.5557",
+    "RateEnemyTsumo": "0.1525",
+    "RateHoju": "0.1115",
+    "RateRyukyoku": "0.1803"
+  },
+  {
+    "Value": 459,
+    "RateAgari": "0.556",
+    "RateEnemyTsumo": "0.1524",
+    "RateHoju": "0.1114",
+    "RateRyukyoku": "0.1802"
+  },
+  {
+    "Value": 460,
+    "RateAgari": "0.5565",
+    "RateEnemyTsumo": "0.1522",
+    "RateHoju": "0.1113",
+    "RateRyukyoku": "0.18"
+  },
+  {
+    "Value": 461,
+    "RateAgari": "0.5568",
+    "RateEnemyTsumo": "0.1521",
+    "RateHoju": "0.1112",
+    "RateRyukyoku": "0.1799"
+  },
+  {
+    "Value": 462,
+    "RateAgari": "0.557",
+    "RateEnemyTsumo": "0.152",
+    "RateHoju": "0.1112",
+    "RateRyukyoku": "0.1798"
+  },
+  {
+    "Value": 463,
+    "RateAgari": "0.5574",
+    "RateEnemyTsumo": "0.1519",
+    "RateHoju": "0.1111",
+    "RateRyukyoku": "0.1796"
+  },
+  {
+    "Value": 464,
+    "RateAgari": "0.5577",
+    "RateEnemyTsumo": "0.1518",
+    "RateHoju": "0.111",
+    "RateRyukyoku": "0.1795"
+  },
+  {
+    "Value": 465,
+    "RateAgari": "0.5579",
+    "RateEnemyTsumo": "0.1517",
+    "RateHoju": "0.111",
+    "RateRyukyoku": "0.1794"
+  },
+  {
+    "Value": 466,
+    "RateAgari": "0.5583",
+    "RateEnemyTsumo": "0.1516",
+    "RateHoju": "0.1109",
+    "RateRyukyoku": "0.1792"
+  },
+  {
+    "Value": 467,
+    "RateAgari": "0.5586",
+    "RateEnemyTsumo": "0.1514",
+    "RateHoju": "0.1109",
+    "RateRyukyoku": "0.1791"
+  },
+  {
+    "Value": 468,
+    "RateAgari": "0.559",
+    "RateEnemyTsumo": "0.1513",
+    "RateHoju": "0.1108",
+    "RateRyukyoku": "0.1789"
+  },
+  {
+    "Value": 469,
+    "RateAgari": "0.5593",
+    "RateEnemyTsumo": "0.1512",
+    "RateHoju": "0.1107",
+    "RateRyukyoku": "0.1788"
+  },
+  {
+    "Value": 470,
+    "RateAgari": "0.5595",
+    "RateEnemyTsumo": "0.1511",
+    "RateHoju": "0.1107",
+    "RateRyukyoku": "0.1787"
+  },
+  {
+    "Value": 471,
+    "RateAgari": "0.5598",
+    "RateEnemyTsumo": "0.151",
+    "RateHoju": "0.1106",
+    "RateRyukyoku": "0.1786"
+  },
+  {
+    "Value": 472,
+    "RateAgari": "0.5601",
+    "RateEnemyTsumo": "0.1509",
+    "RateHoju": "0.1105",
+    "RateRyukyoku": "0.1785"
+  },
+  {
+    "Value": 473,
+    "RateAgari": "0.5605",
+    "RateEnemyTsumo": "0.1508",
+    "RateHoju": "0.1104",
+    "RateRyukyoku": "0.1783"
+  },
+  {
+    "Value": 474,
+    "RateAgari": "0.5608",
+    "RateEnemyTsumo": "0.1506",
+    "RateHoju": "0.1104",
+    "RateRyukyoku": "0.1782"
+  },
+  {
+    "Value": 475,
+    "RateAgari": "0.5612",
+    "RateEnemyTsumo": "0.1505",
+    "RateHoju": "0.1103",
+    "RateRyukyoku": "0.178"
+  },
+  {
+    "Value": 476,
+    "RateAgari": "0.5615",
+    "RateEnemyTsumo": "0.1504",
+    "RateHoju": "0.1102",
+    "RateRyukyoku": "0.1779"
+  },
+  {
+    "Value": 477,
+    "RateAgari": "0.5617",
+    "RateEnemyTsumo": "0.1503",
+    "RateHoju": "0.1102",
+    "RateRyukyoku": "0.1778"
+  },
+  {
+    "Value": 478,
+    "RateAgari": "0.562",
+    "RateEnemyTsumo": "0.1502",
+    "RateHoju": "0.1101",
+    "RateRyukyoku": "0.1777"
+  },
+  {
+    "Value": 479,
+    "RateAgari": "0.5623",
+    "RateEnemyTsumo": "0.1501",
+    "RateHoju": "0.11",
+    "RateRyukyoku": "0.1776"
+  },
+  {
+    "Value": 480,
+    "RateAgari": "0.5628",
+    "RateEnemyTsumo": "0.1499",
+    "RateHoju": "0.1099",
+    "RateRyukyoku": "0.1774"
+  },
+  {
+    "Value": 481,
+    "RateAgari": "0.563",
+    "RateEnemyTsumo": "0.1498",
+    "RateHoju": "0.1099",
+    "RateRyukyoku": "0.1773"
+  },
+  {
+    "Value": 482,
+    "RateAgari": "0.5633",
+    "RateEnemyTsumo": "0.1497",
+    "RateHoju": "0.1098",
+    "RateRyukyoku": "0.1772"
+  },
+  {
+    "Value": 483,
+    "RateAgari": "0.5638",
+    "RateEnemyTsumo": "0.1495",
+    "RateHoju": "0.1097",
+    "RateRyukyoku": "0.177"
+  },
+  {
+    "Value": 484,
+    "RateAgari": "0.564",
+    "RateEnemyTsumo": "0.1494",
+    "RateHoju": "0.1097",
+    "RateRyukyoku": "0.1769"
+  },
+  {
+    "Value": 485,
+    "RateAgari": "0.5644",
+    "RateEnemyTsumo": "0.1493",
+    "RateHoju": "0.1096",
+    "RateRyukyoku": "0.1767"
+  },
+  {
+    "Value": 486,
+    "RateAgari": "0.5647",
+    "RateEnemyTsumo": "0.1492",
+    "RateHoju": "0.1095",
+    "RateRyukyoku": "0.1766"
+  },
+  {
+    "Value": 487,
+    "RateAgari": "0.565",
+    "RateEnemyTsumo": "0.1491",
+    "RateHoju": "0.1094",
+    "RateRyukyoku": "0.1765"
+  },
+  {
+    "Value": 488,
+    "RateAgari": "0.5652",
+    "RateEnemyTsumo": "0.149",
+    "RateHoju": "0.1094",
+    "RateRyukyoku": "0.1764"
+  },
+  {
+    "Value": 489,
+    "RateAgari": "0.5655",
+    "RateEnemyTsumo": "0.1489",
+    "RateHoju": "0.1093",
+    "RateRyukyoku": "0.1763"
+  },
+  {
+    "Value": 490,
+    "RateAgari": "0.5659",
+    "RateEnemyTsumo": "0.1487",
+    "RateHoju": "0.1093",
+    "RateRyukyoku": "0.1761"
+  },
+  {
+    "Value": 491,
+    "RateAgari": "0.5662",
+    "RateEnemyTsumo": "0.1486",
+    "RateHoju": "0.1092",
+    "RateRyukyoku": "0.176"
+  },
+  {
+    "Value": 492,
+    "RateAgari": "0.5664",
+    "RateEnemyTsumo": "0.1485",
+    "RateHoju": "0.1092",
+    "RateRyukyoku": "0.1759"
+  },
+  {
+    "Value": 493,
+    "RateAgari": "0.5668",
+    "RateEnemyTsumo": "0.1484",
+    "RateHoju": "0.1091",
+    "RateRyukyoku": "0.1757"
+  },
+  {
+    "Value": 494,
+    "RateAgari": "0.5671",
+    "RateEnemyTsumo": "0.1483",
+    "RateHoju": "0.109",
+    "RateRyukyoku": "0.1756"
+  },
+  {
+    "Value": 495,
+    "RateAgari": "0.5674",
+    "RateEnemyTsumo": "0.1482",
+    "RateHoju": "0.1089",
+    "RateRyukyoku": "0.1755"
+  },
+  {
+    "Value": 496,
+    "RateAgari": "0.5676",
+    "RateEnemyTsumo": "0.1481",
+    "RateHoju": "0.1089",
+    "RateRyukyoku": "0.1754"
+  },
+  {
+    "Value": 497,
+    "RateAgari": "0.5679",
+    "RateEnemyTsumo": "0.148",
+    "RateHoju": "0.1088",
+    "RateRyukyoku": "0.1753"
+  },
+  {
+    "Value": 498,
+    "RateAgari": "0.5683",
+    "RateEnemyTsumo": "0.1479",
+    "RateHoju": "0.1087",
+    "RateRyukyoku": "0.1751"
+  },
+  {
+    "Value": 499,
+    "RateAgari": "0.5686",
+    "RateEnemyTsumo": "0.1477",
+    "RateHoju": "0.1087",
+    "RateRyukyoku": "0.175"
+  },
+  {
+    "Value": 500,
+    "RateAgari": "0.569",
+    "RateEnemyTsumo": "0.1476",
+    "RateHoju": "0.1086",
+    "RateRyukyoku": "0.1748"
+  },
+  {
+    "Value": 501,
+    "RateAgari": "0.5693",
+    "RateEnemyTsumo": "0.1475",
+    "RateHoju": "0.1085",
+    "RateRyukyoku": "0.1747"
+  },
+  {
+    "Value": 502,
+    "RateAgari": "0.5695",
+    "RateEnemyTsumo": "0.1474",
+    "RateHoju": "0.1085",
+    "RateRyukyoku": "0.1746"
+  },
+  {
+    "Value": 503,
+    "RateAgari": "0.5699",
+    "RateEnemyTsumo": "0.1473",
+    "RateHoju": "0.1084",
+    "RateRyukyoku": "0.1744"
+  },
+  {
+    "Value": 504,
+    "RateAgari": "0.5702",
+    "RateEnemyTsumo": "0.1472",
+    "RateHoju": "0.1083",
+    "RateRyukyoku": "0.1743"
+  },
+  {
+    "Value": 505,
+    "RateAgari": "0.5705",
+    "RateEnemyTsumo": "0.1471",
+    "RateHoju": "0.1082",
+    "RateRyukyoku": "0.1742"
+  },
+  {
+    "Value": 506,
+    "RateAgari": "0.5707",
+    "RateEnemyTsumo": "0.147",
+    "RateHoju": "0.1082",
+    "RateRyukyoku": "0.1741"
+  },
+  {
+    "Value": 507,
+    "RateAgari": "0.571",
+    "RateEnemyTsumo": "0.1469",
+    "RateHoju": "0.1081",
+    "RateRyukyoku": "0.174"
+  },
+  {
+    "Value": 508,
+    "RateAgari": "0.5713",
+    "RateEnemyTsumo": "0.1468",
+    "RateHoju": "0.1081",
+    "RateRyukyoku": "0.1738"
+  },
+  {
+    "Value": 509,
+    "RateAgari": "0.5717",
+    "RateEnemyTsumo": "0.1466",
+    "RateHoju": "0.108",
+    "RateRyukyoku": "0.1737"
+  },
+  {
+    "Value": 510,
+    "RateAgari": "0.5719",
+    "RateEnemyTsumo": "0.1465",
+    "RateHoju": "0.108",
+    "RateRyukyoku": "0.1736"
+  },
+  {
+    "Value": 511,
+    "RateAgari": "0.5723",
+    "RateEnemyTsumo": "0.1464",
+    "RateHoju": "0.1079",
+    "RateRyukyoku": "0.1734"
+  },
+  {
+    "Value": 512,
+    "RateAgari": "0.5726",
+    "RateEnemyTsumo": "0.1463",
+    "RateHoju": "0.1078",
+    "RateRyukyoku": "0.1733"
+  },
+  {
+    "Value": 513,
+    "RateAgari": "0.5728",
+    "RateEnemyTsumo": "0.1462",
+    "RateHoju": "0.1078",
+    "RateRyukyoku": "0.1732"
+  },
+  {
+    "Value": 514,
+    "RateAgari": "0.5731",
+    "RateEnemyTsumo": "0.1461",
+    "RateHoju": "0.1077",
+    "RateRyukyoku": "0.1731"
+  },
+  {
+    "Value": 515,
+    "RateAgari": "0.5734",
+    "RateEnemyTsumo": "0.146",
+    "RateHoju": "0.1076",
+    "RateRyukyoku": "0.173"
+  },
+  {
+    "Value": 516,
+    "RateAgari": "0.5738",
+    "RateEnemyTsumo": "0.1459",
+    "RateHoju": "0.1075",
+    "RateRyukyoku": "0.1728"
+  },
+  {
+    "Value": 517,
+    "RateAgari": "0.574",
+    "RateEnemyTsumo": "0.1458",
+    "RateHoju": "0.1075",
+    "RateRyukyoku": "0.1727"
+  },
+  {
+    "Value": 518,
+    "RateAgari": "0.5743",
+    "RateEnemyTsumo": "0.1457",
+    "RateHoju": "0.1074",
+    "RateRyukyoku": "0.1726"
+  },
+  {
+    "Value": 519,
+    "RateAgari": "0.5747",
+    "RateEnemyTsumo": "0.1455",
+    "RateHoju": "0.1074",
+    "RateRyukyoku": "0.1724"
+  },
+  {
+    "Value": 520,
+    "RateAgari": "0.575",
+    "RateEnemyTsumo": "0.1454",
+    "RateHoju": "0.1073",
+    "RateRyukyoku": "0.1723"
+  },
+  {
+    "Value": 521,
+    "RateAgari": "0.5753",
+    "RateEnemyTsumo": "0.1453",
+    "RateHoju": "0.1072",
+    "RateRyukyoku": "0.1722"
+  },
+  {
+    "Value": 522,
+    "RateAgari": "0.5757",
+    "RateEnemyTsumo": "0.1452",
+    "RateHoju": "0.1071",
+    "RateRyukyoku": "0.172"
+  },
+  {
+    "Value": 523,
+    "RateAgari": "0.5759",
+    "RateEnemyTsumo": "0.1451",
+    "RateHoju": "0.1071",
+    "RateRyukyoku": "0.1719"
+  },
+  {
+    "Value": 524,
+    "RateAgari": "0.5762",
+    "RateEnemyTsumo": "0.145",
+    "RateHoju": "0.107",
+    "RateRyukyoku": "0.1718"
+  },
+  {
+    "Value": 525,
+    "RateAgari": "0.5765",
+    "RateEnemyTsumo": "0.1449",
+    "RateHoju": "0.1069",
+    "RateRyukyoku": "0.1717"
+  },
+  {
+    "Value": 526,
+    "RateAgari": "0.5767",
+    "RateEnemyTsumo": "0.1448",
+    "RateHoju": "0.1069",
+    "RateRyukyoku": "0.1716"
+  },
+  {
+    "Value": 527,
+    "RateAgari": "0.5771",
+    "RateEnemyTsumo": "0.1447",
+    "RateHoju": "0.1068",
+    "RateRyukyoku": "0.1714"
+  },
+  {
+    "Value": 528,
+    "RateAgari": "0.5773",
+    "RateEnemyTsumo": "0.1446",
+    "RateHoju": "0.1068",
+    "RateRyukyoku": "0.1713"
+  },
+  {
+    "Value": 529,
+    "RateAgari": "0.5776",
+    "RateEnemyTsumo": "0.1445",
+    "RateHoju": "0.1067",
+    "RateRyukyoku": "0.1712"
+  },
+  {
+    "Value": 530,
+    "RateAgari": "0.578",
+    "RateEnemyTsumo": "0.1443",
+    "RateHoju": "0.1067",
+    "RateRyukyoku": "0.171"
+  },
+  {
+    "Value": 531,
+    "RateAgari": "0.5783",
+    "RateEnemyTsumo": "0.1442",
+    "RateHoju": "0.1066",
+    "RateRyukyoku": "0.1709"
+  },
+  {
+    "Value": 532,
+    "RateAgari": "0.5786",
+    "RateEnemyTsumo": "0.1441",
+    "RateHoju": "0.1065",
+    "RateRyukyoku": "0.1708"
+  },
+  {
+    "Value": 533,
+    "RateAgari": "0.5789",
+    "RateEnemyTsumo": "0.144",
+    "RateHoju": "0.1064",
+    "RateRyukyoku": "0.1707"
+  },
+  {
+    "Value": 534,
+    "RateAgari": "0.5791",
+    "RateEnemyTsumo": "0.1439",
+    "RateHoju": "0.1064",
+    "RateRyukyoku": "0.1706"
+  },
+  {
+    "Value": 535,
+    "RateAgari": "0.5794",
+    "RateEnemyTsumo": "0.1438",
+    "RateHoju": "0.1063",
+    "RateRyukyoku": "0.1705"
+  },
+  {
+    "Value": 536,
+    "RateAgari": "0.5798",
+    "RateEnemyTsumo": "0.1437",
+    "RateHoju": "0.1062",
+    "RateRyukyoku": "0.1703"
+  },
+  {
+    "Value": 537,
+    "RateAgari": "0.58",
+    "RateEnemyTsumo": "0.1436",
+    "RateHoju": "0.1062",
+    "RateRyukyoku": "0.1702"
+  },
+  {
+    "Value": 538,
+    "RateAgari": "0.5803",
+    "RateEnemyTsumo": "0.1435",
+    "RateHoju": "0.1061",
+    "RateRyukyoku": "0.1701"
+  },
+  {
+    "Value": 539,
+    "RateAgari": "0.5807",
+    "RateEnemyTsumo": "0.1434",
+    "RateHoju": "0.106",
+    "RateRyukyoku": "0.1699"
+  },
+  {
+    "Value": 540,
+    "RateAgari": "0.5809",
+    "RateEnemyTsumo": "0.1433",
+    "RateHoju": "0.106",
+    "RateRyukyoku": "0.1698"
+  },
+  {
+    "Value": 541,
+    "RateAgari": "0.5812",
+    "RateEnemyTsumo": "0.1432",
+    "RateHoju": "0.1059",
+    "RateRyukyoku": "0.1697"
+  },
+  {
+    "Value": 542,
+    "RateAgari": "0.5815",
+    "RateEnemyTsumo": "0.1431",
+    "RateHoju": "0.1058",
+    "RateRyukyoku": "0.1696"
+  },
+  {
+    "Value": 543,
+    "RateAgari": "0.5819",
+    "RateEnemyTsumo": "0.1429",
+    "RateHoju": "0.1058",
+    "RateRyukyoku": "0.1694"
+  },
+  {
+    "Value": 544,
+    "RateAgari": "0.5822",
+    "RateEnemyTsumo": "0.1428",
+    "RateHoju": "0.1057",
+    "RateRyukyoku": "0.1693"
+  },
+  {
+    "Value": 545,
+    "RateAgari": "0.5824",
+    "RateEnemyTsumo": "0.1427",
+    "RateHoju": "0.1057",
+    "RateRyukyoku": "0.1692"
+  },
+  {
+    "Value": 546,
+    "RateAgari": "0.5827",
+    "RateEnemyTsumo": "0.1426",
+    "RateHoju": "0.1056",
+    "RateRyukyoku": "0.1691"
+  },
+  {
+    "Value": 547,
+    "RateAgari": "0.583",
+    "RateEnemyTsumo": "0.1425",
+    "RateHoju": "0.1056",
+    "RateRyukyoku": "0.1689"
+  },
+  {
+    "Value": 548,
+    "RateAgari": "0.5833",
+    "RateEnemyTsumo": "0.1424",
+    "RateHoju": "0.1055",
+    "RateRyukyoku": "0.1688"
+  },
+  {
+    "Value": 549,
+    "RateAgari": "0.5836",
+    "RateEnemyTsumo": "0.1423",
+    "RateHoju": "0.1054",
+    "RateRyukyoku": "0.1687"
+  },
+  {
+    "Value": 550,
+    "RateAgari": "0.584",
+    "RateEnemyTsumo": "0.1422",
+    "RateHoju": "0.1053",
+    "RateRyukyoku": "0.1685"
+  },
+  {
+    "Value": 551,
+    "RateAgari": "0.5842",
+    "RateEnemyTsumo": "0.1421",
+    "RateHoju": "0.1053",
+    "RateRyukyoku": "0.1684"
+  },
+  {
+    "Value": 552,
+    "RateAgari": "0.5845",
+    "RateEnemyTsumo": "0.142",
+    "RateHoju": "0.1052",
+    "RateRyukyoku": "0.1683"
+  },
+  {
+    "Value": 553,
+    "RateAgari": "0.5848",
+    "RateEnemyTsumo": "0.1419",
+    "RateHoju": "0.1051",
+    "RateRyukyoku": "0.1682"
+  },
+  {
+    "Value": 554,
+    "RateAgari": "0.585",
+    "RateEnemyTsumo": "0.1418",
+    "RateHoju": "0.1051",
+    "RateRyukyoku": "0.1681"
+  },
+  {
+    "Value": 555,
+    "RateAgari": "0.5853",
+    "RateEnemyTsumo": "0.1417",
+    "RateHoju": "0.105",
+    "RateRyukyoku": "0.168"
+  },
+  {
+    "Value": 556,
+    "RateAgari": "0.5856",
+    "RateEnemyTsumo": "0.1416",
+    "RateHoju": "0.105",
+    "RateRyukyoku": "0.1678"
+  },
+  {
+    "Value": 557,
+    "RateAgari": "0.5859",
+    "RateEnemyTsumo": "0.1415",
+    "RateHoju": "0.1049",
+    "RateRyukyoku": "0.1677"
+  },
+  {
+    "Value": 558,
+    "RateAgari": "0.5863",
+    "RateEnemyTsumo": "0.1413",
+    "RateHoju": "0.1048",
+    "RateRyukyoku": "0.1676"
+  },
+  {
+    "Value": 559,
+    "RateAgari": "0.5866",
+    "RateEnemyTsumo": "0.1412",
+    "RateHoju": "0.1047",
+    "RateRyukyoku": "0.1675"
+  },
+  {
+    "Value": 560,
+    "RateAgari": "0.5869",
+    "RateEnemyTsumo": "0.1411",
+    "RateHoju": "0.1047",
+    "RateRyukyoku": "0.1673"
+  },
+  {
+    "Value": 561,
+    "RateAgari": "0.5872",
+    "RateEnemyTsumo": "0.141",
+    "RateHoju": "0.1046",
+    "RateRyukyoku": "0.1672"
+  },
+  {
+    "Value": 562,
+    "RateAgari": "0.5874",
+    "RateEnemyTsumo": "0.1409",
+    "RateHoju": "0.1046",
+    "RateRyukyoku": "0.1671"
+  },
+  {
+    "Value": 563,
+    "RateAgari": "0.5877",
+    "RateEnemyTsumo": "0.1408",
+    "RateHoju": "0.1045",
+    "RateRyukyoku": "0.167"
+  },
+  {
+    "Value": 564,
+    "RateAgari": "0.5879",
+    "RateEnemyTsumo": "0.1407",
+    "RateHoju": "0.1045",
+    "RateRyukyoku": "0.1669"
+  },
+  {
+    "Value": 565,
+    "RateAgari": "0.5882",
+    "RateEnemyTsumo": "0.1406",
+    "RateHoju": "0.1044",
+    "RateRyukyoku": "0.1668"
+  },
+  {
+    "Value": 566,
+    "RateAgari": "0.5885",
+    "RateEnemyTsumo": "0.1405",
+    "RateHoju": "0.1044",
+    "RateRyukyoku": "0.1666"
+  },
+  {
+    "Value": 567,
+    "RateAgari": "0.5888",
+    "RateEnemyTsumo": "0.1404",
+    "RateHoju": "0.1043",
+    "RateRyukyoku": "0.1665"
+  },
+  {
+    "Value": 568,
+    "RateAgari": "0.5891",
+    "RateEnemyTsumo": "0.1403",
+    "RateHoju": "0.1042",
+    "RateRyukyoku": "0.1664"
+  },
+  {
+    "Value": 569,
+    "RateAgari": "0.5895",
+    "RateEnemyTsumo": "0.1402",
+    "RateHoju": "0.1041",
+    "RateRyukyoku": "0.1662"
+  },
+  {
+    "Value": 570,
+    "RateAgari": "0.5897",
+    "RateEnemyTsumo": "0.1401",
+    "RateHoju": "0.1041",
+    "RateRyukyoku": "0.1661"
+  },
+  {
+    "Value": 571,
+    "RateAgari": "0.59",
+    "RateEnemyTsumo": "0.14",
+    "RateHoju": "0.104",
+    "RateRyukyoku": "0.166"
+  },
+  {
+    "Value": 572,
+    "RateAgari": "0.5903",
+    "RateEnemyTsumo": "0.1399",
+    "RateHoju": "0.1039",
+    "RateRyukyoku": "0.1659"
+  },
+  {
+    "Value": 573,
+    "RateAgari": "0.5905",
+    "RateEnemyTsumo": "0.1398",
+    "RateHoju": "0.1039",
+    "RateRyukyoku": "0.1658"
+  },
+  {
+    "Value": 574,
+    "RateAgari": "0.5908",
+    "RateEnemyTsumo": "0.1397",
+    "RateHoju": "0.1038",
+    "RateRyukyoku": "0.1657"
+  },
+  {
+    "Value": 575,
+    "RateAgari": "0.5911",
+    "RateEnemyTsumo": "0.1396",
+    "RateHoju": "0.1038",
+    "RateRyukyoku": "0.1655"
+  },
+  {
+    "Value": 576,
+    "RateAgari": "0.5914",
+    "RateEnemyTsumo": "0.1395",
+    "RateHoju": "0.1037",
+    "RateRyukyoku": "0.1654"
+  },
+  {
+    "Value": 577,
+    "RateAgari": "0.5918",
+    "RateEnemyTsumo": "0.1393",
+    "RateHoju": "0.1036",
+    "RateRyukyoku": "0.1653"
+  },
+  {
+    "Value": 578,
+    "RateAgari": "0.5921",
+    "RateEnemyTsumo": "0.1392",
+    "RateHoju": "0.1035",
+    "RateRyukyoku": "0.1652"
+  },
+  {
+    "Value": 579,
+    "RateAgari": "0.5924",
+    "RateEnemyTsumo": "0.1391",
+    "RateHoju": "0.1035",
+    "RateRyukyoku": "0.165"
+  },
+  {
+    "Value": 580,
+    "RateAgari": "0.5927",
+    "RateEnemyTsumo": "0.139",
+    "RateHoju": "0.1034",
+    "RateRyukyoku": "0.1649"
+  },
+  {
+    "Value": 581,
+    "RateAgari": "0.5929",
+    "RateEnemyTsumo": "0.1389",
+    "RateHoju": "0.1034",
+    "RateRyukyoku": "0.1648"
+  },
+  {
+    "Value": 582,
+    "RateAgari": "0.5932",
+    "RateEnemyTsumo": "0.1388",
+    "RateHoju": "0.1033",
+    "RateRyukyoku": "0.1647"
+  },
+  {
+    "Value": 583,
+    "RateAgari": "0.5934",
+    "RateEnemyTsumo": "0.1387",
+    "RateHoju": "0.1033",
+    "RateRyukyoku": "0.1646"
+  },
+  {
+    "Value": 584,
+    "RateAgari": "0.5937",
+    "RateEnemyTsumo": "0.1386",
+    "RateHoju": "0.1032",
+    "RateRyukyoku": "0.1645"
+  },
+  {
+    "Value": 585,
+    "RateAgari": "0.594",
+    "RateEnemyTsumo": "0.1385",
+    "RateHoju": "0.1032",
+    "RateRyukyoku": "0.1643"
+  },
+  {
+    "Value": 586,
+    "RateAgari": "0.5943",
+    "RateEnemyTsumo": "0.1384",
+    "RateHoju": "0.1031",
+    "RateRyukyoku": "0.1642"
+  },
+  {
+    "Value": 587,
+    "RateAgari": "0.5946",
+    "RateEnemyTsumo": "0.1383",
+    "RateHoju": "0.103",
+    "RateRyukyoku": "0.1641"
+  },
+  {
+    "Value": 588,
+    "RateAgari": "0.595",
+    "RateEnemyTsumo": "0.1382",
+    "RateHoju": "0.1029",
+    "RateRyukyoku": "0.1639"
+  },
+  {
+    "Value": 589,
+    "RateAgari": "0.5952",
+    "RateEnemyTsumo": "0.1381",
+    "RateHoju": "0.1029",
+    "RateRyukyoku": "0.1638"
+  },
+  {
+    "Value": 590,
+    "RateAgari": "0.5955",
+    "RateEnemyTsumo": "0.138",
+    "RateHoju": "0.1028",
+    "RateRyukyoku": "0.1637"
+  },
+  {
+    "Value": 591,
+    "RateAgari": "0.5958",
+    "RateEnemyTsumo": "0.1379",
+    "RateHoju": "0.1027",
+    "RateRyukyoku": "0.1636"
+  },
+  {
+    "Value": 592,
+    "RateAgari": "0.596",
+    "RateEnemyTsumo": "0.1378",
+    "RateHoju": "0.1027",
+    "RateRyukyoku": "0.1635"
+  },
+  {
+    "Value": 593,
+    "RateAgari": "0.5963",
+    "RateEnemyTsumo": "0.1377",
+    "RateHoju": "0.1026",
+    "RateRyukyoku": "0.1634"
+  },
+  {
+    "Value": 594,
+    "RateAgari": "0.5965",
+    "RateEnemyTsumo": "0.1376",
+    "RateHoju": "0.1026",
+    "RateRyukyoku": "0.1633"
+  },
+  {
+    "Value": 595,
+    "RateAgari": "0.5969",
+    "RateEnemyTsumo": "0.1375",
+    "RateHoju": "0.1025",
+    "RateRyukyoku": "0.1631"
+  },
+  {
+    "Value": 596,
+    "RateAgari": "0.5972",
+    "RateEnemyTsumo": "0.1374",
+    "RateHoju": "0.1024",
+    "RateRyukyoku": "0.163"
+  },
+  {
+    "Value": 597,
+    "RateAgari": "0.5975",
+    "RateEnemyTsumo": "0.1373",
+    "RateHoju": "0.1023",
+    "RateRyukyoku": "0.1629"
+  },
+  {
+    "Value": 598,
+    "RateAgari": "0.5977",
+    "RateEnemyTsumo": "0.1372",
+    "RateHoju": "0.1023",
+    "RateRyukyoku": "0.1628"
+  },
+  {
+    "Value": 599,
+    "RateAgari": "0.598",
+    "RateEnemyTsumo": "0.1371",
+    "RateHoju": "0.1022",
+    "RateRyukyoku": "0.1627"
+  },
+  {
+    "Value": 600,
+    "RateAgari": "0.5982",
+    "RateEnemyTsumo": "0.137",
+    "RateHoju": "0.1022",
+    "RateRyukyoku": "0.1626"
+  },
+  {
+    "Value": 601,
+    "RateAgari": "0.5985",
+    "RateEnemyTsumo": "0.1369",
+    "RateHoju": "0.1021",
+    "RateRyukyoku": "0.1625"
+  },
+  {
+    "Value": 602,
+    "RateAgari": "0.5988",
+    "RateEnemyTsumo": "0.1368",
+    "RateHoju": "0.1021",
+    "RateRyukyoku": "0.1623"
+  },
+  {
+    "Value": 603,
+    "RateAgari": "0.5992",
+    "RateEnemyTsumo": "0.1366",
+    "RateHoju": "0.102",
+    "RateRyukyoku": "0.1622"
+  },
+  {
+    "Value": 604,
+    "RateAgari": "0.5994",
+    "RateEnemyTsumo": "0.1365",
+    "RateHoju": "0.102",
+    "RateRyukyoku": "0.1621"
+  },
+  {
+    "Value": 605,
+    "RateAgari": "0.5997",
+    "RateEnemyTsumo": "0.1364",
+    "RateHoju": "0.1019",
+    "RateRyukyoku": "0.162"
+  },
+  {
+    "Value": 606,
+    "RateAgari": "0.6",
+    "RateEnemyTsumo": "0.1363",
+    "RateHoju": "0.1019",
+    "RateRyukyoku": "0.1618"
+  },
+  {
+    "Value": 607,
+    "RateAgari": "0.6003",
+    "RateEnemyTsumo": "0.1362",
+    "RateHoju": "0.1018",
+    "RateRyukyoku": "0.1617"
+  },
+  {
+    "Value": 608,
+    "RateAgari": "0.6006",
+    "RateEnemyTsumo": "0.1361",
+    "RateHoju": "0.1017",
+    "RateRyukyoku": "0.1616"
+  },
+  {
+    "Value": 609,
+    "RateAgari": "0.601",
+    "RateEnemyTsumo": "0.136",
+    "RateHoju": "0.1016",
+    "RateRyukyoku": "0.1614"
+  },
+  {
+    "Value": 610,
+    "RateAgari": "0.6012",
+    "RateEnemyTsumo": "0.1359",
+    "RateHoju": "0.1016",
+    "RateRyukyoku": "0.1613"
+  },
+  {
+    "Value": 611,
+    "RateAgari": "0.6015",
+    "RateEnemyTsumo": "0.1358",
+    "RateHoju": "0.1015",
+    "RateRyukyoku": "0.1612"
+  },
+  {
+    "Value": 612,
+    "RateAgari": "0.6017",
+    "RateEnemyTsumo": "0.1357",
+    "RateHoju": "0.1015",
+    "RateRyukyoku": "0.1611"
+  },
+  {
+    "Value": 613,
+    "RateAgari": "0.602",
+    "RateEnemyTsumo": "0.1356",
+    "RateHoju": "0.1014",
+    "RateRyukyoku": "0.161"
+  },
+  {
+    "Value": 614,
+    "RateAgari": "0.6023",
+    "RateEnemyTsumo": "0.1355",
+    "RateHoju": "0.1013",
+    "RateRyukyoku": "0.1609"
+  },
+  {
+    "Value": 615,
+    "RateAgari": "0.6025",
+    "RateEnemyTsumo": "0.1354",
+    "RateHoju": "0.1013",
+    "RateRyukyoku": "0.1608"
+  },
+  {
+    "Value": 616,
+    "RateAgari": "0.6029",
+    "RateEnemyTsumo": "0.1353",
+    "RateHoju": "0.1012",
+    "RateRyukyoku": "0.1606"
+  },
+  {
+    "Value": 617,
+    "RateAgari": "0.6032",
+    "RateEnemyTsumo": "0.1352",
+    "RateHoju": "0.1011",
+    "RateRyukyoku": "0.1605"
+  },
+  {
+    "Value": 618,
+    "RateAgari": "0.6034",
+    "RateEnemyTsumo": "0.1351",
+    "RateHoju": "0.1011",
+    "RateRyukyoku": "0.1604"
+  },
+  {
+    "Value": 619,
+    "RateAgari": "0.6037",
+    "RateEnemyTsumo": "0.135",
+    "RateHoju": "0.101",
+    "RateRyukyoku": "0.1603"
+  },
+  {
+    "Value": 620,
+    "RateAgari": "0.6039",
+    "RateEnemyTsumo": "0.1349",
+    "RateHoju": "0.101",
+    "RateRyukyoku": "0.1602"
+  },
+  {
+    "Value": 621,
+    "RateAgari": "0.6042",
+    "RateEnemyTsumo": "0.1348",
+    "RateHoju": "0.1009",
+    "RateRyukyoku": "0.1601"
+  },
+  {
+    "Value": 622,
+    "RateAgari": "0.6044",
+    "RateEnemyTsumo": "0.1347",
+    "RateHoju": "0.1009",
+    "RateRyukyoku": "0.16"
+  },
+  {
+    "Value": 623,
+    "RateAgari": "0.6047",
+    "RateEnemyTsumo": "0.1346",
+    "RateHoju": "0.1008",
+    "RateRyukyoku": "0.1599"
+  },
+  {
+    "Value": 624,
+    "RateAgari": "0.605",
+    "RateEnemyTsumo": "0.1345",
+    "RateHoju": "0.1008",
+    "RateRyukyoku": "0.1597"
+  },
+  {
+    "Value": 625,
+    "RateAgari": "0.6053",
+    "RateEnemyTsumo": "0.1344",
+    "RateHoju": "0.1007",
+    "RateRyukyoku": "0.1596"
+  },
+  {
+    "Value": 626,
+    "RateAgari": "0.6056",
+    "RateEnemyTsumo": "0.1343",
+    "RateHoju": "0.1006",
+    "RateRyukyoku": "0.1595"
+  },
+  {
+    "Value": 627,
+    "RateAgari": "0.606",
+    "RateEnemyTsumo": "0.1342",
+    "RateHoju": "0.1005",
+    "RateRyukyoku": "0.1593"
+  },
+  {
+    "Value": 628,
+    "RateAgari": "0.6062",
+    "RateEnemyTsumo": "0.1341",
+    "RateHoju": "0.1005",
+    "RateRyukyoku": "0.1592"
+  },
+  {
+    "Value": 629,
+    "RateAgari": "0.6065",
+    "RateEnemyTsumo": "0.134",
+    "RateHoju": "0.1004",
+    "RateRyukyoku": "0.1591"
+  },
+  {
+    "Value": 630,
+    "RateAgari": "0.6068",
+    "RateEnemyTsumo": "0.1339",
+    "RateHoju": "0.1003",
+    "RateRyukyoku": "0.159"
+  },
+  {
+    "Value": 631,
+    "RateAgari": "0.607",
+    "RateEnemyTsumo": "0.1338",
+    "RateHoju": "0.1003",
+    "RateRyukyoku": "0.1589"
+  },
+  {
+    "Value": 632,
+    "RateAgari": "0.6073",
+    "RateEnemyTsumo": "0.1337",
+    "RateHoju": "0.1002",
+    "RateRyukyoku": "0.1588"
+  },
+  {
+    "Value": 633,
+    "RateAgari": "0.6075",
+    "RateEnemyTsumo": "0.1336",
+    "RateHoju": "0.1002",
+    "RateRyukyoku": "0.1587"
+  },
+  {
+    "Value": 634,
+    "RateAgari": "0.6078",
+    "RateEnemyTsumo": "0.1335",
+    "RateHoju": "0.1001",
+    "RateRyukyoku": "0.1586"
+  },
+  {
+    "Value": 635,
+    "RateAgari": "0.6082",
+    "RateEnemyTsumo": "0.1334",
+    "RateHoju": "0.1",
+    "RateRyukyoku": "0.1584"
+  },
+  {
+    "Value": 636,
+    "RateAgari": "0.6084",
+    "RateEnemyTsumo": "0.1333",
+    "RateHoju": "0.1",
+    "RateRyukyoku": "0.1583"
+  },
+  {
+    "Value": 637,
+    "RateAgari": "0.6087",
+    "RateEnemyTsumo": "0.1332",
+    "RateHoju": "0.0999",
+    "RateRyukyoku": "0.1582"
+  },
+  {
+    "Value": 638,
+    "RateAgari": "0.609",
+    "RateEnemyTsumo": "0.1331",
+    "RateHoju": "0.0998",
+    "RateRyukyoku": "0.1581"
+  },
+  {
+    "Value": 639,
+    "RateAgari": "0.6092",
+    "RateEnemyTsumo": "0.133",
+    "RateHoju": "0.0998",
+    "RateRyukyoku": "0.158"
+  },
+  {
+    "Value": 640,
+    "RateAgari": "0.6095",
+    "RateEnemyTsumo": "0.1329",
+    "RateHoju": "0.0997",
+    "RateRyukyoku": "0.1579"
+  },
+  {
+    "Value": 641,
+    "RateAgari": "0.6097",
+    "RateEnemyTsumo": "0.1328",
+    "RateHoju": "0.0997",
+    "RateRyukyoku": "0.1578"
+  },
+  {
+    "Value": 642,
+    "RateAgari": "0.61",
+    "RateEnemyTsumo": "0.1327",
+    "RateHoju": "0.0996",
+    "RateRyukyoku": "0.1577"
+  },
+  {
+    "Value": 643,
+    "RateAgari": "0.6103",
+    "RateEnemyTsumo": "0.1326",
+    "RateHoju": "0.0996",
+    "RateRyukyoku": "0.1575"
+  },
+  {
+    "Value": 644,
+    "RateAgari": "0.6106",
+    "RateEnemyTsumo": "0.1325",
+    "RateHoju": "0.0995",
+    "RateRyukyoku": "0.1574"
+  },
+  {
+    "Value": 645,
+    "RateAgari": "0.6108",
+    "RateEnemyTsumo": "0.1324",
+    "RateHoju": "0.0995",
+    "RateRyukyoku": "0.1573"
+  },
+  {
+    "Value": 646,
+    "RateAgari": "0.6111",
+    "RateEnemyTsumo": "0.1323",
+    "RateHoju": "0.0994",
+    "RateRyukyoku": "0.1572"
+  },
+  {
+    "Value": 647,
+    "RateAgari": "0.6115",
+    "RateEnemyTsumo": "0.1322",
+    "RateHoju": "0.0993",
+    "RateRyukyoku": "0.157"
+  },
+  {
+    "Value": 648,
+    "RateAgari": "0.6117",
+    "RateEnemyTsumo": "0.1321",
+    "RateHoju": "0.0993",
+    "RateRyukyoku": "0.1569"
+  },
+  {
+    "Value": 649,
+    "RateAgari": "0.612",
+    "RateEnemyTsumo": "0.132",
+    "RateHoju": "0.0992",
+    "RateRyukyoku": "0.1568"
+  },
+  {
+    "Value": 650,
+    "RateAgari": "0.6123",
+    "RateEnemyTsumo": "0.1319",
+    "RateHoju": "0.0991",
+    "RateRyukyoku": "0.1567"
+  },
+  {
+    "Value": 651,
+    "RateAgari": "0.6125",
+    "RateEnemyTsumo": "0.1318",
+    "RateHoju": "0.0991",
+    "RateRyukyoku": "0.1566"
+  },
+  {
+    "Value": 652,
+    "RateAgari": "0.6128",
+    "RateEnemyTsumo": "0.1317",
+    "RateHoju": "0.099",
+    "RateRyukyoku": "0.1565"
+  },
+  {
+    "Value": 653,
+    "RateAgari": "0.613",
+    "RateEnemyTsumo": "0.1316",
+    "RateHoju": "0.099",
+    "RateRyukyoku": "0.1564"
+  },
+  {
+    "Value": 654,
+    "RateAgari": "0.6133",
+    "RateEnemyTsumo": "0.1315",
+    "RateHoju": "0.0989",
+    "RateRyukyoku": "0.1563"
+  },
+  {
+    "Value": 655,
+    "RateAgari": "0.6137",
+    "RateEnemyTsumo": "0.1314",
+    "RateHoju": "0.0988",
+    "RateRyukyoku": "0.1561"
+  },
+  {
+    "Value": 656,
+    "RateAgari": "0.6139",
+    "RateEnemyTsumo": "0.1313",
+    "RateHoju": "0.0988",
+    "RateRyukyoku": "0.156"
+  },
+  {
+    "Value": 657,
+    "RateAgari": "0.6142",
+    "RateEnemyTsumo": "0.1312",
+    "RateHoju": "0.0987",
+    "RateRyukyoku": "0.1559"
+  },
+  {
+    "Value": 658,
+    "RateAgari": "0.6145",
+    "RateEnemyTsumo": "0.1311",
+    "RateHoju": "0.0986",
+    "RateRyukyoku": "0.1558"
+  },
+  {
+    "Value": 659,
+    "RateAgari": "0.6147",
+    "RateEnemyTsumo": "0.131",
+    "RateHoju": "0.0986",
+    "RateRyukyoku": "0.1557"
+  },
+  {
+    "Value": 660,
+    "RateAgari": "0.615",
+    "RateEnemyTsumo": "0.1309",
+    "RateHoju": "0.0985",
+    "RateRyukyoku": "0.1556"
+  },
+  {
+    "Value": 661,
+    "RateAgari": "0.6152",
+    "RateEnemyTsumo": "0.1308",
+    "RateHoju": "0.0985",
+    "RateRyukyoku": "0.1555"
+  },
+  {
+    "Value": 662,
+    "RateAgari": "0.6155",
+    "RateEnemyTsumo": "0.1307",
+    "RateHoju": "0.0984",
+    "RateRyukyoku": "0.1554"
+  },
+  {
+    "Value": 663,
+    "RateAgari": "0.6158",
+    "RateEnemyTsumo": "0.1306",
+    "RateHoju": "0.0984",
+    "RateRyukyoku": "0.1552"
+  },
+  {
+    "Value": 664,
+    "RateAgari": "0.6161",
+    "RateEnemyTsumo": "0.1305",
+    "RateHoju": "0.0983",
+    "RateRyukyoku": "0.1551"
+  },
+  {
+    "Value": 665,
+    "RateAgari": "0.6163",
+    "RateEnemyTsumo": "0.1304",
+    "RateHoju": "0.0983",
+    "RateRyukyoku": "0.155"
+  },
+  {
+    "Value": 666,
+    "RateAgari": "0.6166",
+    "RateEnemyTsumo": "0.1303",
+    "RateHoju": "0.0982",
+    "RateRyukyoku": "0.1549"
+  },
+  {
+    "Value": 667,
+    "RateAgari": "0.617",
+    "RateEnemyTsumo": "0.1302",
+    "RateHoju": "0.0981",
+    "RateRyukyoku": "0.1547"
+  },
+  {
+    "Value": 668,
+    "RateAgari": "0.6172",
+    "RateEnemyTsumo": "0.1301",
+    "RateHoju": "0.0981",
+    "RateRyukyoku": "0.1546"
+  },
+  {
+    "Value": 669,
+    "RateAgari": "0.6175",
+    "RateEnemyTsumo": "0.13",
+    "RateHoju": "0.098",
+    "RateRyukyoku": "0.1545"
+  },
+  {
+    "Value": 670,
+    "RateAgari": "0.6177",
+    "RateEnemyTsumo": "0.1299",
+    "RateHoju": "0.098",
+    "RateRyukyoku": "0.1544"
+  },
+  {
+    "Value": 671,
+    "RateAgari": "0.618",
+    "RateEnemyTsumo": "0.1298",
+    "RateHoju": "0.0979",
+    "RateRyukyoku": "0.1543"
+  },
+  {
+    "Value": 672,
+    "RateAgari": "0.6182",
+    "RateEnemyTsumo": "0.1297",
+    "RateHoju": "0.0979",
+    "RateRyukyoku": "0.1542"
+  },
+  {
+    "Value": 673,
+    "RateAgari": "0.6185",
+    "RateEnemyTsumo": "0.1296",
+    "RateHoju": "0.0978",
+    "RateRyukyoku": "0.1541"
+  },
+  {
+    "Value": 674,
+    "RateAgari": "0.6188",
+    "RateEnemyTsumo": "0.1295",
+    "RateHoju": "0.0977",
+    "RateRyukyoku": "0.154"
+  },
+  {
+    "Value": 675,
+    "RateAgari": "0.619",
+    "RateEnemyTsumo": "0.1294",
+    "RateHoju": "0.0977",
+    "RateRyukyoku": "0.1539"
+  },
+  {
+    "Value": 676,
+    "RateAgari": "0.6194",
+    "RateEnemyTsumo": "0.1293",
+    "RateHoju": "0.0976",
+    "RateRyukyoku": "0.1537"
+  },
+  {
+    "Value": 677,
+    "RateAgari": "0.6197",
+    "RateEnemyTsumo": "0.1292",
+    "RateHoju": "0.0975",
+    "RateRyukyoku": "0.1536"
+  },
+  {
+    "Value": 678,
+    "RateAgari": "0.6199",
+    "RateEnemyTsumo": "0.1291",
+    "RateHoju": "0.0975",
+    "RateRyukyoku": "0.1535"
+  },
+  {
+    "Value": 679,
+    "RateAgari": "0.6202",
+    "RateEnemyTsumo": "0.129",
+    "RateHoju": "0.0974",
+    "RateRyukyoku": "0.1534"
+  },
+  {
+    "Value": 680,
+    "RateAgari": "0.6204",
+    "RateEnemyTsumo": "0.1289",
+    "RateHoju": "0.0974",
+    "RateRyukyoku": "0.1533"
+  },
+  {
+    "Value": 681,
+    "RateAgari": "0.6207",
+    "RateEnemyTsumo": "0.1288",
+    "RateHoju": "0.0973",
+    "RateRyukyoku": "0.1532"
+  },
+  {
+    "Value": 682,
+    "RateAgari": "0.6209",
+    "RateEnemyTsumo": "0.1287",
+    "RateHoju": "0.0973",
+    "RateRyukyoku": "0.1531"
+  },
+  {
+    "Value": 683,
+    "RateAgari": "0.6212",
+    "RateEnemyTsumo": "0.1286",
+    "RateHoju": "0.0972",
+    "RateRyukyoku": "0.153"
+  },
+  {
+    "Value": 684,
+    "RateAgari": "0.6214",
+    "RateEnemyTsumo": "0.1285",
+    "RateHoju": "0.0972",
+    "RateRyukyoku": "0.1529"
+  },
+  {
+    "Value": 685,
+    "RateAgari": "0.6218",
+    "RateEnemyTsumo": "0.1284",
+    "RateHoju": "0.0971",
+    "RateRyukyoku": "0.1527"
+  },
+  {
+    "Value": 686,
+    "RateAgari": "0.622",
+    "RateEnemyTsumo": "0.1283",
+    "RateHoju": "0.0971",
+    "RateRyukyoku": "0.1526"
+  },
+  {
+    "Value": 687,
+    "RateAgari": "0.6223",
+    "RateEnemyTsumo": "0.1282",
+    "RateHoju": "0.097",
+    "RateRyukyoku": "0.1525"
+  },
+  {
+    "Value": 688,
+    "RateAgari": "0.6226",
+    "RateEnemyTsumo": "0.1281",
+    "RateHoju": "0.0969",
+    "RateRyukyoku": "0.1524"
+  },
+  {
+    "Value": 689,
+    "RateAgari": "0.6229",
+    "RateEnemyTsumo": "0.128",
+    "RateHoju": "0.0968",
+    "RateRyukyoku": "0.1523"
+  },
+  {
+    "Value": 690,
+    "RateAgari": "0.6232",
+    "RateEnemyTsumo": "0.1279",
+    "RateHoju": "0.0968",
+    "RateRyukyoku": "0.1521"
+  },
+  {
+    "Value": 691,
+    "RateAgari": "0.6235",
+    "RateEnemyTsumo": "0.1278",
+    "RateHoju": "0.0967",
+    "RateRyukyoku": "0.152"
+  },
+  {
+    "Value": 692,
+    "RateAgari": "0.6237",
+    "RateEnemyTsumo": "0.1277",
+    "RateHoju": "0.0967",
+    "RateRyukyoku": "0.1519"
+  },
+  {
+    "Value": 693,
+    "RateAgari": "0.6238",
+    "RateEnemyTsumo": "0.1277",
+    "RateHoju": "0.0966",
+    "RateRyukyoku": "0.1519"
+  },
+  {
+    "Value": 694,
+    "RateAgari": "0.6241",
+    "RateEnemyTsumo": "0.1276",
+    "RateHoju": "0.0966",
+    "RateRyukyoku": "0.1517"
+  },
+  {
+    "Value": 695,
+    "RateAgari": "0.6244",
+    "RateEnemyTsumo": "0.1275",
+    "RateHoju": "0.0965",
+    "RateRyukyoku": "0.1516"
+  },
+  {
+    "Value": 696,
+    "RateAgari": "0.6247",
+    "RateEnemyTsumo": "0.1274",
+    "RateHoju": "0.0964",
+    "RateRyukyoku": "0.1515"
+  },
+  {
+    "Value": 697,
+    "RateAgari": "0.625",
+    "RateEnemyTsumo": "0.1273",
+    "RateHoju": "0.0963",
+    "RateRyukyoku": "0.1514"
+  },
+  {
+    "Value": 698,
+    "RateAgari": "0.6252",
+    "RateEnemyTsumo": "0.1272",
+    "RateHoju": "0.0963",
+    "RateRyukyoku": "0.1513"
+  },
+  {
+    "Value": 699,
+    "RateAgari": "0.6255",
+    "RateEnemyTsumo": "0.1271",
+    "RateHoju": "0.0962",
+    "RateRyukyoku": "0.1512"
+  },
+  {
+    "Value": 700,
+    "RateAgari": "0.6257",
+    "RateEnemyTsumo": "0.127",
+    "RateHoju": "0.0962",
+    "RateRyukyoku": "0.1511"
+  },
+  {
+    "Value": 701,
+    "RateAgari": "0.626",
+    "RateEnemyTsumo": "0.1269",
+    "RateHoju": "0.0961",
+    "RateRyukyoku": "0.151"
+  },
+  {
+    "Value": 702,
+    "RateAgari": "0.6262",
+    "RateEnemyTsumo": "0.1268",
+    "RateHoju": "0.0961",
+    "RateRyukyoku": "0.1509"
+  },
+  {
+    "Value": 703,
+    "RateAgari": "0.6265",
+    "RateEnemyTsumo": "0.1267",
+    "RateHoju": "0.096",
+    "RateRyukyoku": "0.1508"
+  },
+  {
+    "Value": 704,
+    "RateAgari": "0.6268",
+    "RateEnemyTsumo": "0.1266",
+    "RateHoju": "0.096",
+    "RateRyukyoku": "0.1506"
+  },
+  {
+    "Value": 705,
+    "RateAgari": "0.6271",
+    "RateEnemyTsumo": "0.1265",
+    "RateHoju": "0.0959",
+    "RateRyukyoku": "0.1505"
+  },
+  {
+    "Value": 706,
+    "RateAgari": "0.6273",
+    "RateEnemyTsumo": "0.1264",
+    "RateHoju": "0.0959",
+    "RateRyukyoku": "0.1504"
+  },
+  {
+    "Value": 707,
+    "RateAgari": "0.6276",
+    "RateEnemyTsumo": "0.1263",
+    "RateHoju": "0.0958",
+    "RateRyukyoku": "0.1503"
+  },
+  {
+    "Value": 708,
+    "RateAgari": "0.628",
+    "RateEnemyTsumo": "0.1262",
+    "RateHoju": "0.0957",
+    "RateRyukyoku": "0.1501"
+  },
+  {
+    "Value": 709,
+    "RateAgari": "0.6282",
+    "RateEnemyTsumo": "0.1261",
+    "RateHoju": "0.0957",
+    "RateRyukyoku": "0.15"
+  },
+  {
+    "Value": 710,
+    "RateAgari": "0.6285",
+    "RateEnemyTsumo": "0.126",
+    "RateHoju": "0.0956",
+    "RateRyukyoku": "0.1499"
+  },
+  {
+    "Value": 711,
+    "RateAgari": "0.6287",
+    "RateEnemyTsumo": "0.1259",
+    "RateHoju": "0.0956",
+    "RateRyukyoku": "0.1498"
+  },
+  {
+    "Value": 712,
+    "RateAgari": "0.629",
+    "RateEnemyTsumo": "0.1258",
+    "RateHoju": "0.0955",
+    "RateRyukyoku": "0.1497"
+  },
+  {
+    "Value": 713,
+    "RateAgari": "0.6292",
+    "RateEnemyTsumo": "0.1257",
+    "RateHoju": "0.0955",
+    "RateRyukyoku": "0.1496"
+  },
+  {
+    "Value": 714,
+    "RateAgari": "0.6295",
+    "RateEnemyTsumo": "0.1256",
+    "RateHoju": "0.0954",
+    "RateRyukyoku": "0.1495"
+  },
+  {
+    "Value": 715,
+    "RateAgari": "0.6298",
+    "RateEnemyTsumo": "0.1255",
+    "RateHoju": "0.0953",
+    "RateRyukyoku": "0.1494"
+  },
+  {
+    "Value": 716,
+    "RateAgari": "0.63",
+    "RateEnemyTsumo": "0.1254",
+    "RateHoju": "0.0953",
+    "RateRyukyoku": "0.1493"
+  },
+  {
+    "Value": 717,
+    "RateAgari": "0.6303",
+    "RateEnemyTsumo": "0.1253",
+    "RateHoju": "0.0952",
+    "RateRyukyoku": "0.1492"
+  },
+  {
+    "Value": 718,
+    "RateAgari": "0.6307",
+    "RateEnemyTsumo": "0.1252",
+    "RateHoju": "0.0951",
+    "RateRyukyoku": "0.149"
+  },
+  {
+    "Value": 719,
+    "RateAgari": "0.6309",
+    "RateEnemyTsumo": "0.1251",
+    "RateHoju": "0.0951",
+    "RateRyukyoku": "0.1489"
+  },
+  {
+    "Value": 720,
+    "RateAgari": "0.6312",
+    "RateEnemyTsumo": "0.125",
+    "RateHoju": "0.095",
+    "RateRyukyoku": "0.1488"
+  },
+  {
+    "Value": 721,
+    "RateAgari": "0.6314",
+    "RateEnemyTsumo": "0.1249",
+    "RateHoju": "0.095",
+    "RateRyukyoku": "0.1487"
+  },
+  {
+    "Value": 722,
+    "RateAgari": "0.6316",
+    "RateEnemyTsumo": "0.1249",
+    "RateHoju": "0.0949",
+    "RateRyukyoku": "0.1486"
+  },
+  {
+    "Value": 723,
+    "RateAgari": "0.6318",
+    "RateEnemyTsumo": "0.1248",
+    "RateHoju": "0.0949",
+    "RateRyukyoku": "0.1485"
+  },
+  {
+    "Value": 724,
+    "RateAgari": "0.6321",
+    "RateEnemyTsumo": "0.1247",
+    "RateHoju": "0.0948",
+    "RateRyukyoku": "0.1484"
+  },
+  {
+    "Value": 725,
+    "RateAgari": "0.6323",
+    "RateEnemyTsumo": "0.1246",
+    "RateHoju": "0.0948",
+    "RateRyukyoku": "0.1483"
+  },
+  {
+    "Value": 726,
+    "RateAgari": "0.6326",
+    "RateEnemyTsumo": "0.1245",
+    "RateHoju": "0.0947",
+    "RateRyukyoku": "0.1482"
+  },
+  {
+    "Value": 727,
+    "RateAgari": "0.6328",
+    "RateEnemyTsumo": "0.1244",
+    "RateHoju": "0.0947",
+    "RateRyukyoku": "0.1481"
+  },
+  {
+    "Value": 728,
+    "RateAgari": "0.6331",
+    "RateEnemyTsumo": "0.1243",
+    "RateHoju": "0.0946",
+    "RateRyukyoku": "0.148"
+  },
+  {
+    "Value": 729,
+    "RateAgari": "0.6335",
+    "RateEnemyTsumo": "0.1242",
+    "RateHoju": "0.0945",
+    "RateRyukyoku": "0.1478"
+  },
+  {
+    "Value": 730,
+    "RateAgari": "0.6337",
+    "RateEnemyTsumo": "0.1241",
+    "RateHoju": "0.0945",
+    "RateRyukyoku": "0.1477"
+  },
+  {
+    "Value": 731,
+    "RateAgari": "0.634",
+    "RateEnemyTsumo": "0.124",
+    "RateHoju": "0.0944",
+    "RateRyukyoku": "0.1476"
+  },
+  {
+    "Value": 732,
+    "RateAgari": "0.6343",
+    "RateEnemyTsumo": "0.1239",
+    "RateHoju": "0.0943",
+    "RateRyukyoku": "0.1475"
+  },
+  {
+    "Value": 733,
+    "RateAgari": "0.6345",
+    "RateEnemyTsumo": "0.1238",
+    "RateHoju": "0.0943",
+    "RateRyukyoku": "0.1474"
+  },
+  {
+    "Value": 734,
+    "RateAgari": "0.6347",
+    "RateEnemyTsumo": "0.1237",
+    "RateHoju": "0.0943",
+    "RateRyukyoku": "0.1473"
+  },
+  {
+    "Value": 735,
+    "RateAgari": "0.635",
+    "RateEnemyTsumo": "0.1236",
+    "RateHoju": "0.0942",
+    "RateRyukyoku": "0.1472"
+  },
+  {
+    "Value": 736,
+    "RateAgari": "0.6353",
+    "RateEnemyTsumo": "0.1235",
+    "RateHoju": "0.0941",
+    "RateRyukyoku": "0.1471"
+  },
+  {
+    "Value": 737,
+    "RateAgari": "0.6355",
+    "RateEnemyTsumo": "0.1234",
+    "RateHoju": "0.0941",
+    "RateRyukyoku": "0.147"
+  },
+  {
+    "Value": 738,
+    "RateAgari": "0.6358",
+    "RateEnemyTsumo": "0.1233",
+    "RateHoju": "0.094",
+    "RateRyukyoku": "0.1469"
+  },
+  {
+    "Value": 739,
+    "RateAgari": "0.6362",
+    "RateEnemyTsumo": "0.1232",
+    "RateHoju": "0.0939",
+    "RateRyukyoku": "0.1467"
+  },
+  {
+    "Value": 740,
+    "RateAgari": "0.6364",
+    "RateEnemyTsumo": "0.1231",
+    "RateHoju": "0.0939",
+    "RateRyukyoku": "0.1466"
+  },
+  {
+    "Value": 741,
+    "RateAgari": "0.6367",
+    "RateEnemyTsumo": "0.123",
+    "RateHoju": "0.0938",
+    "RateRyukyoku": "0.1465"
+  },
+  {
+    "Value": 742,
+    "RateAgari": "0.6368",
+    "RateEnemyTsumo": "0.123",
+    "RateHoju": "0.0938",
+    "RateRyukyoku": "0.1464"
+  },
+  {
+    "Value": 743,
+    "RateAgari": "0.6371",
+    "RateEnemyTsumo": "0.1229",
+    "RateHoju": "0.0937",
+    "RateRyukyoku": "0.1463"
+  },
+  {
+    "Value": 744,
+    "RateAgari": "0.6373",
+    "RateEnemyTsumo": "0.1228",
+    "RateHoju": "0.0937",
+    "RateRyukyoku": "0.1462"
+  },
+  {
+    "Value": 745,
+    "RateAgari": "0.6376",
+    "RateEnemyTsumo": "0.1227",
+    "RateHoju": "0.0936",
+    "RateRyukyoku": "0.1461"
+  },
+  {
+    "Value": 746,
+    "RateAgari": "0.6378",
+    "RateEnemyTsumo": "0.1226",
+    "RateHoju": "0.0936",
+    "RateRyukyoku": "0.146"
+  },
+  {
+    "Value": 747,
+    "RateAgari": "0.6381",
+    "RateEnemyTsumo": "0.1225",
+    "RateHoju": "0.0935",
+    "RateRyukyoku": "0.1459"
+  },
+  {
+    "Value": 748,
+    "RateAgari": "0.6383",
+    "RateEnemyTsumo": "0.1224",
+    "RateHoju": "0.0935",
+    "RateRyukyoku": "0.1458"
+  },
+  {
+    "Value": 749,
+    "RateAgari": "0.6386",
+    "RateEnemyTsumo": "0.1223",
+    "RateHoju": "0.0934",
+    "RateRyukyoku": "0.1457"
+  },
+  {
+    "Value": 750,
+    "RateAgari": "0.639",
+    "RateEnemyTsumo": "0.1222",
+    "RateHoju": "0.0933",
+    "RateRyukyoku": "0.1455"
+  },
+  {
+    "Value": 751,
+    "RateAgari": "0.6392",
+    "RateEnemyTsumo": "0.1221",
+    "RateHoju": "0.0933",
+    "RateRyukyoku": "0.1454"
+  },
+  {
+    "Value": 752,
+    "RateAgari": "0.6395",
+    "RateEnemyTsumo": "0.122",
+    "RateHoju": "0.0932",
+    "RateRyukyoku": "0.1453"
+  },
+  {
+    "Value": 753,
+    "RateAgari": "0.6397",
+    "RateEnemyTsumo": "0.1219",
+    "RateHoju": "0.0932",
+    "RateRyukyoku": "0.1452"
+  },
+  {
+    "Value": 754,
+    "RateAgari": "0.64",
+    "RateEnemyTsumo": "0.1218",
+    "RateHoju": "0.0931",
+    "RateRyukyoku": "0.1451"
+  },
+  {
+    "Value": 755,
+    "RateAgari": "0.6402",
+    "RateEnemyTsumo": "0.1217",
+    "RateHoju": "0.0931",
+    "RateRyukyoku": "0.145"
+  },
+  {
+    "Value": 756,
+    "RateAgari": "0.6405",
+    "RateEnemyTsumo": "0.1216",
+    "RateHoju": "0.093",
+    "RateRyukyoku": "0.1449"
+  },
+  {
+    "Value": 757,
+    "RateAgari": "0.6407",
+    "RateEnemyTsumo": "0.1215",
+    "RateHoju": "0.093",
+    "RateRyukyoku": "0.1448"
+  },
+  {
+    "Value": 758,
+    "RateAgari": "0.641",
+    "RateEnemyTsumo": "0.1214",
+    "RateHoju": "0.0929",
+    "RateRyukyoku": "0.1447"
+  },
+  {
+    "Value": 759,
+    "RateAgari": "0.6413",
+    "RateEnemyTsumo": "0.1213",
+    "RateHoju": "0.0928",
+    "RateRyukyoku": "0.1446"
+  },
+  {
+    "Value": 760,
+    "RateAgari": "0.6415",
+    "RateEnemyTsumo": "0.1213",
+    "RateHoju": "0.0927",
+    "RateRyukyoku": "0.1445"
+  },
+  {
+    "Value": 761,
+    "RateAgari": "0.6417",
+    "RateEnemyTsumo": "0.1212",
+    "RateHoju": "0.0927",
+    "RateRyukyoku": "0.1444"
+  },
+  {
+    "Value": 762,
+    "RateAgari": "0.6421",
+    "RateEnemyTsumo": "0.1211",
+    "RateHoju": "0.0926",
+    "RateRyukyoku": "0.1442"
+  },
+  {
+    "Value": 763,
+    "RateAgari": "0.6423",
+    "RateEnemyTsumo": "0.121",
+    "RateHoju": "0.0926",
+    "RateRyukyoku": "0.1441"
+  },
+  {
+    "Value": 764,
+    "RateAgari": "0.6426",
+    "RateEnemyTsumo": "0.1209",
+    "RateHoju": "0.0925",
+    "RateRyukyoku": "0.144"
+  },
+  {
+    "Value": 765,
+    "RateAgari": "0.6428",
+    "RateEnemyTsumo": "0.1208",
+    "RateHoju": "0.0925",
+    "RateRyukyoku": "0.1439"
+  },
+  {
+    "Value": 766,
+    "RateAgari": "0.6431",
+    "RateEnemyTsumo": "0.1207",
+    "RateHoju": "0.0924",
+    "RateRyukyoku": "0.1438"
+  },
+  {
+    "Value": 767,
+    "RateAgari": "0.6433",
+    "RateEnemyTsumo": "0.1206",
+    "RateHoju": "0.0924",
+    "RateRyukyoku": "0.1437"
+  },
+  {
+    "Value": 768,
+    "RateAgari": "0.6435",
+    "RateEnemyTsumo": "0.1205",
+    "RateHoju": "0.0924",
+    "RateRyukyoku": "0.1436"
+  },
+  {
+    "Value": 769,
+    "RateAgari": "0.6438",
+    "RateEnemyTsumo": "0.1204",
+    "RateHoju": "0.0923",
+    "RateRyukyoku": "0.1435"
+  },
+  {
+    "Value": 770,
+    "RateAgari": "0.6441",
+    "RateEnemyTsumo": "0.1203",
+    "RateHoju": "0.0922",
+    "RateRyukyoku": "0.1434"
+  },
+  {
+    "Value": 771,
+    "RateAgari": "0.6443",
+    "RateEnemyTsumo": "0.1202",
+    "RateHoju": "0.0922",
+    "RateRyukyoku": "0.1433"
+  },
+  {
+    "Value": 772,
+    "RateAgari": "0.6446",
+    "RateEnemyTsumo": "0.1201",
+    "RateHoju": "0.0921",
+    "RateRyukyoku": "0.1432"
+  },
+  {
+    "Value": 773,
+    "RateAgari": "0.6449",
+    "RateEnemyTsumo": "0.12",
+    "RateHoju": "0.092",
+    "RateRyukyoku": "0.1431"
+  },
+  {
+    "Value": 774,
+    "RateAgari": "0.6452",
+    "RateEnemyTsumo": "0.1199",
+    "RateHoju": "0.092",
+    "RateRyukyoku": "0.1429"
+  },
+  {
+    "Value": 775,
+    "RateAgari": "0.6453",
+    "RateEnemyTsumo": "0.1199",
+    "RateHoju": "0.0919",
+    "RateRyukyoku": "0.1429"
+  },
+  {
+    "Value": 776,
+    "RateAgari": "0.6455",
+    "RateEnemyTsumo": "0.1198",
+    "RateHoju": "0.0919",
+    "RateRyukyoku": "0.1428"
+  },
+  {
+    "Value": 777,
+    "RateAgari": "0.6458",
+    "RateEnemyTsumo": "0.1197",
+    "RateHoju": "0.0918",
+    "RateRyukyoku": "0.1427"
+  },
+  {
+    "Value": 778,
+    "RateAgari": "0.646",
+    "RateEnemyTsumo": "0.1196",
+    "RateHoju": "0.0918",
+    "RateRyukyoku": "0.1426"
+  },
+  {
+    "Value": 779,
+    "RateAgari": "0.6463",
+    "RateEnemyTsumo": "0.1195",
+    "RateHoju": "0.0917",
+    "RateRyukyoku": "0.1425"
+  },
+  {
+    "Value": 780,
+    "RateAgari": "0.6467",
+    "RateEnemyTsumo": "0.1194",
+    "RateHoju": "0.0916",
+    "RateRyukyoku": "0.1423"
+  },
+  {
+    "Value": 781,
+    "RateAgari": "0.6469",
+    "RateEnemyTsumo": "0.1193",
+    "RateHoju": "0.0916",
+    "RateRyukyoku": "0.1422"
+  },
+  {
+    "Value": 782,
+    "RateAgari": "0.6472",
+    "RateEnemyTsumo": "0.1192",
+    "RateHoju": "0.0915",
+    "RateRyukyoku": "0.1421"
+  },
+  {
+    "Value": 783,
+    "RateAgari": "0.6474",
+    "RateEnemyTsumo": "0.1191",
+    "RateHoju": "0.0915",
+    "RateRyukyoku": "0.142"
+  },
+  {
+    "Value": 784,
+    "RateAgari": "0.6477",
+    "RateEnemyTsumo": "0.119",
+    "RateHoju": "0.0914",
+    "RateRyukyoku": "0.1419"
+  },
+  {
+    "Value": 785,
+    "RateAgari": "0.6479",
+    "RateEnemyTsumo": "0.1189",
+    "RateHoju": "0.0914",
+    "RateRyukyoku": "0.1418"
+  },
+  {
+    "Value": 786,
+    "RateAgari": "0.6483",
+    "RateEnemyTsumo": "0.1188",
+    "RateHoju": "0.0913",
+    "RateRyukyoku": "0.1416"
+  },
+  {
+    "Value": 787,
+    "RateAgari": "0.6485",
+    "RateEnemyTsumo": "0.1187",
+    "RateHoju": "0.0913",
+    "RateRyukyoku": "0.1415"
+  },
+  {
+    "Value": 788,
+    "RateAgari": "0.6488",
+    "RateEnemyTsumo": "0.1186",
+    "RateHoju": "0.0912",
+    "RateRyukyoku": "0.1414"
+  },
+  {
+    "Value": 789,
+    "RateAgari": "0.6489",
+    "RateEnemyTsumo": "0.1186",
+    "RateHoju": "0.0912",
+    "RateRyukyoku": "0.1413"
+  },
+  {
+    "Value": 790,
+    "RateAgari": "0.6491",
+    "RateEnemyTsumo": "0.1185",
+    "RateHoju": "0.0911",
+    "RateRyukyoku": "0.1413"
+  },
+  {
+    "Value": 791,
+    "RateAgari": "0.6493",
+    "RateEnemyTsumo": "0.1184",
+    "RateHoju": "0.0911",
+    "RateRyukyoku": "0.1412"
+  },
+  {
+    "Value": 792,
+    "RateAgari": "0.6497",
+    "RateEnemyTsumo": "0.1183",
+    "RateHoju": "0.091",
+    "RateRyukyoku": "0.141"
+  },
+  {
+    "Value": 793,
+    "RateAgari": "0.65",
+    "RateEnemyTsumo": "0.1182",
+    "RateHoju": "0.0909",
+    "RateRyukyoku": "0.1409"
+  },
+  {
+    "Value": 794,
+    "RateAgari": "0.6502",
+    "RateEnemyTsumo": "0.1181",
+    "RateHoju": "0.0909",
+    "RateRyukyoku": "0.1408"
+  },
+  {
+    "Value": 795,
+    "RateAgari": "0.6505",
+    "RateEnemyTsumo": "0.118",
+    "RateHoju": "0.0908",
+    "RateRyukyoku": "0.1407"
+  },
+  {
+    "Value": 796,
+    "RateAgari": "0.6507",
+    "RateEnemyTsumo": "0.1179",
+    "RateHoju": "0.0908",
+    "RateRyukyoku": "0.1406"
+  },
+  {
+    "Value": 797,
+    "RateAgari": "0.651",
+    "RateEnemyTsumo": "0.1178",
+    "RateHoju": "0.0907",
+    "RateRyukyoku": "0.1405"
+  },
+  {
+    "Value": 798,
+    "RateAgari": "0.6512",
+    "RateEnemyTsumo": "0.1177",
+    "RateHoju": "0.0907",
+    "RateRyukyoku": "0.1404"
+  },
+  {
+    "Value": 799,
+    "RateAgari": "0.6515",
+    "RateEnemyTsumo": "0.1176",
+    "RateHoju": "0.0906",
+    "RateRyukyoku": "0.1403"
+  },
+  {
+    "Value": 800,
+    "RateAgari": "0.6517",
+    "RateEnemyTsumo": "0.1175",
+    "RateHoju": "0.0906",
+    "RateRyukyoku": "0.1402"
+  },
+  {
+    "Value": 801,
+    "RateAgari": "0.6519",
+    "RateEnemyTsumo": "0.1175",
+    "RateHoju": "0.0905",
+    "RateRyukyoku": "0.1401"
+  },
+  {
+    "Value": 802,
+    "RateAgari": "0.6522",
+    "RateEnemyTsumo": "0.1174",
+    "RateHoju": "0.0904",
+    "RateRyukyoku": "0.14"
+  },
+  {
+    "Value": 803,
+    "RateAgari": "0.6524",
+    "RateEnemyTsumo": "0.1173",
+    "RateHoju": "0.0904",
+    "RateRyukyoku": "0.1399"
+  },
+  {
+    "Value": 804,
+    "RateAgari": "0.6527",
+    "RateEnemyTsumo": "0.1172",
+    "RateHoju": "0.0903",
+    "RateRyukyoku": "0.1398"
+  },
+  {
+    "Value": 805,
+    "RateAgari": "0.653",
+    "RateEnemyTsumo": "0.1171",
+    "RateHoju": "0.0902",
+    "RateRyukyoku": "0.1397"
+  },
+  {
+    "Value": 806,
+    "RateAgari": "0.6533",
+    "RateEnemyTsumo": "0.117",
+    "RateHoju": "0.0902",
+    "RateRyukyoku": "0.1395"
+  },
+  {
+    "Value": 807,
+    "RateAgari": "0.6535",
+    "RateEnemyTsumo": "0.1169",
+    "RateHoju": "0.0902",
+    "RateRyukyoku": "0.1394"
+  },
+  {
+    "Value": 808,
+    "RateAgari": "0.6538",
+    "RateEnemyTsumo": "0.1168",
+    "RateHoju": "0.0901",
+    "RateRyukyoku": "0.1393"
+  },
+  {
+    "Value": 809,
+    "RateAgari": "0.6541",
+    "RateEnemyTsumo": "0.1167",
+    "RateHoju": "0.09",
+    "RateRyukyoku": "0.1392"
+  },
+  {
+    "Value": 810,
+    "RateAgari": "0.6543",
+    "RateEnemyTsumo": "0.1166",
+    "RateHoju": "0.09",
+    "RateRyukyoku": "0.1391"
+  },
+  {
+    "Value": 811,
+    "RateAgari": "0.6546",
+    "RateEnemyTsumo": "0.1165",
+    "RateHoju": "0.0899",
+    "RateRyukyoku": "0.139"
+  },
+  {
+    "Value": 812,
+    "RateAgari": "0.6549",
+    "RateEnemyTsumo": "0.1164",
+    "RateHoju": "0.0898",
+    "RateRyukyoku": "0.1389"
+  },
+  {
+    "Value": 813,
+    "RateAgari": "0.655",
+    "RateEnemyTsumo": "0.1164",
+    "RateHoju": "0.0898",
+    "RateRyukyoku": "0.1388"
+  },
+  {
+    "Value": 814,
+    "RateAgari": "0.6553",
+    "RateEnemyTsumo": "0.1163",
+    "RateHoju": "0.0897",
+    "RateRyukyoku": "0.1387"
+  },
+  {
+    "Value": 815,
+    "RateAgari": "0.6555",
+    "RateEnemyTsumo": "0.1162",
+    "RateHoju": "0.0897",
+    "RateRyukyoku": "0.1386"
+  },
+  {
+    "Value": 816,
+    "RateAgari": "0.6558",
+    "RateEnemyTsumo": "0.1161",
+    "RateHoju": "0.0896",
+    "RateRyukyoku": "0.1385"
+  },
+  {
+    "Value": 817,
+    "RateAgari": "0.656",
+    "RateEnemyTsumo": "0.116",
+    "RateHoju": "0.0896",
+    "RateRyukyoku": "0.1384"
+  },
+  {
+    "Value": 818,
+    "RateAgari": "0.6563",
+    "RateEnemyTsumo": "0.1159",
+    "RateHoju": "0.0895",
+    "RateRyukyoku": "0.1383"
+  },
+  {
+    "Value": 819,
+    "RateAgari": "0.6565",
+    "RateEnemyTsumo": "0.1158",
+    "RateHoju": "0.0895",
+    "RateRyukyoku": "0.1382"
+  },
+  {
+    "Value": 820,
+    "RateAgari": "0.6567",
+    "RateEnemyTsumo": "0.1157",
+    "RateHoju": "0.0895",
+    "RateRyukyoku": "0.1381"
+  },
+  {
+    "Value": 821,
+    "RateAgari": "0.657",
+    "RateEnemyTsumo": "0.1156",
+    "RateHoju": "0.0894",
+    "RateRyukyoku": "0.138"
+  },
+  {
+    "Value": 822,
+    "RateAgari": "0.6572",
+    "RateEnemyTsumo": "0.1155",
+    "RateHoju": "0.0894",
+    "RateRyukyoku": "0.1379"
+  },
+  {
+    "Value": 823,
+    "RateAgari": "0.6575",
+    "RateEnemyTsumo": "0.1154",
+    "RateHoju": "0.0893",
+    "RateRyukyoku": "0.1378"
+  },
+  {
+    "Value": 824,
+    "RateAgari": "0.6577",
+    "RateEnemyTsumo": "0.1154",
+    "RateHoju": "0.0892",
+    "RateRyukyoku": "0.1377"
+  },
+  {
+    "Value": 825,
+    "RateAgari": "0.658",
+    "RateEnemyTsumo": "0.1153",
+    "RateHoju": "0.0891",
+    "RateRyukyoku": "0.1376"
+  },
+  {
+    "Value": 826,
+    "RateAgari": "0.6582",
+    "RateEnemyTsumo": "0.1152",
+    "RateHoju": "0.0891",
+    "RateRyukyoku": "0.1375"
+  },
+  {
+    "Value": 827,
+    "RateAgari": "0.6585",
+    "RateEnemyTsumo": "0.1151",
+    "RateHoju": "0.089",
+    "RateRyukyoku": "0.1374"
+  },
+  {
+    "Value": 828,
+    "RateAgari": "0.6588",
+    "RateEnemyTsumo": "0.115",
+    "RateHoju": "0.089",
+    "RateRyukyoku": "0.1372"
+  },
+  {
+    "Value": 829,
+    "RateAgari": "0.6591",
+    "RateEnemyTsumo": "0.1149",
+    "RateHoju": "0.0889",
+    "RateRyukyoku": "0.1371"
+  },
+  {
+    "Value": 830,
+    "RateAgari": "0.6593",
+    "RateEnemyTsumo": "0.1148",
+    "RateHoju": "0.0889",
+    "RateRyukyoku": "0.137"
+  },
+  {
+    "Value": 831,
+    "RateAgari": "0.6596",
+    "RateEnemyTsumo": "0.1147",
+    "RateHoju": "0.0888",
+    "RateRyukyoku": "0.1369"
+  },
+  {
+    "Value": 832,
+    "RateAgari": "0.6598",
+    "RateEnemyTsumo": "0.1146",
+    "RateHoju": "0.0888",
+    "RateRyukyoku": "0.1368"
+  },
+  {
+    "Value": 833,
+    "RateAgari": "0.6601",
+    "RateEnemyTsumo": "0.1145",
+    "RateHoju": "0.0887",
+    "RateRyukyoku": "0.1367"
+  },
+  {
+    "Value": 834,
+    "RateAgari": "0.6604",
+    "RateEnemyTsumo": "0.1144",
+    "RateHoju": "0.0886",
+    "RateRyukyoku": "0.1366"
+  },
+  {
+    "Value": 835,
+    "RateAgari": "0.6605",
+    "RateEnemyTsumo": "0.1144",
+    "RateHoju": "0.0886",
+    "RateRyukyoku": "0.1365"
+  },
+  {
+    "Value": 836,
+    "RateAgari": "0.6608",
+    "RateEnemyTsumo": "0.1143",
+    "RateHoju": "0.0885",
+    "RateRyukyoku": "0.1364"
+  },
+  {
+    "Value": 837,
+    "RateAgari": "0.661",
+    "RateEnemyTsumo": "0.1142",
+    "RateHoju": "0.0885",
+    "RateRyukyoku": "0.1363"
+  },
+  {
+    "Value": 838,
+    "RateAgari": "0.6613",
+    "RateEnemyTsumo": "0.1141",
+    "RateHoju": "0.0884",
+    "RateRyukyoku": "0.1362"
+  },
+  {
+    "Value": 839,
+    "RateAgari": "0.6615",
+    "RateEnemyTsumo": "0.114",
+    "RateHoju": "0.0884",
+    "RateRyukyoku": "0.1361"
+  },
+  {
+    "Value": 840,
+    "RateAgari": "0.6617",
+    "RateEnemyTsumo": "0.1139",
+    "RateHoju": "0.0884",
+    "RateRyukyoku": "0.136"
+  },
+  {
+    "Value": 841,
+    "RateAgari": "0.662",
+    "RateEnemyTsumo": "0.1138",
+    "RateHoju": "0.0883",
+    "RateRyukyoku": "0.1359"
+  },
+  {
+    "Value": 842,
+    "RateAgari": "0.6622",
+    "RateEnemyTsumo": "0.1137",
+    "RateHoju": "0.0883",
+    "RateRyukyoku": "0.1358"
+  },
+  {
+    "Value": 843,
+    "RateAgari": "0.6625",
+    "RateEnemyTsumo": "0.1136",
+    "RateHoju": "0.0882",
+    "RateRyukyoku": "0.1357"
+  },
+  {
+    "Value": 844,
+    "RateAgari": "0.6627",
+    "RateEnemyTsumo": "0.1135",
+    "RateHoju": "0.0882",
+    "RateRyukyoku": "0.1356"
+  },
+  {
+    "Value": 845,
+    "RateAgari": "0.6629",
+    "RateEnemyTsumo": "0.1135",
+    "RateHoju": "0.0881",
+    "RateRyukyoku": "0.1355"
+  },
+  {
+    "Value": 846,
+    "RateAgari": "0.6632",
+    "RateEnemyTsumo": "0.1134",
+    "RateHoju": "0.088",
+    "RateRyukyoku": "0.1354"
+  },
+  {
+    "Value": 847,
+    "RateAgari": "0.6634",
+    "RateEnemyTsumo": "0.1133",
+    "RateHoju": "0.088",
+    "RateRyukyoku": "0.1353"
+  },
+  {
+    "Value": 848,
+    "RateAgari": "0.6637",
+    "RateEnemyTsumo": "0.1132",
+    "RateHoju": "0.0879",
+    "RateRyukyoku": "0.1352"
+  },
+  {
+    "Value": 849,
+    "RateAgari": "0.664",
+    "RateEnemyTsumo": "0.1131",
+    "RateHoju": "0.0878",
+    "RateRyukyoku": "0.1351"
+  },
+  {
+    "Value": 850,
+    "RateAgari": "0.6642",
+    "RateEnemyTsumo": "0.113",
+    "RateHoju": "0.0878",
+    "RateRyukyoku": "0.135"
+  },
+  {
+    "Value": 851,
+    "RateAgari": "0.6645",
+    "RateEnemyTsumo": "0.1129",
+    "RateHoju": "0.0878",
+    "RateRyukyoku": "0.1348"
+  },
+  {
+    "Value": 852,
+    "RateAgari": "0.6648",
+    "RateEnemyTsumo": "0.1128",
+    "RateHoju": "0.0877",
+    "RateRyukyoku": "0.1347"
+  },
+  {
+    "Value": 853,
+    "RateAgari": "0.665",
+    "RateEnemyTsumo": "0.1127",
+    "RateHoju": "0.0877",
+    "RateRyukyoku": "0.1346"
+  },
+  {
+    "Value": 854,
+    "RateAgari": "0.6653",
+    "RateEnemyTsumo": "0.1126",
+    "RateHoju": "0.0876",
+    "RateRyukyoku": "0.1345"
+  },
+  {
+    "Value": 855,
+    "RateAgari": "0.6654",
+    "RateEnemyTsumo": "0.1126",
+    "RateHoju": "0.0875",
+    "RateRyukyoku": "0.1345"
+  },
+  {
+    "Value": 856,
+    "RateAgari": "0.6656",
+    "RateEnemyTsumo": "0.1125",
+    "RateHoju": "0.0875",
+    "RateRyukyoku": "0.1344"
+  },
+  {
+    "Value": 857,
+    "RateAgari": "0.6659",
+    "RateEnemyTsumo": "0.1124",
+    "RateHoju": "0.0874",
+    "RateRyukyoku": "0.1343"
+  },
+  {
+    "Value": 858,
+    "RateAgari": "0.6662",
+    "RateEnemyTsumo": "0.1123",
+    "RateHoju": "0.0873",
+    "RateRyukyoku": "0.1342"
+  },
+  {
+    "Value": 859,
+    "RateAgari": "0.6664",
+    "RateEnemyTsumo": "0.1122",
+    "RateHoju": "0.0873",
+    "RateRyukyoku": "0.1341"
+  },
+  {
+    "Value": 860,
+    "RateAgari": "0.6667",
+    "RateEnemyTsumo": "0.1121",
+    "RateHoju": "0.0873",
+    "RateRyukyoku": "0.1339"
+  },
+  {
+    "Value": 861,
+    "RateAgari": "0.667",
+    "RateEnemyTsumo": "0.112",
+    "RateHoju": "0.0872",
+    "RateRyukyoku": "0.1338"
+  },
+  {
+    "Value": 862,
+    "RateAgari": "0.6672",
+    "RateEnemyTsumo": "0.1119",
+    "RateHoju": "0.0872",
+    "RateRyukyoku": "0.1337"
+  },
+  {
+    "Value": 863,
+    "RateAgari": "0.6675",
+    "RateEnemyTsumo": "0.1118",
+    "RateHoju": "0.0871",
+    "RateRyukyoku": "0.1336"
+  },
+  {
+    "Value": 864,
+    "RateAgari": "0.6676",
+    "RateEnemyTsumo": "0.1118",
+    "RateHoju": "0.0871",
+    "RateRyukyoku": "0.1335"
+  },
+  {
+    "Value": 865,
+    "RateAgari": "0.6678",
+    "RateEnemyTsumo": "0.1117",
+    "RateHoju": "0.087",
+    "RateRyukyoku": "0.1335"
+  },
+  {
+    "Value": 866,
+    "RateAgari": "0.668",
+    "RateEnemyTsumo": "0.1116",
+    "RateHoju": "0.087",
+    "RateRyukyoku": "0.1334"
+  },
+  {
+    "Value": 867,
+    "RateAgari": "0.6683",
+    "RateEnemyTsumo": "0.1115",
+    "RateHoju": "0.0869",
+    "RateRyukyoku": "0.1333"
+  },
+  {
+    "Value": 868,
+    "RateAgari": "0.6685",
+    "RateEnemyTsumo": "0.1114",
+    "RateHoju": "0.0869",
+    "RateRyukyoku": "0.1332"
+  },
+  {
+    "Value": 869,
+    "RateAgari": "0.6689",
+    "RateEnemyTsumo": "0.1113",
+    "RateHoju": "0.0868",
+    "RateRyukyoku": "0.133"
+  },
+  {
+    "Value": 870,
+    "RateAgari": "0.6692",
+    "RateEnemyTsumo": "0.1112",
+    "RateHoju": "0.0867",
+    "RateRyukyoku": "0.1329"
+  },
+  {
+    "Value": 871,
+    "RateAgari": "0.6694",
+    "RateEnemyTsumo": "0.1111",
+    "RateHoju": "0.0867",
+    "RateRyukyoku": "0.1328"
+  },
+  {
+    "Value": 872,
+    "RateAgari": "0.6697",
+    "RateEnemyTsumo": "0.111",
+    "RateHoju": "0.0866",
+    "RateRyukyoku": "0.1327"
+  },
+  {
+    "Value": 873,
+    "RateAgari": "0.6698",
+    "RateEnemyTsumo": "0.111",
+    "RateHoju": "0.0866",
+    "RateRyukyoku": "0.1326"
+  },
+  {
+    "Value": 874,
+    "RateAgari": "0.6701",
+    "RateEnemyTsumo": "0.1109",
+    "RateHoju": "0.0865",
+    "RateRyukyoku": "0.1325"
+  },
+  {
+    "Value": 875,
+    "RateAgari": "0.6703",
+    "RateEnemyTsumo": "0.1108",
+    "RateHoju": "0.0865",
+    "RateRyukyoku": "0.1324"
+  },
+  {
+    "Value": 876,
+    "RateAgari": "0.6706",
+    "RateEnemyTsumo": "0.1107",
+    "RateHoju": "0.0864",
+    "RateRyukyoku": "0.1323"
+  },
+  {
+    "Value": 877,
+    "RateAgari": "0.6708",
+    "RateEnemyTsumo": "0.1106",
+    "RateHoju": "0.0864",
+    "RateRyukyoku": "0.1322"
+  },
+  {
+    "Value": 878,
+    "RateAgari": "0.6711",
+    "RateEnemyTsumo": "0.1105",
+    "RateHoju": "0.0863",
+    "RateRyukyoku": "0.1321"
+  },
+  {
+    "Value": 879,
+    "RateAgari": "0.6714",
+    "RateEnemyTsumo": "0.1104",
+    "RateHoju": "0.0862",
+    "RateRyukyoku": "0.132"
+  },
+  {
+    "Value": 880,
+    "RateAgari": "0.6716",
+    "RateEnemyTsumo": "0.1103",
+    "RateHoju": "0.0862",
+    "RateRyukyoku": "0.1319"
+  },
+  {
+    "Value": 881,
+    "RateAgari": "0.6719",
+    "RateEnemyTsumo": "0.1102",
+    "RateHoju": "0.0861",
+    "RateRyukyoku": "0.1318"
+  },
+  {
+    "Value": 882,
+    "RateAgari": "0.672",
+    "RateEnemyTsumo": "0.1102",
+    "RateHoju": "0.0861",
+    "RateRyukyoku": "0.1317"
+  },
+  {
+    "Value": 883,
+    "RateAgari": "0.6723",
+    "RateEnemyTsumo": "0.1101",
+    "RateHoju": "0.086",
+    "RateRyukyoku": "0.1316"
+  },
+  {
+    "Value": 884,
+    "RateAgari": "0.6725",
+    "RateEnemyTsumo": "0.11",
+    "RateHoju": "0.086",
+    "RateRyukyoku": "0.1315"
+  },
+  {
+    "Value": 885,
+    "RateAgari": "0.6728",
+    "RateEnemyTsumo": "0.1099",
+    "RateHoju": "0.0859",
+    "RateRyukyoku": "0.1314"
+  },
+  {
+    "Value": 886,
+    "RateAgari": "0.673",
+    "RateEnemyTsumo": "0.1098",
+    "RateHoju": "0.0859",
+    "RateRyukyoku": "0.1313"
+  },
+  {
+    "Value": 887,
+    "RateAgari": "0.6732",
+    "RateEnemyTsumo": "0.1097",
+    "RateHoju": "0.0859",
+    "RateRyukyoku": "0.1312"
+  },
+  {
+    "Value": 888,
+    "RateAgari": "0.6735",
+    "RateEnemyTsumo": "0.1096",
+    "RateHoju": "0.0858",
+    "RateRyukyoku": "0.1311"
+  },
+  {
+    "Value": 889,
+    "RateAgari": "0.6737",
+    "RateEnemyTsumo": "0.1095",
+    "RateHoju": "0.0858",
+    "RateRyukyoku": "0.131"
+  },
+  {
+    "Value": 890,
+    "RateAgari": "0.6739",
+    "RateEnemyTsumo": "0.1095",
+    "RateHoju": "0.0857",
+    "RateRyukyoku": "0.1309"
+  },
+  {
+    "Value": 891,
+    "RateAgari": "0.6742",
+    "RateEnemyTsumo": "0.1094",
+    "RateHoju": "0.0856",
+    "RateRyukyoku": "0.1308"
+  },
+  {
+    "Value": 892,
+    "RateAgari": "0.6744",
+    "RateEnemyTsumo": "0.1093",
+    "RateHoju": "0.0856",
+    "RateRyukyoku": "0.1307"
+  },
+  {
+    "Value": 893,
+    "RateAgari": "0.6747",
+    "RateEnemyTsumo": "0.1092",
+    "RateHoju": "0.0855",
+    "RateRyukyoku": "0.1306"
+  },
+  {
+    "Value": 894,
+    "RateAgari": "0.6749",
+    "RateEnemyTsumo": "0.1091",
+    "RateHoju": "0.0855",
+    "RateRyukyoku": "0.1305"
+  },
+  {
+    "Value": 895,
+    "RateAgari": "0.6752",
+    "RateEnemyTsumo": "0.109",
+    "RateHoju": "0.0854",
+    "RateRyukyoku": "0.1304"
+  },
+  {
+    "Value": 896,
+    "RateAgari": "0.6754",
+    "RateEnemyTsumo": "0.1089",
+    "RateHoju": "0.0854",
+    "RateRyukyoku": "0.1303"
+  },
+  {
+    "Value": 897,
+    "RateAgari": "0.6758",
+    "RateEnemyTsumo": "0.1088",
+    "RateHoju": "0.0853",
+    "RateRyukyoku": "0.1301"
+  },
+  {
+    "Value": 898,
+    "RateAgari": "0.6759",
+    "RateEnemyTsumo": "0.1088",
+    "RateHoju": "0.0853",
+    "RateRyukyoku": "0.13"
+  },
+  {
+    "Value": 899,
+    "RateAgari": "0.6761",
+    "RateEnemyTsumo": "0.1087",
+    "RateHoju": "0.0852",
+    "RateRyukyoku": "0.13"
+  },
+  {
+    "Value": 900,
+    "RateAgari": "0.6764",
+    "RateEnemyTsumo": "0.1086",
+    "RateHoju": "0.0851",
+    "RateRyukyoku": "0.1299"
+  },
+  {
+    "Value": 901,
+    "RateAgari": "0.6766",
+    "RateEnemyTsumo": "0.1085",
+    "RateHoju": "0.0851",
+    "RateRyukyoku": "0.1298"
+  },
+  {
+    "Value": 902,
+    "RateAgari": "0.6769",
+    "RateEnemyTsumo": "0.1084",
+    "RateHoju": "0.085",
+    "RateRyukyoku": "0.1297"
+  },
+  {
+    "Value": 903,
+    "RateAgari": "0.6771",
+    "RateEnemyTsumo": "0.1083",
+    "RateHoju": "0.085",
+    "RateRyukyoku": "0.1296"
+  },
+  {
+    "Value": 904,
+    "RateAgari": "0.6774",
+    "RateEnemyTsumo": "0.1082",
+    "RateHoju": "0.0849",
+    "RateRyukyoku": "0.1295"
+  },
+  {
+    "Value": 905,
+    "RateAgari": "0.6776",
+    "RateEnemyTsumo": "0.1081",
+    "RateHoju": "0.0849",
+    "RateRyukyoku": "0.1294"
+  },
+  {
+    "Value": 906,
+    "RateAgari": "0.6778",
+    "RateEnemyTsumo": "0.1081",
+    "RateHoju": "0.0848",
+    "RateRyukyoku": "0.1293"
+  },
+  {
+    "Value": 907,
+    "RateAgari": "0.678",
+    "RateEnemyTsumo": "0.108",
+    "RateHoju": "0.0848",
+    "RateRyukyoku": "0.1292"
+  },
+  {
+    "Value": 908,
+    "RateAgari": "0.6784",
+    "RateEnemyTsumo": "0.1079",
+    "RateHoju": "0.0847",
+    "RateRyukyoku": "0.129"
+  },
+  {
+    "Value": 909,
+    "RateAgari": "0.6786",
+    "RateEnemyTsumo": "0.1078",
+    "RateHoju": "0.0847",
+    "RateRyukyoku": "0.1289"
+  },
+  {
+    "Value": 910,
+    "RateAgari": "0.6788",
+    "RateEnemyTsumo": "0.1077",
+    "RateHoju": "0.0847",
+    "RateRyukyoku": "0.1288"
+  },
+  {
+    "Value": 911,
+    "RateAgari": "0.6791",
+    "RateEnemyTsumo": "0.1076",
+    "RateHoju": "0.0846",
+    "RateRyukyoku": "0.1287"
+  },
+  {
+    "Value": 912,
+    "RateAgari": "0.6794",
+    "RateEnemyTsumo": "0.1075",
+    "RateHoju": "0.0845",
+    "RateRyukyoku": "0.1286"
+  },
+  {
+    "Value": 913,
+    "RateAgari": "0.6796",
+    "RateEnemyTsumo": "0.1074",
+    "RateHoju": "0.0845",
+    "RateRyukyoku": "0.1285"
+  },
+  {
+    "Value": 914,
+    "RateAgari": "0.6797",
+    "RateEnemyTsumo": "0.1074",
+    "RateHoju": "0.0844",
+    "RateRyukyoku": "0.1285"
+  },
+  {
+    "Value": 915,
+    "RateAgari": "0.68",
+    "RateEnemyTsumo": "0.1073",
+    "RateHoju": "0.0843",
+    "RateRyukyoku": "0.1284"
+  },
+  {
+    "Value": 916,
+    "RateAgari": "0.6802",
+    "RateEnemyTsumo": "0.1072",
+    "RateHoju": "0.0843",
+    "RateRyukyoku": "0.1283"
+  },
+  {
+    "Value": 917,
+    "RateAgari": "0.6805",
+    "RateEnemyTsumo": "0.1071",
+    "RateHoju": "0.0842",
+    "RateRyukyoku": "0.1282"
+  },
+  {
+    "Value": 918,
+    "RateAgari": "0.6807",
+    "RateEnemyTsumo": "0.107",
+    "RateHoju": "0.0842",
+    "RateRyukyoku": "0.1281"
+  },
+  {
+    "Value": 919,
+    "RateAgari": "0.681",
+    "RateEnemyTsumo": "0.1069",
+    "RateHoju": "0.0842",
+    "RateRyukyoku": "0.1279"
+  },
+  {
+    "Value": 920,
+    "RateAgari": "0.6813",
+    "RateEnemyTsumo": "0.1068",
+    "RateHoju": "0.0841",
+    "RateRyukyoku": "0.1278"
+  },
+  {
+    "Value": 921,
+    "RateAgari": "0.6815",
+    "RateEnemyTsumo": "0.1067",
+    "RateHoju": "0.0841",
+    "RateRyukyoku": "0.1277"
+  },
+  {
+    "Value": 922,
+    "RateAgari": "0.6816",
+    "RateEnemyTsumo": "0.1067",
+    "RateHoju": "0.084",
+    "RateRyukyoku": "0.1277"
+  },
+  {
+    "Value": 923,
+    "RateAgari": "0.6819",
+    "RateEnemyTsumo": "0.1066",
+    "RateHoju": "0.0839",
+    "RateRyukyoku": "0.1276"
+  },
+  {
+    "Value": 924,
+    "RateAgari": "0.6821",
+    "RateEnemyTsumo": "0.1065",
+    "RateHoju": "0.0839",
+    "RateRyukyoku": "0.1275"
+  },
+  {
+    "Value": 925,
+    "RateAgari": "0.6824",
+    "RateEnemyTsumo": "0.1064",
+    "RateHoju": "0.0838",
+    "RateRyukyoku": "0.1274"
+  },
+  {
+    "Value": 926,
+    "RateAgari": "0.6826",
+    "RateEnemyTsumo": "0.1063",
+    "RateHoju": "0.0838",
+    "RateRyukyoku": "0.1273"
+  },
+  {
+    "Value": 927,
+    "RateAgari": "0.6829",
+    "RateEnemyTsumo": "0.1062",
+    "RateHoju": "0.0837",
+    "RateRyukyoku": "0.1272"
+  },
+  {
+    "Value": 928,
+    "RateAgari": "0.6831",
+    "RateEnemyTsumo": "0.1061",
+    "RateHoju": "0.0837",
+    "RateRyukyoku": "0.1271"
+  },
+  {
+    "Value": 929,
+    "RateAgari": "0.6833",
+    "RateEnemyTsumo": "0.1061",
+    "RateHoju": "0.0836",
+    "RateRyukyoku": "0.127"
+  },
+  {
+    "Value": 930,
+    "RateAgari": "0.6835",
+    "RateEnemyTsumo": "0.106",
+    "RateHoju": "0.0836",
+    "RateRyukyoku": "0.1269"
+  },
+  {
+    "Value": 931,
+    "RateAgari": "0.6839",
+    "RateEnemyTsumo": "0.1059",
+    "RateHoju": "0.0835",
+    "RateRyukyoku": "0.1267"
+  },
+  {
+    "Value": 932,
+    "RateAgari": "0.6841",
+    "RateEnemyTsumo": "0.1058",
+    "RateHoju": "0.0835",
+    "RateRyukyoku": "0.1266"
+  },
+  {
+    "Value": 933,
+    "RateAgari": "0.6843",
+    "RateEnemyTsumo": "0.1057",
+    "RateHoju": "0.0835",
+    "RateRyukyoku": "0.1265"
+  },
+  {
+    "Value": 934,
+    "RateAgari": "0.6846",
+    "RateEnemyTsumo": "0.1056",
+    "RateHoju": "0.0834",
+    "RateRyukyoku": "0.1264"
+  },
+  {
+    "Value": 935,
+    "RateAgari": "0.6849",
+    "RateEnemyTsumo": "0.1055",
+    "RateHoju": "0.0833",
+    "RateRyukyoku": "0.1263"
+  },
+  {
+    "Value": 936,
+    "RateAgari": "0.6851",
+    "RateEnemyTsumo": "0.1054",
+    "RateHoju": "0.0833",
+    "RateRyukyoku": "0.1262"
+  },
+  {
+    "Value": 937,
+    "RateAgari": "0.6852",
+    "RateEnemyTsumo": "0.1054",
+    "RateHoju": "0.0832",
+    "RateRyukyoku": "0.1262"
+  },
+  {
+    "Value": 938,
+    "RateAgari": "0.6854",
+    "RateEnemyTsumo": "0.1053",
+    "RateHoju": "0.0832",
+    "RateRyukyoku": "0.1261"
+  },
+  {
+    "Value": 939,
+    "RateAgari": "0.6857",
+    "RateEnemyTsumo": "0.1052",
+    "RateHoju": "0.0831",
+    "RateRyukyoku": "0.126"
+  },
+  {
+    "Value": 940,
+    "RateAgari": "0.6859",
+    "RateEnemyTsumo": "0.1051",
+    "RateHoju": "0.0831",
+    "RateRyukyoku": "0.1259"
+  },
+  {
+    "Value": 941,
+    "RateAgari": "0.6862",
+    "RateEnemyTsumo": "0.105",
+    "RateHoju": "0.083",
+    "RateRyukyoku": "0.1258"
+  },
+  {
+    "Value": 942,
+    "RateAgari": "0.6864",
+    "RateEnemyTsumo": "0.1049",
+    "RateHoju": "0.083",
+    "RateRyukyoku": "0.1257"
+  },
+  {
+    "Value": 943,
+    "RateAgari": "0.6867",
+    "RateEnemyTsumo": "0.1048",
+    "RateHoju": "0.0829",
+    "RateRyukyoku": "0.1256"
+  },
+  {
+    "Value": 944,
+    "RateAgari": "0.6868",
+    "RateEnemyTsumo": "0.1048",
+    "RateHoju": "0.0829",
+    "RateRyukyoku": "0.1255"
+  },
+  {
+    "Value": 945,
+    "RateAgari": "0.6871",
+    "RateEnemyTsumo": "0.1047",
+    "RateHoju": "0.0828",
+    "RateRyukyoku": "0.1254"
+  },
+  {
+    "Value": 946,
+    "RateAgari": "0.6874",
+    "RateEnemyTsumo": "0.1046",
+    "RateHoju": "0.0827",
+    "RateRyukyoku": "0.1253"
+  },
+  {
+    "Value": 947,
+    "RateAgari": "0.6876",
+    "RateEnemyTsumo": "0.1045",
+    "RateHoju": "0.0827",
+    "RateRyukyoku": "0.1252"
+  },
+  {
+    "Value": 948,
+    "RateAgari": "0.6879",
+    "RateEnemyTsumo": "0.1044",
+    "RateHoju": "0.0826",
+    "RateRyukyoku": "0.1251"
+  },
+  {
+    "Value": 949,
+    "RateAgari": "0.6881",
+    "RateEnemyTsumo": "0.1043",
+    "RateHoju": "0.0826",
+    "RateRyukyoku": "0.125"
+  },
+  {
+    "Value": 950,
+    "RateAgari": "0.6884",
+    "RateEnemyTsumo": "0.1042",
+    "RateHoju": "0.0825",
+    "RateRyukyoku": "0.1249"
+  },
+  {
+    "Value": 951,
+    "RateAgari": "0.6885",
+    "RateEnemyTsumo": "0.1042",
+    "RateHoju": "0.0825",
+    "RateRyukyoku": "0.1248"
+  },
+  {
+    "Value": 952,
+    "RateAgari": "0.6888",
+    "RateEnemyTsumo": "0.1041",
+    "RateHoju": "0.0824",
+    "RateRyukyoku": "0.1247"
+  },
+  {
+    "Value": 953,
+    "RateAgari": "0.689",
+    "RateEnemyTsumo": "0.104",
+    "RateHoju": "0.0824",
+    "RateRyukyoku": "0.1246"
+  },
+  {
+    "Value": 954,
+    "RateAgari": "0.6892",
+    "RateEnemyTsumo": "0.1039",
+    "RateHoju": "0.0824",
+    "RateRyukyoku": "0.1245"
+  },
+  {
+    "Value": 955,
+    "RateAgari": "0.6895",
+    "RateEnemyTsumo": "0.1038",
+    "RateHoju": "0.0823",
+    "RateRyukyoku": "0.1244"
+  },
+  {
+    "Value": 956,
+    "RateAgari": "0.6897",
+    "RateEnemyTsumo": "0.1037",
+    "RateHoju": "0.0823",
+    "RateRyukyoku": "0.1243"
+  },
+  {
+    "Value": 957,
+    "RateAgari": "0.69",
+    "RateEnemyTsumo": "0.1036",
+    "RateHoju": "0.0822",
+    "RateRyukyoku": "0.1242"
+  },
+  {
+    "Value": 958,
+    "RateAgari": "0.6901",
+    "RateEnemyTsumo": "0.1036",
+    "RateHoju": "0.0822",
+    "RateRyukyoku": "0.1241"
+  },
+  {
+    "Value": 959,
+    "RateAgari": "0.6904",
+    "RateEnemyTsumo": "0.1035",
+    "RateHoju": "0.0821",
+    "RateRyukyoku": "0.124"
+  },
+  {
+    "Value": 960,
+    "RateAgari": "0.6907",
+    "RateEnemyTsumo": "0.1034",
+    "RateHoju": "0.082",
+    "RateRyukyoku": "0.1239"
+  },
+  {
+    "Value": 961,
+    "RateAgari": "0.6909",
+    "RateEnemyTsumo": "0.1033",
+    "RateHoju": "0.082",
+    "RateRyukyoku": "0.1238"
+  },
+  {
+    "Value": 962,
+    "RateAgari": "0.6912",
+    "RateEnemyTsumo": "0.1032",
+    "RateHoju": "0.0819",
+    "RateRyukyoku": "0.1237"
+  },
+  {
+    "Value": 963,
+    "RateAgari": "0.6914",
+    "RateEnemyTsumo": "0.1031",
+    "RateHoju": "0.0819",
+    "RateRyukyoku": "0.1236"
+  },
+  {
+    "Value": 964,
+    "RateAgari": "0.6917",
+    "RateEnemyTsumo": "0.103",
+    "RateHoju": "0.0818",
+    "RateRyukyoku": "0.1235"
+  },
+  {
+    "Value": 965,
+    "RateAgari": "0.6918",
+    "RateEnemyTsumo": "0.103",
+    "RateHoju": "0.0818",
+    "RateRyukyoku": "0.1234"
+  },
+  {
+    "Value": 966,
+    "RateAgari": "0.6921",
+    "RateEnemyTsumo": "0.1029",
+    "RateHoju": "0.0817",
+    "RateRyukyoku": "0.1233"
+  },
+  {
+    "Value": 967,
+    "RateAgari": "0.6923",
+    "RateEnemyTsumo": "0.1028",
+    "RateHoju": "0.0817",
+    "RateRyukyoku": "0.1232"
+  },
+  {
+    "Value": 968,
+    "RateAgari": "0.6926",
+    "RateEnemyTsumo": "0.1027",
+    "RateHoju": "0.0816",
+    "RateRyukyoku": "0.1231"
+  },
+  {
+    "Value": 969,
+    "RateAgari": "0.6928",
+    "RateEnemyTsumo": "0.1026",
+    "RateHoju": "0.0816",
+    "RateRyukyoku": "0.123"
+  },
+  {
+    "Value": 970,
+    "RateAgari": "0.6931",
+    "RateEnemyTsumo": "0.1025",
+    "RateHoju": "0.0815",
+    "RateRyukyoku": "0.1229"
+  },
+  {
+    "Value": 971,
+    "RateAgari": "0.6932",
+    "RateEnemyTsumo": "0.1025",
+    "RateHoju": "0.0814",
+    "RateRyukyoku": "0.1229"
+  },
+  {
+    "Value": 972,
+    "RateAgari": "0.6934",
+    "RateEnemyTsumo": "0.1024",
+    "RateHoju": "0.0814",
+    "RateRyukyoku": "0.1228"
+  },
+  {
+    "Value": 973,
+    "RateAgari": "0.6937",
+    "RateEnemyTsumo": "0.1023",
+    "RateHoju": "0.0813",
+    "RateRyukyoku": "0.1227"
+  },
+  {
+    "Value": 974,
+    "RateAgari": "0.694",
+    "RateEnemyTsumo": "0.1022",
+    "RateHoju": "0.0813",
+    "RateRyukyoku": "0.1225"
+  },
+  {
+    "Value": 975,
+    "RateAgari": "0.6942",
+    "RateEnemyTsumo": "0.1021",
+    "RateHoju": "0.0813",
+    "RateRyukyoku": "0.1224"
+  },
+  {
+    "Value": 976,
+    "RateAgari": "0.6945",
+    "RateEnemyTsumo": "0.102",
+    "RateHoju": "0.0812",
+    "RateRyukyoku": "0.1223"
+  },
+  {
+    "Value": 977,
+    "RateAgari": "0.6947",
+    "RateEnemyTsumo": "0.1019",
+    "RateHoju": "0.0812",
+    "RateRyukyoku": "0.1222"
+  },
+  {
+    "Value": 978,
+    "RateAgari": "0.6949",
+    "RateEnemyTsumo": "0.1019",
+    "RateHoju": "0.0811",
+    "RateRyukyoku": "0.1221"
+  },
+  {
+    "Value": 979,
+    "RateAgari": "0.6951",
+    "RateEnemyTsumo": "0.1018",
+    "RateHoju": "0.0811",
+    "RateRyukyoku": "0.122"
+  },
+  {
+    "Value": 980,
+    "RateAgari": "0.6954",
+    "RateEnemyTsumo": "0.1017",
+    "RateHoju": "0.081",
+    "RateRyukyoku": "0.1219"
+  },
+  {
+    "Value": 981,
+    "RateAgari": "0.6956",
+    "RateEnemyTsumo": "0.1016",
+    "RateHoju": "0.081",
+    "RateRyukyoku": "0.1218"
+  },
+  {
+    "Value": 982,
+    "RateAgari": "0.6959",
+    "RateEnemyTsumo": "0.1015",
+    "RateHoju": "0.0809",
+    "RateRyukyoku": "0.1217"
+  },
+  {
+    "Value": 983,
+    "RateAgari": "0.6961",
+    "RateEnemyTsumo": "0.1014",
+    "RateHoju": "0.0809",
+    "RateRyukyoku": "0.1216"
+  },
+  {
+    "Value": 984,
+    "RateAgari": "0.6964",
+    "RateEnemyTsumo": "0.1013",
+    "RateHoju": "0.0808",
+    "RateRyukyoku": "0.1215"
+  },
+  {
+    "Value": 985,
+    "RateAgari": "0.6965",
+    "RateEnemyTsumo": "0.1013",
+    "RateHoju": "0.0807",
+    "RateRyukyoku": "0.1215"
+  },
+  {
+    "Value": 986,
+    "RateAgari": "0.6967",
+    "RateEnemyTsumo": "0.1012",
+    "RateHoju": "0.0807",
+    "RateRyukyoku": "0.1214"
+  },
+  {
+    "Value": 987,
+    "RateAgari": "0.697",
+    "RateEnemyTsumo": "0.1011",
+    "RateHoju": "0.0806",
+    "RateRyukyoku": "0.1213"
+  },
+  {
+    "Value": 988,
+    "RateAgari": "0.6972",
+    "RateEnemyTsumo": "0.101",
+    "RateHoju": "0.0806",
+    "RateRyukyoku": "0.1212"
+  },
+  {
+    "Value": 989,
+    "RateAgari": "0.6974",
+    "RateEnemyTsumo": "0.1009",
+    "RateHoju": "0.0806",
+    "RateRyukyoku": "0.1211"
+  },
+  {
+    "Value": 990,
+    "RateAgari": "0.6977",
+    "RateEnemyTsumo": "0.1008",
+    "RateHoju": "0.0805",
+    "RateRyukyoku": "0.121"
+  },
+  {
+    "Value": 991,
+    "RateAgari": "0.6978",
+    "RateEnemyTsumo": "0.1008",
+    "RateHoju": "0.0805",
+    "RateRyukyoku": "0.1209"
+  },
+  {
+    "Value": 992,
+    "RateAgari": "0.6981",
+    "RateEnemyTsumo": "0.1007",
+    "RateHoju": "0.0804",
+    "RateRyukyoku": "0.1208"
+  },
+  {
+    "Value": 993,
+    "RateAgari": "0.6984",
+    "RateEnemyTsumo": "0.1006",
+    "RateHoju": "0.0803",
+    "RateRyukyoku": "0.1207"
+  },
+  {
+    "Value": 994,
+    "RateAgari": "0.6986",
+    "RateEnemyTsumo": "0.1005",
+    "RateHoju": "0.0803",
+    "RateRyukyoku": "0.1206"
+  },
+  {
+    "Value": 995,
+    "RateAgari": "0.6989",
+    "RateEnemyTsumo": "0.1004",
+    "RateHoju": "0.0802",
+    "RateRyukyoku": "0.1205"
+  },
+  {
+    "Value": 996,
+    "RateAgari": "0.6991",
+    "RateEnemyTsumo": "0.1003",
+    "RateHoju": "0.0802",
+    "RateRyukyoku": "0.1204"
+  },
+  {
+    "Value": 997,
+    "RateAgari": "0.6993",
+    "RateEnemyTsumo": "0.1003",
+    "RateHoju": "0.0801",
+    "RateRyukyoku": "0.1203"
+  },
+  {
+    "Value": 998,
+    "RateAgari": "0.6995",
+    "RateEnemyTsumo": "0.1002",
+    "RateHoju": "0.0801",
+    "RateRyukyoku": "0.1202"
+  },
+  {
+    "Value": 999,
+    "RateAgari": "0.6998",
+    "RateEnemyTsumo": "0.1001",
+    "RateHoju": "0.08",
+    "RateRyukyoku": "0.1201"
+  },
+  {
+    "Value": 1000,
+    "RateAgari": "0.7",
+    "RateEnemyTsumo": "0.1",
+    "RateHoju": "0.08",
+    "RateRyukyoku": "0.12"
+  }
+]

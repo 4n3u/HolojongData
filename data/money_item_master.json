@@ -132,6 +132,17 @@
     "ScheduleCode": "100110001"
   },
   {
+    "ItemCode": 210000003,
+    "ItemBehaviourType": 37,
+    "Rarity": 5,
+    "Name": "イベントキャラクター交換券Ⅱ",
+    "Description": "とても貴重な交換券。\nショップで対象のキャラクターと交換できる。",
+    "IsShowItemInventory": true,
+    "IsPaidItem": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_210000003",
+    "ScheduleCode": "110010001"
+  },
+  {
     "ItemCode": 300000001,
     "ItemBehaviourType": 37,
     "Rarity": 4,
@@ -162,6 +173,17 @@
     "IsShowItemInventory": false,
     "IsPaidItem": false,
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_300000003",
+    "ScheduleCode": ""
+  },
+  {
+    "ItemCode": 300010001,
+    "ItemBehaviourType": 51,
+    "Rarity": 5,
+    "Name": "がんばりコイン",
+    "Description": "コツコツ集めた、がんばりのしるし。\n何と交換しようか、ゆっくり選ぼう。",
+    "IsShowItemInventory": false,
+    "IsPaidItem": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_300010001",
     "ScheduleCode": ""
   }
 ]

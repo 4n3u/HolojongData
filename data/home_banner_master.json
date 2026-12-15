@@ -80,6 +80,26 @@
     ]
   },
   {
+    "Code": 210003,
+    "DisplayOrder": 6,
+    "ImageName": "UI_Textures_Images_GachaBanner_GAB_210003",
+    "ScheduleCode": "110010001",
+    "ScreenTransition1": 10,
+    "ScreenTransitionParams": [
+      210003
+    ]
+  },
+  {
+    "Code": 210004,
+    "DisplayOrder": 8,
+    "ImageName": "UI_Textures_Images_GachaBanner_GAB_210004",
+    "ScheduleCode": "110010001",
+    "ScreenTransition1": 10,
+    "ScreenTransitionParams": [
+      210004
+    ]
+  },
+  {
     "Code": 510001,
     "DisplayOrder": 10,
     "ImageName": "UI_Textures_Images_GachaBanner_GAB_510001",

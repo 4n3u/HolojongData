@@ -1,0 +1,32 @@
+[
+  {
+    "Stage": 0,
+    "HandCount": 0,
+    "StudyPointReward": 4,
+    "SortOrder": 1
+  },
+  {
+    "Stage": 1,
+    "HandCount": 3,
+    "StudyPointReward": 8,
+    "SortOrder": 2
+  },
+  {
+    "Stage": 2,
+    "HandCount": 5,
+    "StudyPointReward": 14,
+    "SortOrder": 3
+  },
+  {
+    "Stage": 3,
+    "HandCount": 7,
+    "StudyPointReward": 20,
+    "SortOrder": 4
+  },
+  {
+    "Stage": 4,
+    "HandCount": 9,
+    "StudyPointReward": 27,
+    "SortOrder": 5
+  }
+]

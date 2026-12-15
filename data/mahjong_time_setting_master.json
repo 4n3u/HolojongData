@@ -93,7 +93,7 @@
     "SetNo": 0,
     "PrefixName": "delay",
     "KeyName": "fulou_dapai",
-    "milsec": 150,
+    "milsec": 400,
     "JitterMin": 0,
     "JitterMax": 0,
     "AutoAdjust": 0
@@ -228,7 +228,7 @@
     "SetNo": 0,
     "PrefixName": "delay",
     "KeyName": "zimo_dapai",
-    "milsec": 100,
+    "milsec": 400,
     "JitterMin": 0,
     "JitterMax": 0,
     "AutoAdjust": 0
@@ -237,7 +237,7 @@
     "SetNo": 0,
     "PrefixName": "delay",
     "KeyName": "zimo_dapai*",
-    "milsec": 100,
+    "milsec": 400,
     "JitterMin": 0,
     "JitterMax": 0,
     "AutoAdjust": 0

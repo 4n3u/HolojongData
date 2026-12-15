@@ -404,6 +404,22 @@
     "Text": "通信中にエラーが発生しました。\n電波状況をご確認のうえ\n再度お試しください。"
   },
   {
+    "Key": "CASUAL_MATCH_LOBBY_MODE_TEXT",
+    "Text": "四人一局"
+  },
+  {
+    "Key": "CASUAL_MATCH_MATCHING_LIMITED_TEXT",
+    "Text": "マッチング中のため操作が制限されています。"
+  },
+  {
+    "Key": "CASUAL_MATCH_MATCHING_SUCCESS_TEXT_FORMAT",
+    "Text": "{0}{1}まもなく対局を開始します。"
+  },
+  {
+    "Key": "CASUAL_MATCH_ROOM_NAME",
+    "Text": "カジュアル"
+  },
+  {
     "Key": "CHAMPIONSHIP_APPLICATION_PERIOD",
     "Text": "参加期間"
   },
@@ -1036,12 +1052,80 @@
     "Text": "大会作成"
   },
   {
+    "Key": "CHAMPIONSHIP_LOBBY_DENY_INVITATION",
+    "Text": "大会招待を受け付けない"
+  },
+  {
     "Key": "CHAMPIONSHIP_LOBBY_EMPTY_MESSAGE",
     "Text": "該当する大会が見つかりません。"
   },
   {
     "Key": "CHAMPIONSHIP_LOBBY_FINISHED",
     "Text": "終了"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_CONFIRM_JOIN_MANAGER_MESSAGE",
+    "Text": "こちらの大会に管理者として参加しますか？"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_CONFIRM_JOIN_PARTICIPANTS_MESSAGE",
+    "Text": "こちらの大会に参加者として参加しますか？"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_DEADLINE",
+    "Text": "参加締切"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_DEADLINE_EXPIRED_ERROR_MESSAGE",
+    "Text": "参加締切を過ぎているため、\n大会に参加できません。\nロビー画面に戻ります。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_DECLINE_BUTTON",
+    "Text": "拒否"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_EMPTY_MESSAGE",
+    "Text": "該当する招待はありません。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_FILTER_ALL",
+    "Text": "すべて"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_FILTER_MANAGER",
+    "Text": "管理者招待"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_FILTER_PARTICIPANTS",
+    "Text": "参加者招待"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_JOIN_BUTTON",
+    "Text": "参加"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_LIMITED_MANAGER_ERROR_MESSAGE",
+    "Text": "この大会の管理者は上限に達しているため、\n参加ができません。\nロビー画面に戻ります。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_LIMITED_PARTICIPANTS_ERROR_MESSAGE",
+    "Text": "この大会の参加者は上限に達しているため、\n参加ができません。\nロビー画面に戻ります。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_MANAGER_MESSAGE",
+    "Text": "さんから管理者の招待がきています。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_PARTICIPANTS_MESSAGE",
+    "Text": "さんから参加者の招待がきています。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_REVOKED_ERROR_MESSAGE",
+    "Text": "招待が取り消されているため、\n大会に参加できません。\nロビー画面に戻ります。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_LOBBY_INVITATION_TAB",
+    "Text": "招待一覧"
   },
   {
     "Key": "CHAMPIONSHIP_LOBBY_MODE_FOUR_PLAYER",
@@ -1108,6 +1192,10 @@
     "Text": "そのサポーターは既にブラックリストに入っています。"
   },
   {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_ALREADY_INVITING_ERROR_MESSAGE",
+    "Text": "そのサポーターは既に招待中です。"
+  },
+  {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_ALREADY_MANAGER_ERROR_MESSAGE",
     "Text": "そのサポーターは既に管理者です。"
   },
@@ -1128,6 +1216,10 @@
     "Text": "{0}を{1}から除外しますか？"
   },
   {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_CONFIRM_REVOKE_INVITATION_MESSAGE",
+    "Text": "{0}への招待を取り消しますか？"
+  },
+  {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_EDIT_BLACK_LIST_TITLE",
     "Text": "ブラックリスト編集"
   },
@@ -1144,6 +1236,30 @@
     "Text": "こちらのフレンドは追加できません。"
   },
   {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_INVITATION_EXPIRE_NOTE",
+    "Text": "※大会招待は招待後、{0}日間有効です。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_INVITE_FRIEND_WINDOW_HEADING",
+    "Text": "フレンドを招待"
+  },
+  {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_INVITE_FROM_FRIEND",
+    "Text": "招待"
+  },
+  {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_INVITE_MESSAGE",
+    "Text": "大会に招待しました。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_INVITE_USER_FORMAT",
+    "Text": "{0}招待"
+  },
+  {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_INVITING_TAB",
+    "Text": "招待中"
+  },
+  {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_KICK_HEADING",
     "Text": "除外"
   },
@@ -1156,12 +1272,24 @@
     "Text": "管理者の人数が上限に達しています。"
   },
   {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_LIMITED_MANAGER_WITH_INVITING",
+    "Text": "管理者と招待中の合計人数が上限に達しています。"
+  },
+  {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_LIMITED_PARTICIPANTS",
     "Text": "参加者の人数が上限に達しています。"
   },
   {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_LIMITED_PARTICIPANTS_WITH_INVITING",
+    "Text": "参加者と招待中の合計人数が上限に達しています。"
+  },
+  {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_MANAGER_TAB",
     "Text": "管理者"
+  },
+  {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_NOT_INVITE_USER_ERROR_MESSAGE",
+    "Text": "そのサポーターは招待することができません。"
   },
   {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_PARTICIPANTS_TAB",
@@ -1170,6 +1298,10 @@
   {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_REMOVE_OWNER",
     "Text": "このサポーターは管理者から除外できません。"
+  },
+  {
+    "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_REVOKE_INVITATION_HEADING",
+    "Text": "取消"
   },
   {
     "Key": "CHAMPIONSHIP_MANAGE_PARTICIPANTS_TARGET_LIST_FORMAT",
@@ -1653,7 +1785,7 @@
   },
   {
     "Key": "CLOSENESS_LEVEL_UP_STORY_UNLOCK",
-    "Text": "ストーリーが{0}件解放されました。"
+    "Text": "ストーリーが解放されました。"
   },
   {
     "Key": "CLOSENESS_LEVEL_UP_TITLE",
@@ -1661,7 +1793,7 @@
   },
   {
     "Key": "CLOSENESS_LEVEL_UP_VOICE_UNLOCK",
-    "Text": "ボイスが{0}件解放されました。"
+    "Text": "ボイスが解放されました。"
   },
   {
     "Key": "COLLECTION_ACCESSORY_TITLE",
@@ -1824,6 +1956,10 @@
     "Text": "ゲーム内の日付が変わりました。\nホームに戻ります。"
   },
   {
+    "Key": "COMMON_DAY_CHANGE_BACK_TITLE",
+    "Text": "ゲーム内の日付が変わりました。\nタイトルに戻ります。"
+  },
+  {
     "Key": "COMMON_DELETE",
     "Text": "削除"
   },
@@ -1962,6 +2098,10 @@
   {
     "Key": "COMMON_INPUT_PAIPU_ID",
     "Text": "牌譜IDを入力"
+  },
+  {
+    "Key": "COMMON_INPUT_SUPPORTER_NAME",
+    "Text": "サポーター名を入力"
   },
   {
     "Key": "COMMON_INPUT_TEXT",
@@ -3157,11 +3297,11 @@
   },
   {
     "Key": "HELP_RULE_EXPLANATION_TAB_004_TEXT",
-    "Text": "<size=38><color=#6B4EFF>■シングルモードルール</color></size>\nシングルモードは、自分以外の対局者がCPUとなる1人用モードです。\n・すべてのアシスト機能が使用可能(オプションの設定に準拠)\n・四人麻雀・東風戦限定、サドンデスあり<size=32><color=#6e6e6e>(南場まで)</color></size>\n・持ち時間：無制限\n・その他のルールはランクマッチ＆四人麻雀と同一です。\n※シングルモードを中断した場合は、対局に復帰できません。\n※シングルモードでの対局は、牌譜や対局戦績に残りません。"
+    "Text": "<size=38><color=#6B4EFF>■カジュアルマッチルール</color></size>\nカジュアルマッチは、四人麻雀一局戦に限定した、\nランク無制限のマッチング対局モードです。\n・すべてのアシスト機能が使用可能(オプションの設定に準拠)\n・四人麻雀・一局戦限定、サドンデスなし\n※九種九牌や四風連打で流れても終了します。\n・持ち時間：毎ターン10秒+持ち時間30秒\n・その他のルールはランクマッチ＆四人麻雀と同一です。\n※カジュアルマッチでの対局は、牌譜や対局戦績に残りません。\n\n<size=38><color=#6B4EFF>■シングルモードルール</color></size>\nシングルモードは、自分以外の対局者がCPUとなる1人用モードです。\n・すべてのアシスト機能が使用可能(オプションの設定に準拠)\n・四人麻雀・東風戦限定、サドンデスあり<size=32><color=#6e6e6e>(南場まで)</color></size>\n・持ち時間：無制限\n・その他のルールはランクマッチ＆四人麻雀と同一です。\n※シングルモードを中断した場合は、対局に復帰できません。\n※シングルモードでの対局は、牌譜や対局戦績に残りません。"
   },
   {
     "Key": "HELP_RULE_EXPLANATION_TAB_004_TITLE",
-    "Text": "シングルモード"
+    "Text": "カジュアル・シングル"
   },
   {
     "Key": "HIGHLIGHT_DIALOG_3_PLAYER_MAHJONG",
@@ -3266,6 +3406,710 @@
   {
     "Key": "HONOR_DETAIL_TITLE",
     "Text": "称号詳細"
+  },
+  {
+    "Key": "IDLE_EVENT_ACTION_POINT_FULL_RECOVERY_FORMAT",
+    "Text": "全回復まで {0}"
+  },
+  {
+    "Key": "IDLE_EVENT_AP_NOT_ENOUGH_GUIDE_MESSAGE",
+    "Text": "かつどうPtが不足しています。"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_DORA_FORMAT",
+    "Text": "ドラ{0} 赤{1} 裏{2}"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_ENEMY_TSUMO",
+    "Text": "相手ツモ…"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_HOJU",
+    "Text": "放銃…"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_LIMIT_BREAK_RATE_FORMAT",
+    "Text": "(×{0:0.00})"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_LIMIT_BREAK_RATE_LABEL",
+    "Text": "役凸数倍率"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_MATCH_START",
+    "Text": "対局開始"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_RYUKYOKU",
+    "Text": "流局…"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_SCORE_FORMAT",
+    "Text": "{0}"
+  },
+  {
+    "Key": "IDLE_EVENT_AUTO_MAHJONG_THINKING",
+    "Text": "思考中"
+  },
+  {
+    "Key": "IDLE_EVENT_CHANNEL_NAME_CHANGE_TITLE",
+    "Text": "チャンネル名変更"
+  },
+  {
+    "Key": "IDLE_EVENT_CHANNEL_NAME_INPUT_MESSAGE",
+    "Text": "配信で使用するチャンネル名を入力してください"
+  },
+  {
+    "Key": "IDLE_EVENT_CHANNEL_NAME_INPUT_TITLE",
+    "Text": "チャンネル名"
+  },
+  {
+    "Key": "IDLE_EVENT_CHARACTER_SELECT_CAUTION",
+    "Text": "※一度始めると後から変更できません。"
+  },
+  {
+    "Key": "IDLE_EVENT_CHARACTER_SELECT_CONFIRM_BUTTON",
+    "Text": "この推しで始める！"
+  },
+  {
+    "Key": "IDLE_EVENT_CHARACTER_SELECT_CONFIRM_MESSAGE",
+    "Text": "この推しで始めますか？"
+  },
+  {
+    "Key": "IDLE_EVENT_CHARACTER_SELECT_DESCRIPTION",
+    "Text": "イベントで一緒に始めるキャラクターを選択してください。"
+  },
+  {
+    "Key": "IDLE_EVENT_CHARACTER_SELECT_TITLE",
+    "Text": "キャラクター選択"
+  },
+  {
+    "Key": "IDLE_EVENT_CLIP_REWARD_ELAPSED_LABEL",
+    "Text": "経過時間"
+  },
+  {
+    "Key": "IDLE_EVENT_CLIP_REWARD_OTHER_REWARD_LABEL",
+    "Text": "その他報酬"
+  },
+  {
+    "Key": "IDLE_EVENT_CLIP_REWARD_RANK_POINT_LABEL",
+    "Text": "ランクPt"
+  },
+  {
+    "Key": "IDLE_EVENT_CLIP_REWARD_UNTIL_CLAIM_FORMAT",
+    "Text": "{0}"
+  },
+  {
+    "Key": "IDLE_EVENT_DAILY_LIMIT_REACHED_GUIDE_MESSAGE",
+    "Text": "本日の挑戦回数の上限に達しています。"
+  },
+  {
+    "Key": "IDLE_EVENT_EVENT_ENDED_DIALOG_MESSAGE",
+    "Text": "このイベントは終了しました。"
+  },
+  {
+    "Key": "IDLE_EVENT_GAIN_COUNT_FORMAT",
+    "Text": "+{0:#,0}"
+  },
+  {
+    "Key": "IDLE_EVENT_INVENTORY_COUNT_FORMAT",
+    "Text": "{0:#,0}"
+  },
+  {
+    "Key": "IDLE_EVENT_ITEM_MAX_GUIDE_MESSAGE_FORMAT",
+    "Text": "{0}が\n所持数をオーバーします。\nオーバーした報酬は破棄されますが\nよろしいですか？"
+  },
+  {
+    "Key": "IDLE_EVENT_ITEM_NAME_SEPARATOR",
+    "Text": "・"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_ANSWER_CHECK",
+    "Text": "正解はこちら！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_QUESTION_COVER",
+    "Text": "？？？"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_QUESTION_START_FORMAT",
+    "Text": "レッスン{0}スタート！おぼえて！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_0",
+    "Text": "まずはレッスン1クリアを目指そう！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_1",
+    "Text": "まだまだこれから！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_2",
+    "Text": "いい調子！その調子で頑張ろう！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_3",
+    "Text": "あと少しで全レッスンクリア！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_4",
+    "Text": "完璧なパフォーマンス！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_RESULT_STAGE_CLEARED_FORMAT",
+    "Text": "レッスン{0}クリア！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_STAGE_FORMAT",
+    "Text": "レッスン{0}"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_WAITING_DESCRIPTION",
+    "Text": "私と一緒におどろう　おぼえてまねして！レッスンをクリアで{0}獲得！"
+  },
+  {
+    "Key": "IDLE_EVENT_LESSON_YOUR_ANSWER_LABEL",
+    "Text": "あなたの回答"
+  },
+  {
+    "Key": "IDLE_EVENT_MAX_COUNT_FORMAT",
+    "Text": "/{0:#,0}"
+  },
+  {
+    "Key": "IDLE_EVENT_MINIGAME_RESULT_RETRY_BUTTON_REMAINING_FORMAT",
+    "Text": "もう一回 ({0}/{1})"
+  },
+  {
+    "Key": "IDLE_EVENT_MINIGAME_RESULT_REWARD_LABEL",
+    "Text": "報酬"
+  },
+  {
+    "Key": "IDLE_EVENT_MINIGAME_RESULT_SKIP_COUNT_FORMAT",
+    "Text": "{0}回"
+  },
+  {
+    "Key": "IDLE_EVENT_MINIGAME_RESULT_SKIP_COUNT_LABEL",
+    "Text": "スキップ回数"
+  },
+  {
+    "Key": "IDLE_EVENT_MISSION_RECEIVE_CAUTION_TEXT",
+    "Text": "上限に達した一部のアイテムはプレゼントボックスに送られます。"
+  },
+  {
+    "Key": "IDLE_EVENT_MISSION_REMAINING_DAYS_FORMAT",
+    "Text": "あと{0}日"
+  },
+  {
+    "Key": "IDLE_EVENT_MISSION_REMAINING_HOURS_FORMAT",
+    "Text": "あと{0}時間"
+  },
+  {
+    "Key": "IDLE_EVENT_MISSION_REMAINING_MINUTES_FORMAT",
+    "Text": "あと{0}分"
+  },
+  {
+    "Key": "IDLE_EVENT_MISSION_WINDOW_TITLE",
+    "Text": "ミッション"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_BUTTON",
+    "Text": "かつどう"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_BUTTON_COUNT_FORMAT",
+    "Text": "{0}/{1}"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_BUTTON_QUIZ_COUNT_FORMAT",
+    "Text": "{0}件"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_LESSON_BUTTON",
+    "Text": "レッスン"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_QUIZ_BUTTON",
+    "Text": "クイズ番組"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_SCREEN_TITLE",
+    "Text": "かつどう"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_SHOP_BUTTON",
+    "Text": "ショップ"
+  },
+  {
+    "Key": "IDLE_EVENT_OUTING_STREAMING_BUTTON",
+    "Text": "配信"
+  },
+  {
+    "Key": "IDLE_EVENT_PARAMETER_TAB_POTENTIAL",
+    "Text": "ポテンシャル"
+  },
+  {
+    "Key": "IDLE_EVENT_PARAMETER_TAB_YAKU",
+    "Text": "所持役"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_ALL_MAX_GUIDE_MESSAGE",
+    "Text": "すべてのポテンシャルが上限に達しています。"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_BUTTON",
+    "Text": "ポテンシャル"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_COMPLETE",
+    "Text": "ポテンシャル\ncomplete"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_MAX_GUIDE_MESSAGE",
+    "Text": "該当のポテンシャルは最大値です。"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_POINT_NOT_ENOUGH_GUIDE_MESSAGE",
+    "Text": "{0}が不足しています。"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_REFRESH_BUTTON",
+    "Text": "更新"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_REFRESH_COST_LABEL",
+    "Text": "（消費"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_REFRESH_COST_VALUE",
+    "Text": "1）"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_EXPRESSION",
+    "Text": "表現性"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_EXPRESSION_DESCRIPTION",
+    "Text": "番組オファー出現率UP！"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_INSPIRATION",
+    "Text": "閃き"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_INSPIRATION_DESCRIPTION",
+    "Text": "対局でレア役出現UP！"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_LUCK",
+    "Text": "運"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_LUCK_DESCRIPTION",
+    "Text": "役習得で高レアUP！"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_POPULARITY",
+    "Text": "人気者"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_POPULARITY_DESCRIPTION",
+    "Text": "登録者獲得UP！"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_POWER",
+    "Text": "麻雀力"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_TYPE_POWER_DESCRIPTION",
+    "Text": "アガリ確率UP！"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_WINDOW_CURRENT_LABEL",
+    "Text": "現在のポテンシャル"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_WINDOW_GAIN_FORMAT",
+    "Text": " +{0}"
+  },
+  {
+    "Key": "IDLE_EVENT_POTENTIAL_WINDOW_TITLE",
+    "Text": "上げたいポテンシャルを選んでください。"
+  },
+  {
+    "Key": "IDLE_EVENT_PROMOTION_MATCH_BUTTON",
+    "Text": "昇格戦"
+  },
+  {
+    "Key": "IDLE_EVENT_PROMOTION_MATCH_FAILURE",
+    "Text": "ランクアップ失敗…"
+  },
+  {
+    "Key": "IDLE_EVENT_PROMOTION_MATCH_SCORE_FORMAT",
+    "Text": "{0}点"
+  },
+  {
+    "Key": "IDLE_EVENT_PROMOTION_MATCH_SUCCESS",
+    "Text": "ランクアップ！"
+  },
+  {
+    "Key": "IDLE_EVENT_PROMOTION_MATCH_TARGET_SCORE_FORMAT",
+    "Text": "目標点数 {0}点！"
+  },
+  {
+    "Key": "IDLE_EVENT_PROMOTION_MATCH_TOTAL_SCORE_FORMAT",
+    "Text": "{0}"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_CO_STAR_FORMAT",
+    "Text": "{0}"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_CO_STAR_LABEL",
+    "Text": "共演者"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_DIFFICULTY_EASY",
+    "Text": "小バズりコラボ"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_DIFFICULTY_HARD",
+    "Text": "神バズりコラボ"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_DIFFICULTY_NORMAL",
+    "Text": "万バズりコラボ"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_DISCARD_BUTTON",
+    "Text": "破棄する"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_DISCARD_CONFIRM_MESSAGE",
+    "Text": "このクイズ番組を破棄しますか？"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_EMPTY_MESSAGE",
+    "Text": "番組出演オファーはありません。"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_FIXED_REWARD_LABEL",
+    "Text": "固定報酬"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_HINT_LABEL",
+    "Text": "ヒント"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_HINT_PENALTY_LABEL",
+    "Text": "報酬半減"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_OFFER_TITLE_FORMAT",
+    "Text": "{0}×{1}"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_PLAY_TITLE",
+    "Text": "最終問題"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_RESULT_CORRECT",
+    "Text": "正解！"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_RESULT_FLAVOR_CORRECT",
+    "Text": "おめでとう！この調子でどんどん正解しよう！"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_RESULT_FLAVOR_INCORRECT",
+    "Text": "また頑張ろう！"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_RESULT_INCORRECT",
+    "Text": "不正解…"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_RESULT_NO_REWARD",
+    "Text": "報酬を獲得できませんでした"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_REVEAL_TAP_GUIDE",
+    "Text": "画面をタップして結果表示へ"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_START_BUTTON",
+    "Text": "出演する"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_TAP_TO_OFFER",
+    "Text": "タップしてオファーを見る"
+  },
+  {
+    "Key": "IDLE_EVENT_QUIZ_WAITING_DESCRIPTION",
+    "Text": "回答チャンスは一度きり！4択から正解を選ぼう！"
+  },
+  {
+    "Key": "IDLE_EVENT_RANK_TABLE_DIALOG_TITLE",
+    "Text": "ランク表"
+  },
+  {
+    "Key": "IDLE_EVENT_RANK_TABLE_EMPTY",
+    "Text": "—"
+  },
+  {
+    "Key": "IDLE_EVENT_RANK_TABLE_PROMOTION_MATCH_HEADER",
+    "Text": "昇格戦"
+  },
+  {
+    "Key": "IDLE_EVENT_RANK_TABLE_RANK_HEADER",
+    "Text": "ランク"
+  },
+  {
+    "Key": "IDLE_EVENT_RANK_TABLE_RANK_RANGE_FORMAT",
+    "Text": "{0}〜{1}"
+  },
+  {
+    "Key": "IDLE_EVENT_SCENARIO_WINDOW_EMPTY",
+    "Text": "閲覧できるシナリオはありません"
+  },
+  {
+    "Key": "IDLE_EVENT_SCENARIO_WINDOW_LABEL_FORMAT",
+    "Text": "イベントシナリオ 第{0}話"
+  },
+  {
+    "Key": "IDLE_EVENT_SCENARIO_WINDOW_TITLE",
+    "Text": "シナリオ"
+  },
+  {
+    "Key": "IDLE_EVENT_SCREEN_TITLE",
+    "Text": "イベント"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_BUTTON_NOT_ENOUGH_COIN",
+    "Text": "{0}不足"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_BUTTON_POTENTIAL_MAX",
+    "Text": "上限達成"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_BUTTON_SOLD_OUT",
+    "Text": "購入済み"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_CONFIRM_MESSAGE",
+    "Text": "商品を購入しますか？"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_CONFIRM_PURCHASE_BUTTON",
+    "Text": "購入する"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_CONFIRM_TITLE",
+    "Text": "購入確認"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_PRICE_FORMAT",
+    "Text": "{0:#,0}"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_REMAINING_COUNT_FORMAT",
+    "Text": "残り{0}回"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_RESET_REMAINING_HOURS_FORMAT",
+    "Text": "リセットまであと{0}時間"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_RESET_REMAINING_MINUTES_FORMAT",
+    "Text": "リセットまであと{0}分"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_REWARD_FORMAT",
+    "Text": "{0} +{1:#,0}"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_REWARD_MAX_GUIDE_MESSAGE",
+    "Text": "上限に達しているため、購入できません。"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_SOLD_OUT_GUIDE_MESSAGE",
+    "Text": "購入済みの商品のため、購入できません。"
+  },
+  {
+    "Key": "IDLE_EVENT_SHOP_WINDOW_TITLE",
+    "Text": "ショップ"
+  },
+  {
+    "Key": "IDLE_EVENT_SKILL_BUTTON",
+    "Text": "役習得"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_BUTTON",
+    "Text": "スキップ"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_CONFIRMATION_MESSAGE",
+    "Text": "スキップしますか？"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_CONFIRMATION_QUIZ_DESCRIPTION",
+    "Text": "スキップすると、正解扱いで報酬を受け取ります"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_CONFIRMATION_QUIZ_MESSAGE",
+    "Text": "スキップして報酬を受け取りますか？"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_CONFIRMATION_SKIP_BUTTON",
+    "Text": "スキップする"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_CONFIRMATION_TITLE",
+    "Text": "スキップ確認"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_RANK_LOCKED_GUIDE_MESSAGE_FORMAT",
+    "Text": "ランク{0}で機能が解放されます。"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_REMAINING_COUNT_FORMAT",
+    "Text": "本日の残り{0}回"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_UNLOCK_DIALOG_DESCRIPTION",
+    "Text": "配信／レッスン／クイズ番組がスキップできます"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_UNLOCK_DIALOG_MESSAGE",
+    "Text": "スキップ機能が解放されました。"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_UNLOCK_DIALOG_TITLE",
+    "Text": "お知らせ"
+  },
+  {
+    "Key": "IDLE_EVENT_SKIP_UNPLAYED_GUIDE_MESSAGE",
+    "Text": "1回プレイすると機能が解放されます。"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_HIDDEN_TIMER",
+    "Text": "???"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_RESULT_EXCELLENT",
+    "Text": "洗練された配信スタート！"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_RESULT_LATE",
+    "Text": "少し遅れてしまったようだ"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_RESULT_NORMAL",
+    "Text": "普通の配信スタート"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_RESULT_PERFECT",
+    "Text": "まさに神業！"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_RESULT_VERY_LATE",
+    "Text": "大遅刻だ！後で謝ろう"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_STOP_BUTTON",
+    "Text": "配信を開始する"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_TIMER_INITIAL",
+    "Text": "0:00"
+  },
+  {
+    "Key": "IDLE_EVENT_STREAMING_WAITING_DESCRIPTION",
+    "Text": "10秒ぴったりを狙おう！結果に応じて{0}が増加！"
+  },
+  {
+    "Key": "IDLE_EVENT_TAP_TO_CLOSE",
+    "Text": "タップして閉じる"
+  },
+  {
+    "Key": "IDLE_EVENT_WINDOW_CONFIRMATION_SKIP_LABEL",
+    "Text": "次回からこの確認をスキップする"
+  },
+  {
+    "Key": "IDLE_EVENT_WINDOW_CONFIRMATION_TITLE",
+    "Text": "確認"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_HAN_FORMAT",
+    "Text": "{0}翻"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_LOTTERY_CURRENT_RATE_LABEL",
+    "Text": "現在の出現確率"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_LOTTERY_DESCRIPTION",
+    "Text": "ランダムで役を習得します。"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_LOTTERY_EXECUTE_BUTTON_FORMAT",
+    "Text": "{0}回引く"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_LOTTERY_RATE_FORMAT",
+    "Text": "{0:0.##}%"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_RARITY_FILTER_ALL",
+    "Text": "ALL"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_RARITY_LR",
+    "Text": "LR"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_RARITY_LR_PLUS",
+    "Text": "LR+"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_RARITY_N",
+    "Text": "N"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_RARITY_R",
+    "Text": "R"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_RARITY_SR",
+    "Text": "SR"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_RARITY_UR",
+    "Text": "UR"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_YAKUMAN_1",
+    "Text": "役満"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_YAKUMAN_2",
+    "Text": "二倍役満"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_YAKUMAN_3",
+    "Text": "三倍役満"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_YAKUMAN_4",
+    "Text": "四倍役満"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_YAKUMAN_5",
+    "Text": "五倍役満"
+  },
+  {
+    "Key": "IDLE_EVENT_YAKU_YAKUMAN_6",
+    "Text": "六倍役満"
   },
   {
     "Key": "INPUT_NAME_EMPTY",
@@ -3708,6 +4552,10 @@
     "Text": "四人"
   },
   {
+    "Key": "MAHJONG_CONTENT_CASUAL",
+    "Text": "カジュアル"
+  },
+  {
     "Key": "MAHJONG_CONTENT_CHAMPIONSHIP",
     "Text": "大会"
   },
@@ -4046,6 +4894,10 @@
   {
     "Key": "MAHJONG_RULE_SETTING_CHAMPIONSHIP_PUBLIC_TYPE_2",
     "Text": "非公開"
+  },
+  {
+    "Key": "MAHJONG_RULE_SETTING_CHAMPIONSHIP_RANKING_TYPE_0",
+    "Text": "なし"
   },
   {
     "Key": "MAHJONG_RULE_SETTING_CHAMPIONSHIP_RANKING_TYPE_1",
@@ -4612,6 +5464,30 @@
     "Text": "ルームID："
   },
   {
+    "Key": "MATCHING_LOBBY_SEAT_ORDER_FIXED",
+    "Text": "指定"
+  },
+  {
+    "Key": "MATCHING_LOBBY_SEAT_ORDER_GUIDE_FORMAT",
+    "Text": "{0}家の席を選択（{1}/{2}）"
+  },
+  {
+    "Key": "MATCHING_LOBBY_SEAT_ORDER_LOCKED",
+    "Text": "決定済み"
+  },
+  {
+    "Key": "MATCHING_LOBBY_SEAT_ORDER_PICK_HINT_FORMAT",
+    "Text": "ここを{0}家に"
+  },
+  {
+    "Key": "MATCHING_LOBBY_SEAT_ORDER_RANDOM",
+    "Text": "ランダム"
+  },
+  {
+    "Key": "MATCHING_LOBBY_SEAT_ORDER_TITLE",
+    "Text": "座順"
+  },
+  {
     "Key": "MATCHING_LOBBY_TITLE",
     "Text": "待機画面"
   },
@@ -4722,6 +5598,10 @@
   {
     "Key": "MISSION_TITLE_NAME",
     "Text": "ミッション"
+  },
+  {
+    "Key": "MODE_SELECT_CASUAL_MATCH_BUTTON_TEXT",
+    "Text": "カジュアルマッチ"
   },
   {
     "Key": "MODE_SELECT_FRIEND_MATCH_CREATE_BUTTON_TEXT",
@@ -5272,8 +6152,24 @@
     "Text": "未設定"
   },
   {
+    "Key": "PAIPU_EXIT_DIALOG_MESSAGE",
+    "Text": "牌譜を終了しますか？"
+  },
+  {
     "Key": "PAIPU_FRIEND_MATCH_TAB_TITLE",
     "Text": "フレンドマッチ"
+  },
+  {
+    "Key": "PAIPU_ID_COPY_DIALOG_ANONYMOUS_LABEL",
+    "Text": "牌譜を匿名にする"
+  },
+  {
+    "Key": "PAIPU_ID_COPY_DIALOG_COPY_BUTTON",
+    "Text": "コピー"
+  },
+  {
+    "Key": "PAIPU_ID_COPY_DIALOG_TITLE",
+    "Text": "牌譜IDコピー"
   },
   {
     "Key": "PAIPU_INVALID_INPUT_ID",
@@ -5761,7 +6657,7 @@
   },
   {
     "Key": "PROFILE_MOST_USED_TALENT",
-    "Text": "対局使用数BEST3"
+    "Text": "対局サポート数BEST3"
   },
   {
     "Key": "PROFILE_MOST_USED_TALENT_COUNT",
@@ -6336,6 +7232,10 @@
     "Text": "ジュエルを購入"
   },
   {
+    "Key": "SHOP_PURCHASE_DIALOG_PAID_STONE_WARNING",
+    "Text": "※商品の性質上、購入後に即時消費及び反映されキャンセルはできません。"
+  },
+  {
     "Key": "SHOP_PURCHASE_DIALOG_REMAINING_COUNT",
     "Text": "{0}回限定"
   },
@@ -6785,7 +7685,7 @@
   },
   {
     "Key": "YAKU_GUIDE_RYUKYOKU_SIGAN_DESC",
-    "Text": "対局中、複数の対局者で合計4回のカンが行われた時に成立する。"
+    "Text": "対局中、複数の対局者で合計4回のカンが行われた時に成立する。一人が4回カンした場合は成立せず、対局を継続する。"
   },
   {
     "Key": "YAKU_GUIDE_RYUKYOKU_SIGAN_NAME",

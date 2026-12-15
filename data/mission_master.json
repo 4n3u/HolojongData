@@ -199,7 +199,7 @@
     "Code": 910010008,
     "GroupCode": 91001,
     "Title": "【翻訳不要】ときのそら",
-    "Description": "ときのそらを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "ときのそらを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -227,7 +227,7 @@
     "Code": 910010009,
     "GroupCode": 91001,
     "Title": "【翻訳不要】ときのそら",
-    "Description": "ときのそらを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "ときのそらを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -255,7 +255,7 @@
     "Code": 910010010,
     "GroupCode": 91001,
     "Title": "【翻訳不要】ときのそら",
-    "Description": "ときのそらを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "ときのそらを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -283,7 +283,7 @@
     "Code": 910010011,
     "GroupCode": 91001,
     "Title": "【翻訳不要】ときのそら",
-    "Description": "ときのそらを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "ときのそらを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -311,7 +311,7 @@
     "Code": 910010012,
     "GroupCode": 91001,
     "Title": "【翻訳不要】ときのそら",
-    "Description": "ときのそらを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "ときのそらを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -339,7 +339,7 @@
     "Code": 910010013,
     "GroupCode": 91001,
     "Title": "【翻訳不要】ときのそら",
-    "Description": "ときのそらを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "ときのそらを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -367,7 +367,7 @@
     "Code": 910010014,
     "GroupCode": 91001,
     "Title": "【翻訳不要】ときのそら",
-    "Description": "ときのそらを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "ときのそらを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -479,7 +479,7 @@
     "Code": 910010101,
     "GroupCode": 91001,
     "Title": "【翻訳不要】0期生　ときのそら",
-    "Description": "0期生　ときのそらを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "0期生　ときのそらを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -731,7 +731,7 @@
     "Code": 910020008,
     "GroupCode": 91002,
     "Title": "【翻訳不要】ロボ子さん",
-    "Description": "ロボ子さんを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "ロボ子さんを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -759,7 +759,7 @@
     "Code": 910020009,
     "GroupCode": 91002,
     "Title": "【翻訳不要】ロボ子さん",
-    "Description": "ロボ子さんを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "ロボ子さんを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -787,7 +787,7 @@
     "Code": 910020010,
     "GroupCode": 91002,
     "Title": "【翻訳不要】ロボ子さん",
-    "Description": "ロボ子さんを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "ロボ子さんを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -815,7 +815,7 @@
     "Code": 910020011,
     "GroupCode": 91002,
     "Title": "【翻訳不要】ロボ子さん",
-    "Description": "ロボ子さんを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "ロボ子さんを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -843,7 +843,7 @@
     "Code": 910020012,
     "GroupCode": 91002,
     "Title": "【翻訳不要】ロボ子さん",
-    "Description": "ロボ子さんを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "ロボ子さんを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -871,7 +871,7 @@
     "Code": 910020013,
     "GroupCode": 91002,
     "Title": "【翻訳不要】ロボ子さん",
-    "Description": "ロボ子さんを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "ロボ子さんを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -899,7 +899,7 @@
     "Code": 910020014,
     "GroupCode": 91002,
     "Title": "【翻訳不要】ロボ子さん",
-    "Description": "ロボ子さんを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "ロボ子さんを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1011,7 +1011,7 @@
     "Code": 910020101,
     "GroupCode": 91002,
     "Title": "【翻訳不要】0期生　ロボ子さん",
-    "Description": "0期生　ロボ子さんを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "0期生　ロボ子さんを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1067,7 +1067,7 @@
     "Code": 910020201,
     "GroupCode": 91002,
     "Title": "【翻訳不要】恥じらいクリスマス　ロボ子さん",
-    "Description": "恥じらいクリスマス　ロボ子さんを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "恥じらいクリスマス　ロボ子さんを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1319,7 +1319,7 @@
     "Code": 910030008,
     "GroupCode": 91003,
     "Title": "【翻訳不要】AZKi",
-    "Description": "AZKiを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "AZKiを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1347,7 +1347,7 @@
     "Code": 910030009,
     "GroupCode": 91003,
     "Title": "【翻訳不要】AZKi",
-    "Description": "AZKiを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "AZKiを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1375,7 +1375,7 @@
     "Code": 910030010,
     "GroupCode": 91003,
     "Title": "【翻訳不要】AZKi",
-    "Description": "AZKiを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "AZKiを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1403,7 +1403,7 @@
     "Code": 910030011,
     "GroupCode": 91003,
     "Title": "【翻訳不要】AZKi",
-    "Description": "AZKiを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "AZKiを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1431,7 +1431,7 @@
     "Code": 910030012,
     "GroupCode": 91003,
     "Title": "【翻訳不要】AZKi",
-    "Description": "AZKiを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "AZKiを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1459,7 +1459,7 @@
     "Code": 910030013,
     "GroupCode": 91003,
     "Title": "【翻訳不要】AZKi",
-    "Description": "AZKiを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "AZKiを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1487,7 +1487,7 @@
     "Code": 910030014,
     "GroupCode": 91003,
     "Title": "【翻訳不要】AZKi",
-    "Description": "AZKiを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "AZKiを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1599,7 +1599,7 @@
     "Code": 910030101,
     "GroupCode": 91003,
     "Title": "【翻訳不要】0期生　AZKi",
-    "Description": "0期生　AZKiを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "0期生　AZKiを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1851,7 +1851,7 @@
     "Code": 910040008,
     "GroupCode": 91004,
     "Title": "【翻訳不要】さくらみこ",
-    "Description": "さくらみこを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "さくらみこを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1879,7 +1879,7 @@
     "Code": 910040009,
     "GroupCode": 91004,
     "Title": "【翻訳不要】さくらみこ",
-    "Description": "さくらみこを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "さくらみこを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1907,7 +1907,7 @@
     "Code": 910040010,
     "GroupCode": 91004,
     "Title": "【翻訳不要】さくらみこ",
-    "Description": "さくらみこを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "さくらみこを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1935,7 +1935,7 @@
     "Code": 910040011,
     "GroupCode": 91004,
     "Title": "【翻訳不要】さくらみこ",
-    "Description": "さくらみこを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "さくらみこを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1963,7 +1963,7 @@
     "Code": 910040012,
     "GroupCode": 91004,
     "Title": "【翻訳不要】さくらみこ",
-    "Description": "さくらみこを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "さくらみこを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -1991,7 +1991,7 @@
     "Code": 910040013,
     "GroupCode": 91004,
     "Title": "【翻訳不要】さくらみこ",
-    "Description": "さくらみこを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "さくらみこを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2019,7 +2019,7 @@
     "Code": 910040014,
     "GroupCode": 91004,
     "Title": "【翻訳不要】さくらみこ",
-    "Description": "さくらみこを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "さくらみこを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2131,7 +2131,7 @@
     "Code": 910040101,
     "GroupCode": 91004,
     "Title": "【翻訳不要】0期生　さくらみこ",
-    "Description": "0期生　さくらみこを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "0期生　さくらみこを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2383,7 +2383,7 @@
     "Code": 910060008,
     "GroupCode": 91006,
     "Title": "【翻訳不要】アキ・ローゼンタール",
-    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2411,7 +2411,7 @@
     "Code": 910060009,
     "GroupCode": 91006,
     "Title": "【翻訳不要】アキ・ローゼンタール",
-    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2439,7 +2439,7 @@
     "Code": 910060010,
     "GroupCode": 91006,
     "Title": "【翻訳不要】アキ・ローゼンタール",
-    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2467,7 +2467,7 @@
     "Code": 910060011,
     "GroupCode": 91006,
     "Title": "【翻訳不要】アキ・ローゼンタール",
-    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2495,7 +2495,7 @@
     "Code": 910060012,
     "GroupCode": 91006,
     "Title": "【翻訳不要】アキ・ローゼンタール",
-    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2523,7 +2523,7 @@
     "Code": 910060013,
     "GroupCode": 91006,
     "Title": "【翻訳不要】アキ・ローゼンタール",
-    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2551,7 +2551,7 @@
     "Code": 910060014,
     "GroupCode": 91006,
     "Title": "【翻訳不要】アキ・ローゼンタール",
-    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "アキ・ローゼンタールを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2663,7 +2663,7 @@
     "Code": 910060101,
     "GroupCode": 91006,
     "Title": "【翻訳不要】1期生　アキ・ローゼンタール",
-    "Description": "1期生　アキ・ローゼンタールを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "1期生　アキ・ローゼンタールを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2915,7 +2915,7 @@
     "Code": 910070008,
     "GroupCode": 91007,
     "Title": "【翻訳不要】赤井はあと",
-    "Description": "赤井はあとを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "赤井はあとを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2943,7 +2943,7 @@
     "Code": 910070009,
     "GroupCode": 91007,
     "Title": "【翻訳不要】赤井はあと",
-    "Description": "赤井はあとを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "赤井はあとを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2971,7 +2971,7 @@
     "Code": 910070010,
     "GroupCode": 91007,
     "Title": "【翻訳不要】赤井はあと",
-    "Description": "赤井はあとを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "赤井はあとを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -2999,7 +2999,7 @@
     "Code": 910070011,
     "GroupCode": 91007,
     "Title": "【翻訳不要】赤井はあと",
-    "Description": "赤井はあとを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "赤井はあとを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3027,7 +3027,7 @@
     "Code": 910070012,
     "GroupCode": 91007,
     "Title": "【翻訳不要】赤井はあと",
-    "Description": "赤井はあとを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "赤井はあとを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3055,7 +3055,7 @@
     "Code": 910070013,
     "GroupCode": 91007,
     "Title": "【翻訳不要】赤井はあと",
-    "Description": "赤井はあとを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "赤井はあとを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3083,7 +3083,7 @@
     "Code": 910070014,
     "GroupCode": 91007,
     "Title": "【翻訳不要】赤井はあと",
-    "Description": "赤井はあとを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "赤井はあとを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3195,7 +3195,7 @@
     "Code": 910070101,
     "GroupCode": 91007,
     "Title": "【翻訳不要】1期生　赤井はあと",
-    "Description": "1期生　赤井はあとを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "1期生　赤井はあとを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3447,7 +3447,7 @@
     "Code": 910080008,
     "GroupCode": 91008,
     "Title": "【翻訳不要】白上フブキ",
-    "Description": "白上フブキを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "白上フブキを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3475,7 +3475,7 @@
     "Code": 910080009,
     "GroupCode": 91008,
     "Title": "【翻訳不要】白上フブキ",
-    "Description": "白上フブキを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "白上フブキを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3503,7 +3503,7 @@
     "Code": 910080010,
     "GroupCode": 91008,
     "Title": "【翻訳不要】白上フブキ",
-    "Description": "白上フブキを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "白上フブキを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3531,7 +3531,7 @@
     "Code": 910080011,
     "GroupCode": 91008,
     "Title": "【翻訳不要】白上フブキ",
-    "Description": "白上フブキを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "白上フブキを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3559,7 +3559,7 @@
     "Code": 910080012,
     "GroupCode": 91008,
     "Title": "【翻訳不要】白上フブキ",
-    "Description": "白上フブキを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "白上フブキを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3587,7 +3587,7 @@
     "Code": 910080013,
     "GroupCode": 91008,
     "Title": "【翻訳不要】白上フブキ",
-    "Description": "白上フブキを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "白上フブキを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3615,7 +3615,7 @@
     "Code": 910080014,
     "GroupCode": 91008,
     "Title": "【翻訳不要】白上フブキ",
-    "Description": "白上フブキを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "白上フブキを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3727,7 +3727,7 @@
     "Code": 910080101,
     "GroupCode": 91008,
     "Title": "【翻訳不要】1期生/ゲーマーズ　白上フブキ",
-    "Description": "1期生/ゲーマーズ　白上フブキを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "1期生/ゲーマーズ　白上フブキを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -3979,7 +3979,7 @@
     "Code": 910090008,
     "GroupCode": 91009,
     "Title": "【翻訳不要】夏色まつり",
-    "Description": "夏色まつりを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "夏色まつりを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4007,7 +4007,7 @@
     "Code": 910090009,
     "GroupCode": 91009,
     "Title": "【翻訳不要】夏色まつり",
-    "Description": "夏色まつりを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "夏色まつりを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4035,7 +4035,7 @@
     "Code": 910090010,
     "GroupCode": 91009,
     "Title": "【翻訳不要】夏色まつり",
-    "Description": "夏色まつりを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "夏色まつりを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4063,7 +4063,7 @@
     "Code": 910090011,
     "GroupCode": 91009,
     "Title": "【翻訳不要】夏色まつり",
-    "Description": "夏色まつりを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "夏色まつりを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4091,7 +4091,7 @@
     "Code": 910090012,
     "GroupCode": 91009,
     "Title": "【翻訳不要】夏色まつり",
-    "Description": "夏色まつりを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "夏色まつりを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4119,7 +4119,7 @@
     "Code": 910090013,
     "GroupCode": 91009,
     "Title": "【翻訳不要】夏色まつり",
-    "Description": "夏色まつりを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "夏色まつりを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4147,7 +4147,7 @@
     "Code": 910090014,
     "GroupCode": 91009,
     "Title": "【翻訳不要】夏色まつり",
-    "Description": "夏色まつりを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "夏色まつりを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4259,7 +4259,7 @@
     "Code": 910090101,
     "GroupCode": 91009,
     "Title": "【翻訳不要】1期生　夏色まつり",
-    "Description": "1期生　夏色まつりを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "1期生　夏色まつりを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4511,7 +4511,7 @@
     "Code": 910110008,
     "GroupCode": 91011,
     "Title": "【翻訳不要】百鬼あやめ",
-    "Description": "百鬼あやめを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "百鬼あやめを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4539,7 +4539,7 @@
     "Code": 910110009,
     "GroupCode": 91011,
     "Title": "【翻訳不要】百鬼あやめ",
-    "Description": "百鬼あやめを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "百鬼あやめを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4567,7 +4567,7 @@
     "Code": 910110010,
     "GroupCode": 91011,
     "Title": "【翻訳不要】百鬼あやめ",
-    "Description": "百鬼あやめを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "百鬼あやめを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4595,7 +4595,7 @@
     "Code": 910110011,
     "GroupCode": 91011,
     "Title": "【翻訳不要】百鬼あやめ",
-    "Description": "百鬼あやめを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "百鬼あやめを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4623,7 +4623,7 @@
     "Code": 910110012,
     "GroupCode": 91011,
     "Title": "【翻訳不要】百鬼あやめ",
-    "Description": "百鬼あやめを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "百鬼あやめを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4651,7 +4651,7 @@
     "Code": 910110013,
     "GroupCode": 91011,
     "Title": "【翻訳不要】百鬼あやめ",
-    "Description": "百鬼あやめを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "百鬼あやめを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4679,7 +4679,7 @@
     "Code": 910110014,
     "GroupCode": 91011,
     "Title": "【翻訳不要】百鬼あやめ",
-    "Description": "百鬼あやめを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "百鬼あやめを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -4791,7 +4791,7 @@
     "Code": 910110101,
     "GroupCode": 91011,
     "Title": "【翻訳不要】2期生　百鬼あやめ",
-    "Description": "2期生　百鬼あやめを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "2期生　百鬼あやめを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5043,7 +5043,7 @@
     "Code": 910120008,
     "GroupCode": 91012,
     "Title": "【翻訳不要】癒月ちょこ",
-    "Description": "癒月ちょこを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "癒月ちょこを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5071,7 +5071,7 @@
     "Code": 910120009,
     "GroupCode": 91012,
     "Title": "【翻訳不要】癒月ちょこ",
-    "Description": "癒月ちょこを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "癒月ちょこを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5099,7 +5099,7 @@
     "Code": 910120010,
     "GroupCode": 91012,
     "Title": "【翻訳不要】癒月ちょこ",
-    "Description": "癒月ちょこを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "癒月ちょこを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5127,7 +5127,7 @@
     "Code": 910120011,
     "GroupCode": 91012,
     "Title": "【翻訳不要】癒月ちょこ",
-    "Description": "癒月ちょこを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "癒月ちょこを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5155,7 +5155,7 @@
     "Code": 910120012,
     "GroupCode": 91012,
     "Title": "【翻訳不要】癒月ちょこ",
-    "Description": "癒月ちょこを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "癒月ちょこを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5183,7 +5183,7 @@
     "Code": 910120013,
     "GroupCode": 91012,
     "Title": "【翻訳不要】癒月ちょこ",
-    "Description": "癒月ちょこを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "癒月ちょこを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5211,7 +5211,7 @@
     "Code": 910120014,
     "GroupCode": 91012,
     "Title": "【翻訳不要】癒月ちょこ",
-    "Description": "癒月ちょこを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "癒月ちょこを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5323,7 +5323,7 @@
     "Code": 910120101,
     "GroupCode": 91012,
     "Title": "【翻訳不要】2期生　癒月ちょこ",
-    "Description": "2期生　癒月ちょこを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "2期生　癒月ちょこを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5575,7 +5575,7 @@
     "Code": 910130008,
     "GroupCode": 91013,
     "Title": "【翻訳不要】大空スバル",
-    "Description": "大空スバルを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "大空スバルを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5603,7 +5603,7 @@
     "Code": 910130009,
     "GroupCode": 91013,
     "Title": "【翻訳不要】大空スバル",
-    "Description": "大空スバルを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "大空スバルを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5631,7 +5631,7 @@
     "Code": 910130010,
     "GroupCode": 91013,
     "Title": "【翻訳不要】大空スバル",
-    "Description": "大空スバルを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "大空スバルを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5659,7 +5659,7 @@
     "Code": 910130011,
     "GroupCode": 91013,
     "Title": "【翻訳不要】大空スバル",
-    "Description": "大空スバルを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "大空スバルを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5687,7 +5687,7 @@
     "Code": 910130012,
     "GroupCode": 91013,
     "Title": "【翻訳不要】大空スバル",
-    "Description": "大空スバルを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "大空スバルを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5715,7 +5715,7 @@
     "Code": 910130013,
     "GroupCode": 91013,
     "Title": "【翻訳不要】大空スバル",
-    "Description": "大空スバルを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "大空スバルを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5743,7 +5743,7 @@
     "Code": 910130014,
     "GroupCode": 91013,
     "Title": "【翻訳不要】大空スバル",
-    "Description": "大空スバルを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "大空スバルを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -5855,7 +5855,7 @@
     "Code": 910130101,
     "GroupCode": 91013,
     "Title": "【翻訳不要】2期生　大空スバル",
-    "Description": "2期生　大空スバルを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "2期生　大空スバルを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6107,7 +6107,7 @@
     "Code": 910150008,
     "GroupCode": 91015,
     "Title": "【翻訳不要】兎田ぺこら",
-    "Description": "兎田ぺこらを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "兎田ぺこらを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6135,7 +6135,7 @@
     "Code": 910150009,
     "GroupCode": 91015,
     "Title": "【翻訳不要】兎田ぺこら",
-    "Description": "兎田ぺこらを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "兎田ぺこらを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6163,7 +6163,7 @@
     "Code": 910150010,
     "GroupCode": 91015,
     "Title": "【翻訳不要】兎田ぺこら",
-    "Description": "兎田ぺこらを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "兎田ぺこらを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6191,7 +6191,7 @@
     "Code": 910150011,
     "GroupCode": 91015,
     "Title": "【翻訳不要】兎田ぺこら",
-    "Description": "兎田ぺこらを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "兎田ぺこらを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6219,7 +6219,7 @@
     "Code": 910150012,
     "GroupCode": 91015,
     "Title": "【翻訳不要】兎田ぺこら",
-    "Description": "兎田ぺこらを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "兎田ぺこらを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6247,7 +6247,7 @@
     "Code": 910150013,
     "GroupCode": 91015,
     "Title": "【翻訳不要】兎田ぺこら",
-    "Description": "兎田ぺこらを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "兎田ぺこらを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6275,7 +6275,7 @@
     "Code": 910150014,
     "GroupCode": 91015,
     "Title": "【翻訳不要】兎田ぺこら",
-    "Description": "兎田ぺこらを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "兎田ぺこらを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6387,7 +6387,7 @@
     "Code": 910150101,
     "GroupCode": 91015,
     "Title": "【翻訳不要】3期生　兎田ぺこら",
-    "Description": "3期生　兎田ぺこらを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "3期生　兎田ぺこらを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6443,7 +6443,7 @@
     "Code": 910150201,
     "GroupCode": 91015,
     "Title": "【翻訳不要】スノーホワイトラビット　兎田ぺこら",
-    "Description": "スノーホワイトラビット　兎田ぺこらを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "スノーホワイトラビット　兎田ぺこらを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6695,7 +6695,7 @@
     "Code": 910160008,
     "GroupCode": 91016,
     "Title": "【翻訳不要】不知火フレア",
-    "Description": "不知火フレアを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "不知火フレアを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6723,7 +6723,7 @@
     "Code": 910160009,
     "GroupCode": 91016,
     "Title": "【翻訳不要】不知火フレア",
-    "Description": "不知火フレアを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "不知火フレアを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6751,7 +6751,7 @@
     "Code": 910160010,
     "GroupCode": 91016,
     "Title": "【翻訳不要】不知火フレア",
-    "Description": "不知火フレアを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "不知火フレアを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6779,7 +6779,7 @@
     "Code": 910160011,
     "GroupCode": 91016,
     "Title": "【翻訳不要】不知火フレア",
-    "Description": "不知火フレアを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "不知火フレアを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6807,7 +6807,7 @@
     "Code": 910160012,
     "GroupCode": 91016,
     "Title": "【翻訳不要】不知火フレア",
-    "Description": "不知火フレアを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "不知火フレアを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6835,7 +6835,7 @@
     "Code": 910160013,
     "GroupCode": 91016,
     "Title": "【翻訳不要】不知火フレア",
-    "Description": "不知火フレアを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "不知火フレアを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6863,7 +6863,7 @@
     "Code": 910160014,
     "GroupCode": 91016,
     "Title": "【翻訳不要】不知火フレア",
-    "Description": "不知火フレアを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "不知火フレアを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -6975,7 +6975,7 @@
     "Code": 910160101,
     "GroupCode": 91016,
     "Title": "【翻訳不要】3期生　不知火フレア",
-    "Description": "3期生　不知火フレアを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "3期生　不知火フレアを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7227,7 +7227,7 @@
     "Code": 910170008,
     "GroupCode": 91017,
     "Title": "【翻訳不要】白銀ノエル",
-    "Description": "白銀ノエルを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "白銀ノエルを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7255,7 +7255,7 @@
     "Code": 910170009,
     "GroupCode": 91017,
     "Title": "【翻訳不要】白銀ノエル",
-    "Description": "白銀ノエルを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "白銀ノエルを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7283,7 +7283,7 @@
     "Code": 910170010,
     "GroupCode": 91017,
     "Title": "【翻訳不要】白銀ノエル",
-    "Description": "白銀ノエルを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "白銀ノエルを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7311,7 +7311,7 @@
     "Code": 910170011,
     "GroupCode": 91017,
     "Title": "【翻訳不要】白銀ノエル",
-    "Description": "白銀ノエルを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "白銀ノエルを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7339,7 +7339,7 @@
     "Code": 910170012,
     "GroupCode": 91017,
     "Title": "【翻訳不要】白銀ノエル",
-    "Description": "白銀ノエルを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "白銀ノエルを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7367,7 +7367,7 @@
     "Code": 910170013,
     "GroupCode": 91017,
     "Title": "【翻訳不要】白銀ノエル",
-    "Description": "白銀ノエルを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "白銀ノエルを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7395,7 +7395,7 @@
     "Code": 910170014,
     "GroupCode": 91017,
     "Title": "【翻訳不要】白銀ノエル",
-    "Description": "白銀ノエルを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "白銀ノエルを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7507,7 +7507,7 @@
     "Code": 910170101,
     "GroupCode": 91017,
     "Title": "【翻訳不要】3期生　白銀ノエル",
-    "Description": "3期生　白銀ノエルを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "3期生　白銀ノエルを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7759,7 +7759,7 @@
     "Code": 910180008,
     "GroupCode": 91018,
     "Title": "【翻訳不要】宝鐘マリン",
-    "Description": "宝鐘マリンを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "宝鐘マリンを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7787,7 +7787,7 @@
     "Code": 910180009,
     "GroupCode": 91018,
     "Title": "【翻訳不要】宝鐘マリン",
-    "Description": "宝鐘マリンを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "宝鐘マリンを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7815,7 +7815,7 @@
     "Code": 910180010,
     "GroupCode": 91018,
     "Title": "【翻訳不要】宝鐘マリン",
-    "Description": "宝鐘マリンを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "宝鐘マリンを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7843,7 +7843,7 @@
     "Code": 910180011,
     "GroupCode": 91018,
     "Title": "【翻訳不要】宝鐘マリン",
-    "Description": "宝鐘マリンを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "宝鐘マリンを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7871,7 +7871,7 @@
     "Code": 910180012,
     "GroupCode": 91018,
     "Title": "【翻訳不要】宝鐘マリン",
-    "Description": "宝鐘マリンを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "宝鐘マリンを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7899,7 +7899,7 @@
     "Code": 910180013,
     "GroupCode": 91018,
     "Title": "【翻訳不要】宝鐘マリン",
-    "Description": "宝鐘マリンを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "宝鐘マリンを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -7927,7 +7927,7 @@
     "Code": 910180014,
     "GroupCode": 91018,
     "Title": "【翻訳不要】宝鐘マリン",
-    "Description": "宝鐘マリンを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "宝鐘マリンを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8039,7 +8039,7 @@
     "Code": 910180101,
     "GroupCode": 91018,
     "Title": "【翻訳不要】3期生　宝鐘マリン",
-    "Description": "3期生　宝鐘マリンを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "3期生　宝鐘マリンを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8291,7 +8291,7 @@
     "Code": 910200008,
     "GroupCode": 91020,
     "Title": "【翻訳不要】角巻わため",
-    "Description": "角巻わためを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "角巻わためを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8319,7 +8319,7 @@
     "Code": 910200009,
     "GroupCode": 91020,
     "Title": "【翻訳不要】角巻わため",
-    "Description": "角巻わためを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "角巻わためを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8347,7 +8347,7 @@
     "Code": 910200010,
     "GroupCode": 91020,
     "Title": "【翻訳不要】角巻わため",
-    "Description": "角巻わためを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "角巻わためを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8375,7 +8375,7 @@
     "Code": 910200011,
     "GroupCode": 91020,
     "Title": "【翻訳不要】角巻わため",
-    "Description": "角巻わためを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "角巻わためを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8403,7 +8403,7 @@
     "Code": 910200012,
     "GroupCode": 91020,
     "Title": "【翻訳不要】角巻わため",
-    "Description": "角巻わためを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "角巻わためを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8431,7 +8431,7 @@
     "Code": 910200013,
     "GroupCode": 91020,
     "Title": "【翻訳不要】角巻わため",
-    "Description": "角巻わためを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "角巻わためを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8459,7 +8459,7 @@
     "Code": 910200014,
     "GroupCode": 91020,
     "Title": "【翻訳不要】角巻わため",
-    "Description": "角巻わためを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "角巻わためを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8571,7 +8571,7 @@
     "Code": 910200101,
     "GroupCode": 91020,
     "Title": "【翻訳不要】4期生　角巻わため",
-    "Description": "4期生　角巻わためを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "4期生　角巻わためを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8823,7 +8823,7 @@
     "Code": 910210008,
     "GroupCode": 91021,
     "Title": "【翻訳不要】常闇トワ",
-    "Description": "常闇トワを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "常闇トワを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8851,7 +8851,7 @@
     "Code": 910210009,
     "GroupCode": 91021,
     "Title": "【翻訳不要】常闇トワ",
-    "Description": "常闇トワを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "常闇トワを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8879,7 +8879,7 @@
     "Code": 910210010,
     "GroupCode": 91021,
     "Title": "【翻訳不要】常闇トワ",
-    "Description": "常闇トワを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "常闇トワを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8907,7 +8907,7 @@
     "Code": 910210011,
     "GroupCode": 91021,
     "Title": "【翻訳不要】常闇トワ",
-    "Description": "常闇トワを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "常闇トワを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8935,7 +8935,7 @@
     "Code": 910210012,
     "GroupCode": 91021,
     "Title": "【翻訳不要】常闇トワ",
-    "Description": "常闇トワを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "常闇トワを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8963,7 +8963,7 @@
     "Code": 910210013,
     "GroupCode": 91021,
     "Title": "【翻訳不要】常闇トワ",
-    "Description": "常闇トワを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "常闇トワを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -8991,7 +8991,7 @@
     "Code": 910210014,
     "GroupCode": 91021,
     "Title": "【翻訳不要】常闇トワ",
-    "Description": "常闇トワを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "常闇トワを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9103,7 +9103,7 @@
     "Code": 910210101,
     "GroupCode": 91021,
     "Title": "【翻訳不要】4期生　常闇トワ",
-    "Description": "4期生　常闇トワを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "4期生　常闇トワを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9355,7 +9355,7 @@
     "Code": 910220008,
     "GroupCode": 91022,
     "Title": "【翻訳不要】姫森ルーナ",
-    "Description": "姫森ルーナを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "姫森ルーナを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9383,7 +9383,7 @@
     "Code": 910220009,
     "GroupCode": 91022,
     "Title": "【翻訳不要】姫森ルーナ",
-    "Description": "姫森ルーナを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "姫森ルーナを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9411,7 +9411,7 @@
     "Code": 910220010,
     "GroupCode": 91022,
     "Title": "【翻訳不要】姫森ルーナ",
-    "Description": "姫森ルーナを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "姫森ルーナを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9439,7 +9439,7 @@
     "Code": 910220011,
     "GroupCode": 91022,
     "Title": "【翻訳不要】姫森ルーナ",
-    "Description": "姫森ルーナを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "姫森ルーナを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9467,7 +9467,7 @@
     "Code": 910220012,
     "GroupCode": 91022,
     "Title": "【翻訳不要】姫森ルーナ",
-    "Description": "姫森ルーナを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "姫森ルーナを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9495,7 +9495,7 @@
     "Code": 910220013,
     "GroupCode": 91022,
     "Title": "【翻訳不要】姫森ルーナ",
-    "Description": "姫森ルーナを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "姫森ルーナを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9523,7 +9523,7 @@
     "Code": 910220014,
     "GroupCode": 91022,
     "Title": "【翻訳不要】姫森ルーナ",
-    "Description": "姫森ルーナを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "姫森ルーナを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9635,7 +9635,7 @@
     "Code": 910220101,
     "GroupCode": 91022,
     "Title": "【翻訳不要】4期生　姫森ルーナ",
-    "Description": "4期生　姫森ルーナを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "4期生　姫森ルーナを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9887,7 +9887,7 @@
     "Code": 910240008,
     "GroupCode": 91024,
     "Title": "【翻訳不要】雪花ラミィ",
-    "Description": "雪花ラミィを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "雪花ラミィを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9915,7 +9915,7 @@
     "Code": 910240009,
     "GroupCode": 91024,
     "Title": "【翻訳不要】雪花ラミィ",
-    "Description": "雪花ラミィを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "雪花ラミィを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9943,7 +9943,7 @@
     "Code": 910240010,
     "GroupCode": 91024,
     "Title": "【翻訳不要】雪花ラミィ",
-    "Description": "雪花ラミィを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "雪花ラミィを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9971,7 +9971,7 @@
     "Code": 910240011,
     "GroupCode": 91024,
     "Title": "【翻訳不要】雪花ラミィ",
-    "Description": "雪花ラミィを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "雪花ラミィを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -9999,7 +9999,7 @@
     "Code": 910240012,
     "GroupCode": 91024,
     "Title": "【翻訳不要】雪花ラミィ",
-    "Description": "雪花ラミィを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "雪花ラミィを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10027,7 +10027,7 @@
     "Code": 910240013,
     "GroupCode": 91024,
     "Title": "【翻訳不要】雪花ラミィ",
-    "Description": "雪花ラミィを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "雪花ラミィを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10055,7 +10055,7 @@
     "Code": 910240014,
     "GroupCode": 91024,
     "Title": "【翻訳不要】雪花ラミィ",
-    "Description": "雪花ラミィを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "雪花ラミィを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10167,7 +10167,7 @@
     "Code": 910240101,
     "GroupCode": 91024,
     "Title": "【翻訳不要】5期生　雪花ラミィ",
-    "Description": "5期生　雪花ラミィを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "5期生　雪花ラミィを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10419,7 +10419,7 @@
     "Code": 910250008,
     "GroupCode": 91025,
     "Title": "【翻訳不要】桃鈴ねね",
-    "Description": "桃鈴ねねを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "桃鈴ねねを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10447,7 +10447,7 @@
     "Code": 910250009,
     "GroupCode": 91025,
     "Title": "【翻訳不要】桃鈴ねね",
-    "Description": "桃鈴ねねを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "桃鈴ねねを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10475,7 +10475,7 @@
     "Code": 910250010,
     "GroupCode": 91025,
     "Title": "【翻訳不要】桃鈴ねね",
-    "Description": "桃鈴ねねを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "桃鈴ねねを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10503,7 +10503,7 @@
     "Code": 910250011,
     "GroupCode": 91025,
     "Title": "【翻訳不要】桃鈴ねね",
-    "Description": "桃鈴ねねを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "桃鈴ねねを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10531,7 +10531,7 @@
     "Code": 910250012,
     "GroupCode": 91025,
     "Title": "【翻訳不要】桃鈴ねね",
-    "Description": "桃鈴ねねを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "桃鈴ねねを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10559,7 +10559,7 @@
     "Code": 910250013,
     "GroupCode": 91025,
     "Title": "【翻訳不要】桃鈴ねね",
-    "Description": "桃鈴ねねを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "桃鈴ねねを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10587,7 +10587,7 @@
     "Code": 910250014,
     "GroupCode": 91025,
     "Title": "【翻訳不要】桃鈴ねね",
-    "Description": "桃鈴ねねを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "桃鈴ねねを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10699,7 +10699,7 @@
     "Code": 910250101,
     "GroupCode": 91025,
     "Title": "【翻訳不要】5期生　桃鈴ねね",
-    "Description": "5期生　桃鈴ねねを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "5期生　桃鈴ねねを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10951,7 +10951,7 @@
     "Code": 910260008,
     "GroupCode": 91026,
     "Title": "【翻訳不要】獅白ぼたん",
-    "Description": "獅白ぼたんを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "獅白ぼたんを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -10979,7 +10979,7 @@
     "Code": 910260009,
     "GroupCode": 91026,
     "Title": "【翻訳不要】獅白ぼたん",
-    "Description": "獅白ぼたんを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "獅白ぼたんを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11007,7 +11007,7 @@
     "Code": 910260010,
     "GroupCode": 91026,
     "Title": "【翻訳不要】獅白ぼたん",
-    "Description": "獅白ぼたんを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "獅白ぼたんを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11035,7 +11035,7 @@
     "Code": 910260011,
     "GroupCode": 91026,
     "Title": "【翻訳不要】獅白ぼたん",
-    "Description": "獅白ぼたんを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "獅白ぼたんを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11063,7 +11063,7 @@
     "Code": 910260012,
     "GroupCode": 91026,
     "Title": "【翻訳不要】獅白ぼたん",
-    "Description": "獅白ぼたんを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "獅白ぼたんを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11091,7 +11091,7 @@
     "Code": 910260013,
     "GroupCode": 91026,
     "Title": "【翻訳不要】獅白ぼたん",
-    "Description": "獅白ぼたんを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "獅白ぼたんを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11119,7 +11119,7 @@
     "Code": 910260014,
     "GroupCode": 91026,
     "Title": "【翻訳不要】獅白ぼたん",
-    "Description": "獅白ぼたんを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "獅白ぼたんを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11231,7 +11231,7 @@
     "Code": 910260101,
     "GroupCode": 91026,
     "Title": "【翻訳不要】5期生　獅白ぼたん",
-    "Description": "5期生　獅白ぼたんを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "5期生　獅白ぼたんを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11483,7 +11483,7 @@
     "Code": 910270008,
     "GroupCode": 91027,
     "Title": "【翻訳不要】尾丸ポルカ",
-    "Description": "尾丸ポルカを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "尾丸ポルカを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11511,7 +11511,7 @@
     "Code": 910270009,
     "GroupCode": 91027,
     "Title": "【翻訳不要】尾丸ポルカ",
-    "Description": "尾丸ポルカを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "尾丸ポルカを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11539,7 +11539,7 @@
     "Code": 910270010,
     "GroupCode": 91027,
     "Title": "【翻訳不要】尾丸ポルカ",
-    "Description": "尾丸ポルカを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "尾丸ポルカを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11567,7 +11567,7 @@
     "Code": 910270011,
     "GroupCode": 91027,
     "Title": "【翻訳不要】尾丸ポルカ",
-    "Description": "尾丸ポルカを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "尾丸ポルカを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11595,7 +11595,7 @@
     "Code": 910270012,
     "GroupCode": 91027,
     "Title": "【翻訳不要】尾丸ポルカ",
-    "Description": "尾丸ポルカを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "尾丸ポルカを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11623,7 +11623,7 @@
     "Code": 910270013,
     "GroupCode": 91027,
     "Title": "【翻訳不要】尾丸ポルカ",
-    "Description": "尾丸ポルカを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "尾丸ポルカを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11651,7 +11651,7 @@
     "Code": 910270014,
     "GroupCode": 91027,
     "Title": "【翻訳不要】尾丸ポルカ",
-    "Description": "尾丸ポルカを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "尾丸ポルカを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -11763,7 +11763,7 @@
     "Code": 910270101,
     "GroupCode": 91027,
     "Title": "【翻訳不要】5期生　尾丸ポルカ",
-    "Description": "5期生　尾丸ポルカを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "5期生　尾丸ポルカを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12015,7 +12015,7 @@
     "Code": 910280008,
     "GroupCode": 91028,
     "Title": "【翻訳不要】大神ミオ",
-    "Description": "大神ミオを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "大神ミオを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12043,7 +12043,7 @@
     "Code": 910280009,
     "GroupCode": 91028,
     "Title": "【翻訳不要】大神ミオ",
-    "Description": "大神ミオを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "大神ミオを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12071,7 +12071,7 @@
     "Code": 910280010,
     "GroupCode": 91028,
     "Title": "【翻訳不要】大神ミオ",
-    "Description": "大神ミオを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "大神ミオを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12099,7 +12099,7 @@
     "Code": 910280011,
     "GroupCode": 91028,
     "Title": "【翻訳不要】大神ミオ",
-    "Description": "大神ミオを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "大神ミオを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12127,7 +12127,7 @@
     "Code": 910280012,
     "GroupCode": 91028,
     "Title": "【翻訳不要】大神ミオ",
-    "Description": "大神ミオを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "大神ミオを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12155,7 +12155,7 @@
     "Code": 910280013,
     "GroupCode": 91028,
     "Title": "【翻訳不要】大神ミオ",
-    "Description": "大神ミオを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "大神ミオを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12183,7 +12183,7 @@
     "Code": 910280014,
     "GroupCode": 91028,
     "Title": "【翻訳不要】大神ミオ",
-    "Description": "大神ミオを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "大神ミオを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12295,7 +12295,7 @@
     "Code": 910280101,
     "GroupCode": 91028,
     "Title": "【翻訳不要】ゲーマーズ　大神ミオ",
-    "Description": "ゲーマーズ　大神ミオを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "ゲーマーズ　大神ミオを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12547,7 +12547,7 @@
     "Code": 910290008,
     "GroupCode": 91029,
     "Title": "【翻訳不要】猫又おかゆ",
-    "Description": "猫又おかゆを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "猫又おかゆを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12575,7 +12575,7 @@
     "Code": 910290009,
     "GroupCode": 91029,
     "Title": "【翻訳不要】猫又おかゆ",
-    "Description": "猫又おかゆを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "猫又おかゆを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12603,7 +12603,7 @@
     "Code": 910290010,
     "GroupCode": 91029,
     "Title": "【翻訳不要】猫又おかゆ",
-    "Description": "猫又おかゆを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "猫又おかゆを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12631,7 +12631,7 @@
     "Code": 910290011,
     "GroupCode": 91029,
     "Title": "【翻訳不要】猫又おかゆ",
-    "Description": "猫又おかゆを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "猫又おかゆを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12659,7 +12659,7 @@
     "Code": 910290012,
     "GroupCode": 91029,
     "Title": "【翻訳不要】猫又おかゆ",
-    "Description": "猫又おかゆを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "猫又おかゆを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12687,7 +12687,7 @@
     "Code": 910290013,
     "GroupCode": 91029,
     "Title": "【翻訳不要】猫又おかゆ",
-    "Description": "猫又おかゆを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "猫又おかゆを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12715,7 +12715,7 @@
     "Code": 910290014,
     "GroupCode": 91029,
     "Title": "【翻訳不要】猫又おかゆ",
-    "Description": "猫又おかゆを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "猫又おかゆを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12827,7 +12827,7 @@
     "Code": 910290101,
     "GroupCode": 91029,
     "Title": "【翻訳不要】ゲーマーズ　猫又おかゆ",
-    "Description": "ゲーマーズ　猫又おかゆを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "ゲーマーズ　猫又おかゆを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -12883,7 +12883,7 @@
     "Code": 910290201,
     "GroupCode": 91029,
     "Title": "【翻訳不要】デートじゃないよ？　猫又おかゆ",
-    "Description": "デートじゃないよ？　猫又おかゆを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "デートじゃないよ？　猫又おかゆを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13135,7 +13135,7 @@
     "Code": 910310008,
     "GroupCode": 91031,
     "Title": "【翻訳不要】ラプラス・ダークネス",
-    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13163,7 +13163,7 @@
     "Code": 910310009,
     "GroupCode": 91031,
     "Title": "【翻訳不要】ラプラス・ダークネス",
-    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13191,7 +13191,7 @@
     "Code": 910310010,
     "GroupCode": 91031,
     "Title": "【翻訳不要】ラプラス・ダークネス",
-    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13219,7 +13219,7 @@
     "Code": 910310011,
     "GroupCode": 91031,
     "Title": "【翻訳不要】ラプラス・ダークネス",
-    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13247,7 +13247,7 @@
     "Code": 910310012,
     "GroupCode": 91031,
     "Title": "【翻訳不要】ラプラス・ダークネス",
-    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13275,7 +13275,7 @@
     "Code": 910310013,
     "GroupCode": 91031,
     "Title": "【翻訳不要】ラプラス・ダークネス",
-    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13303,7 +13303,7 @@
     "Code": 910310014,
     "GroupCode": 91031,
     "Title": "【翻訳不要】ラプラス・ダークネス",
-    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "ラプラス・ダークネスを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13415,7 +13415,7 @@
     "Code": 910310101,
     "GroupCode": 91031,
     "Title": "【翻訳不要】秘密結社holoX　ラプラス・ダークネス",
-    "Description": "秘密結社holoX　ラプラス・ダークネスを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "秘密結社holoX　ラプラス・ダークネスを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13667,7 +13667,7 @@
     "Code": 910320008,
     "GroupCode": 91032,
     "Title": "【翻訳不要】鷹嶺ルイ",
-    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13695,7 +13695,7 @@
     "Code": 910320009,
     "GroupCode": 91032,
     "Title": "【翻訳不要】鷹嶺ルイ",
-    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13723,7 +13723,7 @@
     "Code": 910320010,
     "GroupCode": 91032,
     "Title": "【翻訳不要】鷹嶺ルイ",
-    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13751,7 +13751,7 @@
     "Code": 910320011,
     "GroupCode": 91032,
     "Title": "【翻訳不要】鷹嶺ルイ",
-    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13779,7 +13779,7 @@
     "Code": 910320012,
     "GroupCode": 91032,
     "Title": "【翻訳不要】鷹嶺ルイ",
-    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13807,7 +13807,7 @@
     "Code": 910320013,
     "GroupCode": 91032,
     "Title": "【翻訳不要】鷹嶺ルイ",
-    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13835,7 +13835,7 @@
     "Code": 910320014,
     "GroupCode": 91032,
     "Title": "【翻訳不要】鷹嶺ルイ",
-    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "鷹嶺ルイを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -13947,7 +13947,7 @@
     "Code": 910320101,
     "GroupCode": 91032,
     "Title": "【翻訳不要】秘密結社holoX　鷹嶺ルイ",
-    "Description": "秘密結社holoX　鷹嶺ルイを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "秘密結社holoX　鷹嶺ルイを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14199,7 +14199,7 @@
     "Code": 910330008,
     "GroupCode": 91033,
     "Title": "【翻訳不要】博衣こより",
-    "Description": "博衣こよりを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "博衣こよりを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14227,7 +14227,7 @@
     "Code": 910330009,
     "GroupCode": 91033,
     "Title": "【翻訳不要】博衣こより",
-    "Description": "博衣こよりを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "博衣こよりを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14255,7 +14255,7 @@
     "Code": 910330010,
     "GroupCode": 91033,
     "Title": "【翻訳不要】博衣こより",
-    "Description": "博衣こよりを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "博衣こよりを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14283,7 +14283,7 @@
     "Code": 910330011,
     "GroupCode": 91033,
     "Title": "【翻訳不要】博衣こより",
-    "Description": "博衣こよりを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "博衣こよりを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14311,7 +14311,7 @@
     "Code": 910330012,
     "GroupCode": 91033,
     "Title": "【翻訳不要】博衣こより",
-    "Description": "博衣こよりを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "博衣こよりを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14339,7 +14339,7 @@
     "Code": 910330013,
     "GroupCode": 91033,
     "Title": "【翻訳不要】博衣こより",
-    "Description": "博衣こよりを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "博衣こよりを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14367,7 +14367,7 @@
     "Code": 910330014,
     "GroupCode": 91033,
     "Title": "【翻訳不要】博衣こより",
-    "Description": "博衣こよりを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "博衣こよりを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14479,7 +14479,7 @@
     "Code": 910330101,
     "GroupCode": 91033,
     "Title": "【翻訳不要】秘密結社holoX　博衣こより",
-    "Description": "秘密結社holoX　博衣こよりを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "秘密結社holoX　博衣こよりを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14731,7 +14731,7 @@
     "Code": 910350008,
     "GroupCode": 91035,
     "Title": "【翻訳不要】風真いろは",
-    "Description": "風真いろはを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "風真いろはを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14759,7 +14759,7 @@
     "Code": 910350009,
     "GroupCode": 91035,
     "Title": "【翻訳不要】風真いろは",
-    "Description": "風真いろはを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "風真いろはを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14787,7 +14787,7 @@
     "Code": 910350010,
     "GroupCode": 91035,
     "Title": "【翻訳不要】風真いろは",
-    "Description": "風真いろはを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "風真いろはを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14815,7 +14815,7 @@
     "Code": 910350011,
     "GroupCode": 91035,
     "Title": "【翻訳不要】風真いろは",
-    "Description": "風真いろはを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "風真いろはを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14843,7 +14843,7 @@
     "Code": 910350012,
     "GroupCode": 91035,
     "Title": "【翻訳不要】風真いろは",
-    "Description": "風真いろはを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "風真いろはを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14871,7 +14871,7 @@
     "Code": 910350013,
     "GroupCode": 91035,
     "Title": "【翻訳不要】風真いろは",
-    "Description": "風真いろはを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "風真いろはを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -14899,7 +14899,7 @@
     "Code": 910350014,
     "GroupCode": 91035,
     "Title": "【翻訳不要】風真いろは",
-    "Description": "風真いろはを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "風真いろはを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15011,7 +15011,7 @@
     "Code": 910350101,
     "GroupCode": 91035,
     "Title": "【翻訳不要】秘密結社holoX　風真いろは",
-    "Description": "秘密結社holoX　風真いろはを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "秘密結社holoX　風真いろはを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15263,7 +15263,7 @@
     "Code": 910370008,
     "GroupCode": 91037,
     "Title": "【翻訳不要】音乃瀬奏",
-    "Description": "音乃瀬奏を使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "音乃瀬奏を使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15291,7 +15291,7 @@
     "Code": 910370009,
     "GroupCode": 91037,
     "Title": "【翻訳不要】音乃瀬奏",
-    "Description": "音乃瀬奏を使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "音乃瀬奏を使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15319,7 +15319,7 @@
     "Code": 910370010,
     "GroupCode": 91037,
     "Title": "【翻訳不要】音乃瀬奏",
-    "Description": "音乃瀬奏を使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "音乃瀬奏を使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15347,7 +15347,7 @@
     "Code": 910370011,
     "GroupCode": 91037,
     "Title": "【翻訳不要】音乃瀬奏",
-    "Description": "音乃瀬奏を使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "音乃瀬奏を使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15375,7 +15375,7 @@
     "Code": 910370012,
     "GroupCode": 91037,
     "Title": "【翻訳不要】音乃瀬奏",
-    "Description": "音乃瀬奏を使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "音乃瀬奏を使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15403,7 +15403,7 @@
     "Code": 910370013,
     "GroupCode": 91037,
     "Title": "【翻訳不要】音乃瀬奏",
-    "Description": "音乃瀬奏を使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "音乃瀬奏を使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15431,7 +15431,7 @@
     "Code": 910370014,
     "GroupCode": 91037,
     "Title": "【翻訳不要】音乃瀬奏",
-    "Description": "音乃瀬奏を使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "音乃瀬奏を使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15543,7 +15543,7 @@
     "Code": 910370101,
     "GroupCode": 91037,
     "Title": "【翻訳不要】ReGLOSS　音乃瀬奏",
-    "Description": "ReGLOSS　音乃瀬奏を使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "ReGLOSS　音乃瀬奏を使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15795,7 +15795,7 @@
     "Code": 910380008,
     "GroupCode": 91038,
     "Title": "【翻訳不要】一条莉々華",
-    "Description": "一条莉々華を使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "一条莉々華を使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15823,7 +15823,7 @@
     "Code": 910380009,
     "GroupCode": 91038,
     "Title": "【翻訳不要】一条莉々華",
-    "Description": "一条莉々華を使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "一条莉々華を使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15851,7 +15851,7 @@
     "Code": 910380010,
     "GroupCode": 91038,
     "Title": "【翻訳不要】一条莉々華",
-    "Description": "一条莉々華を使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "一条莉々華を使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15879,7 +15879,7 @@
     "Code": 910380011,
     "GroupCode": 91038,
     "Title": "【翻訳不要】一条莉々華",
-    "Description": "一条莉々華を使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "一条莉々華を使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15907,7 +15907,7 @@
     "Code": 910380012,
     "GroupCode": 91038,
     "Title": "【翻訳不要】一条莉々華",
-    "Description": "一条莉々華を使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "一条莉々華を使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15935,7 +15935,7 @@
     "Code": 910380013,
     "GroupCode": 91038,
     "Title": "【翻訳不要】一条莉々華",
-    "Description": "一条莉々華を使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "一条莉々華を使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -15963,7 +15963,7 @@
     "Code": 910380014,
     "GroupCode": 91038,
     "Title": "【翻訳不要】一条莉々華",
-    "Description": "一条莉々華を使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "一条莉々華を使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16075,7 +16075,7 @@
     "Code": 910380101,
     "GroupCode": 91038,
     "Title": "【翻訳不要】ReGLOSS　一条莉々華",
-    "Description": "ReGLOSS　一条莉々華を使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "ReGLOSS　一条莉々華を使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16327,7 +16327,7 @@
     "Code": 910390008,
     "GroupCode": 91039,
     "Title": "【翻訳不要】儒烏風亭らでん",
-    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16355,7 +16355,7 @@
     "Code": 910390009,
     "GroupCode": 91039,
     "Title": "【翻訳不要】儒烏風亭らでん",
-    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16383,7 +16383,7 @@
     "Code": 910390010,
     "GroupCode": 91039,
     "Title": "【翻訳不要】儒烏風亭らでん",
-    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16411,7 +16411,7 @@
     "Code": 910390011,
     "GroupCode": 91039,
     "Title": "【翻訳不要】儒烏風亭らでん",
-    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16439,7 +16439,7 @@
     "Code": 910390012,
     "GroupCode": 91039,
     "Title": "【翻訳不要】儒烏風亭らでん",
-    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16467,7 +16467,7 @@
     "Code": 910390013,
     "GroupCode": 91039,
     "Title": "【翻訳不要】儒烏風亭らでん",
-    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16495,7 +16495,7 @@
     "Code": 910390014,
     "GroupCode": 91039,
     "Title": "【翻訳不要】儒烏風亭らでん",
-    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "儒烏風亭らでんを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16607,7 +16607,7 @@
     "Code": 910390101,
     "GroupCode": 91039,
     "Title": "【翻訳不要】ReGLOSS　儒烏風亭らでん",
-    "Description": "ReGLOSS　儒烏風亭らでんを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "ReGLOSS　儒烏風亭らでんを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16859,7 +16859,7 @@
     "Code": 910400008,
     "GroupCode": 91040,
     "Title": "【翻訳不要】轟はじめ",
-    "Description": "轟はじめを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "轟はじめを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16887,7 +16887,7 @@
     "Code": 910400009,
     "GroupCode": 91040,
     "Title": "【翻訳不要】轟はじめ",
-    "Description": "轟はじめを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "轟はじめを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16915,7 +16915,7 @@
     "Code": 910400010,
     "GroupCode": 91040,
     "Title": "【翻訳不要】轟はじめ",
-    "Description": "轟はじめを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "轟はじめを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16943,7 +16943,7 @@
     "Code": 910400011,
     "GroupCode": 91040,
     "Title": "【翻訳不要】轟はじめ",
-    "Description": "轟はじめを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "轟はじめを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16971,7 +16971,7 @@
     "Code": 910400012,
     "GroupCode": 91040,
     "Title": "【翻訳不要】轟はじめ",
-    "Description": "轟はじめを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "轟はじめを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -16999,7 +16999,7 @@
     "Code": 910400013,
     "GroupCode": 91040,
     "Title": "【翻訳不要】轟はじめ",
-    "Description": "轟はじめを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "轟はじめを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17027,7 +17027,7 @@
     "Code": 910400014,
     "GroupCode": 91040,
     "Title": "【翻訳不要】轟はじめ",
-    "Description": "轟はじめを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "轟はじめを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17139,7 +17139,7 @@
     "Code": 910400101,
     "GroupCode": 91040,
     "Title": "【翻訳不要】ReGLOSS　轟はじめ",
-    "Description": "ReGLOSS　轟はじめを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "ReGLOSS　轟はじめを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17391,7 +17391,7 @@
     "Code": 910410008,
     "GroupCode": 91041,
     "Title": "【翻訳不要】響咲リオナ",
-    "Description": "響咲リオナを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "響咲リオナを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17419,7 +17419,7 @@
     "Code": 910410009,
     "GroupCode": 91041,
     "Title": "【翻訳不要】響咲リオナ",
-    "Description": "響咲リオナを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "響咲リオナを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17447,7 +17447,7 @@
     "Code": 910410010,
     "GroupCode": 91041,
     "Title": "【翻訳不要】響咲リオナ",
-    "Description": "響咲リオナを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "響咲リオナを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17475,7 +17475,7 @@
     "Code": 910410011,
     "GroupCode": 91041,
     "Title": "【翻訳不要】響咲リオナ",
-    "Description": "響咲リオナを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "響咲リオナを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17503,7 +17503,7 @@
     "Code": 910410012,
     "GroupCode": 91041,
     "Title": "【翻訳不要】響咲リオナ",
-    "Description": "響咲リオナを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "響咲リオナを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17531,7 +17531,7 @@
     "Code": 910410013,
     "GroupCode": 91041,
     "Title": "【翻訳不要】響咲リオナ",
-    "Description": "響咲リオナを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "響咲リオナを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17559,7 +17559,7 @@
     "Code": 910410014,
     "GroupCode": 91041,
     "Title": "【翻訳不要】響咲リオナ",
-    "Description": "響咲リオナを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "響咲リオナを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17671,7 +17671,7 @@
     "Code": 910410101,
     "GroupCode": 91041,
     "Title": "【翻訳不要】FLOW GLOW　響咲リオナ",
-    "Description": "FLOW GLOW　響咲リオナを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "FLOW GLOW　響咲リオナを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17923,7 +17923,7 @@
     "Code": 910420008,
     "GroupCode": 91042,
     "Title": "【翻訳不要】虎金妃笑虎",
-    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17951,7 +17951,7 @@
     "Code": 910420009,
     "GroupCode": 91042,
     "Title": "【翻訳不要】虎金妃笑虎",
-    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -17979,7 +17979,7 @@
     "Code": 910420010,
     "GroupCode": 91042,
     "Title": "【翻訳不要】虎金妃笑虎",
-    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18007,7 +18007,7 @@
     "Code": 910420011,
     "GroupCode": 91042,
     "Title": "【翻訳不要】虎金妃笑虎",
-    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18035,7 +18035,7 @@
     "Code": 910420012,
     "GroupCode": 91042,
     "Title": "【翻訳不要】虎金妃笑虎",
-    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18063,7 +18063,7 @@
     "Code": 910420013,
     "GroupCode": 91042,
     "Title": "【翻訳不要】虎金妃笑虎",
-    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18091,7 +18091,7 @@
     "Code": 910420014,
     "GroupCode": 91042,
     "Title": "【翻訳不要】虎金妃笑虎",
-    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "虎金妃笑虎を使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18203,7 +18203,7 @@
     "Code": 910420101,
     "GroupCode": 91042,
     "Title": "【翻訳不要】FLOW GLOW　虎金妃笑虎",
-    "Description": "FLOW GLOW　虎金妃笑虎を使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "FLOW GLOW　虎金妃笑虎を使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18455,7 +18455,7 @@
     "Code": 910430008,
     "GroupCode": 91043,
     "Title": "【翻訳不要】水宮枢",
-    "Description": "水宮枢を使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "水宮枢を使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18483,7 +18483,7 @@
     "Code": 910430009,
     "GroupCode": 91043,
     "Title": "【翻訳不要】水宮枢",
-    "Description": "水宮枢を使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "水宮枢を使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18511,7 +18511,7 @@
     "Code": 910430010,
     "GroupCode": 91043,
     "Title": "【翻訳不要】水宮枢",
-    "Description": "水宮枢を使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "水宮枢を使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18539,7 +18539,7 @@
     "Code": 910430011,
     "GroupCode": 91043,
     "Title": "【翻訳不要】水宮枢",
-    "Description": "水宮枢を使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "水宮枢を使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18567,7 +18567,7 @@
     "Code": 910430012,
     "GroupCode": 91043,
     "Title": "【翻訳不要】水宮枢",
-    "Description": "水宮枢を使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "水宮枢を使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18595,7 +18595,7 @@
     "Code": 910430013,
     "GroupCode": 91043,
     "Title": "【翻訳不要】水宮枢",
-    "Description": "水宮枢を使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "水宮枢を使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18623,7 +18623,7 @@
     "Code": 910430014,
     "GroupCode": 91043,
     "Title": "【翻訳不要】水宮枢",
-    "Description": "水宮枢を使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "水宮枢を使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18735,7 +18735,7 @@
     "Code": 910430101,
     "GroupCode": 91043,
     "Title": "【翻訳不要】FLOW GLOW　水宮枢",
-    "Description": "FLOW GLOW　水宮枢を使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "FLOW GLOW　水宮枢を使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -18987,7 +18987,7 @@
     "Code": 910440008,
     "GroupCode": 91044,
     "Title": "【翻訳不要】輪堂千速",
-    "Description": "輪堂千速を使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "輪堂千速を使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19015,7 +19015,7 @@
     "Code": 910440009,
     "GroupCode": 91044,
     "Title": "【翻訳不要】輪堂千速",
-    "Description": "輪堂千速を使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "輪堂千速を使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19043,7 +19043,7 @@
     "Code": 910440010,
     "GroupCode": 91044,
     "Title": "【翻訳不要】輪堂千速",
-    "Description": "輪堂千速を使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "輪堂千速を使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19071,7 +19071,7 @@
     "Code": 910440011,
     "GroupCode": 91044,
     "Title": "【翻訳不要】輪堂千速",
-    "Description": "輪堂千速を使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "輪堂千速を使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19099,7 +19099,7 @@
     "Code": 910440012,
     "GroupCode": 91044,
     "Title": "【翻訳不要】輪堂千速",
-    "Description": "輪堂千速を使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "輪堂千速を使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19127,7 +19127,7 @@
     "Code": 910440013,
     "GroupCode": 91044,
     "Title": "【翻訳不要】輪堂千速",
-    "Description": "輪堂千速を使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "輪堂千速を使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19155,7 +19155,7 @@
     "Code": 910440014,
     "GroupCode": 91044,
     "Title": "【翻訳不要】輪堂千速",
-    "Description": "輪堂千速を使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "輪堂千速を使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19267,7 +19267,7 @@
     "Code": 910440101,
     "GroupCode": 91044,
     "Title": "【翻訳不要】FLOW GLOW　輪堂千速",
-    "Description": "FLOW GLOW　輪堂千速を使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "FLOW GLOW　輪堂千速を使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19519,7 +19519,7 @@
     "Code": 910450008,
     "GroupCode": 91045,
     "Title": "【翻訳不要】綺々羅々ヴィヴィ",
-    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで5回対局する。",
+    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルで5回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19547,7 +19547,7 @@
     "Code": 910450009,
     "GroupCode": 91045,
     "Title": "【翻訳不要】綺々羅々ヴィヴィ",
-    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで20回対局する。",
+    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルで20回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19575,7 +19575,7 @@
     "Code": 910450010,
     "GroupCode": 91045,
     "Title": "【翻訳不要】綺々羅々ヴィヴィ",
-    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで50回対局する。",
+    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルで50回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19603,7 +19603,7 @@
     "Code": 910450011,
     "GroupCode": 91045,
     "Title": "【翻訳不要】綺々羅々ヴィヴィ",
-    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで100回対局する。",
+    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルで100回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19631,7 +19631,7 @@
     "Code": 910450012,
     "GroupCode": 91045,
     "Title": "【翻訳不要】綺々羅々ヴィヴィ",
-    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで300回対局する。",
+    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルで300回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19659,7 +19659,7 @@
     "Code": 910450013,
     "GroupCode": 91045,
     "Title": "【翻訳不要】綺々羅々ヴィヴィ",
-    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで500回対局する。",
+    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルで500回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19687,7 +19687,7 @@
     "Code": 910450014,
     "GroupCode": 91045,
     "Title": "【翻訳不要】綺々羅々ヴィヴィ",
-    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで1000回対局する。",
+    "Description": "綺々羅々ヴィヴィを使用して\nランクマッチかシングルで1000回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19799,7 +19799,7 @@
     "Code": 910450101,
     "GroupCode": 91045,
     "Title": "【翻訳不要】FLOW GLOW　綺々羅々ヴィヴィ",
-    "Description": "FLOW GLOW　綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "FLOW GLOW　綺々羅々ヴィヴィを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19855,7 +19855,7 @@
     "Code": 910450201,
     "GroupCode": 91045,
     "Title": "【翻訳不要】白雪ウィズミー！　綺々羅々ヴィヴィ",
-    "Description": "白雪ウィズミー！　綺々羅々ヴィヴィを使用して\nランクマッチかシングルモードで3回対局する。",
+    "Description": "白雪ウィズミー！　綺々羅々ヴィヴィを使用して\nランクマッチかシングルで3回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19911,7 +19911,7 @@
     "Code": 1100101001,
     "GroupCode": 1100101,
     "Title": "",
-    "Description": "ブロンズのランクマッチで1回対局する。",
+    "Description": "ランクマッチで1回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19941,7 +19941,7 @@
     "Code": 1100101002,
     "GroupCode": 1100101,
     "Title": "",
-    "Description": "シルバーのランクマッチで1回対局する。",
+    "Description": "ランクマッチで1回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -19971,7 +19971,7 @@
     "Code": 1100101003,
     "GroupCode": 1100101,
     "Title": "",
-    "Description": "ゴールドのランクマッチで1回対局する。",
+    "Description": "ランクマッチで1回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -20001,7 +20001,7 @@
     "Code": 1100101004,
     "GroupCode": 1100101,
     "Title": "",
-    "Description": "プラチナのランクマッチで1回対局する。",
+    "Description": "ランクマッチで1回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -20031,7 +20031,7 @@
     "Code": 1100101005,
     "GroupCode": 1100101,
     "Title": "",
-    "Description": "ラディアンスのランクマッチで1回対局する。",
+    "Description": "ランクマッチで1回対局する。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -20061,7 +20061,7 @@
     "Code": 1100101006,
     "GroupCode": 1100101,
     "Title": "",
-    "Description": "最下位にならずに1回終局する。（シングルモードは除く）",
+    "Description": "最下位にならずに1回終局する。(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -20089,7 +20089,7 @@
     "Code": 1100101007,
     "GroupCode": 1100101,
     "Title": "",
-    "Description": "対局中に1回アガる。（シングルモードは除く）",
+    "Description": "対局中に1回アガる。(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -20145,7 +20145,7 @@
     "Code": 1100201002,
     "GroupCode": 1100201,
     "Title": "",
-    "Description": "2位以上で3回終局する。（シングルモードは除く）",
+    "Description": "2位以上で3回終局する。(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -20173,7 +20173,7 @@
     "Code": 1100201003,
     "GroupCode": 1100201,
     "Title": "",
-    "Description": "累計3回アガる。（シングルモードは除く）",
+    "Description": "累計3回アガる。(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21235,7 +21235,7 @@
     "Code": 3010101002,
     "GroupCode": 3010101,
     "Title": "リーチ・イズ・最強",
-    "Description": "リーチをして1回アガる。\n（シングルモードは除く）",
+    "Description": "リーチをして1回アガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21263,7 +21263,7 @@
     "Code": 3010101003,
     "GroupCode": 3010101,
     "Title": "鳴かないもん",
-    "Description": "鳴かずに1回アガる。（シングルモードは除く）",
+    "Description": "鳴かずに1回アガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21291,7 +21291,7 @@
     "Code": 3010101004,
     "GroupCode": 3010101,
     "Title": "鳴いてもええんやで",
-    "Description": "1回以上鳴いてアガる。（シングルモードは除く）",
+    "Description": "1回以上鳴いてアガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21319,7 +21319,7 @@
     "Code": 3010101005,
     "GroupCode": 3010101,
     "Title": "役牌一丁アガリ！",
-    "Description": "役牌（東南西北白発中のいずれか）を含めて\n1回アガる。（シングルモードは除く）",
+    "Description": "役牌(東南西北白発中のいずれか)を含めて\n1回アガる。(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21347,7 +21347,7 @@
     "Code": 3010101006,
     "GroupCode": 3010101,
     "Title": "theドラボーナス",
-    "Description": "ドラを1個以上含めて1回アガる。\n（シングルモードは除く）",
+    "Description": "ドラを1個以上含めて1回アガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21375,7 +21375,7 @@
     "Code": 3010101007,
     "GroupCode": 3010101,
     "Title": "初勝利",
-    "Description": "1位で対局を1回終了する。\n（シングルモードは除く）",
+    "Description": "1位で対局を1回終了する。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21403,7 +21403,7 @@
     "Code": 3010101008,
     "GroupCode": 3010101,
     "Title": "ロンさせないよ",
-    "Description": "累計4局で放銃しない。\n（シングルモードは除く）",
+    "Description": "累計4局で放銃しない。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21431,7 +21431,7 @@
     "Code": 3010201001,
     "GroupCode": 3010201,
     "Title": "一発！",
-    "Description": "リーチ一発でアガる。\n（シングルモードは除く）",
+    "Description": "リーチ一発でアガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21459,7 +21459,7 @@
     "Code": 3010201002,
     "GroupCode": 3010201,
     "Title": "応用問題も基本から",
-    "Description": "メンタンピン(リーチ・断幺九・平和)を同時に\n成立させて1回アガる。（シングルモードは除く）",
+    "Description": "メンタンピン(リーチ・断幺九・平和)を同時に成立\nさせて1回アガる。(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21487,7 +21487,7 @@
     "Code": 3010201003,
     "GroupCode": 3010201,
     "Title": "三色そろい踏み",
-    "Description": "三色同順を成立させてアガる。\n（シングルモードは除く）",
+    "Description": "三色同順を成立させてアガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21515,7 +21515,7 @@
     "Code": 3010201004,
     "GroupCode": 3010201,
     "Title": "字牌もおいでよ",
-    "Description": "混一色（ホンイツ）または清一色（チンイツ）を\n成立させてアガる。（シングルモードは除く）",
+    "Description": "混一色(ホンイツ)または清一色(チンイツ)を\n成立させてアガる。(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21543,7 +21543,7 @@
     "Code": 3010201005,
     "GroupCode": 3010201,
     "Title": "7ペア",
-    "Description": "七対子（チートイツ）でアガる。\n（シングルモードは除く）",
+    "Description": "七対子(チートイツ)でアガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21571,7 +21571,7 @@
     "Code": 3010201006,
     "GroupCode": 3010201,
     "Title": "ネンガンマンガン",
-    "Description": "満貫以上の手で1回アガる。\n（シングルモードは除く）",
+    "Description": "満貫以上の手で1回アガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21599,7 +21599,7 @@
     "Code": 3010201007,
     "GroupCode": 3010201,
     "Title": "連勝の始まり",
-    "Description": "対戦で2連続で1位になる。\n（シングルモードは除く）",
+    "Description": "対戦で2連続で1位になる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21655,7 +21655,7 @@
     "Code": 3010301002,
     "GroupCode": 3010301,
     "Title": "完封勝利",
-    "Description": "1回も放銃せず、かつトップで対局を終了する。\n（シングルモードは除く）",
+    "Description": "1回も放銃せず、かつトップで対局を終了する。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21683,7 +21683,7 @@
     "Code": 3010301003,
     "GroupCode": 3010301,
     "Title": "王道フルコース",
-    "Description": "メンタンピンを同時に成立させ、さらに\n一発ツモアガりする。（シングルモードは除く）",
+    "Description": "メンタンピンを同時に成立させ、さらに\n一発ツモアガりする。(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21711,7 +21711,7 @@
     "Code": 3010301004,
     "GroupCode": 3010301,
     "Title": "純全たる三色",
-    "Description": "純チャン+三色同順を同時に成立させてアガる。\n（シングルモードは除く）",
+    "Description": "純チャン+三色同順を同時に成立させてアガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21739,7 +21739,7 @@
     "Code": 3010301005,
     "GroupCode": 3010301,
     "Title": "ドラ！ドラ！！ドラ！！！",
-    "Description": "ドラが3枚以上乗ってアガる。\n（シングルモードは除く）",
+    "Description": "ドラが3枚以上乗ってアガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21767,7 +21767,7 @@
     "Code": 3010301006,
     "GroupCode": 3010301,
     "Title": "2度あることは3度ある",
-    "Description": "対戦で3連続で1位になる。\n（シングルモードは除く）",
+    "Description": "対戦で3連続で1位になる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -21795,7 +21795,7 @@
     "Code": 3010301007,
     "GroupCode": 3010301,
     "Title": "バイマンドヤァ",
-    "Description": "倍満以上の手で1回アガる。\n（シングルモードは除く）",
+    "Description": "倍満以上の手で1回アガる。\n(シングル・カジュアルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -25690,7 +25690,7 @@
   {
     "Code": 3010701068,
     "GroupCode": 3010701,
-    "Title": "四人半荘：試行の覇者",
+    "Title": "四人半荘：至高の覇者",
     "Description": "ランクマッチ四人半荘で満貫以上を100回達成する。",
     "UserDataReference": {
       "Type": 1,
@@ -26138,7 +26138,7 @@
   {
     "Code": 3010701084,
     "GroupCode": 3010701,
-    "Title": "三人東風：試行の覇者",
+    "Title": "三人東風：至高の覇者",
     "Description": "ランクマッチ三人東風で満貫以上を100回達成する。",
     "UserDataReference": {
       "Type": 1,
@@ -26698,7 +26698,7 @@
   {
     "Code": 3010701104,
     "GroupCode": 3010701,
-    "Title": "三人半荘：試行の覇者",
+    "Title": "三人半荘：至高の覇者",
     "Description": "ランクマッチ三人半荘で満貫以上を100回達成する。",
     "UserDataReference": {
       "Type": 1,
@@ -28378,8 +28378,8 @@
   {
     "Code": 3010801039,
     "GroupCode": 3010801,
-    "Title": "海底摸月の見習い",
-    "Description": "ランクマッチで、「海底摸月」を1回アガる。",
+    "Title": "海底撈月の見習い",
+    "Description": "ランクマッチで、「海底撈月」を1回アガる。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -28406,8 +28406,8 @@
   {
     "Code": 3010801040,
     "GroupCode": 3010801,
-    "Title": "海底摸月の使い手",
-    "Description": "ランクマッチで、「海底摸月」を5回アガる。",
+    "Title": "海底撈月の使い手",
+    "Description": "ランクマッチで、「海底撈月」を5回アガる。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -28434,8 +28434,8 @@
   {
     "Code": 3010801041,
     "GroupCode": 3010801,
-    "Title": "海底摸月の名人",
-    "Description": "ランクマッチで、「海底摸月」を10回アガる。",
+    "Title": "海底撈月の名人",
+    "Description": "ランクマッチで、「海底撈月」を10回アガる。",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31083,7 +31083,7 @@
     "Code": 4100102011,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "累計3回アガる。\n（シングルモードは除く）",
+    "Description": "累計3回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31111,7 +31111,7 @@
     "Code": 4100102012,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "累計6回アガる。\n（シングルモードは除く）",
+    "Description": "累計6回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31139,7 +31139,7 @@
     "Code": 4100102013,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "累計9回アガる。\n（シングルモードは除く）",
+    "Description": "累計9回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31167,7 +31167,7 @@
     "Code": 4100102014,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "累計12回アガる。\n（シングルモードは除く）",
+    "Description": "累計12回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31195,7 +31195,7 @@
     "Code": 4100102015,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "累計15回アガる。\n（シングルモードは除く）",
+    "Description": "累計15回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31223,7 +31223,7 @@
     "Code": 4100102016,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "リーチをして累計2回アガる。\n（シングルモードは除く）",
+    "Description": "リーチをして累計2回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31251,7 +31251,7 @@
     "Code": 4100102017,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "リーチをして累計4回アガる。\n（シングルモードは除く）",
+    "Description": "リーチをして累計4回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31279,7 +31279,7 @@
     "Code": 4100102018,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "リーチをして累計6回アガる。\n（シングルモードは除く）",
+    "Description": "リーチをして累計6回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31307,7 +31307,7 @@
     "Code": 4100102019,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "リーチをして累計8回アガる。\n（シングルモードは除く）",
+    "Description": "リーチをして累計8回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31335,7 +31335,7 @@
     "Code": 4100102020,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "リーチをして累計10回アガる。\n（シングルモードは除く）",
+    "Description": "リーチをして累計10回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31363,7 +31363,7 @@
     "Code": 4100102021,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "ドラを1個以上含めて累計3回アガる。\n（シングルモードは除く）",
+    "Description": "ドラを1個以上含めて累計3回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31391,7 +31391,7 @@
     "Code": 4100102022,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "ドラを1個以上含めて累計6回アガる。\n（シングルモードは除く）",
+    "Description": "ドラを1個以上含めて累計6回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31419,7 +31419,7 @@
     "Code": 4100102023,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "ドラを1個以上含めて累計9回アガる。\n（シングルモードは除く）",
+    "Description": "ドラを1個以上含めて累計9回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31447,7 +31447,7 @@
     "Code": 4100102024,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "ドラを1個以上含めて累計12回アガる。\n（シングルモードは除く）",
+    "Description": "ドラを1個以上含めて累計12回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -31475,7 +31475,7 @@
     "Code": 4100102025,
     "GroupCode": 4100102,
     "Title": "",
-    "Description": "ドラを1個以上含めて累計15回アガる。\n（シングルモードは除く）",
+    "Description": "ドラを1個以上含めて累計15回アガる。\n(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -33491,7 +33491,7 @@
     "Code": 6100013102,
     "GroupCode": 61000131,
     "Title": "対局中に1回アガる。（シングルモードは除く）",
-    "Description": "対局中に1回アガる。（シングルモードは除く）",
+    "Description": "対局中に1回アガる。(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [
@@ -33883,7 +33883,7 @@
     "Code": 6100014102,
     "GroupCode": 61000141,
     "Title": "対局中に1回アガる。（シングルモードは除く）",
-    "Description": "対局中に1回アガる。（シングルモードは除く）",
+    "Description": "対局中に1回アガる。(シングルを除く)",
     "UserDataReference": {
       "Type": 1,
       "Params": [

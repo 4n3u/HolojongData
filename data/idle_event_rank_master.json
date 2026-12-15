@@ -1,0 +1,4160 @@
+[
+  {
+    "Rank": 1,
+    "RankName": "D1",
+    "NextRankUpPoint": 20,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 2,
+    "RankName": "D2",
+    "NextRankUpPoint": 20,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 3,
+    "RankName": "D3",
+    "NextRankUpPoint": 20,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 4,
+    "RankName": "D4",
+    "NextRankUpPoint": 25,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 5,
+    "RankName": "D5",
+    "NextRankUpPoint": 25,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 6,
+    "RankName": "D6",
+    "NextRankUpPoint": 25,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 7,
+    "RankName": "D7",
+    "NextRankUpPoint": 25,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 8,
+    "RankName": "D8",
+    "NextRankUpPoint": 30,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 9,
+    "RankName": "D9",
+    "NextRankUpPoint": 30,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 10,
+    "RankName": "D10",
+    "NextRankUpPoint": 30,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 11,
+    "RankName": "D11",
+    "NextRankUpPoint": 30,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 12,
+    "RankName": "D12",
+    "NextRankUpPoint": 35,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 13,
+    "RankName": "D13",
+    "NextRankUpPoint": 35,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 14,
+    "RankName": "D14",
+    "NextRankUpPoint": 35,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 15,
+    "RankName": "D15",
+    "NextRankUpPoint": 40,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 16,
+    "RankName": "D16",
+    "NextRankUpPoint": 40,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 17,
+    "RankName": "D17",
+    "NextRankUpPoint": 40,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 18,
+    "RankName": "D18",
+    "NextRankUpPoint": 45,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 19,
+    "RankName": "D19",
+    "NextRankUpPoint": 45,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 20,
+    "RankName": "D20",
+    "NextRankUpPoint": 50,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 21,
+    "RankName": "D21",
+    "NextRankUpPoint": 50,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 22,
+    "RankName": "D22",
+    "NextRankUpPoint": 50,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 23,
+    "RankName": "D23",
+    "NextRankUpPoint": 55,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 24,
+    "RankName": "D24",
+    "NextRankUpPoint": 55,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 25,
+    "RankName": "D25",
+    "NextRankUpPoint": 60,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 26,
+    "RankName": "D26",
+    "NextRankUpPoint": 65,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 27,
+    "RankName": "D27",
+    "NextRankUpPoint": 70,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 28,
+    "RankName": "D28",
+    "NextRankUpPoint": 75,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 29,
+    "RankName": "D29",
+    "NextRankUpPoint": 85,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 30,
+    "RankName": "D30",
+    "NextRankUpPoint": 90,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 31,
+    "RankName": "D31",
+    "NextRankUpPoint": 100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 32,
+    "RankName": "D32",
+    "NextRankUpPoint": 105,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 33,
+    "RankName": "D33",
+    "NextRankUpPoint": 115,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 34,
+    "RankName": "D34",
+    "NextRankUpPoint": 125,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 35,
+    "RankName": "D35",
+    "NextRankUpPoint": 135,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 36,
+    "RankName": "D36",
+    "NextRankUpPoint": 150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 37,
+    "RankName": "D37",
+    "NextRankUpPoint": 160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 38,
+    "RankName": "D38",
+    "NextRankUpPoint": 175,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 39,
+    "RankName": "D39",
+    "NextRankUpPoint": 190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 40,
+    "RankName": "D40",
+    "NextRankUpPoint": 205,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 41,
+    "RankName": "D41",
+    "NextRankUpPoint": 225,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 42,
+    "RankName": "D42",
+    "NextRankUpPoint": 245,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 43,
+    "RankName": "D43",
+    "NextRankUpPoint": 265,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 44,
+    "RankName": "D44",
+    "NextRankUpPoint": 290,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 45,
+    "RankName": "D45",
+    "NextRankUpPoint": 315,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 46,
+    "RankName": "D46",
+    "NextRankUpPoint": 340,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 47,
+    "RankName": "D47",
+    "NextRankUpPoint": 370,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 48,
+    "RankName": "D48",
+    "NextRankUpPoint": 400,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 49,
+    "RankName": "D49",
+    "NextRankUpPoint": 435,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 50,
+    "RankName": "D50",
+    "NextRankUpPoint": 475,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 51,
+    "RankName": "D51",
+    "NextRankUpPoint": 515,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 52,
+    "RankName": "D52",
+    "NextRankUpPoint": 560,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 53,
+    "RankName": "D53",
+    "NextRankUpPoint": 605,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 54,
+    "RankName": "D54",
+    "NextRankUpPoint": 660,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 55,
+    "RankName": "D55",
+    "NextRankUpPoint": 715,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 56,
+    "RankName": "D56",
+    "NextRankUpPoint": 775,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 57,
+    "RankName": "D57",
+    "NextRankUpPoint": 845,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 58,
+    "RankName": "D58",
+    "NextRankUpPoint": 915,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 59,
+    "RankName": "D59",
+    "NextRankUpPoint": 995,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 60,
+    "RankName": "D60",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 61,
+    "RankName": "D61",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 62,
+    "RankName": "D62",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 63,
+    "RankName": "D63",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 64,
+    "RankName": "D64",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 65,
+    "RankName": "D65",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 66,
+    "RankName": "D66",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 67,
+    "RankName": "D67",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 68,
+    "RankName": "D68",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 69,
+    "RankName": "D69",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 70,
+    "RankName": "D70",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 71,
+    "RankName": "D71",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 72,
+    "RankName": "D72",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 73,
+    "RankName": "D73",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 74,
+    "RankName": "D74",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 75,
+    "RankName": "D75",
+    "NextRankUpPoint": 1080,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 76,
+    "RankName": "D76",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 77,
+    "RankName": "D77",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 78,
+    "RankName": "D78",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 79,
+    "RankName": "D79",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 80,
+    "RankName": "D80",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 81,
+    "RankName": "D81",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 82,
+    "RankName": "D82",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 83,
+    "RankName": "D83",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 84,
+    "RankName": "D84",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 85,
+    "RankName": "D85",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 86,
+    "RankName": "D86",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 87,
+    "RankName": "D87",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 88,
+    "RankName": "D88",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 89,
+    "RankName": "D89",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 90,
+    "RankName": "D90",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 91,
+    "RankName": "D91",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 92,
+    "RankName": "D92",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 93,
+    "RankName": "D93",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 94,
+    "RankName": "D94",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 95,
+    "RankName": "D95",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 96,
+    "RankName": "D96",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 97,
+    "RankName": "D97",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 98,
+    "RankName": "D98",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 99,
+    "RankName": "D99",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": true,
+    "PromotionBorderScore": 9000
+  },
+  {
+    "Rank": 100,
+    "RankName": "C1",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 101,
+    "RankName": "C2",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 102,
+    "RankName": "C3",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 103,
+    "RankName": "C4",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 104,
+    "RankName": "C5",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 105,
+    "RankName": "C6",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 106,
+    "RankName": "C7",
+    "NextRankUpPoint": 1090,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 107,
+    "RankName": "C8",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 108,
+    "RankName": "C9",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 109,
+    "RankName": "C10",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 110,
+    "RankName": "C11",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 111,
+    "RankName": "C12",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 112,
+    "RankName": "C13",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 113,
+    "RankName": "C14",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 114,
+    "RankName": "C15",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 115,
+    "RankName": "C16",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 116,
+    "RankName": "C17",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 117,
+    "RankName": "C18",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 118,
+    "RankName": "C19",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 119,
+    "RankName": "C20",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 120,
+    "RankName": "C21",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 121,
+    "RankName": "C22",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 122,
+    "RankName": "C23",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 123,
+    "RankName": "C24",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 124,
+    "RankName": "C25",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 125,
+    "RankName": "C26",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 126,
+    "RankName": "C27",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 127,
+    "RankName": "C28",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 128,
+    "RankName": "C29",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 129,
+    "RankName": "C30",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 130,
+    "RankName": "C31",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 131,
+    "RankName": "C32",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 132,
+    "RankName": "C33",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 133,
+    "RankName": "C34",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 134,
+    "RankName": "C35",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 135,
+    "RankName": "C36",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 136,
+    "RankName": "C37",
+    "NextRankUpPoint": 1100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 137,
+    "RankName": "C38",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 138,
+    "RankName": "C39",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 139,
+    "RankName": "C40",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 140,
+    "RankName": "C41",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 141,
+    "RankName": "C42",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 142,
+    "RankName": "C43",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 143,
+    "RankName": "C44",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 144,
+    "RankName": "C45",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 145,
+    "RankName": "C46",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 146,
+    "RankName": "C47",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 147,
+    "RankName": "C48",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 148,
+    "RankName": "C49",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 149,
+    "RankName": "C50",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 150,
+    "RankName": "C51",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 151,
+    "RankName": "C52",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 152,
+    "RankName": "C53",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 153,
+    "RankName": "C54",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 154,
+    "RankName": "C55",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 155,
+    "RankName": "C56",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 156,
+    "RankName": "C57",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 157,
+    "RankName": "C58",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 158,
+    "RankName": "C59",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 159,
+    "RankName": "C60",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 160,
+    "RankName": "C61",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 161,
+    "RankName": "C62",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 162,
+    "RankName": "C63",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 163,
+    "RankName": "C64",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 164,
+    "RankName": "C65",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 165,
+    "RankName": "C66",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 166,
+    "RankName": "C67",
+    "NextRankUpPoint": 1110,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 167,
+    "RankName": "C68",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 168,
+    "RankName": "C69",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 169,
+    "RankName": "C70",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 170,
+    "RankName": "C71",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 171,
+    "RankName": "C72",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 172,
+    "RankName": "C73",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 173,
+    "RankName": "C74",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 174,
+    "RankName": "C75",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 175,
+    "RankName": "C76",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 176,
+    "RankName": "C77",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 177,
+    "RankName": "C78",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 178,
+    "RankName": "C79",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 179,
+    "RankName": "C80",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 180,
+    "RankName": "C81",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 181,
+    "RankName": "C82",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 182,
+    "RankName": "C83",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 183,
+    "RankName": "C84",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 184,
+    "RankName": "C85",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 185,
+    "RankName": "C86",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 186,
+    "RankName": "C87",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 187,
+    "RankName": "C88",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 188,
+    "RankName": "C89",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 189,
+    "RankName": "C90",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 190,
+    "RankName": "C91",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 191,
+    "RankName": "C92",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 192,
+    "RankName": "C93",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 193,
+    "RankName": "C94",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 194,
+    "RankName": "C95",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 195,
+    "RankName": "C96",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 196,
+    "RankName": "C97",
+    "NextRankUpPoint": 1120,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 197,
+    "RankName": "C98",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 198,
+    "RankName": "C99",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": true,
+    "PromotionBorderScore": 15000
+  },
+  {
+    "Rank": 199,
+    "RankName": "B1",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 200,
+    "RankName": "B2",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 201,
+    "RankName": "B3",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 202,
+    "RankName": "B4",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 203,
+    "RankName": "B5",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 204,
+    "RankName": "B6",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 205,
+    "RankName": "B7",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 206,
+    "RankName": "B8",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 207,
+    "RankName": "B9",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 208,
+    "RankName": "B10",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 209,
+    "RankName": "B11",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 210,
+    "RankName": "B12",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 211,
+    "RankName": "B13",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 212,
+    "RankName": "B14",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 213,
+    "RankName": "B15",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 214,
+    "RankName": "B16",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 215,
+    "RankName": "B17",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 216,
+    "RankName": "B18",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 217,
+    "RankName": "B19",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 218,
+    "RankName": "B20",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 219,
+    "RankName": "B21",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 220,
+    "RankName": "B22",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 221,
+    "RankName": "B23",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 222,
+    "RankName": "B24",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 223,
+    "RankName": "B25",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 224,
+    "RankName": "B26",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 225,
+    "RankName": "B27",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 226,
+    "RankName": "B28",
+    "NextRankUpPoint": 1130,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 227,
+    "RankName": "B29",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 228,
+    "RankName": "B30",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 229,
+    "RankName": "B31",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 230,
+    "RankName": "B32",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 231,
+    "RankName": "B33",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 232,
+    "RankName": "B34",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 233,
+    "RankName": "B35",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 234,
+    "RankName": "B36",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 235,
+    "RankName": "B37",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 236,
+    "RankName": "B38",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 237,
+    "RankName": "B39",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 238,
+    "RankName": "B40",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 239,
+    "RankName": "B41",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 240,
+    "RankName": "B42",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 241,
+    "RankName": "B43",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 242,
+    "RankName": "B44",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 243,
+    "RankName": "B45",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 244,
+    "RankName": "B46",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 245,
+    "RankName": "B47",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 246,
+    "RankName": "B48",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 247,
+    "RankName": "B49",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 248,
+    "RankName": "B50",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 249,
+    "RankName": "B51",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 250,
+    "RankName": "B52",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 251,
+    "RankName": "B53",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 252,
+    "RankName": "B54",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 253,
+    "RankName": "B55",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 254,
+    "RankName": "B56",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 255,
+    "RankName": "B57",
+    "NextRankUpPoint": 1140,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 256,
+    "RankName": "B58",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 257,
+    "RankName": "B59",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 258,
+    "RankName": "B60",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 259,
+    "RankName": "B61",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 260,
+    "RankName": "B62",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 261,
+    "RankName": "B63",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 262,
+    "RankName": "B64",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 263,
+    "RankName": "B65",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 264,
+    "RankName": "B66",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 265,
+    "RankName": "B67",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 266,
+    "RankName": "B68",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 267,
+    "RankName": "B69",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 268,
+    "RankName": "B70",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 269,
+    "RankName": "B71",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 270,
+    "RankName": "B72",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 271,
+    "RankName": "B73",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 272,
+    "RankName": "B74",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 273,
+    "RankName": "B75",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 274,
+    "RankName": "B76",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 275,
+    "RankName": "B77",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 276,
+    "RankName": "B78",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 277,
+    "RankName": "B79",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 278,
+    "RankName": "B80",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 279,
+    "RankName": "B81",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 280,
+    "RankName": "B82",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 281,
+    "RankName": "B83",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 282,
+    "RankName": "B84",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 283,
+    "RankName": "B85",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 284,
+    "RankName": "B86",
+    "NextRankUpPoint": 1150,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 285,
+    "RankName": "B87",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 286,
+    "RankName": "B88",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 287,
+    "RankName": "B89",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 288,
+    "RankName": "B90",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 289,
+    "RankName": "B91",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 290,
+    "RankName": "B92",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 291,
+    "RankName": "B93",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 292,
+    "RankName": "B94",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 293,
+    "RankName": "B95",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 294,
+    "RankName": "B96",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 295,
+    "RankName": "B97",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 296,
+    "RankName": "B98",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 297,
+    "RankName": "B99",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": true,
+    "PromotionBorderScore": 17500
+  },
+  {
+    "Rank": 298,
+    "RankName": "A1",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 299,
+    "RankName": "A2",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 300,
+    "RankName": "A3",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 301,
+    "RankName": "A4",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 302,
+    "RankName": "A5",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 303,
+    "RankName": "A6",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 304,
+    "RankName": "A7",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 305,
+    "RankName": "A8",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 306,
+    "RankName": "A9",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 307,
+    "RankName": "A10",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 308,
+    "RankName": "A11",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 309,
+    "RankName": "A12",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 310,
+    "RankName": "A13",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 311,
+    "RankName": "A14",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 312,
+    "RankName": "A15",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 313,
+    "RankName": "A16",
+    "NextRankUpPoint": 1160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 314,
+    "RankName": "A17",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 315,
+    "RankName": "A18",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 316,
+    "RankName": "A19",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 317,
+    "RankName": "A20",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 318,
+    "RankName": "A21",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 319,
+    "RankName": "A22",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 320,
+    "RankName": "A23",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 321,
+    "RankName": "A24",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 322,
+    "RankName": "A25",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 323,
+    "RankName": "A26",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 324,
+    "RankName": "A27",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 325,
+    "RankName": "A28",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 326,
+    "RankName": "A29",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 327,
+    "RankName": "A30",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 328,
+    "RankName": "A31",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 329,
+    "RankName": "A32",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 330,
+    "RankName": "A33",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 331,
+    "RankName": "A34",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 332,
+    "RankName": "A35",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 333,
+    "RankName": "A36",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 334,
+    "RankName": "A37",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 335,
+    "RankName": "A38",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 336,
+    "RankName": "A39",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 337,
+    "RankName": "A40",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 338,
+    "RankName": "A41",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 339,
+    "RankName": "A42",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 340,
+    "RankName": "A43",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 341,
+    "RankName": "A44",
+    "NextRankUpPoint": 1170,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 342,
+    "RankName": "A45",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 343,
+    "RankName": "A46",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 344,
+    "RankName": "A47",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 345,
+    "RankName": "A48",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 346,
+    "RankName": "A49",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 347,
+    "RankName": "A50",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 348,
+    "RankName": "A51",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 349,
+    "RankName": "A52",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 350,
+    "RankName": "A53",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 351,
+    "RankName": "A54",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 352,
+    "RankName": "A55",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 353,
+    "RankName": "A56",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 354,
+    "RankName": "A57",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 355,
+    "RankName": "A58",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 356,
+    "RankName": "A59",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 357,
+    "RankName": "A60",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 358,
+    "RankName": "A61",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 359,
+    "RankName": "A62",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 360,
+    "RankName": "A63",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 361,
+    "RankName": "A64",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 362,
+    "RankName": "A65",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 363,
+    "RankName": "A66",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 364,
+    "RankName": "A67",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 365,
+    "RankName": "A68",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 366,
+    "RankName": "A69",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 367,
+    "RankName": "A70",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 368,
+    "RankName": "A71",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 369,
+    "RankName": "A72",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 370,
+    "RankName": "A73",
+    "NextRankUpPoint": 1180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 371,
+    "RankName": "A74",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 372,
+    "RankName": "A75",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 373,
+    "RankName": "A76",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 374,
+    "RankName": "A77",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 375,
+    "RankName": "A78",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 376,
+    "RankName": "A79",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 377,
+    "RankName": "A80",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 378,
+    "RankName": "A81",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 379,
+    "RankName": "A82",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 380,
+    "RankName": "A83",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 381,
+    "RankName": "A84",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 382,
+    "RankName": "A85",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 383,
+    "RankName": "A86",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 384,
+    "RankName": "A87",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 385,
+    "RankName": "A88",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 386,
+    "RankName": "A89",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 387,
+    "RankName": "A90",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 388,
+    "RankName": "A91",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 389,
+    "RankName": "A92",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 390,
+    "RankName": "A93",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 391,
+    "RankName": "A94",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 392,
+    "RankName": "A95",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 393,
+    "RankName": "A96",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 394,
+    "RankName": "A97",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 395,
+    "RankName": "A98",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 396,
+    "RankName": "A99",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": true,
+    "PromotionBorderScore": 20000
+  },
+  {
+    "Rank": 397,
+    "RankName": "S1",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 398,
+    "RankName": "S2",
+    "NextRankUpPoint": 1190,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 399,
+    "RankName": "S3",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 400,
+    "RankName": "S4",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 401,
+    "RankName": "S5",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 402,
+    "RankName": "S6",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 403,
+    "RankName": "S7",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 404,
+    "RankName": "S8",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 405,
+    "RankName": "S9",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 406,
+    "RankName": "S10",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 407,
+    "RankName": "S11",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 408,
+    "RankName": "S12",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 409,
+    "RankName": "S13",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 410,
+    "RankName": "S14",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 411,
+    "RankName": "S15",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 412,
+    "RankName": "S16",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 413,
+    "RankName": "S17",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 414,
+    "RankName": "S18",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 415,
+    "RankName": "S19",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 416,
+    "RankName": "S20",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 417,
+    "RankName": "S21",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 418,
+    "RankName": "S22",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 419,
+    "RankName": "S23",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 420,
+    "RankName": "S24",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 421,
+    "RankName": "S25",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 422,
+    "RankName": "S26",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 423,
+    "RankName": "S27",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 424,
+    "RankName": "S28",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 425,
+    "RankName": "S29",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 426,
+    "RankName": "S30",
+    "NextRankUpPoint": 1200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 427,
+    "RankName": "S31",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 428,
+    "RankName": "S32",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 429,
+    "RankName": "S33",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 430,
+    "RankName": "S34",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 431,
+    "RankName": "S35",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 432,
+    "RankName": "S36",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 433,
+    "RankName": "S37",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 434,
+    "RankName": "S38",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 435,
+    "RankName": "S39",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 436,
+    "RankName": "S40",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 437,
+    "RankName": "S41",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 438,
+    "RankName": "S42",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 439,
+    "RankName": "S43",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 440,
+    "RankName": "S44",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 441,
+    "RankName": "S45",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 442,
+    "RankName": "S46",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 443,
+    "RankName": "S47",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 444,
+    "RankName": "S48",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 445,
+    "RankName": "S49",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 446,
+    "RankName": "S50",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 447,
+    "RankName": "S51",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 448,
+    "RankName": "S52",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 449,
+    "RankName": "S53",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 450,
+    "RankName": "S54",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 451,
+    "RankName": "S55",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 452,
+    "RankName": "S56",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 453,
+    "RankName": "S57",
+    "NextRankUpPoint": 1210,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 454,
+    "RankName": "S58",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 455,
+    "RankName": "S59",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 456,
+    "RankName": "S60",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 457,
+    "RankName": "S61",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 458,
+    "RankName": "S62",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 459,
+    "RankName": "S63",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 460,
+    "RankName": "S64",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 461,
+    "RankName": "S65",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 462,
+    "RankName": "S66",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 463,
+    "RankName": "S67",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 464,
+    "RankName": "S68",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 465,
+    "RankName": "S69",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 466,
+    "RankName": "S70",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 467,
+    "RankName": "S71",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 468,
+    "RankName": "S72",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 469,
+    "RankName": "S73",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 470,
+    "RankName": "S74",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 471,
+    "RankName": "S75",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 472,
+    "RankName": "S76",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 473,
+    "RankName": "S77",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 474,
+    "RankName": "S78",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 475,
+    "RankName": "S79",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 476,
+    "RankName": "S80",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 477,
+    "RankName": "S81",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 478,
+    "RankName": "S82",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 479,
+    "RankName": "S83",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 480,
+    "RankName": "S84",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 481,
+    "RankName": "S85",
+    "NextRankUpPoint": 1220,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 482,
+    "RankName": "S86",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 483,
+    "RankName": "S87",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 484,
+    "RankName": "S88",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 485,
+    "RankName": "S89",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 486,
+    "RankName": "S90",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 487,
+    "RankName": "S91",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 488,
+    "RankName": "S92",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 489,
+    "RankName": "S93",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 490,
+    "RankName": "S94",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 491,
+    "RankName": "S95",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 492,
+    "RankName": "S96",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 493,
+    "RankName": "S97",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 494,
+    "RankName": "S98",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 495,
+    "RankName": "S99",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": true,
+    "PromotionBorderScore": 23000
+  },
+  {
+    "Rank": 496,
+    "RankName": "L1",
+    "NextRankUpPoint": 1230,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 497,
+    "RankName": "L2",
+    "NextRankUpPoint": 1310,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 498,
+    "RankName": "L3",
+    "NextRankUpPoint": 1400,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 499,
+    "RankName": "L4",
+    "NextRankUpPoint": 1490,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 500,
+    "RankName": "L5",
+    "NextRankUpPoint": 1580,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 501,
+    "RankName": "L6",
+    "NextRankUpPoint": 1690,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 502,
+    "RankName": "L7",
+    "NextRankUpPoint": 1800,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 503,
+    "RankName": "L8",
+    "NextRankUpPoint": 1920,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 504,
+    "RankName": "L9",
+    "NextRankUpPoint": 2040,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 505,
+    "RankName": "L10",
+    "NextRankUpPoint": 2180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 506,
+    "RankName": "L11",
+    "NextRankUpPoint": 2320,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 507,
+    "RankName": "L12",
+    "NextRankUpPoint": 2470,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 508,
+    "RankName": "L13",
+    "NextRankUpPoint": 2630,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 509,
+    "RankName": "L14",
+    "NextRankUpPoint": 2800,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 510,
+    "RankName": "L15",
+    "NextRankUpPoint": 2990,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 511,
+    "RankName": "L16",
+    "NextRankUpPoint": 3180,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 512,
+    "RankName": "L17",
+    "NextRankUpPoint": 3390,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 513,
+    "RankName": "L18",
+    "NextRankUpPoint": 3610,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 514,
+    "RankName": "L19",
+    "NextRankUpPoint": 3850,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 515,
+    "RankName": "L20",
+    "NextRankUpPoint": 4100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 516,
+    "RankName": "L21",
+    "NextRankUpPoint": 4370,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 517,
+    "RankName": "L22",
+    "NextRankUpPoint": 4660,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 518,
+    "RankName": "L23",
+    "NextRankUpPoint": 4960,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 519,
+    "RankName": "L24",
+    "NextRankUpPoint": 5290,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 520,
+    "RankName": "L25",
+    "NextRankUpPoint": 5630,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 521,
+    "RankName": "L26",
+    "NextRankUpPoint": 6000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 522,
+    "RankName": "L27",
+    "NextRankUpPoint": 6320,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 523,
+    "RankName": "L28",
+    "NextRankUpPoint": 6650,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 524,
+    "RankName": "L29",
+    "NextRankUpPoint": 7000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 525,
+    "RankName": "L30",
+    "NextRankUpPoint": 7360,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 526,
+    "RankName": "L31",
+    "NextRankUpPoint": 7750,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 527,
+    "RankName": "L32",
+    "NextRankUpPoint": 8160,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 528,
+    "RankName": "L33",
+    "NextRankUpPoint": 8590,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 529,
+    "RankName": "L34",
+    "NextRankUpPoint": 9040,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 530,
+    "RankName": "L35",
+    "NextRankUpPoint": 9510,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 531,
+    "RankName": "L36",
+    "NextRankUpPoint": 10000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 532,
+    "RankName": "L37",
+    "NextRankUpPoint": 10500,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 533,
+    "RankName": "L38",
+    "NextRankUpPoint": 11100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 534,
+    "RankName": "L39",
+    "NextRankUpPoint": 11700,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 535,
+    "RankName": "L40",
+    "NextRankUpPoint": 12300,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 536,
+    "RankName": "L41",
+    "NextRankUpPoint": 12900,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 537,
+    "RankName": "L42",
+    "NextRankUpPoint": 13600,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 538,
+    "RankName": "L43",
+    "NextRankUpPoint": 14300,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 539,
+    "RankName": "L44",
+    "NextRankUpPoint": 15100,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 540,
+    "RankName": "L45",
+    "NextRankUpPoint": 15900,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 541,
+    "RankName": "L46",
+    "NextRankUpPoint": 16700,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 542,
+    "RankName": "L47",
+    "NextRankUpPoint": 17600,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 543,
+    "RankName": "L48",
+    "NextRankUpPoint": 18500,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 544,
+    "RankName": "L49",
+    "NextRankUpPoint": 19500,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 545,
+    "RankName": "L50",
+    "NextRankUpPoint": 20500,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 546,
+    "RankName": "L51",
+    "NextRankUpPoint": 21600,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 547,
+    "RankName": "L52",
+    "NextRankUpPoint": 22700,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 548,
+    "RankName": "L53",
+    "NextRankUpPoint": 23900,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 549,
+    "RankName": "L54",
+    "NextRankUpPoint": 25200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 550,
+    "RankName": "L55",
+    "NextRankUpPoint": 26500,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 551,
+    "RankName": "L56",
+    "NextRankUpPoint": 27900,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 552,
+    "RankName": "L57",
+    "NextRankUpPoint": 29300,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 553,
+    "RankName": "L58",
+    "NextRankUpPoint": 30900,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 554,
+    "RankName": "L59",
+    "NextRankUpPoint": 32500,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 555,
+    "RankName": "L60",
+    "NextRankUpPoint": 34200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 556,
+    "RankName": "L61",
+    "NextRankUpPoint": 36000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 557,
+    "RankName": "L62",
+    "NextRankUpPoint": 46900,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 558,
+    "RankName": "L63",
+    "NextRankUpPoint": 61200,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 559,
+    "RankName": "L64",
+    "NextRankUpPoint": 79700,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 560,
+    "RankName": "L65",
+    "NextRankUpPoint": 104000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 561,
+    "RankName": "L66",
+    "NextRankUpPoint": 135000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 562,
+    "RankName": "L67",
+    "NextRankUpPoint": 177000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 563,
+    "RankName": "L68",
+    "NextRankUpPoint": 230000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 564,
+    "RankName": "L69",
+    "NextRankUpPoint": 300000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 565,
+    "RankName": "L70",
+    "NextRankUpPoint": 367000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 566,
+    "RankName": "L71",
+    "NextRankUpPoint": 448000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 567,
+    "RankName": "L72",
+    "NextRankUpPoint": 548000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 568,
+    "RankName": "L73",
+    "NextRankUpPoint": 669000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 569,
+    "RankName": "L74",
+    "NextRankUpPoint": 818000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 570,
+    "RankName": "L75",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 571,
+    "RankName": "L76",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 572,
+    "RankName": "L77",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 573,
+    "RankName": "L78",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 574,
+    "RankName": "L79",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 575,
+    "RankName": "L80",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 576,
+    "RankName": "L81",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 577,
+    "RankName": "L82",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 578,
+    "RankName": "L83",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 579,
+    "RankName": "L84",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 580,
+    "RankName": "L85",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 581,
+    "RankName": "L86",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 582,
+    "RankName": "L87",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 583,
+    "RankName": "L88",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 584,
+    "RankName": "L89",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 585,
+    "RankName": "L90",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 586,
+    "RankName": "L91",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 587,
+    "RankName": "L92",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 588,
+    "RankName": "L93",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 589,
+    "RankName": "L94",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 590,
+    "RankName": "L95",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 591,
+    "RankName": "L96",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 592,
+    "RankName": "L97",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 593,
+    "RankName": "L98",
+    "NextRankUpPoint": 999000,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  },
+  {
+    "Rank": 594,
+    "RankName": "L99",
+    "NextRankUpPoint": 0,
+    "IsPromotionMatchRequired": false,
+    "PromotionBorderScore": 0
+  }
+]

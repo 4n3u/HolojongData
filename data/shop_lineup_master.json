@@ -1129,5 +1129,31 @@
     "HideWhenSoldOut": false,
     "IsLotteryLineup": false,
     "LotteryLineupRate": 10000
+  },
+  {
+    "Code": 40030001,
+    "ShopCode": 4003,
+    "PurchaseLimit": 0,
+    "DisplayOrder": 1000,
+    "ScheduleCode": "110010001",
+    "UserDataForUnlock": null,
+    "TargetCountForUnlock": 0,
+    "ShowAlways": false,
+    "HideWhenSoldOut": false,
+    "IsLotteryLineup": false,
+    "LotteryLineupRate": 10000
+  },
+  {
+    "Code": 40030002,
+    "ShopCode": 4003,
+    "PurchaseLimit": 0,
+    "DisplayOrder": 1001,
+    "ScheduleCode": "110010001",
+    "UserDataForUnlock": null,
+    "TargetCountForUnlock": 0,
+    "ShowAlways": false,
+    "HideWhenSoldOut": false,
+    "IsLotteryLineup": false,
+    "LotteryLineupRate": 10000
   }
 ]
