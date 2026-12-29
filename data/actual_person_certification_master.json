@@ -326,5 +326,13 @@
     "IsTalent": true,
     "SignImageAddress": "UI_Textures_Images_Sign_SGN_1049",
     "CharacterPortraitAddress": "UI_Textures_Images_TalentImage_CertificationImage_APC_1049"
+  },
+  {
+    "Code": 1900,
+    "Name": "谷郷 元昭",
+    "GroupName": "COVER CEO",
+    "IsTalent": true,
+    "SignImageAddress": "",
+    "CharacterPortraitAddress": "UI_Textures_Images_TalentImage_CertificationImage_APC_1900"
   }
 ]

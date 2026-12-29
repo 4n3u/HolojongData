@@ -91,13 +91,13 @@
   },
   {
     "Code": 111001011001,
-    "VoiceCode": 111001011002,
-    "WaitTime": 0.0
+    "VoiceCode": 111001011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111001011001,
-    "VoiceCode": 111001011001,
-    "WaitTime": 0.5
+    "VoiceCode": 111001011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111001011101,
@@ -111,23 +111,23 @@
   },
   {
     "Code": 111002010101,
-    "VoiceCode": 111002010102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111002010101,
     "VoiceCode": 111002010101,
     "WaitTime": 0.5
   },
   {
-    "Code": 111002010201,
-    "VoiceCode": 111002010202,
+    "Code": 111002010101,
+    "VoiceCode": 111002010102,
     "WaitTime": 0.0
   },
   {
     "Code": 111002010201,
     "VoiceCode": 111002010201,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111002010201,
+    "VoiceCode": 111002010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111002010301,
@@ -141,13 +141,13 @@
   },
   {
     "Code": 111002010401,
-    "VoiceCode": 111002010401,
-    "WaitTime": 0.5
+    "VoiceCode": 111002010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111002010401,
-    "VoiceCode": 111002010402,
-    "WaitTime": 0.0
+    "VoiceCode": 111002010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111002010501,
@@ -161,13 +161,13 @@
   },
   {
     "Code": 111002010601,
-    "VoiceCode": 111002010602,
-    "WaitTime": 0.0
+    "VoiceCode": 111002010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111002010601,
-    "VoiceCode": 111002010601,
-    "WaitTime": 0.5
+    "VoiceCode": 111002010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111002010701,
@@ -211,13 +211,13 @@
   },
   {
     "Code": 111002011101,
-    "VoiceCode": 111002011101,
-    "WaitTime": 0.5
+    "VoiceCode": 111002011102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111002011101,
-    "VoiceCode": 111002011102,
-    "WaitTime": 0.0
+    "VoiceCode": 111002011101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111002020101,
@@ -311,18 +311,13 @@
   },
   {
     "Code": 111002021001,
-    "VoiceCode": 111002021002,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111002021001,
     "VoiceCode": 111002021001,
     "WaitTime": 0.5
   },
   {
-    "Code": 111002021101,
-    "VoiceCode": 111002021101,
-    "WaitTime": 0.5
+    "Code": 111002021001,
+    "VoiceCode": 111002021002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111002021101,
@@ -330,9 +325,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111003010101,
-    "VoiceCode": 111003010102,
-    "WaitTime": 0.0
+    "Code": 111002021101,
+    "VoiceCode": 111002021101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111003010101,
@@ -340,8 +335,8 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111003010201,
-    "VoiceCode": 111003010202,
+    "Code": 111003010101,
+    "VoiceCode": 111003010102,
     "WaitTime": 0.0
   },
   {
@@ -350,14 +345,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111003010301,
-    "VoiceCode": 111003010302,
+    "Code": 111003010201,
+    "VoiceCode": 111003010202,
     "WaitTime": 0.0
   },
   {
     "Code": 111003010301,
     "VoiceCode": 111003010301,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111003010301,
+    "VoiceCode": 111003010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111003010401,
@@ -391,13 +391,13 @@
   },
   {
     "Code": 111003010701,
-    "VoiceCode": 111003010701,
-    "WaitTime": 0.5
+    "VoiceCode": 111003010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111003010701,
-    "VoiceCode": 111003010702,
-    "WaitTime": 0.0
+    "VoiceCode": 111003010701,
+    "WaitTime": 0.5
   },
   {
     "Code": 111003010801,
@@ -421,23 +421,23 @@
   },
   {
     "Code": 111003011001,
-    "VoiceCode": 111003011001,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111003011001,
     "VoiceCode": 111003011002,
     "WaitTime": 0.0
   },
   {
-    "Code": 111003011101,
-    "VoiceCode": 111003011101,
+    "Code": 111003011001,
+    "VoiceCode": 111003011001,
     "WaitTime": 0.5
   },
   {
     "Code": 111003011101,
     "VoiceCode": 111003011102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111003011101,
+    "VoiceCode": 111003011101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111004010101,
@@ -531,23 +531,23 @@
   },
   {
     "Code": 111004011101,
-    "VoiceCode": 111004011102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111004011101,
     "VoiceCode": 111004011101,
     "WaitTime": 0.5
   },
   {
-    "Code": 111006010101,
-    "VoiceCode": 111006010101,
-    "WaitTime": 0.5
+    "Code": 111004011101,
+    "VoiceCode": 111004011102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111006010101,
     "VoiceCode": 111006010102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111006010101,
+    "VoiceCode": 111006010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111006010201,
@@ -571,23 +571,23 @@
   },
   {
     "Code": 111006010401,
-    "VoiceCode": 111006010401,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111006010401,
     "VoiceCode": 111006010402,
     "WaitTime": 0.0
   },
   {
-    "Code": 111006010501,
-    "VoiceCode": 111006010502,
-    "WaitTime": 0.0
+    "Code": 111006010401,
+    "VoiceCode": 111006010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111006010501,
     "VoiceCode": 111006010501,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111006010501,
+    "VoiceCode": 111006010502,
+    "WaitTime": 0.0
   },
   {
     "Code": 111006010601,
@@ -611,13 +611,13 @@
   },
   {
     "Code": 111006010801,
-    "VoiceCode": 111006010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111006010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111006010801,
-    "VoiceCode": 111006010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111006010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111006010901,
@@ -631,13 +631,13 @@
   },
   {
     "Code": 111006011001,
-    "VoiceCode": 111006011002,
-    "WaitTime": 0.0
+    "VoiceCode": 111006011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111006011001,
-    "VoiceCode": 111006011001,
-    "WaitTime": 0.5
+    "VoiceCode": 111006011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111006011101,
@@ -651,13 +651,13 @@
   },
   {
     "Code": 111007010101,
-    "VoiceCode": 111007010101,
-    "WaitTime": 0.5
+    "VoiceCode": 111007010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111007010101,
-    "VoiceCode": 111007010102,
-    "WaitTime": 0.0
+    "VoiceCode": 111007010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111007010201,
@@ -671,23 +671,23 @@
   },
   {
     "Code": 111007010301,
-    "VoiceCode": 111007010302,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111007010301,
     "VoiceCode": 111007010301,
     "WaitTime": 0.5
   },
   {
-    "Code": 111007010401,
-    "VoiceCode": 111007010402,
+    "Code": 111007010301,
+    "VoiceCode": 111007010302,
     "WaitTime": 0.0
   },
   {
     "Code": 111007010401,
     "VoiceCode": 111007010401,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111007010401,
+    "VoiceCode": 111007010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111007010501,
@@ -701,13 +701,13 @@
   },
   {
     "Code": 111007010601,
-    "VoiceCode": 111007010602,
-    "WaitTime": 0.0
+    "VoiceCode": 111007010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111007010601,
-    "VoiceCode": 111007010601,
-    "WaitTime": 0.5
+    "VoiceCode": 111007010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111007010701,
@@ -721,13 +721,13 @@
   },
   {
     "Code": 111007010801,
-    "VoiceCode": 111007010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111007010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111007010801,
-    "VoiceCode": 111007010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111007010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111007010901,
@@ -751,17 +751,12 @@
   },
   {
     "Code": 111007011101,
-    "VoiceCode": 111007011101,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111007011101,
     "VoiceCode": 111007011102,
     "WaitTime": 0.0
   },
   {
-    "Code": 111008010101,
-    "VoiceCode": 111008010101,
+    "Code": 111007011101,
+    "VoiceCode": 111007011101,
     "WaitTime": 0.5
   },
   {
@@ -770,9 +765,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111008010201,
-    "VoiceCode": 111008010202,
-    "WaitTime": 0.0
+    "Code": 111008010101,
+    "VoiceCode": 111008010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111008010201,
@@ -780,14 +775,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111008010301,
-    "VoiceCode": 111008010301,
-    "WaitTime": 1.0
+    "Code": 111008010201,
+    "VoiceCode": 111008010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111008010301,
     "VoiceCode": 111008010302,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111008010301,
+    "VoiceCode": 111008010301,
+    "WaitTime": 1.0
   },
   {
     "Code": 111008010401,
@@ -801,18 +801,13 @@
   },
   {
     "Code": 111008010501,
-    "VoiceCode": 111008010502,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111008010501,
     "VoiceCode": 111008010501,
     "WaitTime": 0.5
   },
   {
-    "Code": 111008010601,
-    "VoiceCode": 111008010601,
-    "WaitTime": 0.5
+    "Code": 111008010501,
+    "VoiceCode": 111008010502,
+    "WaitTime": 0.0
   },
   {
     "Code": 111008010601,
@@ -820,8 +815,8 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111008010701,
-    "VoiceCode": 111008010701,
+    "Code": 111008010601,
+    "VoiceCode": 111008010601,
     "WaitTime": 0.5
   },
   {
@@ -830,13 +825,23 @@
     "WaitTime": 0.0
   },
   {
+    "Code": 111008010701,
+    "VoiceCode": 111008010701,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111008010801,
+    "VoiceCode": 111008010802,
+    "WaitTime": 0.0
+  },
+  {
     "Code": 111008010801,
     "VoiceCode": 111008010801,
     "WaitTime": 0.75
   },
   {
-    "Code": 111008010801,
-    "VoiceCode": 111008010802,
+    "Code": 111008010901,
+    "VoiceCode": 111008010902,
     "WaitTime": 0.0
   },
   {
@@ -845,19 +850,14 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111008010901,
-    "VoiceCode": 111008010902,
+    "Code": 111008011001,
+    "VoiceCode": 111008011002,
     "WaitTime": 0.0
   },
   {
     "Code": 111008011001,
     "VoiceCode": 111008011001,
     "WaitTime": 0.5
-  },
-  {
-    "Code": 111008011001,
-    "VoiceCode": 111008011002,
-    "WaitTime": 0.0
   },
   {
     "Code": 111008011101,
@@ -881,13 +881,13 @@
   },
   {
     "Code": 111009010201,
-    "VoiceCode": 111009010202,
-    "WaitTime": 0.0
+    "VoiceCode": 111009010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 111009010201,
-    "VoiceCode": 111009010201,
-    "WaitTime": 0.5
+    "VoiceCode": 111009010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111009010301,
@@ -911,23 +911,23 @@
   },
   {
     "Code": 111009010501,
-    "VoiceCode": 111009010502,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111009010501,
     "VoiceCode": 111009010501,
     "WaitTime": 0.5
   },
   {
-    "Code": 111009010601,
-    "VoiceCode": 111009010602,
+    "Code": 111009010501,
+    "VoiceCode": 111009010502,
     "WaitTime": 0.0
   },
   {
     "Code": 111009010601,
     "VoiceCode": 111009010601,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111009010601,
+    "VoiceCode": 111009010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111009010701,
@@ -951,17 +951,12 @@
   },
   {
     "Code": 111009010901,
-    "VoiceCode": 111009010901,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111009010901,
     "VoiceCode": 111009010902,
     "WaitTime": 0.0
   },
   {
-    "Code": 111009011001,
-    "VoiceCode": 111009011001,
+    "Code": 111009010901,
+    "VoiceCode": 111009010901,
     "WaitTime": 0.5
   },
   {
@@ -970,9 +965,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111009011101,
-    "VoiceCode": 111009011102,
-    "WaitTime": 0.0
+    "Code": 111009011001,
+    "VoiceCode": 111009011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111009011101,
@@ -980,8 +975,8 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111011010101,
-    "VoiceCode": 111011010102,
+    "Code": 111009011101,
+    "VoiceCode": 111009011102,
     "WaitTime": 0.0
   },
   {
@@ -990,14 +985,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111011010201,
-    "VoiceCode": 111011010202,
+    "Code": 111011010101,
+    "VoiceCode": 111011010102,
     "WaitTime": 0.0
   },
   {
     "Code": 111011010201,
     "VoiceCode": 111011010201,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111011010201,
+    "VoiceCode": 111011010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111011010301,
@@ -1061,13 +1061,13 @@
   },
   {
     "Code": 111011010901,
-    "VoiceCode": 111011010902,
-    "WaitTime": 0.0
+    "VoiceCode": 111011010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111011010901,
-    "VoiceCode": 111011010901,
-    "WaitTime": 0.5
+    "VoiceCode": 111011010902,
+    "WaitTime": 0.0
   },
   {
     "Code": 111011011001,
@@ -1091,23 +1091,23 @@
   },
   {
     "Code": 111012010101,
-    "VoiceCode": 111012010102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111012010101,
     "VoiceCode": 111012010101,
     "WaitTime": 0.5
   },
   {
-    "Code": 111012010201,
-    "VoiceCode": 111012010202,
+    "Code": 111012010101,
+    "VoiceCode": 111012010102,
     "WaitTime": 0.0
   },
   {
     "Code": 111012010201,
     "VoiceCode": 111012010201,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111012010201,
+    "VoiceCode": 111012010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111012010301,
@@ -1141,23 +1141,23 @@
   },
   {
     "Code": 111012010601,
-    "VoiceCode": 111012010602,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111012010601,
     "VoiceCode": 111012010601,
     "WaitTime": 0.5
   },
   {
-    "Code": 111012010701,
-    "VoiceCode": 111012010702,
+    "Code": 111012010601,
+    "VoiceCode": 111012010602,
     "WaitTime": 0.0
   },
   {
     "Code": 111012010701,
     "VoiceCode": 111012010701,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111012010701,
+    "VoiceCode": 111012010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111012010801,
@@ -1171,13 +1171,13 @@
   },
   {
     "Code": 111012010901,
-    "VoiceCode": 111012010902,
-    "WaitTime": 0.0
+    "VoiceCode": 111012010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111012010901,
-    "VoiceCode": 111012010901,
-    "WaitTime": 0.5
+    "VoiceCode": 111012010902,
+    "WaitTime": 0.0
   },
   {
     "Code": 111012011001,
@@ -1191,17 +1191,12 @@
   },
   {
     "Code": 111012011101,
-    "VoiceCode": 111012011101,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111012011101,
     "VoiceCode": 111012011102,
     "WaitTime": 0.0
   },
   {
-    "Code": 111013010101,
-    "VoiceCode": 111013010101,
+    "Code": 111012011101,
+    "VoiceCode": 111012011101,
     "WaitTime": 0.5
   },
   {
@@ -1210,14 +1205,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111013010201,
-    "VoiceCode": 111013010201,
+    "Code": 111013010101,
+    "VoiceCode": 111013010101,
     "WaitTime": 0.5
   },
   {
     "Code": 111013010201,
     "VoiceCode": 111013010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111013010201,
+    "VoiceCode": 111013010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 111013010301,
@@ -1231,13 +1231,13 @@
   },
   {
     "Code": 111013010401,
-    "VoiceCode": 111013010401,
-    "WaitTime": 0.5
+    "VoiceCode": 111013010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111013010401,
-    "VoiceCode": 111013010402,
-    "WaitTime": 0.0
+    "VoiceCode": 111013010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111013010501,
@@ -1261,13 +1261,13 @@
   },
   {
     "Code": 111013010701,
-    "VoiceCode": 111013010702,
-    "WaitTime": 0.0
+    "VoiceCode": 111013010701,
+    "WaitTime": 0.5
   },
   {
     "Code": 111013010701,
-    "VoiceCode": 111013010701,
-    "WaitTime": 0.5
+    "VoiceCode": 111013010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111013010801,
@@ -1281,17 +1281,12 @@
   },
   {
     "Code": 111013010901,
-    "VoiceCode": 111013010901,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111013010901,
     "VoiceCode": 111013010902,
     "WaitTime": 0.0
   },
   {
-    "Code": 111013011001,
-    "VoiceCode": 111013011001,
+    "Code": 111013010901,
+    "VoiceCode": 111013010901,
     "WaitTime": 0.5
   },
   {
@@ -1300,9 +1295,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111013011101,
-    "VoiceCode": 111013011102,
-    "WaitTime": 0.0
+    "Code": 111013011001,
+    "VoiceCode": 111013011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111013011101,
@@ -1310,9 +1305,9 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111015010101,
-    "VoiceCode": 111015010101,
-    "WaitTime": 0.5
+    "Code": 111013011101,
+    "VoiceCode": 111013011102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111015010101,
@@ -1320,14 +1315,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111015010201,
-    "VoiceCode": 111015010201,
+    "Code": 111015010101,
+    "VoiceCode": 111015010101,
     "WaitTime": 0.5
   },
   {
     "Code": 111015010201,
     "VoiceCode": 111015010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111015010201,
+    "VoiceCode": 111015010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 111015010301,
@@ -1341,23 +1341,23 @@
   },
   {
     "Code": 111015010401,
-    "VoiceCode": 111015010402,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111015010401,
     "VoiceCode": 111015010401,
     "WaitTime": 0.5
   },
   {
-    "Code": 111015010501,
-    "VoiceCode": 111015010502,
+    "Code": 111015010401,
+    "VoiceCode": 111015010402,
     "WaitTime": 0.0
   },
   {
     "Code": 111015010501,
     "VoiceCode": 111015010501,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111015010501,
+    "VoiceCode": 111015010502,
+    "WaitTime": 0.0
   },
   {
     "Code": 111015010601,
@@ -1381,13 +1381,13 @@
   },
   {
     "Code": 111015010801,
-    "VoiceCode": 111015010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111015010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111015010801,
-    "VoiceCode": 111015010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111015010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111015010901,
@@ -1401,13 +1401,13 @@
   },
   {
     "Code": 111015011001,
-    "VoiceCode": 111015011001,
-    "WaitTime": 0.5
+    "VoiceCode": 111015011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111015011001,
-    "VoiceCode": 111015011002,
-    "WaitTime": 0.0
+    "VoiceCode": 111015011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111015011101,
@@ -1421,17 +1421,12 @@
   },
   {
     "Code": 111015020101,
-    "VoiceCode": 111015020101,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111015020101,
     "VoiceCode": 111015020102,
     "WaitTime": 0.0
   },
   {
-    "Code": 111015020201,
-    "VoiceCode": 111015020201,
+    "Code": 111015020101,
+    "VoiceCode": 111015020101,
     "WaitTime": 0.5
   },
   {
@@ -1440,14 +1435,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111015020301,
-    "VoiceCode": 111015020301,
+    "Code": 111015020201,
+    "VoiceCode": 111015020201,
     "WaitTime": 0.5
   },
   {
     "Code": 111015020301,
     "VoiceCode": 111015020302,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111015020301,
+    "VoiceCode": 111015020301,
+    "WaitTime": 0.5
   },
   {
     "Code": 111015020401,
@@ -1461,13 +1461,13 @@
   },
   {
     "Code": 111015020501,
-    "VoiceCode": 111015020501,
-    "WaitTime": 0.5
+    "VoiceCode": 111015020502,
+    "WaitTime": 0.0
   },
   {
     "Code": 111015020501,
-    "VoiceCode": 111015020502,
-    "WaitTime": 0.0
+    "VoiceCode": 111015020501,
+    "WaitTime": 0.5
   },
   {
     "Code": 111015020601,
@@ -1551,13 +1551,13 @@
   },
   {
     "Code": 111016010301,
-    "VoiceCode": 111016010301,
-    "WaitTime": 0.5
+    "VoiceCode": 111016010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111016010301,
-    "VoiceCode": 111016010302,
-    "WaitTime": 0.0
+    "VoiceCode": 111016010301,
+    "WaitTime": 0.5
   },
   {
     "Code": 111016010401,
@@ -1571,23 +1571,23 @@
   },
   {
     "Code": 111016010501,
-    "VoiceCode": 111016010501,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111016010501,
     "VoiceCode": 111016010502,
     "WaitTime": 0.0
   },
   {
-    "Code": 111016010601,
-    "VoiceCode": 111016010602,
-    "WaitTime": 0.0
+    "Code": 111016010501,
+    "VoiceCode": 111016010501,
+    "WaitTime": 0.5
   },
   {
     "Code": 111016010601,
     "VoiceCode": 111016010601,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111016010601,
+    "VoiceCode": 111016010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111016010701,
@@ -1601,13 +1601,13 @@
   },
   {
     "Code": 111016010801,
-    "VoiceCode": 111016010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111016010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111016010801,
-    "VoiceCode": 111016010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111016010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111016010901,
@@ -1631,18 +1631,13 @@
   },
   {
     "Code": 111016011101,
-    "VoiceCode": 111016011102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111016011101,
     "VoiceCode": 111016011101,
     "WaitTime": 0.5
   },
   {
-    "Code": 111017010101,
-    "VoiceCode": 111017010101,
-    "WaitTime": 0.5
+    "Code": 111016011101,
+    "VoiceCode": 111016011102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111017010101,
@@ -1650,14 +1645,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111017010201,
-    "VoiceCode": 111017010201,
+    "Code": 111017010101,
+    "VoiceCode": 111017010101,
     "WaitTime": 0.5
   },
   {
     "Code": 111017010201,
     "VoiceCode": 111017010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111017010201,
+    "VoiceCode": 111017010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 111017010301,
@@ -1681,23 +1681,23 @@
   },
   {
     "Code": 111017010501,
-    "VoiceCode": 111017010502,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111017010501,
     "VoiceCode": 111017010501,
     "WaitTime": 0.5
   },
   {
-    "Code": 111017010601,
-    "VoiceCode": 111017010602,
+    "Code": 111017010501,
+    "VoiceCode": 111017010502,
     "WaitTime": 0.0
   },
   {
     "Code": 111017010601,
     "VoiceCode": 111017010601,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111017010601,
+    "VoiceCode": 111017010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111017010701,
@@ -1751,17 +1751,12 @@
   },
   {
     "Code": 111018010101,
-    "VoiceCode": 111018010102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111018010101,
     "VoiceCode": 111018010101,
     "WaitTime": 0.5
   },
   {
-    "Code": 111018010201,
-    "VoiceCode": 111018010202,
+    "Code": 111018010101,
+    "VoiceCode": 111018010102,
     "WaitTime": 0.0
   },
   {
@@ -1770,14 +1765,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111018010301,
-    "VoiceCode": 111018010302,
+    "Code": 111018010201,
+    "VoiceCode": 111018010202,
     "WaitTime": 0.0
   },
   {
     "Code": 111018010301,
     "VoiceCode": 111018010301,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111018010301,
+    "VoiceCode": 111018010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111018010401,
@@ -1811,23 +1811,23 @@
   },
   {
     "Code": 111018010801,
-    "VoiceCode": 111018010802,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111018010801,
     "VoiceCode": 111018010801,
     "WaitTime": 0.5
   },
   {
-    "Code": 111018010901,
-    "VoiceCode": 111018010901,
-    "WaitTime": 0.5
+    "Code": 111018010801,
+    "VoiceCode": 111018010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111018010901,
     "VoiceCode": 111018010902,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111018010901,
+    "VoiceCode": 111018010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111018011001,
@@ -1841,13 +1841,13 @@
   },
   {
     "Code": 111018011101,
-    "VoiceCode": 111018011101,
-    "WaitTime": 0.5
+    "VoiceCode": 111018011102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111018011101,
-    "VoiceCode": 111018011102,
-    "WaitTime": 0.0
+    "VoiceCode": 111018011101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111020010101,
@@ -1901,13 +1901,13 @@
   },
   {
     "Code": 111020010701,
-    "VoiceCode": 111020010702,
-    "WaitTime": 0.0
+    "VoiceCode": 111020010701,
+    "WaitTime": 0.5
   },
   {
     "Code": 111020010701,
-    "VoiceCode": 111020010701,
-    "WaitTime": 0.5
+    "VoiceCode": 111020010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111020010801,
@@ -1921,13 +1921,13 @@
   },
   {
     "Code": 111020010901,
-    "VoiceCode": 111020010902,
-    "WaitTime": 0.0
+    "VoiceCode": 111020010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111020010901,
-    "VoiceCode": 111020010901,
-    "WaitTime": 0.5
+    "VoiceCode": 111020010902,
+    "WaitTime": 0.0
   },
   {
     "Code": 111020011001,
@@ -1951,13 +1951,13 @@
   },
   {
     "Code": 111021010101,
-    "VoiceCode": 111021010102,
-    "WaitTime": 0.0
+    "VoiceCode": 111021010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111021010101,
-    "VoiceCode": 111021010101,
-    "WaitTime": 0.5
+    "VoiceCode": 111021010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111021010201,
@@ -2001,18 +2001,13 @@
   },
   {
     "Code": 111021010601,
-    "VoiceCode": 111021010601,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111021010601,
     "VoiceCode": 111021010602,
     "WaitTime": 0.0
   },
   {
-    "Code": 111021010701,
-    "VoiceCode": 111021010702,
-    "WaitTime": 0.0
+    "Code": 111021010601,
+    "VoiceCode": 111021010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111021010701,
@@ -2020,8 +2015,8 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111021010801,
-    "VoiceCode": 111021010802,
+    "Code": 111021010701,
+    "VoiceCode": 111021010702,
     "WaitTime": 0.0
   },
   {
@@ -2030,14 +2025,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111021010901,
-    "VoiceCode": 111021010902,
+    "Code": 111021010801,
+    "VoiceCode": 111021010802,
     "WaitTime": 0.0
   },
   {
     "Code": 111021010901,
     "VoiceCode": 111021010901,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111021010901,
+    "VoiceCode": 111021010902,
+    "WaitTime": 0.0
   },
   {
     "Code": 111021011001,
@@ -2071,13 +2071,13 @@
   },
   {
     "Code": 111022010201,
-    "VoiceCode": 111022010201,
-    "WaitTime": 0.5
+    "VoiceCode": 111022010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111022010201,
-    "VoiceCode": 111022010202,
-    "WaitTime": 0.0
+    "VoiceCode": 111022010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 111022010301,
@@ -2091,13 +2091,13 @@
   },
   {
     "Code": 111022010401,
-    "VoiceCode": 111022010401,
-    "WaitTime": 0.5
+    "VoiceCode": 111022010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111022010401,
-    "VoiceCode": 111022010402,
-    "WaitTime": 0.0
+    "VoiceCode": 111022010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111022010501,
@@ -2111,13 +2111,13 @@
   },
   {
     "Code": 111022010601,
-    "VoiceCode": 111022010601,
-    "WaitTime": 0.5
+    "VoiceCode": 111022010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111022010601,
-    "VoiceCode": 111022010602,
-    "WaitTime": 0.0
+    "VoiceCode": 111022010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111022010701,
@@ -2131,17 +2131,12 @@
   },
   {
     "Code": 111022010801,
-    "VoiceCode": 111022010802,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111022010801,
     "VoiceCode": 111022010801,
     "WaitTime": 0.5
   },
   {
-    "Code": 111022010901,
-    "VoiceCode": 111022010902,
+    "Code": 111022010801,
+    "VoiceCode": 111022010802,
     "WaitTime": 0.0
   },
   {
@@ -2150,8 +2145,8 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111022011001,
-    "VoiceCode": 111022011002,
+    "Code": 111022010901,
+    "VoiceCode": 111022010902,
     "WaitTime": 0.0
   },
   {
@@ -2160,9 +2155,9 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111024010101,
-    "VoiceCode": 111024010101,
-    "WaitTime": 0.5
+    "Code": 111022011001,
+    "VoiceCode": 111022011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111024010101,
@@ -2170,14 +2165,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111024010201,
-    "VoiceCode": 111024010202,
-    "WaitTime": 0.0
+    "Code": 111024010101,
+    "VoiceCode": 111024010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111024010201,
     "VoiceCode": 111024010201,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111024010201,
+    "VoiceCode": 111024010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111024010301,
@@ -2191,13 +2191,13 @@
   },
   {
     "Code": 111024010401,
-    "VoiceCode": 111024010401,
-    "WaitTime": 0.5
+    "VoiceCode": 111024010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111024010401,
-    "VoiceCode": 111024010402,
-    "WaitTime": 0.0
+    "VoiceCode": 111024010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111024010501,
@@ -2261,17 +2261,12 @@
   },
   {
     "Code": 111024011101,
-    "VoiceCode": 111024011102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111024011101,
     "VoiceCode": 111024011101,
     "WaitTime": 0.5
   },
   {
-    "Code": 111025010101,
-    "VoiceCode": 111025010102,
+    "Code": 111024011101,
+    "VoiceCode": 111024011102,
     "WaitTime": 0.0
   },
   {
@@ -2280,14 +2275,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111025010201,
-    "VoiceCode": 111025010201,
-    "WaitTime": 0.5
+    "Code": 111025010101,
+    "VoiceCode": 111025010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111025010201,
     "VoiceCode": 111025010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111025010201,
+    "VoiceCode": 111025010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 111025010301,
@@ -2301,13 +2301,13 @@
   },
   {
     "Code": 111025010401,
-    "VoiceCode": 111025010402,
-    "WaitTime": 0.0
+    "VoiceCode": 111025010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111025010401,
-    "VoiceCode": 111025010401,
-    "WaitTime": 0.5
+    "VoiceCode": 111025010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111025010501,
@@ -2321,13 +2321,13 @@
   },
   {
     "Code": 111025010601,
-    "VoiceCode": 111025010601,
-    "WaitTime": 0.5
+    "VoiceCode": 111025010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111025010601,
-    "VoiceCode": 111025010602,
-    "WaitTime": 0.0
+    "VoiceCode": 111025010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111025010701,
@@ -2341,13 +2341,13 @@
   },
   {
     "Code": 111025010801,
-    "VoiceCode": 111025010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111025010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111025010801,
-    "VoiceCode": 111025010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111025010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111025010901,
@@ -2371,23 +2371,23 @@
   },
   {
     "Code": 111025011101,
-    "VoiceCode": 111025011101,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111025011101,
     "VoiceCode": 111025011102,
     "WaitTime": 0.0
   },
   {
-    "Code": 111026010101,
-    "VoiceCode": 111026010101,
+    "Code": 111025011101,
+    "VoiceCode": 111025011101,
     "WaitTime": 0.5
   },
   {
     "Code": 111026010101,
     "VoiceCode": 111026010102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111026010101,
+    "VoiceCode": 111026010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111026010201,
@@ -2401,13 +2401,13 @@
   },
   {
     "Code": 111026010301,
-    "VoiceCode": 111026010301,
-    "WaitTime": 0.5
+    "VoiceCode": 111026010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111026010301,
-    "VoiceCode": 111026010302,
-    "WaitTime": 0.0
+    "VoiceCode": 111026010301,
+    "WaitTime": 0.5
   },
   {
     "Code": 111026010401,
@@ -2441,13 +2441,13 @@
   },
   {
     "Code": 111026010701,
-    "VoiceCode": 111026010701,
-    "WaitTime": 0.5
+    "VoiceCode": 111026010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111026010701,
-    "VoiceCode": 111026010702,
-    "WaitTime": 0.0
+    "VoiceCode": 111026010701,
+    "WaitTime": 0.5
   },
   {
     "Code": 111026010801,
@@ -2471,13 +2471,13 @@
   },
   {
     "Code": 111026011001,
-    "VoiceCode": 111026011002,
-    "WaitTime": 0.0
+    "VoiceCode": 111026011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111026011001,
-    "VoiceCode": 111026011001,
-    "WaitTime": 0.5
+    "VoiceCode": 111026011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111026011101,
@@ -2511,13 +2511,13 @@
   },
   {
     "Code": 111027010301,
-    "VoiceCode": 111027010302,
-    "WaitTime": 0.0
+    "VoiceCode": 111027010301,
+    "WaitTime": 0.5
   },
   {
     "Code": 111027010301,
-    "VoiceCode": 111027010301,
-    "WaitTime": 0.5
+    "VoiceCode": 111027010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111027010401,
@@ -2531,17 +2531,12 @@
   },
   {
     "Code": 111027010501,
-    "VoiceCode": 111027010502,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111027010501,
     "VoiceCode": 111027010501,
     "WaitTime": 0.5
   },
   {
-    "Code": 111027010601,
-    "VoiceCode": 111027010602,
+    "Code": 111027010501,
+    "VoiceCode": 111027010502,
     "WaitTime": 0.0
   },
   {
@@ -2550,14 +2545,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111027010701,
-    "VoiceCode": 111027010702,
+    "Code": 111027010601,
+    "VoiceCode": 111027010602,
     "WaitTime": 0.0
   },
   {
     "Code": 111027010701,
     "VoiceCode": 111027010701,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111027010701,
+    "VoiceCode": 111027010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111027010801,
@@ -2571,17 +2571,12 @@
   },
   {
     "Code": 111027011001,
-    "VoiceCode": 111027011002,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111027011001,
     "VoiceCode": 111027011001,
     "WaitTime": 0.5
   },
   {
-    "Code": 111027011101,
-    "VoiceCode": 111027011102,
+    "Code": 111027011001,
+    "VoiceCode": 111027011002,
     "WaitTime": 0.0
   },
   {
@@ -2590,14 +2585,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111028010101,
-    "VoiceCode": 111028010102,
+    "Code": 111027011101,
+    "VoiceCode": 111027011102,
     "WaitTime": 0.0
   },
   {
     "Code": 111028010101,
     "VoiceCode": 111028010101,
     "WaitTime": 0.75
+  },
+  {
+    "Code": 111028010101,
+    "VoiceCode": 111028010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111028010201,
@@ -2651,23 +2651,23 @@
   },
   {
     "Code": 111028010701,
-    "VoiceCode": 111028010702,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111028010701,
     "VoiceCode": 111028010701,
     "WaitTime": 0.75
   },
   {
-    "Code": 111028010801,
-    "VoiceCode": 111028010802,
+    "Code": 111028010701,
+    "VoiceCode": 111028010702,
     "WaitTime": 0.0
   },
   {
     "Code": 111028010801,
     "VoiceCode": 111028010801,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111028010801,
+    "VoiceCode": 111028010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111028010901,
@@ -2681,13 +2681,13 @@
   },
   {
     "Code": 111028011001,
-    "VoiceCode": 111028011001,
-    "WaitTime": 0.5
+    "VoiceCode": 111028011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111028011001,
-    "VoiceCode": 111028011002,
-    "WaitTime": 0.0
+    "VoiceCode": 111028011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111028011101,
@@ -2721,18 +2721,13 @@
   },
   {
     "Code": 111029010301,
-    "VoiceCode": 111029010302,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111029010301,
     "VoiceCode": 111029010301,
     "WaitTime": 0.5
   },
   {
-    "Code": 111029010401,
-    "VoiceCode": 111029010401,
-    "WaitTime": 0.5
+    "Code": 111029010301,
+    "VoiceCode": 111029010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111029010401,
@@ -2740,14 +2735,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111029010501,
-    "VoiceCode": 111029010501,
+    "Code": 111029010401,
+    "VoiceCode": 111029010401,
     "WaitTime": 0.5
   },
   {
     "Code": 111029010501,
     "VoiceCode": 111029010502,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111029010501,
+    "VoiceCode": 111029010501,
+    "WaitTime": 0.5
   },
   {
     "Code": 111029010601,
@@ -2771,17 +2771,12 @@
   },
   {
     "Code": 111029010801,
-    "VoiceCode": 111029010801,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111029010801,
     "VoiceCode": 111029010802,
     "WaitTime": 0.0
   },
   {
-    "Code": 111029010901,
-    "VoiceCode": 111029010901,
+    "Code": 111029010801,
+    "VoiceCode": 111029010801,
     "WaitTime": 0.5
   },
   {
@@ -2790,9 +2785,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111029011001,
-    "VoiceCode": 111029011002,
-    "WaitTime": 0.0
+    "Code": 111029010901,
+    "VoiceCode": 111029010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111029011001,
@@ -2800,14 +2795,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111029011101,
-    "VoiceCode": 111029011102,
+    "Code": 111029011001,
+    "VoiceCode": 111029011002,
     "WaitTime": 0.0
   },
   {
     "Code": 111029011101,
     "VoiceCode": 111029011101,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111029011101,
+    "VoiceCode": 111029011102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111029020101,
@@ -2851,13 +2851,13 @@
   },
   {
     "Code": 111029020501,
-    "VoiceCode": 111029020501,
-    "WaitTime": 0.5
+    "VoiceCode": 111029020502,
+    "WaitTime": 0.0
   },
   {
     "Code": 111029020501,
-    "VoiceCode": 111029020502,
-    "WaitTime": 0.0
+    "VoiceCode": 111029020501,
+    "WaitTime": 0.5
   },
   {
     "Code": 111029020601,
@@ -2891,23 +2891,23 @@
   },
   {
     "Code": 111029020901,
-    "VoiceCode": 111029020902,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111029020901,
     "VoiceCode": 111029020901,
     "WaitTime": 0.5
   },
   {
-    "Code": 111029021001,
-    "VoiceCode": 111029021002,
+    "Code": 111029020901,
+    "VoiceCode": 111029020902,
     "WaitTime": 0.0
   },
   {
     "Code": 111029021001,
     "VoiceCode": 111029021001,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111029021001,
+    "VoiceCode": 111029021002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111029021101,
@@ -2941,23 +2941,23 @@
   },
   {
     "Code": 111031010301,
-    "VoiceCode": 111031010302,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111031010301,
     "VoiceCode": 111031010301,
     "WaitTime": 0.5
   },
   {
-    "Code": 111031010401,
-    "VoiceCode": 111031010401,
-    "WaitTime": 0.5
+    "Code": 111031010301,
+    "VoiceCode": 111031010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111031010401,
     "VoiceCode": 111031010402,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111031010401,
+    "VoiceCode": 111031010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111031010501,
@@ -2991,17 +2991,12 @@
   },
   {
     "Code": 111031010801,
-    "VoiceCode": 111031010801,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111031010801,
     "VoiceCode": 111031010802,
     "WaitTime": 0.0
   },
   {
-    "Code": 111031010901,
-    "VoiceCode": 111031010901,
+    "Code": 111031010801,
+    "VoiceCode": 111031010801,
     "WaitTime": 0.5
   },
   {
@@ -3010,9 +3005,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111031011001,
-    "VoiceCode": 111031011002,
-    "WaitTime": 0.0
+    "Code": 111031010901,
+    "VoiceCode": 111031010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111031011001,
@@ -3020,9 +3015,9 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111031011101,
-    "VoiceCode": 111031011101,
-    "WaitTime": 0.5
+    "Code": 111031011001,
+    "VoiceCode": 111031011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111031011101,
@@ -3030,14 +3025,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111032010101,
-    "VoiceCode": 111032010101,
+    "Code": 111031011101,
+    "VoiceCode": 111031011101,
     "WaitTime": 0.5
   },
   {
     "Code": 111032010101,
     "VoiceCode": 111032010102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111032010101,
+    "VoiceCode": 111032010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111032010201,
@@ -3061,23 +3061,23 @@
   },
   {
     "Code": 111032010401,
-    "VoiceCode": 111032010402,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111032010401,
     "VoiceCode": 111032010401,
     "WaitTime": 0.5
   },
   {
-    "Code": 111032010501,
-    "VoiceCode": 111032010501,
-    "WaitTime": 0.5
+    "Code": 111032010401,
+    "VoiceCode": 111032010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111032010501,
     "VoiceCode": 111032010502,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111032010501,
+    "VoiceCode": 111032010501,
+    "WaitTime": 0.5
   },
   {
     "Code": 111032010701,
@@ -3101,23 +3101,23 @@
   },
   {
     "Code": 111032010901,
-    "VoiceCode": 111032010901,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111032010901,
     "VoiceCode": 111032010902,
     "WaitTime": 0.0
   },
   {
-    "Code": 111032011001,
-    "VoiceCode": 111032011001,
+    "Code": 111032010901,
+    "VoiceCode": 111032010901,
     "WaitTime": 0.5
   },
   {
     "Code": 111032011001,
     "VoiceCode": 111032011002,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111032011001,
+    "VoiceCode": 111032011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111032011101,
@@ -3161,12 +3161,17 @@
   },
   {
     "Code": 111033010401,
+    "VoiceCode": 111033010402,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111033010401,
     "VoiceCode": 111033010401,
     "WaitTime": 0.5
   },
   {
-    "Code": 111033010401,
-    "VoiceCode": 111033010402,
+    "Code": 111033010501,
+    "VoiceCode": 111033010502,
     "WaitTime": 0.0
   },
   {
@@ -3175,9 +3180,9 @@
     "WaitTime": 0.550000011920929
   },
   {
-    "Code": 111033010501,
-    "VoiceCode": 111033010502,
-    "WaitTime": 0.0
+    "Code": 111033010601,
+    "VoiceCode": 111033010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111033010601,
@@ -3185,9 +3190,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111033010601,
-    "VoiceCode": 111033010601,
-    "WaitTime": 0.5
+    "Code": 111033010701,
+    "VoiceCode": 111033010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111033010701,
@@ -3195,19 +3200,14 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111033010701,
-    "VoiceCode": 111033010702,
+    "Code": 111033010801,
+    "VoiceCode": 111033010802,
     "WaitTime": 0.0
   },
   {
     "Code": 111033010801,
     "VoiceCode": 111033010801,
     "WaitTime": 0.5
-  },
-  {
-    "Code": 111033010801,
-    "VoiceCode": 111033010802,
-    "WaitTime": 0.0
   },
   {
     "Code": 111033010901,
@@ -3221,17 +3221,12 @@
   },
   {
     "Code": 111033011001,
-    "VoiceCode": 111033011001,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111033011001,
     "VoiceCode": 111033011002,
     "WaitTime": 0.0
   },
   {
-    "Code": 111033011101,
-    "VoiceCode": 111033011101,
+    "Code": 111033011001,
+    "VoiceCode": 111033011001,
     "WaitTime": 0.5
   },
   {
@@ -3240,8 +3235,8 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111035010101,
-    "VoiceCode": 111035010101,
+    "Code": 111033011101,
+    "VoiceCode": 111033011101,
     "WaitTime": 0.5
   },
   {
@@ -3250,9 +3245,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111035010201,
-    "VoiceCode": 111035010201,
-    "WaitTime": 0.6499999761581421
+    "Code": 111035010101,
+    "VoiceCode": 111035010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111035010201,
@@ -3260,9 +3255,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111035010301,
-    "VoiceCode": 111035010302,
-    "WaitTime": 0.0
+    "Code": 111035010201,
+    "VoiceCode": 111035010201,
+    "WaitTime": 0.6499999761581421
   },
   {
     "Code": 111035010301,
@@ -3270,9 +3265,9 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111035010401,
-    "VoiceCode": 111035010401,
-    "WaitTime": 0.5
+    "Code": 111035010301,
+    "VoiceCode": 111035010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111035010401,
@@ -3280,8 +3275,8 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111035010501,
-    "VoiceCode": 111035010501,
+    "Code": 111035010401,
+    "VoiceCode": 111035010401,
     "WaitTime": 0.5
   },
   {
@@ -3290,14 +3285,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111035010601,
-    "VoiceCode": 111035010601,
+    "Code": 111035010501,
+    "VoiceCode": 111035010501,
     "WaitTime": 0.5
   },
   {
     "Code": 111035010601,
     "VoiceCode": 111035010602,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111035010601,
+    "VoiceCode": 111035010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111035010701,
@@ -3311,13 +3311,13 @@
   },
   {
     "Code": 111035010801,
-    "VoiceCode": 111035010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111035010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111035010801,
-    "VoiceCode": 111035010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111035010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111035010901,
@@ -3341,13 +3341,13 @@
   },
   {
     "Code": 111035011101,
-    "VoiceCode": 111035011102,
-    "WaitTime": 0.0
+    "VoiceCode": 111035011101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111035011101,
-    "VoiceCode": 111035011101,
-    "WaitTime": 0.5
+    "VoiceCode": 111035011102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111037010101,
@@ -3371,13 +3371,13 @@
   },
   {
     "Code": 111037010301,
-    "VoiceCode": 111037010301,
-    "WaitTime": 0.5
+    "VoiceCode": 111037010302,
+    "WaitTime": 0.0
   },
   {
     "Code": 111037010301,
-    "VoiceCode": 111037010302,
-    "WaitTime": 0.0
+    "VoiceCode": 111037010301,
+    "WaitTime": 0.5
   },
   {
     "Code": 111037010401,
@@ -3411,18 +3411,13 @@
   },
   {
     "Code": 111037010701,
-    "VoiceCode": 111037010702,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111037010701,
     "VoiceCode": 111037010701,
     "WaitTime": 0.5
   },
   {
-    "Code": 111037010801,
-    "VoiceCode": 111037010801,
-    "WaitTime": 0.5
+    "Code": 111037010701,
+    "VoiceCode": 111037010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111037010801,
@@ -3430,14 +3425,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111037010901,
-    "VoiceCode": 111037010901,
+    "Code": 111037010801,
+    "VoiceCode": 111037010801,
     "WaitTime": 0.5
   },
   {
     "Code": 111037010901,
     "VoiceCode": 111037010902,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111037010901,
+    "VoiceCode": 111037010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111037011001,
@@ -3460,8 +3460,113 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111038010101,
-    "VoiceCode": 111038010102,
+    "Code": 111037020101,
+    "VoiceCode": 111037020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020101,
+    "VoiceCode": 111037020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020201,
+    "VoiceCode": 111037020201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020201,
+    "VoiceCode": 111037020202,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020301,
+    "VoiceCode": 111037020301,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020301,
+    "VoiceCode": 111037020302,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020401,
+    "VoiceCode": 111037020401,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020401,
+    "VoiceCode": 111037020402,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020501,
+    "VoiceCode": 111037020501,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020501,
+    "VoiceCode": 111037020502,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020601,
+    "VoiceCode": 111037020601,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020601,
+    "VoiceCode": 111037020602,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020701,
+    "VoiceCode": 111037020701,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020701,
+    "VoiceCode": 111037020702,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020801,
+    "VoiceCode": 111037020801,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020801,
+    "VoiceCode": 111037020802,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037020901,
+    "VoiceCode": 111037020901,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037020901,
+    "VoiceCode": 111037020902,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037021001,
+    "VoiceCode": 111037021001,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037021001,
+    "VoiceCode": 111037021002,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111037021101,
+    "VoiceCode": 111037021101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111037021101,
+    "VoiceCode": 111037021102,
     "WaitTime": 0.0
   },
   {
@@ -3470,8 +3575,8 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111038010201,
-    "VoiceCode": 111038010202,
+    "Code": 111038010101,
+    "VoiceCode": 111038010102,
     "WaitTime": 0.0
   },
   {
@@ -3480,14 +3585,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111038010301,
-    "VoiceCode": 111038010301,
-    "WaitTime": 0.5
+    "Code": 111038010201,
+    "VoiceCode": 111038010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111038010301,
     "VoiceCode": 111038010302,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111038010301,
+    "VoiceCode": 111038010301,
+    "WaitTime": 0.5
   },
   {
     "Code": 111038010401,
@@ -3531,13 +3641,13 @@
   },
   {
     "Code": 111038010801,
-    "VoiceCode": 111038010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111038010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111038010801,
-    "VoiceCode": 111038010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111038010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111038010901,
@@ -3621,13 +3731,13 @@
   },
   {
     "Code": 111039010701,
-    "VoiceCode": 111039010702,
-    "WaitTime": 0.0
+    "VoiceCode": 111039010701,
+    "WaitTime": 0.5
   },
   {
     "Code": 111039010701,
-    "VoiceCode": 111039010701,
-    "WaitTime": 0.5
+    "VoiceCode": 111039010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111039010801,
@@ -3641,13 +3751,13 @@
   },
   {
     "Code": 111039010901,
-    "VoiceCode": 111039010901,
-    "WaitTime": 0.5
+    "VoiceCode": 111039010902,
+    "WaitTime": 0.0
   },
   {
     "Code": 111039010901,
-    "VoiceCode": 111039010902,
-    "WaitTime": 0.0
+    "VoiceCode": 111039010901,
+    "WaitTime": 0.5
   },
   {
     "Code": 111039011001,
@@ -3671,13 +3781,13 @@
   },
   {
     "Code": 111040010101,
-    "VoiceCode": 111040010102,
-    "WaitTime": 0.0
+    "VoiceCode": 111040010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111040010101,
-    "VoiceCode": 111040010101,
-    "WaitTime": 0.5
+    "VoiceCode": 111040010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111040010201,
@@ -3701,13 +3811,13 @@
   },
   {
     "Code": 111040010401,
-    "VoiceCode": 111040010401,
-    "WaitTime": 0.5
+    "VoiceCode": 111040010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111040010401,
-    "VoiceCode": 111040010402,
-    "WaitTime": 0.0
+    "VoiceCode": 111040010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111040010501,
@@ -3721,18 +3831,13 @@
   },
   {
     "Code": 111040010601,
-    "VoiceCode": 111040010601,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111040010601,
     "VoiceCode": 111040010602,
     "WaitTime": 0.0
   },
   {
-    "Code": 111040010701,
-    "VoiceCode": 111040010702,
-    "WaitTime": 0.0
+    "Code": 111040010601,
+    "VoiceCode": 111040010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111040010701,
@@ -3740,14 +3845,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111040010801,
-    "VoiceCode": 111040010802,
+    "Code": 111040010701,
+    "VoiceCode": 111040010702,
     "WaitTime": 0.0
   },
   {
     "Code": 111040010801,
     "VoiceCode": 111040010801,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111040010801,
+    "VoiceCode": 111040010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111040010901,
@@ -3761,13 +3871,13 @@
   },
   {
     "Code": 111040011001,
-    "VoiceCode": 111040011001,
-    "WaitTime": 0.5
+    "VoiceCode": 111040011002,
+    "WaitTime": 0.0
   },
   {
     "Code": 111040011001,
-    "VoiceCode": 111040011002,
-    "WaitTime": 0.0
+    "VoiceCode": 111040011001,
+    "WaitTime": 0.5
   },
   {
     "Code": 111040011101,
@@ -3778,6 +3888,116 @@
     "Code": 111040011101,
     "VoiceCode": 111040011102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020101,
+    "VoiceCode": 111040020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020101,
+    "VoiceCode": 111040020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020201,
+    "VoiceCode": 111040020201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020201,
+    "VoiceCode": 111040020202,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020301,
+    "VoiceCode": 111040020301,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020301,
+    "VoiceCode": 111040020302,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020401,
+    "VoiceCode": 111040020401,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020401,
+    "VoiceCode": 111040020402,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020501,
+    "VoiceCode": 111040020502,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020501,
+    "VoiceCode": 111040020501,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020601,
+    "VoiceCode": 111040020602,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020601,
+    "VoiceCode": 111040020601,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020701,
+    "VoiceCode": 111040020702,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020701,
+    "VoiceCode": 111040020701,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020801,
+    "VoiceCode": 111040020802,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020801,
+    "VoiceCode": 111040020801,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040020901,
+    "VoiceCode": 111040020902,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040020901,
+    "VoiceCode": 111040020901,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040021001,
+    "VoiceCode": 111040021002,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040021001,
+    "VoiceCode": 111040021001,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111040021101,
+    "VoiceCode": 111040021102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111040021101,
+    "VoiceCode": 111040021101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111041010101,
@@ -3791,23 +4011,23 @@
   },
   {
     "Code": 111041010201,
-    "VoiceCode": 111041010201,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111041010201,
     "VoiceCode": 111041010202,
     "WaitTime": 0.0
   },
   {
-    "Code": 111041010301,
-    "VoiceCode": 111041010301,
+    "Code": 111041010201,
+    "VoiceCode": 111041010201,
     "WaitTime": 0.5
   },
   {
     "Code": 111041010301,
     "VoiceCode": 111041010302,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111041010301,
+    "VoiceCode": 111041010301,
+    "WaitTime": 0.5
   },
   {
     "Code": 111041010401,
@@ -3831,23 +4051,23 @@
   },
   {
     "Code": 111041010601,
-    "VoiceCode": 111041010601,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111041010601,
     "VoiceCode": 111041010602,
     "WaitTime": 0.0
   },
   {
-    "Code": 111041010701,
-    "VoiceCode": 111041010702,
-    "WaitTime": 0.0
+    "Code": 111041010601,
+    "VoiceCode": 111041010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111041010701,
     "VoiceCode": 111041010701,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111041010701,
+    "VoiceCode": 111041010702,
+    "WaitTime": 0.0
   },
   {
     "Code": 111041010801,
@@ -3861,17 +4081,12 @@
   },
   {
     "Code": 111041010901,
-    "VoiceCode": 111041010901,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111041010901,
     "VoiceCode": 111041010902,
     "WaitTime": 0.0
   },
   {
-    "Code": 111041011001,
-    "VoiceCode": 111041011001,
+    "Code": 111041010901,
+    "VoiceCode": 111041010901,
     "WaitTime": 0.5
   },
   {
@@ -3880,8 +4095,8 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111041011101,
-    "VoiceCode": 111041011101,
+    "Code": 111041011001,
+    "VoiceCode": 111041011001,
     "WaitTime": 0.5
   },
   {
@@ -3890,14 +4105,129 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111042010101,
-    "VoiceCode": 111042010101,
+    "Code": 111041011101,
+    "VoiceCode": 111041011101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020101,
+    "VoiceCode": 111041020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020101,
+    "VoiceCode": 111041020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020201,
+    "VoiceCode": 111041020202,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020201,
+    "VoiceCode": 111041020201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020301,
+    "VoiceCode": 111041020302,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020301,
+    "VoiceCode": 111041020301,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020401,
+    "VoiceCode": 111041020401,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020401,
+    "VoiceCode": 111041020402,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020501,
+    "VoiceCode": 111041020501,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020501,
+    "VoiceCode": 111041020502,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020601,
+    "VoiceCode": 111041020601,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020601,
+    "VoiceCode": 111041020602,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020701,
+    "VoiceCode": 111041020702,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020701,
+    "VoiceCode": 111041020701,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020801,
+    "VoiceCode": 111041020801,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020801,
+    "VoiceCode": 111041020802,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041020901,
+    "VoiceCode": 111041020901,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041020901,
+    "VoiceCode": 111041020902,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041021001,
+    "VoiceCode": 111041021002,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041021001,
+    "VoiceCode": 111041021001,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111041021101,
+    "VoiceCode": 111041021102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111041021101,
+    "VoiceCode": 111041021101,
     "WaitTime": 0.5
   },
   {
     "Code": 111042010101,
     "VoiceCode": 111042010102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111042010101,
+    "VoiceCode": 111042010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111042010201,
@@ -3931,23 +4261,23 @@
   },
   {
     "Code": 111042010501,
-    "VoiceCode": 111042010502,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111042010501,
     "VoiceCode": 111042010501,
     "WaitTime": 0.5
   },
   {
-    "Code": 111042010601,
-    "VoiceCode": 111042010602,
+    "Code": 111042010501,
+    "VoiceCode": 111042010502,
     "WaitTime": 0.0
   },
   {
     "Code": 111042010601,
     "VoiceCode": 111042010601,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111042010601,
+    "VoiceCode": 111042010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111042010701,
@@ -3981,17 +4311,12 @@
   },
   {
     "Code": 111042011001,
-    "VoiceCode": 111042011001,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111042011001,
     "VoiceCode": 111042011002,
     "WaitTime": 0.0
   },
   {
-    "Code": 111042011101,
-    "VoiceCode": 111042011101,
+    "Code": 111042011001,
+    "VoiceCode": 111042011001,
     "WaitTime": 0.5
   },
   {
@@ -4000,9 +4325,9 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 111043010101,
-    "VoiceCode": 111043010102,
-    "WaitTime": 0.0
+    "Code": 111042011101,
+    "VoiceCode": 111042011101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111043010101,
@@ -4010,14 +4335,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111043010201,
-    "VoiceCode": 111043010202,
+    "Code": 111043010101,
+    "VoiceCode": 111043010102,
     "WaitTime": 0.0
   },
   {
     "Code": 111043010201,
     "VoiceCode": 111043010201,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111043010201,
+    "VoiceCode": 111043010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 111043010301,
@@ -4051,17 +4381,12 @@
   },
   {
     "Code": 111043010701,
-    "VoiceCode": 111043010702,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111043010701,
     "VoiceCode": 111043010701,
     "WaitTime": 0.5
   },
   {
-    "Code": 111043010801,
-    "VoiceCode": 111043010802,
+    "Code": 111043010701,
+    "VoiceCode": 111043010702,
     "WaitTime": 0.0
   },
   {
@@ -4070,14 +4395,19 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 111043010901,
-    "VoiceCode": 111043010902,
+    "Code": 111043010801,
+    "VoiceCode": 111043010802,
     "WaitTime": 0.0
   },
   {
     "Code": 111043010901,
     "VoiceCode": 111043010901,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111043010901,
+    "VoiceCode": 111043010902,
+    "WaitTime": 0.0
   },
   {
     "Code": 111043011001,
@@ -4097,6 +4427,116 @@
   {
     "Code": 111043011101,
     "VoiceCode": 111043011102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020101,
+    "VoiceCode": 111043020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020101,
+    "VoiceCode": 111043020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020201,
+    "VoiceCode": 111043020202,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020201,
+    "VoiceCode": 111043020201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020301,
+    "VoiceCode": 111043020302,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020301,
+    "VoiceCode": 111043020301,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020401,
+    "VoiceCode": 111043020402,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020401,
+    "VoiceCode": 111043020401,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020501,
+    "VoiceCode": 111043020502,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020501,
+    "VoiceCode": 111043020501,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020601,
+    "VoiceCode": 111043020602,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020601,
+    "VoiceCode": 111043020601,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020701,
+    "VoiceCode": 111043020702,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020701,
+    "VoiceCode": 111043020701,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020801,
+    "VoiceCode": 111043020802,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020801,
+    "VoiceCode": 111043020801,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043020901,
+    "VoiceCode": 111043020902,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043020901,
+    "VoiceCode": 111043020901,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043021001,
+    "VoiceCode": 111043021002,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 111043021001,
+    "VoiceCode": 111043021001,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043021101,
+    "VoiceCode": 111043021101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 111043021101,
+    "VoiceCode": 111043021102,
     "WaitTime": 0.0
   },
   {
@@ -4161,13 +4601,13 @@
   },
   {
     "Code": 111044010801,
-    "VoiceCode": 111044010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111044010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111044010801,
-    "VoiceCode": 111044010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111044010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111044010901,
@@ -4201,23 +4641,23 @@
   },
   {
     "Code": 111045010101,
-    "VoiceCode": 111045010102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111045010101,
     "VoiceCode": 111045010101,
     "WaitTime": 0.5
   },
   {
-    "Code": 111045010201,
-    "VoiceCode": 111045010201,
-    "WaitTime": 0.5
+    "Code": 111045010101,
+    "VoiceCode": 111045010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111045010201,
     "VoiceCode": 111045010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 111045010201,
+    "VoiceCode": 111045010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 111045010301,
@@ -4231,13 +4671,13 @@
   },
   {
     "Code": 111045010401,
-    "VoiceCode": 111045010401,
-    "WaitTime": 0.5
+    "VoiceCode": 111045010402,
+    "WaitTime": 0.0
   },
   {
     "Code": 111045010401,
-    "VoiceCode": 111045010402,
-    "WaitTime": 0.0
+    "VoiceCode": 111045010401,
+    "WaitTime": 0.5
   },
   {
     "Code": 111045010501,
@@ -4251,13 +4691,13 @@
   },
   {
     "Code": 111045010601,
-    "VoiceCode": 111045010601,
-    "WaitTime": 0.5
+    "VoiceCode": 111045010602,
+    "WaitTime": 0.0
   },
   {
     "Code": 111045010601,
-    "VoiceCode": 111045010602,
-    "WaitTime": 0.0
+    "VoiceCode": 111045010601,
+    "WaitTime": 0.5
   },
   {
     "Code": 111045010701,
@@ -4271,13 +4711,13 @@
   },
   {
     "Code": 111045010801,
-    "VoiceCode": 111045010802,
-    "WaitTime": 0.0
+    "VoiceCode": 111045010801,
+    "WaitTime": 0.5
   },
   {
     "Code": 111045010801,
-    "VoiceCode": 111045010801,
-    "WaitTime": 0.5
+    "VoiceCode": 111045010802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111045010901,
@@ -4311,13 +4751,13 @@
   },
   {
     "Code": 111045020101,
-    "VoiceCode": 111045020101,
-    "WaitTime": 0.5
+    "VoiceCode": 111045020102,
+    "WaitTime": 0.0
   },
   {
     "Code": 111045020101,
-    "VoiceCode": 111045020102,
-    "WaitTime": 0.0
+    "VoiceCode": 111045020101,
+    "WaitTime": 0.5
   },
   {
     "Code": 111045020201,
@@ -4371,23 +4811,23 @@
   },
   {
     "Code": 111045020701,
-    "VoiceCode": 111045020702,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 111045020701,
     "VoiceCode": 111045020701,
     "WaitTime": 0.5
   },
   {
-    "Code": 111045020801,
-    "VoiceCode": 111045020802,
+    "Code": 111045020701,
+    "VoiceCode": 111045020702,
     "WaitTime": 0.0
   },
   {
     "Code": 111045020801,
     "VoiceCode": 111045020801,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 111045020801,
+    "VoiceCode": 111045020802,
+    "WaitTime": 0.0
   },
   {
     "Code": 111045020901,
@@ -4411,17 +4851,12 @@
   },
   {
     "Code": 111045021101,
-    "VoiceCode": 111045021101,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 111045021101,
     "VoiceCode": 111045021102,
     "WaitTime": 0.0
   },
   {
-    "Code": 121001010101,
-    "VoiceCode": 121001010101,
+    "Code": 111045021101,
+    "VoiceCode": 111045021101,
     "WaitTime": 0.5
   },
   {
@@ -4430,14 +4865,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 121001010201,
-    "VoiceCode": 121001010201,
+    "Code": 121001010101,
+    "VoiceCode": 121001010101,
     "WaitTime": 0.5
   },
   {
     "Code": 121001010201,
     "VoiceCode": 121001010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 121001010201,
+    "VoiceCode": 121001010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 121002010101,
@@ -4461,17 +4901,12 @@
   },
   {
     "Code": 121002020101,
-    "VoiceCode": 121002020102,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 121002020101,
     "VoiceCode": 121002020101,
     "WaitTime": 0.5
   },
   {
-    "Code": 121002020201,
-    "VoiceCode": 121002020202,
+    "Code": 121002020101,
+    "VoiceCode": 121002020102,
     "WaitTime": 0.0
   },
   {
@@ -4480,9 +4915,9 @@
     "WaitTime": 0.5
   },
   {
-    "Code": 121003010101,
-    "VoiceCode": 121003010101,
-    "WaitTime": 0.5
+    "Code": 121002020201,
+    "VoiceCode": 121002020202,
+    "WaitTime": 0.0
   },
   {
     "Code": 121003010101,
@@ -4490,8 +4925,8 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 121003010201,
-    "VoiceCode": 121003010201,
+    "Code": 121003010101,
+    "VoiceCode": 121003010101,
     "WaitTime": 0.5
   },
   {
@@ -4500,14 +4935,19 @@
     "WaitTime": 0.0
   },
   {
-    "Code": 121004010101,
-    "VoiceCode": 121004010101,
+    "Code": 121003010201,
+    "VoiceCode": 121003010201,
     "WaitTime": 0.5
   },
   {
     "Code": 121004010101,
     "VoiceCode": 121004010102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 121004010101,
+    "VoiceCode": 121004010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121004010201,
@@ -4561,23 +5001,23 @@
   },
   {
     "Code": 121008010101,
-    "VoiceCode": 121008010101,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 121008010101,
     "VoiceCode": 121008010102,
     "WaitTime": 0.0
   },
   {
-    "Code": 121008010201,
-    "VoiceCode": 121008010201,
+    "Code": 121008010101,
+    "VoiceCode": 121008010101,
     "WaitTime": 0.5
   },
   {
     "Code": 121008010201,
     "VoiceCode": 121008010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 121008010201,
+    "VoiceCode": 121008010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 121009010101,
@@ -4591,23 +5031,23 @@
   },
   {
     "Code": 121009010201,
-    "VoiceCode": 121009010202,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 121009010201,
     "VoiceCode": 121009010201,
     "WaitTime": 0.5
   },
   {
-    "Code": 121011010101,
-    "VoiceCode": 121011010102,
+    "Code": 121009010201,
+    "VoiceCode": 121009010202,
     "WaitTime": 0.0
   },
   {
     "Code": 121011010101,
     "VoiceCode": 121011010101,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 121011010101,
+    "VoiceCode": 121011010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121011010201,
@@ -4621,13 +5061,13 @@
   },
   {
     "Code": 121012010101,
-    "VoiceCode": 121012010102,
-    "WaitTime": 0.0
+    "VoiceCode": 121012010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121012010101,
-    "VoiceCode": 121012010101,
-    "WaitTime": 0.5
+    "VoiceCode": 121012010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121012010201,
@@ -4641,13 +5081,13 @@
   },
   {
     "Code": 121013010101,
-    "VoiceCode": 121013010102,
-    "WaitTime": 0.0
+    "VoiceCode": 121013010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121013010101,
-    "VoiceCode": 121013010101,
-    "WaitTime": 0.5
+    "VoiceCode": 121013010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121013010201,
@@ -4761,13 +5201,13 @@
   },
   {
     "Code": 121020010101,
-    "VoiceCode": 121020010102,
-    "WaitTime": 0.0
+    "VoiceCode": 121020010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121020010101,
-    "VoiceCode": 121020010101,
-    "WaitTime": 0.5
+    "VoiceCode": 121020010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121020010201,
@@ -4781,13 +5221,13 @@
   },
   {
     "Code": 121021010101,
-    "VoiceCode": 121021010102,
-    "WaitTime": 0.0
+    "VoiceCode": 121021010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121021010101,
-    "VoiceCode": 121021010101,
-    "WaitTime": 0.5
+    "VoiceCode": 121021010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121021010201,
@@ -4811,23 +5251,23 @@
   },
   {
     "Code": 121022010201,
-    "VoiceCode": 121022010202,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 121022010201,
     "VoiceCode": 121022010201,
     "WaitTime": 0.5
   },
   {
-    "Code": 121024010101,
-    "VoiceCode": 121024010102,
+    "Code": 121022010201,
+    "VoiceCode": 121022010202,
     "WaitTime": 0.0
   },
   {
     "Code": 121024010101,
     "VoiceCode": 121024010101,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 121024010101,
+    "VoiceCode": 121024010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121024010201,
@@ -4861,13 +5301,13 @@
   },
   {
     "Code": 121026010101,
-    "VoiceCode": 121026010102,
-    "WaitTime": 0.0
+    "VoiceCode": 121026010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121026010101,
-    "VoiceCode": 121026010101,
-    "WaitTime": 0.5
+    "VoiceCode": 121026010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121026010201,
@@ -4891,23 +5331,23 @@
   },
   {
     "Code": 121027010201,
-    "VoiceCode": 121027010202,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 121027010201,
     "VoiceCode": 121027010201,
     "WaitTime": 0.5
   },
   {
-    "Code": 121028010101,
-    "VoiceCode": 121028010102,
+    "Code": 121027010201,
+    "VoiceCode": 121027010202,
     "WaitTime": 0.0
   },
   {
     "Code": 121028010101,
     "VoiceCode": 121028010101,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 121028010101,
+    "VoiceCode": 121028010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121028010201,
@@ -4941,13 +5381,13 @@
   },
   {
     "Code": 121029020101,
-    "VoiceCode": 121029020101,
-    "WaitTime": 0.5
+    "VoiceCode": 121029020102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121029020101,
-    "VoiceCode": 121029020102,
-    "WaitTime": 0.0
+    "VoiceCode": 121029020101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121029020201,
@@ -4971,23 +5411,23 @@
   },
   {
     "Code": 121031010201,
-    "VoiceCode": 121031010202,
-    "WaitTime": 0.0
-  },
-  {
-    "Code": 121031010201,
     "VoiceCode": 121031010201,
     "WaitTime": 0.5
   },
   {
-    "Code": 121032010101,
-    "VoiceCode": 121032010102,
+    "Code": 121031010201,
+    "VoiceCode": 121031010202,
     "WaitTime": 0.0
   },
   {
     "Code": 121032010101,
     "VoiceCode": 121032010101,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 121032010101,
+    "VoiceCode": 121032010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121032010201,
@@ -5001,13 +5441,13 @@
   },
   {
     "Code": 121033010101,
-    "VoiceCode": 121033010102,
-    "WaitTime": 0.0
+    "VoiceCode": 121033010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121033010101,
-    "VoiceCode": 121033010101,
-    "WaitTime": 0.5
+    "VoiceCode": 121033010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121033010201,
@@ -5051,23 +5491,43 @@
   },
   {
     "Code": 121037010201,
-    "VoiceCode": 121037010201,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 121037010201,
     "VoiceCode": 121037010202,
     "WaitTime": 0.0
   },
   {
-    "Code": 121038010101,
-    "VoiceCode": 121038010101,
+    "Code": 121037010201,
+    "VoiceCode": 121037010201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121037020101,
+    "VoiceCode": 121037020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121037020101,
+    "VoiceCode": 121037020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 121037020201,
+    "VoiceCode": 121037020202,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 121037020201,
+    "VoiceCode": 121037020201,
     "WaitTime": 0.5
   },
   {
     "Code": 121038010101,
     "VoiceCode": 121038010102,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 121038010101,
+    "VoiceCode": 121038010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121038010201,
@@ -5081,23 +5541,23 @@
   },
   {
     "Code": 121039010101,
-    "VoiceCode": 121039010101,
-    "WaitTime": 0.5
-  },
-  {
-    "Code": 121039010101,
     "VoiceCode": 121039010102,
     "WaitTime": 0.0
   },
   {
-    "Code": 121039010201,
-    "VoiceCode": 121039010201,
+    "Code": 121039010101,
+    "VoiceCode": 121039010101,
     "WaitTime": 0.5
   },
   {
     "Code": 121039010201,
     "VoiceCode": 121039010202,
     "WaitTime": 0.0
+  },
+  {
+    "Code": 121039010201,
+    "VoiceCode": 121039010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 121040010101,
@@ -5120,6 +5580,26 @@
     "WaitTime": 0.0
   },
   {
+    "Code": 121040020101,
+    "VoiceCode": 121040020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121040020101,
+    "VoiceCode": 121040020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 121040020201,
+    "VoiceCode": 121040020201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121040020201,
+    "VoiceCode": 121040020202,
+    "WaitTime": 0.0
+  },
+  {
     "Code": 121041010101,
     "VoiceCode": 121041010101,
     "WaitTime": 0.5
@@ -5131,12 +5611,32 @@
   },
   {
     "Code": 121041010201,
+    "VoiceCode": 121041010202,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 121041010201,
     "VoiceCode": 121041010201,
     "WaitTime": 0.5
   },
   {
-    "Code": 121041010201,
-    "VoiceCode": 121041010202,
+    "Code": 121041020101,
+    "VoiceCode": 121041020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121041020101,
+    "VoiceCode": 121041020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 121041020201,
+    "VoiceCode": 121041020201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121041020201,
+    "VoiceCode": 121041020202,
     "WaitTime": 0.0
   },
   {
@@ -5161,13 +5661,13 @@
   },
   {
     "Code": 121043010101,
-    "VoiceCode": 121043010102,
-    "WaitTime": 0.0
+    "VoiceCode": 121043010101,
+    "WaitTime": 0.5
   },
   {
     "Code": 121043010101,
-    "VoiceCode": 121043010101,
-    "WaitTime": 0.5
+    "VoiceCode": 121043010102,
+    "WaitTime": 0.0
   },
   {
     "Code": 121043010201,
@@ -5178,6 +5678,26 @@
     "Code": 121043010201,
     "VoiceCode": 121043010201,
     "WaitTime": 0.5
+  },
+  {
+    "Code": 121043020101,
+    "VoiceCode": 121043020101,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121043020101,
+    "VoiceCode": 121043020102,
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 121043020201,
+    "VoiceCode": 121043020201,
+    "WaitTime": 0.5
+  },
+  {
+    "Code": 121043020201,
+    "VoiceCode": 121043020202,
+    "WaitTime": 0.0
   },
   {
     "Code": 121044010101,
@@ -5211,13 +5731,13 @@
   },
   {
     "Code": 121045010201,
-    "VoiceCode": 121045010201,
-    "WaitTime": 0.5
+    "VoiceCode": 121045010202,
+    "WaitTime": 0.0
   },
   {
     "Code": 121045010201,
-    "VoiceCode": 121045010202,
-    "WaitTime": 0.0
+    "VoiceCode": 121045010201,
+    "WaitTime": 0.5
   },
   {
     "Code": 121045020101,

@@ -2457,6 +2457,15 @@
     "ForPlayerPresetName": true
   },
   {
+    "Word": "​",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
     "Word": "℡で",
     "ForPlayerName": true,
     "ForChat": true,
@@ -2482,6 +2491,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "⠀",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "〇が",
@@ -3139,6 +3157,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "おちん○ん",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "おちんこ",
@@ -3879,6 +3906,15 @@
     "ForPlayerPresetName": true
   },
   {
+    "Word": "くぱぁ",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
     "Word": "くりとりす",
     "ForPlayerName": true,
     "ForChat": true,
@@ -4093,6 +4129,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "けつあな",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "けつ毛",
@@ -5884,6 +5929,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "ぶいぶた",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "ぶいめん",
@@ -7722,6 +7776,15 @@
     "ForPlayerPresetName": true
   },
   {
+    "Word": "オマーン国際問題",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
     "Word": "オメコ",
     "ForPlayerName": true,
     "ForChat": true,
@@ -8667,6 +8730,15 @@
     "ForPlayerPresetName": true
   },
   {
+    "Word": "タヒ",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
     "Word": "タマキン",
     "ForPlayerName": true,
     "ForChat": true,
@@ -8881,6 +8953,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "チンぽマン",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "チンク",
@@ -9900,6 +9981,15 @@
     "ForPlayerPresetName": true
   },
   {
+    "Word": "ホウケイ",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
     "Word": "ホテトル",
     "ForPlayerName": true,
     "ForChat": true,
@@ -10771,6 +10861,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "ㅤ",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "丁稚",
@@ -12996,6 +13095,15 @@
     "ForPlayerPresetName": true
   },
   {
+    "Word": "御珍棒",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
     "Word": "御霊",
     "ForPlayerName": true,
     "ForChat": true,
@@ -13511,6 +13619,24 @@
   {
     "Word": "日雇い労働者",
     "ForPlayerName": false,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
+    "Word": "早く切れ",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
+    "Word": "早よ切れ",
+    "ForPlayerName": true,
     "ForChat": false,
     "ForPlayerIntroduction": false,
     "ForChampionshipName": false,
@@ -14335,6 +14461,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "沈湖苦祭",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "沖仲仕",
@@ -16866,6 +17001,15 @@
     "ForPlayerPresetName": true
   },
   {
+    "Word": "障〇者",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
+  },
+  {
     "Word": "障害者",
     "ForPlayerName": true,
     "ForChat": true,
@@ -17035,6 +17179,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "青掃員",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "靖国",
@@ -17305,6 +17458,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "麻原彰晃",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "麻薬",
@@ -20014,6 +20176,15 @@
     "ForChampionshipName": true,
     "ForChampionshipDetail": true,
     "ForPlayerPresetName": true
+  },
+  {
+    "Word": "ﾀﾋ",
+    "ForPlayerName": true,
+    "ForChat": false,
+    "ForPlayerIntroduction": false,
+    "ForChampionshipName": false,
+    "ForChampionshipDetail": false,
+    "ForPlayerPresetName": false
   },
   {
     "Word": "ﾀﾋね",

@@ -1666,5 +1666,53 @@
     "Price": 1,
     "DisplayNewBadge": false,
     "Rate": 10000
+  },
+  {
+    "Code": 4004000101,
+    "ShopLineupCode": 40040001,
+    "InventoryType": 11,
+    "InventoryCode": 104102,
+    "Amount": 1,
+    "ConsumeInventoryType": 2,
+    "ConsumeInventoryCode": 210000005,
+    "Price": 1,
+    "DisplayNewBadge": false,
+    "Rate": 10000
+  },
+  {
+    "Code": 4004000201,
+    "ShopLineupCode": 40040002,
+    "InventoryType": 11,
+    "InventoryCode": 104302,
+    "Amount": 1,
+    "ConsumeInventoryType": 2,
+    "ConsumeInventoryCode": 210000005,
+    "Price": 1,
+    "DisplayNewBadge": false,
+    "Rate": 10000
+  },
+  {
+    "Code": 4005000101,
+    "ShopLineupCode": 40050001,
+    "InventoryType": 11,
+    "InventoryCode": 103702,
+    "Amount": 1,
+    "ConsumeInventoryType": 2,
+    "ConsumeInventoryCode": 210000006,
+    "Price": 1,
+    "DisplayNewBadge": false,
+    "Rate": 10000
+  },
+  {
+    "Code": 4005000201,
+    "ShopLineupCode": 40050002,
+    "InventoryType": 11,
+    "InventoryCode": 104002,
+    "Amount": 1,
+    "ConsumeInventoryType": 2,
+    "ConsumeInventoryCode": 210000006,
+    "Price": 1,
+    "DisplayNewBadge": false,
+    "Rate": 10000
   }
 ]

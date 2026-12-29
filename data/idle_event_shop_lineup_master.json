@@ -1,0 +1,80 @@
+[
+  {
+    "Code": 2010101,
+    "GroupCode": 20101,
+    "Name": "役ガチャチケット",
+    "Description": "役ガチャを回すときに使うチケット。\n今日はどんな役に出会えるかな？",
+    "IconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Normal_StudyPoint",
+    "CoinCost": 200,
+    "DailyPurchaseLimit": 40,
+    "RewardType": 1,
+    "RewardParameter": 0,
+    "RewardValue": 1,
+    "SortOrder": 1
+  },
+  {
+    "Code": 2010102,
+    "GroupCode": 20101,
+    "Name": "麻雀力ワザッピ",
+    "Description": "麻雀の腕前を、ちょっぴり上げてくれる。\nコツコツ集めて、少しずつ強くなろう。",
+    "IconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Normal_PoPower",
+    "CoinCost": 1000,
+    "DailyPurchaseLimit": 2,
+    "RewardType": 6,
+    "RewardParameter": 1,
+    "RewardValue": 5,
+    "SortOrder": 2
+  },
+  {
+    "Code": 2010103,
+    "GroupCode": 20101,
+    "Name": "閃きワザッピ",
+    "Description": "ふとした瞬間のひらめきを、そっと後押し。\nいいアイデアは、意外と近くにあるかも？",
+    "IconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Normal_PoInspiration",
+    "CoinCost": 1000,
+    "DailyPurchaseLimit": 2,
+    "RewardType": 6,
+    "RewardParameter": 2,
+    "RewardValue": 5,
+    "SortOrder": 3
+  },
+  {
+    "Code": 2010104,
+    "GroupCode": 20101,
+    "Name": "運ワザッピ",
+    "Description": "ちょっぴり運が味方してくれる、お守り。\nいいことがありますように。",
+    "IconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Normal_PoLuck",
+    "CoinCost": 1000,
+    "DailyPurchaseLimit": 2,
+    "RewardType": 6,
+    "RewardParameter": 3,
+    "RewardValue": 5,
+    "SortOrder": 4
+  },
+  {
+    "Code": 2010105,
+    "GroupCode": 20101,
+    "Name": "表現性ワザッピ",
+    "Description": "気持ちを伝える力を、やさしく育てる。\n自分らしさを、のびのび出していこう。",
+    "IconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Normal_PoExpression",
+    "CoinCost": 1000,
+    "DailyPurchaseLimit": 2,
+    "RewardType": 6,
+    "RewardParameter": 4,
+    "RewardValue": 5,
+    "SortOrder": 5
+  },
+  {
+    "Code": 2010106,
+    "GroupCode": 20101,
+    "Name": "人気者ワザッピ",
+    "Description": "みんなに好かれる力を、ふんわり育てる。\n笑顔でいれば、自然と人が集まってくるかも。",
+    "IconAddress": "UI_Textures_Images_IdleEvent_IdleItemIcon_Normal_PoPopularity",
+    "CoinCost": 1000,
+    "DailyPurchaseLimit": 2,
+    "RewardType": 6,
+    "RewardParameter": 5,
+    "RewardValue": 5,
+    "SortOrder": 6
+  }
+]

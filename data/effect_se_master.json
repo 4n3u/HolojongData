@@ -205,6 +205,11 @@
     "SoundCode": 2800101
   },
   {
+    "Code": 2800201,
+    "DelayStartMilliseconds": 0,
+    "SoundCode": 2800201
+  },
+  {
     "Code": 3000001,
     "DelayStartMilliseconds": 0,
     "SoundCode": 3000001
@@ -403,5 +408,10 @@
     "Code": 3800101,
     "DelayStartMilliseconds": 0,
     "SoundCode": 3800101
+  },
+  {
+    "Code": 3800201,
+    "DelayStartMilliseconds": 0,
+    "SoundCode": 3800201
   }
 ]

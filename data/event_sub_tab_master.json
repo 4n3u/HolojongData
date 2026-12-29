@@ -48,6 +48,30 @@
     "SortOrder": 204
   },
   {
+    "Code": 201011,
+    "EventTabCode": 20101,
+    "TabName": "トップ",
+    "BannerImage": "UI_Textures_Images_EventLogo_ELO_201011",
+    "TabImage": "UI_Textures_Sprites_EventPortal_Event_TabIconTop01",
+    "DisplayType": 0,
+    "LinkedCode": "20101",
+    "ScheduleCode": 201011,
+    "ScheduleValue": true,
+    "SortOrder": 9011
+  },
+  {
+    "Code": 201012,
+    "EventTabCode": 20101,
+    "TabName": "ログインボーナス",
+    "BannerImage": "",
+    "TabImage": "UI_Textures_Sprites_EventPortal_Event_TabIconLoginBonus01",
+    "DisplayType": 1,
+    "LinkedCode": "201012",
+    "ScheduleCode": 201011,
+    "ScheduleValue": true,
+    "SortOrder": 9012
+  },
+  {
     "Code": 300011,
     "EventTabCode": 30001,
     "TabName": "トップ",

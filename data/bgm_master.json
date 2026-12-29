@@ -72,6 +72,12 @@
     "CueName": "71100012_christmas_2026_bgm"
   },
   {
+    "Code": 71100013,
+    "Address": "Sounds_Bgm_71100013_newyear_2027_bgm",
+    "CueSheetName": "Sounds/Bgm/71100013_newyear_2027_bgm",
+    "CueName": "71100013_newyear_2027_bgm"
+  },
+  {
     "Code": 71100017,
     "Address": "Sounds_Bgm_71100017_gokuraku_gokigen_enbiyori",
     "CueSheetName": "Sounds/Bgm/71100017_gokuraku_gokigen_enbiyori",
@@ -148,6 +154,12 @@
     "Address": "Sounds_Bgm_72100012_reach_christmas_2026_bgm",
     "CueSheetName": "Sounds/Bgm/72100012_reach_christmas_2026_bgm",
     "CueName": "72100012_reach_christmas_2026_bgm"
+  },
+  {
+    "Code": 72100013,
+    "Address": "Sounds_Bgm_72100013_reach_newyear_2027_bgm",
+    "CueSheetName": "Sounds/Bgm/72100013_reach_newyear_2027_bgm",
+    "CueName": "72100013_reach_newyear_2027_bgm"
   },
   {
     "Code": 72100017,

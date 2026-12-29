@@ -6579,6 +6579,186 @@
     "UnlockValue": 0
   },
   {
+    "Code": 1037020002,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 1,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037020101,
+    "CostumeCode": 103702,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037020102,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037020201,
+    "CostumeCode": 103702,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037020202,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037020301,
+    "CostumeCode": 103702,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1037020302,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1037020401,
+    "CostumeCode": 103702,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1037020402,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1037020501,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1037020601,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 1037020701,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 1037020801,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 1037020901,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1037021001,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1037022101,
+    "CostumeCode": 103702,
+    "IllustrationType": 2,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037022102,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037022201,
+    "CostumeCode": 103702,
+    "IllustrationType": 2,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037022202,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1037024003,
+    "CostumeCode": 103702,
+    "IllustrationType": 1,
+    "TalkTrigger": 8,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
     "Code": 1038010002,
     "CostumeCode": 103801,
     "IllustrationType": 1,
@@ -7200,6 +7380,186 @@
     "UnlockValue": 0
   },
   {
+    "Code": 1040020002,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 1,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040020101,
+    "CostumeCode": 104002,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040020102,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040020201,
+    "CostumeCode": 104002,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040020202,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040020301,
+    "CostumeCode": 104002,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1040020302,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1040020401,
+    "CostumeCode": 104002,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1040020402,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1040020501,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1040020601,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 1040020701,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 1040020801,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 1040020901,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1040021001,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1040022101,
+    "CostumeCode": 104002,
+    "IllustrationType": 2,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040022102,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040022201,
+    "CostumeCode": 104002,
+    "IllustrationType": 2,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040022202,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1040024003,
+    "CostumeCode": 104002,
+    "IllustrationType": 1,
+    "TalkTrigger": 8,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
     "Code": 1041010002,
     "CostumeCode": 104101,
     "IllustrationType": 1,
@@ -7400,6 +7760,186 @@
   {
     "Code": 1041014003,
     "CostumeCode": 104101,
+    "IllustrationType": 1,
+    "TalkTrigger": 8,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041020002,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 1,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041020101,
+    "CostumeCode": 104102,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041020102,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041020201,
+    "CostumeCode": 104102,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041020202,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041020301,
+    "CostumeCode": 104102,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1041020302,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1041020401,
+    "CostumeCode": 104102,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1041020402,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1041020501,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1041020601,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 1041020701,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 1041020801,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 1041020901,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1041021001,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1041022101,
+    "CostumeCode": 104102,
+    "IllustrationType": 2,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041022102,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041022201,
+    "CostumeCode": 104102,
+    "IllustrationType": 2,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041022202,
+    "CostumeCode": 104102,
+    "IllustrationType": 1,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1041024003,
+    "CostumeCode": 104102,
     "IllustrationType": 1,
     "TalkTrigger": 8,
     "Weight": 0,
@@ -7814,6 +8354,186 @@
   {
     "Code": 1043014003,
     "CostumeCode": 104301,
+    "IllustrationType": 1,
+    "TalkTrigger": 8,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043020002,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 1,
+    "Weight": 0,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043020101,
+    "CostumeCode": 104302,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043020102,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043020201,
+    "CostumeCode": 104302,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043020202,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043020301,
+    "CostumeCode": 104302,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1043020302,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1043020401,
+    "CostumeCode": 104302,
+    "IllustrationType": 2,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1043020402,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1043020501,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 1043020601,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 1043020701,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 1043020801,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 1043020901,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1043021001,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 2,
+    "Weight": 1,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 1043022101,
+    "CostumeCode": 104302,
+    "IllustrationType": 2,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043022102,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 3,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043022201,
+    "CostumeCode": 104302,
+    "IllustrationType": 2,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043022202,
+    "CostumeCode": 104302,
+    "IllustrationType": 1,
+    "TalkTrigger": 4,
+    "Weight": 1,
+    "UnlockTrigger": 0,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 1043024003,
+    "CostumeCode": 104302,
     "IllustrationType": 1,
     "TalkTrigger": 8,
     "Weight": 0,

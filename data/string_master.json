@@ -2681,7 +2681,7 @@
   },
   {
     "Key": "EVENT_PORTAL_SUB_TAB_TRANSITION_BUTTON_IDLE_EVENT",
-    "Text": "移動する"
+    "Text": "特訓開始！"
   },
   {
     "Key": "EVENT_PORTAL_SUB_TAB_TRANSITION_BUTTON_NEWS",
@@ -3433,7 +3433,7 @@
   },
   {
     "Key": "IDLE_EVENT_AUTO_MAHJONG_LIMIT_BREAK_RATE_LABEL",
-    "Text": "役凸数倍率"
+    "Text": "役倍率"
   },
   {
     "Key": "IDLE_EVENT_AUTO_MAHJONG_MATCH_START",
@@ -3457,7 +3457,7 @@
   },
   {
     "Key": "IDLE_EVENT_CHANNEL_NAME_INPUT_MESSAGE",
-    "Text": "配信で使用するチャンネル名を入力してください"
+    "Text": "特訓を配信するチャンネル名を入力してください"
   },
   {
     "Key": "IDLE_EVENT_CHANNEL_NAME_INPUT_TITLE",
@@ -3473,11 +3473,11 @@
   },
   {
     "Key": "IDLE_EVENT_CHARACTER_SELECT_CONFIRM_MESSAGE",
-    "Text": "この推しで始めますか？"
+    "Text": "この推しと特訓を始めますか？\n<size=30>※一度始めると後から変更できません。</size>"
   },
   {
     "Key": "IDLE_EVENT_CHARACTER_SELECT_DESCRIPTION",
-    "Text": "イベントで一緒に始めるキャラクターを選択してください。"
+    "Text": "一緒に特訓するキャラクターを1人選んでください。"
   },
   {
     "Key": "IDLE_EVENT_CHARACTER_SELECT_TITLE",
@@ -3533,7 +3533,7 @@
   },
   {
     "Key": "IDLE_EVENT_LESSON_QUESTION_START_FORMAT",
-    "Text": "レッスン{0}スタート！おぼえて！"
+    "Text": "レッスン{0}スタート！　おぼえて！"
   },
   {
     "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_0",
@@ -3545,7 +3545,7 @@
   },
   {
     "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_2",
-    "Text": "いい調子！その調子で頑張ろう！"
+    "Text": "いい調子！ その調子で頑張ろう！"
   },
   {
     "Key": "IDLE_EVENT_LESSON_RESULT_FLAVOR_3",
@@ -3565,7 +3565,7 @@
   },
   {
     "Key": "IDLE_EVENT_LESSON_WAITING_DESCRIPTION",
-    "Text": "私と一緒におどろう　おぼえてまねして！レッスンをクリアで{0}獲得！"
+    "Text": "ダンスを覚えてマネしよう！　レッスンをクリアで{0}獲得！"
   },
   {
     "Key": "IDLE_EVENT_LESSON_YOUR_ANSWER_LABEL",
@@ -3689,7 +3689,7 @@
   },
   {
     "Key": "IDLE_EVENT_POTENTIAL_TYPE_EXPRESSION_DESCRIPTION",
-    "Text": "番組オファー出現率UP！"
+    "Text": "高グレード番組出現UP！"
   },
   {
     "Key": "IDLE_EVENT_POTENTIAL_TYPE_INSPIRATION",
@@ -3705,7 +3705,7 @@
   },
   {
     "Key": "IDLE_EVENT_POTENTIAL_TYPE_LUCK_DESCRIPTION",
-    "Text": "役習得で高レアUP！"
+    "Text": "役ガチャで高レアUP！"
   },
   {
     "Key": "IDLE_EVENT_POTENTIAL_TYPE_POPULARITY",
@@ -3777,15 +3777,15 @@
   },
   {
     "Key": "IDLE_EVENT_QUIZ_DIFFICULTY_NORMAL",
-    "Text": "万バズりコラボ"
+    "Text": "中バズりコラボ"
   },
   {
     "Key": "IDLE_EVENT_QUIZ_DISCARD_BUTTON",
-    "Text": "破棄する"
+    "Text": "辞退する"
   },
   {
     "Key": "IDLE_EVENT_QUIZ_DISCARD_CONFIRM_MESSAGE",
-    "Text": "このクイズ番組を破棄しますか？"
+    "Text": "この出演オファーを辞退しますか？"
   },
   {
     "Key": "IDLE_EVENT_QUIZ_EMPTY_MESSAGE",
@@ -3817,7 +3817,7 @@
   },
   {
     "Key": "IDLE_EVENT_QUIZ_RESULT_FLAVOR_CORRECT",
-    "Text": "おめでとう！この調子でどんどん正解しよう！"
+    "Text": "お見事、大正解！"
   },
   {
     "Key": "IDLE_EVENT_QUIZ_RESULT_FLAVOR_INCORRECT",
@@ -3825,7 +3825,7 @@
   },
   {
     "Key": "IDLE_EVENT_QUIZ_RESULT_INCORRECT",
-    "Text": "不正解…"
+    "Text": "残念…"
   },
   {
     "Key": "IDLE_EVENT_QUIZ_RESULT_NO_REWARD",
@@ -3845,7 +3845,7 @@
   },
   {
     "Key": "IDLE_EVENT_QUIZ_WAITING_DESCRIPTION",
-    "Text": "回答チャンスは一度きり！4択から正解を選ぼう！"
+    "Text": "回答チャンスは一度きり！　4択から正解を選ぼう！"
   },
   {
     "Key": "IDLE_EVENT_RANK_TABLE_DIALOG_TITLE",
@@ -3941,7 +3941,7 @@
   },
   {
     "Key": "IDLE_EVENT_SKILL_BUTTON",
-    "Text": "役習得"
+    "Text": "役ガチャ"
   },
   {
     "Key": "IDLE_EVENT_SKIP_BUTTON",
@@ -3997,23 +3997,23 @@
   },
   {
     "Key": "IDLE_EVENT_STREAMING_RESULT_EXCELLENT",
-    "Text": "洗練された配信スタート！"
+    "Text": "ほぼジャストで配信スタート！"
   },
   {
     "Key": "IDLE_EVENT_STREAMING_RESULT_LATE",
-    "Text": "少し遅れてしまったようだ"
+    "Text": "ぼちぼち配信スタート！"
   },
   {
     "Key": "IDLE_EVENT_STREAMING_RESULT_NORMAL",
-    "Text": "普通の配信スタート"
+    "Text": "予定どおり配信スタート！"
   },
   {
     "Key": "IDLE_EVENT_STREAMING_RESULT_PERFECT",
-    "Text": "まさに神業！"
+    "Text": "時間ぴったり！　完璧な配信スタート！"
   },
   {
     "Key": "IDLE_EVENT_STREAMING_RESULT_VERY_LATE",
-    "Text": "大遅刻だ！後で謝ろう"
+    "Text": "ズレちゃったけど、配信スタート！"
   },
   {
     "Key": "IDLE_EVENT_STREAMING_STOP_BUTTON",
@@ -4025,7 +4025,7 @@
   },
   {
     "Key": "IDLE_EVENT_STREAMING_WAITING_DESCRIPTION",
-    "Text": "10秒ぴったりを狙おう！結果に応じて{0}が増加！"
+    "Text": "10秒ぴったりを狙おう！　結果に応じて{0}が増加！"
   },
   {
     "Key": "IDLE_EVENT_TAP_TO_CLOSE",
@@ -7045,7 +7045,7 @@
   },
   {
     "Key": "SEASON_PASS_PURCHASE_SCREEN_WARNING_1",
-    "Text": "※商品の性質上、購入後に即時消費及び\n　反映されキャンセルできません。"
+    "Text": "※商品の性質上、購入後に即時消費及び\n　反映されキャンセルできません。\n※本商品は現在のシーズン終了まで有効です。"
   },
   {
     "Key": "SEASON_PASS_PURCHASE_SCREEN_WARNING_2",

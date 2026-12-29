@@ -480,6 +480,21 @@
     "RewardCode": 43103701003
   },
   {
+    "CostumeCode": 103702,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 103702,
+    "LimitBreakCount": 2,
+    "RewardCode": 43103702002
+  },
+  {
+    "CostumeCode": 103702,
+    "LimitBreakCount": 3,
+    "RewardCode": 43103702003
+  },
+  {
     "CostumeCode": 103801,
     "LimitBreakCount": 1,
     "RewardCode": 0
@@ -525,6 +540,21 @@
     "RewardCode": 43104001003
   },
   {
+    "CostumeCode": 104002,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 104002,
+    "LimitBreakCount": 2,
+    "RewardCode": 43104002002
+  },
+  {
+    "CostumeCode": 104002,
+    "LimitBreakCount": 3,
+    "RewardCode": 43104002003
+  },
+  {
     "CostumeCode": 104101,
     "LimitBreakCount": 1,
     "RewardCode": 0
@@ -538,6 +568,21 @@
     "CostumeCode": 104101,
     "LimitBreakCount": 3,
     "RewardCode": 43104101003
+  },
+  {
+    "CostumeCode": 104102,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 104102,
+    "LimitBreakCount": 2,
+    "RewardCode": 43104102002
+  },
+  {
+    "CostumeCode": 104102,
+    "LimitBreakCount": 3,
+    "RewardCode": 43104102003
   },
   {
     "CostumeCode": 104201,
@@ -568,6 +613,21 @@
     "CostumeCode": 104301,
     "LimitBreakCount": 3,
     "RewardCode": 43104301003
+  },
+  {
+    "CostumeCode": 104302,
+    "LimitBreakCount": 1,
+    "RewardCode": 0
+  },
+  {
+    "CostumeCode": 104302,
+    "LimitBreakCount": 2,
+    "RewardCode": 43104302002
+  },
+  {
+    "CostumeCode": 104302,
+    "LimitBreakCount": 3,
+    "RewardCode": 43104302003
   },
   {
     "CostumeCode": 104401,

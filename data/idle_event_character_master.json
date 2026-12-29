@@ -1,0 +1,58 @@
+[
+  {
+    "EventCode": 20101,
+    "CostumeCode": 103702,
+    "InitialPotentialMahjong": 1,
+    "InitialPotentialInspiration": 1,
+    "InitialPotentialLuck": 1,
+    "InitialPotentialExpression": 1,
+    "InitialPotentialPopularity": 1,
+    "PotentialMax": 1000,
+    "ExclusiveCharacterCode": [],
+    "SortOrder": 1,
+    "SdSpineAddress": "SdChara_sd_103702_sd_103702_SkeletonData",
+    "LessonsdSpineAddress": "SdChara_sd_103790_sd_103790_SkeletonData"
+  },
+  {
+    "EventCode": 20101,
+    "CostumeCode": 104002,
+    "InitialPotentialMahjong": 1,
+    "InitialPotentialInspiration": 1,
+    "InitialPotentialLuck": 1,
+    "InitialPotentialExpression": 1,
+    "InitialPotentialPopularity": 1,
+    "PotentialMax": 1000,
+    "ExclusiveCharacterCode": [],
+    "SortOrder": 2,
+    "SdSpineAddress": "SdChara_sd_104002_sd_104002_SkeletonData",
+    "LessonsdSpineAddress": "SdChara_sd_104090_sd_104090_SkeletonData"
+  },
+  {
+    "EventCode": 20101,
+    "CostumeCode": 104102,
+    "InitialPotentialMahjong": 1,
+    "InitialPotentialInspiration": 1,
+    "InitialPotentialLuck": 1,
+    "InitialPotentialExpression": 1,
+    "InitialPotentialPopularity": 1,
+    "PotentialMax": 1000,
+    "ExclusiveCharacterCode": [],
+    "SortOrder": 3,
+    "SdSpineAddress": "SdChara_sd_104102_sd_104102_SkeletonData",
+    "LessonsdSpineAddress": "SdChara_sd_104190_sd_104190_SkeletonData"
+  },
+  {
+    "EventCode": 20101,
+    "CostumeCode": 104302,
+    "InitialPotentialMahjong": 1,
+    "InitialPotentialInspiration": 1,
+    "InitialPotentialLuck": 1,
+    "InitialPotentialExpression": 1,
+    "InitialPotentialPopularity": 1,
+    "PotentialMax": 1000,
+    "ExclusiveCharacterCode": [],
+    "SortOrder": 4,
+    "SdSpineAddress": "SdChara_sd_104302_sd_104302_SkeletonData",
+    "LessonsdSpineAddress": "SdChara_sd_104390_sd_104390_SkeletonData"
+  }
+]

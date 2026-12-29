@@ -1,0 +1,10 @@
+[
+  {
+    "EventCode": 20101,
+    "RankMatchMahjongRewardCode": 0,
+    "ShopGroupCode": 20101,
+    "OpeningScenarioCode": 202010101,
+    "BgmCode": 20101,
+    "SkipUnlockRank": 199
+  }
+]

@@ -488,6 +488,14 @@
     "JukeboxVoiceText": "奏のリコーダー聞きたい？\n聞きたい？"
   },
   {
+    "Code": 101037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 101037020101,
+    "JukeboxVoiceTitle": "ガチャ登場",
+    "JukeboxVoiceText": "あけましておめでとう～！\nさっそく羽根つきで勝負だーっ！"
+  },
+  {
     "Code": 101038010001,
     "CharacterCode": 1038,
     "CostumeCode": 0,
@@ -536,6 +544,14 @@
     "JukeboxVoiceText": "はじめのダンス、\nカッコよく撮ってね！"
   },
   {
+    "Code": 101040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 101040020101,
+    "JukeboxVoiceTitle": "ガチャ登場",
+    "JukeboxVoiceText": "美味しいお餅を作るぞ～！\nせーのっ、よいしょ～～～っ！"
+  },
+  {
     "Code": 101041010001,
     "CharacterCode": 1041,
     "CostumeCode": 0,
@@ -550,6 +566,14 @@
     "VoiceCode": 101041010101,
     "JukeboxVoiceTitle": "ガチャ登場",
     "JukeboxVoiceText": "ライブも麻雀も、\n全力で楽しまないとね！"
+  },
+  {
+    "Code": 101041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 101041020101,
+    "JukeboxVoiceTitle": "ガチャ登場",
+    "JukeboxVoiceText": "今年のお正月は一緒に\n楽しい思い出をたっくさん作らない？"
   },
   {
     "Code": 101042010001,
@@ -582,6 +606,14 @@
     "VoiceCode": 101043010101,
     "JukeboxVoiceTitle": "ガチャ登場",
     "JukeboxVoiceText": "ヤバい！\n可愛いがいーっぱいだー！！"
+  },
+  {
+    "Code": 101043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 101043020101,
+    "JukeboxVoiceTitle": "ガチャ登場",
+    "JukeboxVoiceText": "すうと出会えた君も大吉～！\n幸せな一年にしちゃうよ～♪"
   },
   {
     "Code": 101044010001,
@@ -3440,6 +3472,94 @@
     "JukeboxVoiceText": "あ！？　ミスったあぁ～！\n絶対間違えてる！！\nもう１回吹くから、\n成功するまでここにいて！"
   },
   {
+    "Code": 111037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020101,
+    "JukeboxVoiceTitle": "ホームボイス登場",
+    "JukeboxVoiceText": "そこだっ、スキありぃ～！！\nへへ♪　ぼーっとしてたら\n奏が勝っちゃうよ～？\nはい、次はそっちの番！"
+  },
+  {
+    "Code": 111037020201,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020201,
+    "JukeboxVoiceTitle": "ホームボイス1",
+    "JukeboxVoiceText": "えーん！\nこの格好、かわいいけど\nすこし動きにくいー！\nでもあったかいな～♪\nすごく良い着物だね！"
+  },
+  {
+    "Code": 111037020301,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020301,
+    "JukeboxVoiceTitle": "ホームボイス2",
+    "JukeboxVoiceText": "今日のカメラ係は\n君にけってーい！\n奏のかわいい着物姿を\nたっぷり撮ってもらおう！"
+  },
+  {
+    "Code": 111037020401,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020401,
+    "JukeboxVoiceTitle": "ホームボイス3",
+    "JukeboxVoiceText": "この振袖、\nフリルもひらひらしてて、\nかわいいでしょー！\n美少女奏にぴったり！"
+  },
+  {
+    "Code": 111037020501,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020501,
+    "JukeboxVoiceTitle": "ホームボイス4",
+    "JukeboxVoiceText": "せっかくの振袖だもん\nみんなで写真撮りたいね！\nくぅくっくっく。\n着物を着てるホロメンは\nどこかな～♪"
+  },
+  {
+    "Code": 111037020601,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020601,
+    "JukeboxVoiceTitle": "ホームボイス5",
+    "JukeboxVoiceText": "くらえっ！\n奏のスマーッシュ！\n……なっ、返されたっ！？\nやるねぇ～！"
+  },
+  {
+    "Code": 111037020701,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020701,
+    "JukeboxVoiceTitle": "ホームボイス6",
+    "JukeboxVoiceText": "羽根つきで勝ったら、顔に\n落書きしていいんだよね？\nクククク……。\n何を描いてやろうかな～♪\n楽しみ楽しみー！"
+  },
+  {
+    "Code": 111037020801,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020801,
+    "JukeboxVoiceTitle": "ホームボイス7",
+    "JukeboxVoiceText": "ウルトラエクストリーム\n本気サーブをくらえっ！\nおりゃ～～～っ！！\nうわぁ！\n空振りだぁ～！？"
+  },
+  {
+    "Code": 111037020901,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037020901,
+    "JukeboxVoiceTitle": "ホームボイス8",
+    "JukeboxVoiceText": "お正月から良い運動に\nなりそうだねぇ～♪\nこれならお餅もいっぱい\n食べちゃっていいかな！"
+  },
+  {
+    "Code": 111037021001,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037021001,
+    "JukeboxVoiceTitle": "ホームボイス9",
+    "JukeboxVoiceText": "奏、羽子板二刀流でも\n上手く戦える気がする！\nってことで～、追加で\n板買ってきて？　お願い♪"
+  },
+  {
+    "Code": 111037021101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 111037021101,
+    "JukeboxVoiceTitle": "ホームボイス10",
+    "JukeboxVoiceText": "君って羽根つき経験者？\n奏に負けちゃったら\n恥ずかしいね～、ぷぷぷ♪\nせいぜい頑張りな～！"
+  },
+  {
     "Code": 111038010101,
     "CharacterCode": 1038,
     "CostumeCode": 103801,
@@ -3704,6 +3824,94 @@
     "JukeboxVoiceText": "最強にイケてるポーズ、\n君のおかげで決まったよ！\n本番もキメキメで踊るから\n期待しててっ♪"
   },
   {
+    "Code": 111040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020101,
+    "JukeboxVoiceTitle": "ホームボイス登場",
+    "JukeboxVoiceText": "はじめたちのチームワーク\n完璧なんじゃない！？\nえへへ、美味しいお餅が\n食べられるといいね♪"
+  },
+  {
+    "Code": 111040020201,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020201,
+    "JukeboxVoiceTitle": "ホームボイス1",
+    "JukeboxVoiceText": "どうよ、番長にぴったりの\nカッコいい振袖は～！\n……えっ、可愛い？\nそれもそれで嬉しい！"
+  },
+  {
+    "Code": 111040020301,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020301,
+    "JukeboxVoiceTitle": "ホームボイス2",
+    "JukeboxVoiceText": "今日はみんなからの視線が\nいつもより多いな～？\nそれだけ番長らしさが\n増してるってことかな！"
+  },
+  {
+    "Code": 111040020401,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020401,
+    "JukeboxVoiceTitle": "ホームボイス3",
+    "JukeboxVoiceText": "この振袖を着てるだけで\nおめでたい気分になれる！\n君にもはじめのめでたさを\nおすそわけしてあげよう♪"
+  },
+  {
+    "Code": 111040020501,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020501,
+    "JukeboxVoiceTitle": "ホームボイス4",
+    "JukeboxVoiceText": "この格好でダンスしたら\n映えるだろうな～。\nよし、撮りに行こう！\n君も付き合ってくれ！"
+  },
+  {
+    "Code": 111040020601,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020601,
+    "JukeboxVoiceTitle": "ホームボイス5",
+    "JukeboxVoiceText": "ふう……！　杵って\nこんなに重いんだね～？\n君もついてみる？\nかなり大変だぞ、\nこれは……！"
+  },
+  {
+    "Code": 111040020701,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020701,
+    "JukeboxVoiceTitle": "ホームボイス6",
+    "JukeboxVoiceText": "間違って君の手\nついちゃったら\n大変だからな～……！\n集中集中……よいしょっ！"
+  },
+  {
+    "Code": 111040020801,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020801,
+    "JukeboxVoiceTitle": "ホームボイス7",
+    "JukeboxVoiceText": "ねえねえ、お餅ができたら\n何味で食べたい？\nはじめはやっぱり、\n定番の砂糖ときなこかな！"
+  },
+  {
+    "Code": 111040020901,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040020901,
+    "JukeboxVoiceTitle": "ホームボイス8",
+    "JukeboxVoiceText": "あんまり強くつくと\n臼が割れちゃうんだって！\n気をつけないと……！\nそ～っと、そ～っと……！"
+  },
+  {
+    "Code": 111040021001,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040021001,
+    "JukeboxVoiceTitle": "ホームボイス9",
+    "JukeboxVoiceText": "かなりお餅っぽく\nなってきたんじゃない？\nラストスパートだ！\n最後まで頑張ろうっ♪"
+  },
+  {
+    "Code": 111040021101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 111040021101,
+    "JukeboxVoiceTitle": "ホームボイス10",
+    "JukeboxVoiceText": "ダンスで鍛えた体幹を\n今こそ見せる時っ！\n杵に振り回されないように\n頑張るぞ～！"
+  },
+  {
     "Code": 111041010101,
     "CharacterCode": 1041,
     "CostumeCode": 104101,
@@ -3790,6 +3998,94 @@
     "VoiceCode": 111041011101,
     "JukeboxVoiceTitle": "ホームボイス10",
     "JukeboxVoiceText": "後で歌のリハーサルが\nあるんだ～♪\n君にも是非、\n聴いてってほしいな！"
+  },
+  {
+    "Code": 111041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020101,
+    "JukeboxVoiceTitle": "ホームボイス登場",
+    "JukeboxVoiceText": "君と２人で、こんな綺麗な\n景色を見られて嬉しいな。\nこれからも新しい思い出を\nいっぱい作ろうね！"
+  },
+  {
+    "Code": 111041020201,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020201,
+    "JukeboxVoiceTitle": "ホームボイス1",
+    "JukeboxVoiceText": "そういえば、振袖の感想を\nまだ聞けてないな～？\n……すごく似合ってる？\nえへへ、ありがとう！"
+  },
+  {
+    "Code": 111041020301,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020301,
+    "JukeboxVoiceTitle": "ホームボイス2",
+    "JukeboxVoiceText": "せっかくのお正月だし、\nこういう振袖を\n着てみたかったんだ！\n良い経験になったよ～♪"
+  },
+  {
+    "Code": 111041020401,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020401,
+    "JukeboxVoiceTitle": "ホームボイス3",
+    "JukeboxVoiceText": "振袖で歩くの、まだ少し\n慣れてなくって。\nいざって時は、君に助けて\nもらってもいいかな……？"
+  },
+  {
+    "Code": 111041020501,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020501,
+    "JukeboxVoiceTitle": "ホームボイス4",
+    "JukeboxVoiceText": "この振袖、\n自分で選んだんだ。\n可愛いでしょ～！\nこだわりポイントは……\nこのおっきなリボン♪"
+  },
+  {
+    "Code": 111041020601,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020601,
+    "JukeboxVoiceTitle": "ホームボイス5",
+    "JukeboxVoiceText": "ふう……ちょっと寒く\nなってきちゃったね～。\n帰りはひとっ走りするのも\nアリかな？　ふふふ。"
+  },
+  {
+    "Code": 111041020701,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020701,
+    "JukeboxVoiceTitle": "ホームボイス6",
+    "JukeboxVoiceText": "こんなに良い景色なら、\nホロメンのみんなも\n誘えばよかったな～？\n仕方ない。また来年だね！"
+  },
+  {
+    "Code": 111041020801,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020801,
+    "JukeboxVoiceTitle": "ホームボイス7",
+    "JukeboxVoiceText": "……なんかずっと\n私の方ばっかり見てない？\n恥ずかしいでしょ！\nちゃんと初日の出も見て！"
+  },
+  {
+    "Code": 111041020901,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041020901,
+    "JukeboxVoiceTitle": "ホームボイス8",
+    "JukeboxVoiceText": "そういえば、この後って\n用事あったりする？\nせっかくだし初詣も\n一緒にどうかなって！"
+  },
+  {
+    "Code": 111041021001,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041021001,
+    "JukeboxVoiceTitle": "ホームボイス9",
+    "JukeboxVoiceText": "まわりに人が少ないと\nなんだか落ち着くなー。\n……コミュ障って言うな。"
+  },
+  {
+    "Code": 111041021101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 111041021101,
+    "JukeboxVoiceTitle": "ホームボイス10",
+    "JukeboxVoiceText": "素敵な思い出ができると、\n絆も深まる気がするね！\nこれからもよろしくね？\nサポーターさん！"
   },
   {
     "Code": 111042010101,
@@ -3966,6 +4262,94 @@
     "VoiceCode": 111043011101,
     "JukeboxVoiceTitle": "ホームボイス10",
     "JukeboxVoiceText": "ふふふ……すうの言うこと\n聞いてくれるんだ～？\nじゃあ、すうが君の服も選ぶから。\n絶対に着てね♪"
+  },
+  {
+    "Code": 111043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020101,
+    "JukeboxVoiceTitle": "ホームボイス登場",
+    "JukeboxVoiceText": "獅子舞！\nおっきくて強そうだね！\nまずい、\n天才な水宮の頭が\nくわれる〜！！！"
+  },
+  {
+    "Code": 111043020201,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020201,
+    "JukeboxVoiceTitle": "ホームボイス1",
+    "JukeboxVoiceText": "子どもたちがいっぱいで\n盛り上がってるね～！\nふふ、みんな笑顔で\nかわいいなぁ♪"
+  },
+  {
+    "Code": 111043020301,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020301,
+    "JukeboxVoiceTitle": "ホームボイス2",
+    "JukeboxVoiceText": "すうの振袖姿、どうよ？\n大人っぽくて良いでしょー♪\nこーゆーのも着こなせ\nちゃうんだよなぁ〜"
+  },
+  {
+    "Code": 111043020401,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020401,
+    "JukeboxVoiceTitle": "ホームボイス3",
+    "JukeboxVoiceText": "この振袖、フリフリで\nかわいいーでしょ！\nすうが小さいわけじゃ\nない……よね……？"
+  },
+  {
+    "Code": 111043020501,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020501,
+    "JukeboxVoiceTitle": "ホームボイス4",
+    "JukeboxVoiceText": "神社に来ただけでも\nめでたい気分になるよね～！\nおかげで大会に向けて\nリフレッシュできそう♪"
+  },
+  {
+    "Code": 111043020601,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020601,
+    "JukeboxVoiceTitle": "ホームボイス5",
+    "JukeboxVoiceText": "獅子舞って近くで見ると\nすんごい迫力だねーっ！\nま、すうも\n負けてないけどね〜？"
+  },
+  {
+    "Code": 111043020701,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020701,
+    "JukeboxVoiceTitle": "ホームボイス6",
+    "JukeboxVoiceText": "え、君も獅子舞に\n噛まれたい？\nどーぞどーぞ。\nすうは大人だから\n譲ってあげる！"
+  },
+  {
+    "Code": 111043020801,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020801,
+    "JukeboxVoiceTitle": "ホームボイス7",
+    "JukeboxVoiceText": "あ、やばっ。\n髪型崩れたかも……\nせっかく着物に合わせて\nセットしたのに～……！"
+  },
+  {
+    "Code": 111043020901,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043020901,
+    "JukeboxVoiceTitle": "ホームボイス8",
+    "JukeboxVoiceText": "この獅子舞の被り物って\nどこかで買えないかな～。\nすうも獅子舞になって、\n食いたい！！！！\n食われる側は\n癪だからね〜。"
+  },
+  {
+    "Code": 111043021001,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043021001,
+    "JukeboxVoiceTitle": "ホームボイス9",
+    "JukeboxVoiceText": "噛まれたら痛いのかなーって\n思ってたけど、痛くない！\nこれがプロの技か……\nさすがだね！"
+  },
+  {
+    "Code": 111043021101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 111043021101,
+    "JukeboxVoiceTitle": "ホームボイス10",
+    "JukeboxVoiceText": "獅子舞って、頭を噛んで\nその人についた邪気を\n食べてるんだって！\nでも、すうに邪気なんて\nなくない？"
   },
   {
     "Code": 111044010101,
@@ -4744,6 +5128,22 @@
     "JukeboxVoiceText": "なんちゅうこった～……！\nそのプレゼント、奏が\n超気になってたやつ！\nじゃあ、ありがたくいただくねえ！"
   },
   {
+    "Code": 121037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 121037020101,
+    "JukeboxVoiceTitle": "プレゼントボイス：普通",
+    "JukeboxVoiceText": "これってもしかして\nお年玉だったり～？\nありがとう♪　遠慮なく\nもらっちゃうね～！"
+  },
+  {
+    "Code": 121037020201,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 121037020201,
+    "JukeboxVoiceTitle": "プレゼントボイス：好み",
+    "JukeboxVoiceText": "おお！　こんな豪華なの\nもらっちゃっていいの！？\nお正月ってすごい……！\n一年中お正月がいいな！！"
+  },
+  {
     "Code": 121038010101,
     "CharacterCode": 1038,
     "CostumeCode": 103801,
@@ -4792,6 +5192,22 @@
     "JukeboxVoiceText": "おお～これは……！\nはじめの好きなやつだ！\nうれしい！\nありがと、大切にします♪"
   },
   {
+    "Code": 121040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 121040020101,
+    "JukeboxVoiceTitle": "プレゼントボイス：普通",
+    "JukeboxVoiceText": "おお！　もらっていいの？\nありがとう～♪\nえへへ、君のおかげで\nめでたい気分だ～！"
+  },
+  {
+    "Code": 121040020201,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 121040020201,
+    "JukeboxVoiceTitle": "プレゼントボイス：好み",
+    "JukeboxVoiceText": "こんなに良いもの\nもらっちゃっていいの！？\nえへへ……お年玉みたいで\n嬉しいぜ♪　ありがとう！"
+  },
+  {
     "Code": 121041010101,
     "CharacterCode": 1041,
     "CostumeCode": 104101,
@@ -4806,6 +5222,22 @@
     "VoiceCode": 121041010201,
     "JukeboxVoiceTitle": "プレゼントボイス：好み",
     "JukeboxVoiceText": "わっ……これ、私の\nすっごく好きなやつ！\n嬉しい！\n本当にありがとうっ！"
+  },
+  {
+    "Code": 121041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 121041020101,
+    "JukeboxVoiceTitle": "プレゼントボイス：普通",
+    "JukeboxVoiceText": "わぁ、素敵なプレゼント！\nどうもありがとう！\n今度私からも\nお礼するからねっ！"
+  },
+  {
+    "Code": 121041020201,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 121041020201,
+    "JukeboxVoiceTitle": "プレゼントボイス：好み",
+    "JukeboxVoiceText": "それ、前から欲しいって\n言ってたやつだ……！\n嬉しいなぁ～！\nありがたくもらうね♪"
   },
   {
     "Code": 121042010101,
@@ -4838,6 +5270,22 @@
     "VoiceCode": 121043010201,
     "JukeboxVoiceTitle": "プレゼントボイス：好み",
     "JukeboxVoiceText": "そ……それってすうが\nずっと欲しかったやつ！！\nもらっていいんだよねっ？\nやったー！　うれしーっ！"
+  },
+  {
+    "Code": 121043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 121043020101,
+    "JukeboxVoiceTitle": "プレゼントボイス：普通",
+    "JukeboxVoiceText": "えっ！　これ、すうが\nもらっちゃっていいのっ？\nありがとうー！\n大事にするね～！！"
+  },
+  {
+    "Code": 121043020201,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 121043020201,
+    "JukeboxVoiceTitle": "プレゼントボイス：好み",
+    "JukeboxVoiceText": "わっ！　すっごい豪華な\nプレゼントじゃない！？\nこれはめでたいなぁ～♪\nありがとね～っ！"
   },
   {
     "Code": 121044010101,
@@ -19304,6 +19752,190 @@
     "JukeboxVoiceText": "らくしょー、お前らざこすぎー"
   },
   {
+    "Code": 511037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020101,
+    "JukeboxVoiceTitle": "対局開始1",
+    "JukeboxVoiceText": "めでたい勝利をつかむのだー！"
+  },
+  {
+    "Code": 511037020102,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020102,
+    "JukeboxVoiceTitle": "対局開始2",
+    "JukeboxVoiceText": "お年玉、いっぱいちょうだいっ♪"
+  },
+  {
+    "Code": 511037020103,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020103,
+    "JukeboxVoiceTitle": "対局開始リアクション1",
+    "JukeboxVoiceText": "今年の抱負は優勝だー！"
+  },
+  {
+    "Code": 511037020104,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020104,
+    "JukeboxVoiceTitle": "対局開始リアクション2",
+    "JukeboxVoiceText": "奏と当たるなんて、大凶だねぇ……！"
+  },
+  {
+    "Code": 511037020201,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020201,
+    "JukeboxVoiceTitle": "親番1位",
+    "JukeboxVoiceText": "麻雀の神様に愛されてるな～♪"
+  },
+  {
+    "Code": 511037020202,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020202,
+    "JukeboxVoiceTitle": "親番2、3位",
+    "JukeboxVoiceText": "油断しちゃダメだよ～？　ぷぷぷ！"
+  },
+  {
+    "Code": 511037020203,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020203,
+    "JukeboxVoiceTitle": "親番4位",
+    "JukeboxVoiceText": "まだ勝負は始まったばかりだ！"
+  },
+  {
+    "Code": 511037020204,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020204,
+    "JukeboxVoiceTitle": "オーラス1位",
+    "JukeboxVoiceText": "ここで勝ったら、今年はずーっと大吉！"
+  },
+  {
+    "Code": 511037020205,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020205,
+    "JukeboxVoiceTitle": "オーラス2、3位",
+    "JukeboxVoiceText": "奏の攻撃に耐えられるかな～？"
+  },
+  {
+    "Code": 511037020206,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020206,
+    "JukeboxVoiceTitle": "オーラス4位",
+    "JukeboxVoiceText": "お餅みたいにこねこねしてやる～！"
+  },
+  {
+    "Code": 511037020401,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020401,
+    "JukeboxVoiceTitle": "打牌1",
+    "JukeboxVoiceText": "ご縁がありますように～"
+  },
+  {
+    "Code": 511037020402,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020402,
+    "JukeboxVoiceTitle": "打牌2",
+    "JukeboxVoiceText": "ちゃりんちゃりーんっ"
+  },
+  {
+    "Code": 511037020403,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020403,
+    "JukeboxVoiceTitle": "ドラを捨てた時",
+    "JukeboxVoiceText": "ドラなんていらないも～ん……！"
+  },
+  {
+    "Code": 511037020404,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020404,
+    "JukeboxVoiceTitle": "危険牌を捨てた時",
+    "JukeboxVoiceText": "これは見逃してくださいっ！"
+  },
+  {
+    "Code": 511037020701,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020701,
+    "JukeboxVoiceTitle": "役満聴牌",
+    "JukeboxVoiceText": "あっと１枚♪　あっと１枚♪"
+  },
+  {
+    "Code": 511037020702,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020702,
+    "JukeboxVoiceTitle": "倍満/三倍満聴牌",
+    "JukeboxVoiceText": "笑う奏には福来たる、ってことよ！"
+  },
+  {
+    "Code": 511037020803,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020803,
+    "JukeboxVoiceTitle": "一発ロン",
+    "JukeboxVoiceText": "一発ロン！　見逃さないよ～！"
+  },
+  {
+    "Code": 511037020804,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020804,
+    "JukeboxVoiceTitle": "一発ツモ",
+    "JukeboxVoiceText": "一発ツモ！　これは大吉間違いなし！"
+  },
+  {
+    "Code": 511037020805,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020805,
+    "JukeboxVoiceTitle": "ロンされたリアクション1",
+    "JukeboxVoiceText": "ロンされたぁ！？　縁起が悪いよ～！"
+  },
+  {
+    "Code": 511037020807,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037020807,
+    "JukeboxVoiceTitle": "ツモされたリアクション1",
+    "JukeboxVoiceText": "ツモだなんてめでたいねぇ～……！"
+  },
+  {
+    "Code": 511037021001,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037021001,
+    "JukeboxVoiceTitle": "点数を取った",
+    "JukeboxVoiceText": "おやおや、これってお年玉ですかぁ？"
+  },
+  {
+    "Code": 511037021002,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037021002,
+    "JukeboxVoiceTitle": "点数を取られた",
+    "JukeboxVoiceText": "お賽銭みたいなもんだから……！"
+  },
+  {
+    "Code": 511037021101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceCode": 511037021101,
+    "JukeboxVoiceTitle": "清算1位",
+    "JukeboxVoiceText": "いえ～い！　勝ちましておめでとう～♪"
+  },
+  {
     "Code": 511038010101,
     "CharacterCode": 1038,
     "CostumeCode": 0,
@@ -20432,6 +21064,190 @@
     "JukeboxVoiceText": "これが番長の実力ってやつよ"
   },
   {
+    "Code": 511040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020101,
+    "JukeboxVoiceTitle": "対局開始1",
+    "JukeboxVoiceText": "絶対勝つぞ！　よいしょーっ！"
+  },
+  {
+    "Code": 511040020102,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020102,
+    "JukeboxVoiceTitle": "対局開始2",
+    "JukeboxVoiceText": "今日のはじめはツイてるぞ～！"
+  },
+  {
+    "Code": 511040020103,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020103,
+    "JukeboxVoiceTitle": "対局開始リアクション1",
+    "JukeboxVoiceText": "へへへ、言ってな言ってな！"
+  },
+  {
+    "Code": 511040020104,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020104,
+    "JukeboxVoiceTitle": "対局開始リアクション2",
+    "JukeboxVoiceText": "はじめには勝てないって！"
+  },
+  {
+    "Code": 511040020201,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020201,
+    "JukeboxVoiceTitle": "親番1位",
+    "JukeboxVoiceText": "この格好だと調子いいな♪"
+  },
+  {
+    "Code": 511040020202,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020202,
+    "JukeboxVoiceTitle": "親番2、3位",
+    "JukeboxVoiceText": "しっかり戦略を練らないとな……！"
+  },
+  {
+    "Code": 511040020203,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020203,
+    "JukeboxVoiceTitle": "親番4位",
+    "JukeboxVoiceText": "勝つ方法は１つ、逆転あるのみ！"
+  },
+  {
+    "Code": 511040020204,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020204,
+    "JukeboxVoiceTitle": "オーラス1位",
+    "JukeboxVoiceText": "このままぶっちぎっていくんで夜路紫駆！"
+  },
+  {
+    "Code": 511040020205,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020205,
+    "JukeboxVoiceTitle": "オーラス2、3位",
+    "JukeboxVoiceText": "はじめの本気はこれからよ！"
+  },
+  {
+    "Code": 511040020206,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020206,
+    "JukeboxVoiceTitle": "オーラス4位",
+    "JukeboxVoiceText": "ぶん回してくぞ～～！"
+  },
+  {
+    "Code": 511040020401,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020401,
+    "JukeboxVoiceTitle": "打牌1",
+    "JukeboxVoiceText": "よいしょーっ！"
+  },
+  {
+    "Code": 511040020402,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020402,
+    "JukeboxVoiceTitle": "打牌2",
+    "JukeboxVoiceText": "慎重にいくぞ～？"
+  },
+  {
+    "Code": 511040020403,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020403,
+    "JukeboxVoiceTitle": "ドラを捨てた時",
+    "JukeboxVoiceText": "あぁ～、もったいない……！"
+  },
+  {
+    "Code": 511040020404,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020404,
+    "JukeboxVoiceTitle": "危険牌を捨てた時",
+    "JukeboxVoiceText": "ここは通ってほしいっ！"
+  },
+  {
+    "Code": 511040020701,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020701,
+    "JukeboxVoiceTitle": "役満聴牌",
+    "JukeboxVoiceText": "今年のはじめは、ひと味違うぞ！"
+  },
+  {
+    "Code": 511040020702,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020702,
+    "JukeboxVoiceTitle": "倍満/三倍満聴牌",
+    "JukeboxVoiceText": "うんうん！　めちゃくちゃ良い感じ！"
+  },
+  {
+    "Code": 511040020803,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020803,
+    "JukeboxVoiceTitle": "一発ロン",
+    "JukeboxVoiceText": "一発ロン！　来ると思ったんだ～！"
+  },
+  {
+    "Code": 511040020804,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020804,
+    "JukeboxVoiceTitle": "一発ツモ",
+    "JukeboxVoiceText": "一発ツモ！　お参りしたおかげかな♪"
+  },
+  {
+    "Code": 511040020805,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020805,
+    "JukeboxVoiceTitle": "ロンされたリアクション1",
+    "JukeboxVoiceText": "うひゃあっ！？　運が悪すぎる～！"
+  },
+  {
+    "Code": 511040020807,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040020807,
+    "JukeboxVoiceTitle": "ツモされたリアクション1",
+    "JukeboxVoiceText": "運良いな～。次ははじめがアガる！"
+  },
+  {
+    "Code": 511040021001,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040021001,
+    "JukeboxVoiceTitle": "点数を取った",
+    "JukeboxVoiceText": "ありがと～！　いただきま～す♪"
+  },
+  {
+    "Code": 511040021002,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040021002,
+    "JukeboxVoiceTitle": "点数を取られた",
+    "JukeboxVoiceText": "絶対に取り返してやる……！"
+  },
+  {
+    "Code": 511040021101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceCode": 511040021101,
+    "JukeboxVoiceTitle": "清算1位",
+    "JukeboxVoiceText": "お疲れ様！　みんなでお餅パーティだ♪"
+  },
+  {
     "Code": 511041010101,
     "CharacterCode": 1041,
     "CostumeCode": 0,
@@ -20806,6 +21622,190 @@
     "VoiceCode": 511041011101,
     "JukeboxVoiceTitle": "清算1位",
     "JukeboxVoiceText": "これが私の実力だーっ！　brrrr！　brrrr！"
+  },
+  {
+    "Code": 511041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020101,
+    "JukeboxVoiceTitle": "対局開始1",
+    "JukeboxVoiceText": "今日は元気いっぱいだよ！"
+  },
+  {
+    "Code": 511041020102,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020102,
+    "JukeboxVoiceTitle": "対局開始2",
+    "JukeboxVoiceText": "勝利の日の出を見せてあげます！"
+  },
+  {
+    "Code": 511041020103,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020103,
+    "JukeboxVoiceTitle": "対局開始リアクション1",
+    "JukeboxVoiceText": "リーダーらしく、頑張ります！"
+  },
+  {
+    "Code": 511041020104,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020104,
+    "JukeboxVoiceTitle": "対局開始リアクション2",
+    "JukeboxVoiceText": "お、お手柔らかに……！"
+  },
+  {
+    "Code": 511041020201,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020201,
+    "JukeboxVoiceTitle": "親番1位",
+    "JukeboxVoiceText": "今日はいい夢が見られそう♪"
+  },
+  {
+    "Code": 511041020202,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020202,
+    "JukeboxVoiceTitle": "親番2、3位",
+    "JukeboxVoiceText": "もうすぐ追いつきますから！"
+  },
+  {
+    "Code": 511041020203,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020203,
+    "JukeboxVoiceTitle": "親番4位",
+    "JukeboxVoiceText": "大丈夫、日はまた昇る……！"
+  },
+  {
+    "Code": 511041020204,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020204,
+    "JukeboxVoiceTitle": "オーラス1位",
+    "JukeboxVoiceText": "もう誰にも止められないよ！"
+  },
+  {
+    "Code": 511041020205,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020205,
+    "JukeboxVoiceTitle": "オーラス2、3位",
+    "JukeboxVoiceText": "立ち止まってる場合じゃない……！"
+  },
+  {
+    "Code": 511041020206,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020206,
+    "JukeboxVoiceTitle": "オーラス4位",
+    "JukeboxVoiceText": "ここから幸運をつかみ取るっ！"
+  },
+  {
+    "Code": 511041020401,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020401,
+    "JukeboxVoiceTitle": "打牌1",
+    "JukeboxVoiceText": "焦るのはまだ早い……！"
+  },
+  {
+    "Code": 511041020402,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020402,
+    "JukeboxVoiceTitle": "打牌2",
+    "JukeboxVoiceText": "まったりいきましょう"
+  },
+  {
+    "Code": 511041020403,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020403,
+    "JukeboxVoiceTitle": "ドラを捨てた時",
+    "JukeboxVoiceText": "せっかくめでたい牌なのに～……"
+  },
+  {
+    "Code": 511041020404,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020404,
+    "JukeboxVoiceTitle": "危険牌を捨てた時",
+    "JukeboxVoiceText": "ロンされませんようにっ！"
+  },
+  {
+    "Code": 511041020701,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020701,
+    "JukeboxVoiceTitle": "役満聴牌",
+    "JukeboxVoiceText": "富士、鷹、なすび……そして役満っ！"
+  },
+  {
+    "Code": 511041020702,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020702,
+    "JukeboxVoiceTitle": "倍満/三倍満聴牌",
+    "JukeboxVoiceText": "ふふふ♪　縁起が良いですね～！"
+  },
+  {
+    "Code": 511041020803,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020803,
+    "JukeboxVoiceTitle": "一発ロン",
+    "JukeboxVoiceText": "ロン！　一発って、運良すぎ！？"
+  },
+  {
+    "Code": 511041020804,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020804,
+    "JukeboxVoiceTitle": "一発ツモ",
+    "JukeboxVoiceText": "一発ツモ！　麻雀の神様、ありがとう！"
+  },
+  {
+    "Code": 511041020805,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020805,
+    "JukeboxVoiceTitle": "ロンされたリアクション1",
+    "JukeboxVoiceText": "そんなぁ！？　ロンされるなんて～！"
+  },
+  {
+    "Code": 511041020807,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041020807,
+    "JukeboxVoiceTitle": "ツモされたリアクション1",
+    "JukeboxVoiceText": "う、運が良かったみたいですね！"
+  },
+  {
+    "Code": 511041021001,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041021001,
+    "JukeboxVoiceTitle": "点数を取った",
+    "JukeboxVoiceText": "ふふーん♪　いただきます！"
+  },
+  {
+    "Code": 511041021002,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041021002,
+    "JukeboxVoiceTitle": "点数を取られた",
+    "JukeboxVoiceText": "お、お年玉ってことで……！"
+  },
+  {
+    "Code": 511041021101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceCode": 511041021101,
+    "JukeboxVoiceTitle": "清算1位",
+    "JukeboxVoiceText": "良い思い出になりました！　えへへ♪"
   },
   {
     "Code": 511042010101,
@@ -21558,6 +22558,190 @@
     "VoiceCode": 511043011101,
     "JukeboxVoiceTitle": "清算1位",
     "JukeboxVoiceText": "ふふ！　やっぱりすうはてんさい！"
+  },
+  {
+    "Code": 511043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020101,
+    "JukeboxVoiceTitle": "対局開始1",
+    "JukeboxVoiceText": "すうが相手だなんて、不運だねぇ～♪"
+  },
+  {
+    "Code": 511043020102,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020102,
+    "JukeboxVoiceTitle": "対局開始2",
+    "JukeboxVoiceText": "優勝する未来しかみえない！！！"
+  },
+  {
+    "Code": 511043020103,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020103,
+    "JukeboxVoiceTitle": "対局開始リアクション1",
+    "JukeboxVoiceText": "すうが食べちゃうよ～～♪"
+  },
+  {
+    "Code": 511043020104,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020104,
+    "JukeboxVoiceTitle": "対局開始リアクション2",
+    "JukeboxVoiceText": "すうは大人だから、手加減してあげてもいーよ？"
+  },
+  {
+    "Code": 511043020201,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020201,
+    "JukeboxVoiceTitle": "親番1位",
+    "JukeboxVoiceText": "この親番はまさに大吉っ！"
+  },
+  {
+    "Code": 511043020202,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020202,
+    "JukeboxVoiceTitle": "親番2、3位",
+    "JukeboxVoiceText": "絶対逆転してやるー！！"
+  },
+  {
+    "Code": 511043020203,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020203,
+    "JukeboxVoiceTitle": "親番4位",
+    "JukeboxVoiceText": "最後まで、どうなるかわかんないからね〜"
+  },
+  {
+    "Code": 511043020204,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020204,
+    "JukeboxVoiceTitle": "オーラス1位",
+    "JukeboxVoiceText": "オーラスだ！　張り切って行こーっ！"
+  },
+  {
+    "Code": 511043020205,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020205,
+    "JukeboxVoiceTitle": "オーラス2、3位",
+    "JukeboxVoiceText": "ここで勝つのがすうなんだよなぁ！"
+  },
+  {
+    "Code": 511043020206,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020206,
+    "JukeboxVoiceTitle": "オーラス4位",
+    "JukeboxVoiceText": "水宮の運にかけるしかない…！"
+  },
+  {
+    "Code": 511043020401,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020401,
+    "JukeboxVoiceTitle": "打牌1",
+    "JukeboxVoiceText": "お願いしまーすっ！"
+  },
+  {
+    "Code": 511043020402,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020402,
+    "JukeboxVoiceTitle": "打牌2",
+    "JukeboxVoiceText": "良い流れが来い！！！"
+  },
+  {
+    "Code": 511043020403,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020403,
+    "JukeboxVoiceTitle": "ドラを捨てた時",
+    "JukeboxVoiceText": "みんな、このドラは取らないで……！"
+  },
+  {
+    "Code": 511043020404,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020404,
+    "JukeboxVoiceTitle": "危険牌を捨てた時",
+    "JukeboxVoiceText": "見逃してくれ～……！"
+  },
+  {
+    "Code": 511043020701,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020701,
+    "JukeboxVoiceTitle": "役満聴牌",
+    "JukeboxVoiceText": "これはとってもめでたい予感！"
+  },
+  {
+    "Code": 511043020702,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020702,
+    "JukeboxVoiceTitle": "倍満/三倍満聴牌",
+    "JukeboxVoiceText": "大吉、引けちゃうかもね～♪"
+  },
+  {
+    "Code": 511043020803,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020803,
+    "JukeboxVoiceTitle": "一発ロン",
+    "JukeboxVoiceText": "それだぁ、ロンっ！　大当たり～！"
+  },
+  {
+    "Code": 511043020804,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020804,
+    "JukeboxVoiceTitle": "一発ツモ",
+    "JukeboxVoiceText": "ツモっ！　今日はツイてるぅ～！"
+  },
+  {
+    "Code": 511043020805,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020805,
+    "JukeboxVoiceTitle": "ロンされたリアクション1",
+    "JukeboxVoiceText": "次こそは……！！"
+  },
+  {
+    "Code": 511043020807,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043020807,
+    "JukeboxVoiceTitle": "ツモされたリアクション1",
+    "JukeboxVoiceText": "運が良いのは今だけだよ～！"
+  },
+  {
+    "Code": 511043021001,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043021001,
+    "JukeboxVoiceTitle": "点数を取った",
+    "JukeboxVoiceText": "ふっふっふっふ～　お年玉ありがと～！"
+  },
+  {
+    "Code": 511043021002,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043021002,
+    "JukeboxVoiceTitle": "点数を取られた",
+    "JukeboxVoiceText": "お賽銭だと思えば、これくらい……！"
+  },
+  {
+    "Code": 511043021101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceCode": 511043021101,
+    "JukeboxVoiceTitle": "清算1位",
+    "JukeboxVoiceText": "すうにかかればこんなもんでしょ♪"
   },
   {
     "Code": 511044010101,

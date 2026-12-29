@@ -13536,6 +13536,429 @@
     "Weight": 100
   },
   {
+    "Code": 511037020101,
+    "CharacterVoiceCode": 511037020101,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020102,
+    "CharacterVoiceCode": 511037020102,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020103,
+    "CharacterVoiceCode": 511037020103,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020104,
+    "CharacterVoiceCode": 511037020104,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020201,
+    "CharacterVoiceCode": 511037020201,
+    "ActionType": 2,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020202,
+    "CharacterVoiceCode": 511037020202,
+    "ActionType": 3,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020203,
+    "CharacterVoiceCode": 511037020203,
+    "ActionType": 4,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020204,
+    "CharacterVoiceCode": 511037020204,
+    "ActionType": 5,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020205,
+    "CharacterVoiceCode": 511037020205,
+    "ActionType": 6,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020206,
+    "CharacterVoiceCode": 511037020206,
+    "ActionType": 7,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020301,
+    "CharacterVoiceCode": 511037020301,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020302,
+    "CharacterVoiceCode": 511037020302,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020401,
+    "CharacterVoiceCode": 511037020401,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020402,
+    "CharacterVoiceCode": 511037020402,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020403,
+    "CharacterVoiceCode": 511037020403,
+    "ActionType": 10,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020404,
+    "CharacterVoiceCode": 511037020404,
+    "ActionType": 11,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020405,
+    "CharacterVoiceCode": 511037020405,
+    "ActionType": 12,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020406,
+    "CharacterVoiceCode": 511037020406,
+    "ActionType": 13,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020501,
+    "CharacterVoiceCode": 511037020501,
+    "ActionType": 17,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020502,
+    "CharacterVoiceCode": 511037020502,
+    "ActionType": 16,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020503,
+    "CharacterVoiceCode": 511037020503,
+    "ActionType": 18,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020504,
+    "CharacterVoiceCode": 511037020504,
+    "ActionType": 19,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020505,
+    "CharacterVoiceCode": 511037020505,
+    "ActionType": 20,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020506,
+    "CharacterVoiceCode": 511037020506,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020507,
+    "CharacterVoiceCode": 511037020507,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020601,
+    "CharacterVoiceCode": 511037020601,
+    "ActionType": 24,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020602,
+    "CharacterVoiceCode": 511037020602,
+    "ActionType": 25,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020603,
+    "CharacterVoiceCode": 511037020603,
+    "ActionType": 26,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020604,
+    "CharacterVoiceCode": 511037020604,
+    "ActionType": 27,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020701,
+    "CharacterVoiceCode": 511037020701,
+    "ActionType": 14,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020702,
+    "CharacterVoiceCode": 511037020702,
+    "ActionType": 15,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020801,
+    "CharacterVoiceCode": 511037020801,
+    "ActionType": 22,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020802,
+    "CharacterVoiceCode": 511037020802,
+    "ActionType": 30,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020803,
+    "CharacterVoiceCode": 511037020803,
+    "ActionType": 23,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020804,
+    "CharacterVoiceCode": 511037020804,
+    "ActionType": 31,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020805,
+    "CharacterVoiceCode": 511037020805,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020806,
+    "CharacterVoiceCode": 511037020806,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020807,
+    "CharacterVoiceCode": 511037020807,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020808,
+    "CharacterVoiceCode": 511037020808,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511037020901,
+    "CharacterVoiceCode": 511037020901,
+    "ActionType": 37,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020902,
+    "CharacterVoiceCode": 511037020902,
+    "ActionType": 36,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020903,
+    "CharacterVoiceCode": 511037020903,
+    "ActionType": 38,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020904,
+    "CharacterVoiceCode": 511037020904,
+    "ActionType": 39,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037020905,
+    "CharacterVoiceCode": 511037020905,
+    "ActionType": 40,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037021001,
+    "CharacterVoiceCode": 511037021001,
+    "ActionType": 33,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037021002,
+    "CharacterVoiceCode": 511037021002,
+    "ActionType": 34,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511037021101,
+    "CharacterVoiceCode": 511037021101,
+    "ActionType": 35,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
     "Code": 511038010101,
     "CharacterVoiceCode": 511038010101,
     "ActionType": 0,
@@ -14805,6 +15228,429 @@
     "Weight": 100
   },
   {
+    "Code": 511040020101,
+    "CharacterVoiceCode": 511040020101,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020102,
+    "CharacterVoiceCode": 511040020102,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020103,
+    "CharacterVoiceCode": 511040020103,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020104,
+    "CharacterVoiceCode": 511040020104,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020201,
+    "CharacterVoiceCode": 511040020201,
+    "ActionType": 2,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020202,
+    "CharacterVoiceCode": 511040020202,
+    "ActionType": 3,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020203,
+    "CharacterVoiceCode": 511040020203,
+    "ActionType": 4,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020204,
+    "CharacterVoiceCode": 511040020204,
+    "ActionType": 5,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020205,
+    "CharacterVoiceCode": 511040020205,
+    "ActionType": 6,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020206,
+    "CharacterVoiceCode": 511040020206,
+    "ActionType": 7,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020301,
+    "CharacterVoiceCode": 511040020301,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020302,
+    "CharacterVoiceCode": 511040020302,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020401,
+    "CharacterVoiceCode": 511040020401,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020402,
+    "CharacterVoiceCode": 511040020402,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020403,
+    "CharacterVoiceCode": 511040020403,
+    "ActionType": 10,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020404,
+    "CharacterVoiceCode": 511040020404,
+    "ActionType": 11,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020405,
+    "CharacterVoiceCode": 511040020405,
+    "ActionType": 12,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020406,
+    "CharacterVoiceCode": 511040020406,
+    "ActionType": 13,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020501,
+    "CharacterVoiceCode": 511040020501,
+    "ActionType": 17,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020502,
+    "CharacterVoiceCode": 511040020502,
+    "ActionType": 16,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020503,
+    "CharacterVoiceCode": 511040020503,
+    "ActionType": 18,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020504,
+    "CharacterVoiceCode": 511040020504,
+    "ActionType": 19,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020505,
+    "CharacterVoiceCode": 511040020505,
+    "ActionType": 20,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020506,
+    "CharacterVoiceCode": 511040020506,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020507,
+    "CharacterVoiceCode": 511040020507,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020601,
+    "CharacterVoiceCode": 511040020601,
+    "ActionType": 24,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020602,
+    "CharacterVoiceCode": 511040020602,
+    "ActionType": 25,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020603,
+    "CharacterVoiceCode": 511040020603,
+    "ActionType": 26,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020604,
+    "CharacterVoiceCode": 511040020604,
+    "ActionType": 27,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020701,
+    "CharacterVoiceCode": 511040020701,
+    "ActionType": 14,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020702,
+    "CharacterVoiceCode": 511040020702,
+    "ActionType": 15,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020801,
+    "CharacterVoiceCode": 511040020801,
+    "ActionType": 22,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020802,
+    "CharacterVoiceCode": 511040020802,
+    "ActionType": 30,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020803,
+    "CharacterVoiceCode": 511040020803,
+    "ActionType": 23,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020804,
+    "CharacterVoiceCode": 511040020804,
+    "ActionType": 31,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020805,
+    "CharacterVoiceCode": 511040020805,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020806,
+    "CharacterVoiceCode": 511040020806,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020807,
+    "CharacterVoiceCode": 511040020807,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020808,
+    "CharacterVoiceCode": 511040020808,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511040020901,
+    "CharacterVoiceCode": 511040020901,
+    "ActionType": 37,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020902,
+    "CharacterVoiceCode": 511040020902,
+    "ActionType": 36,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020903,
+    "CharacterVoiceCode": 511040020903,
+    "ActionType": 38,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020904,
+    "CharacterVoiceCode": 511040020904,
+    "ActionType": 39,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040020905,
+    "CharacterVoiceCode": 511040020905,
+    "ActionType": 40,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040021001,
+    "CharacterVoiceCode": 511040021001,
+    "ActionType": 33,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040021002,
+    "CharacterVoiceCode": 511040021002,
+    "ActionType": 34,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511040021101,
+    "CharacterVoiceCode": 511040021101,
+    "ActionType": 35,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
     "Code": 511041010101,
     "CharacterVoiceCode": 511041010101,
     "ActionType": 0,
@@ -15221,6 +16067,429 @@
   {
     "Code": 511041011101,
     "CharacterVoiceCode": 511041011101,
+    "ActionType": 35,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020101,
+    "CharacterVoiceCode": 511041020101,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020102,
+    "CharacterVoiceCode": 511041020102,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020103,
+    "CharacterVoiceCode": 511041020103,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020104,
+    "CharacterVoiceCode": 511041020104,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020201,
+    "CharacterVoiceCode": 511041020201,
+    "ActionType": 2,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020202,
+    "CharacterVoiceCode": 511041020202,
+    "ActionType": 3,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020203,
+    "CharacterVoiceCode": 511041020203,
+    "ActionType": 4,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020204,
+    "CharacterVoiceCode": 511041020204,
+    "ActionType": 5,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020205,
+    "CharacterVoiceCode": 511041020205,
+    "ActionType": 6,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020206,
+    "CharacterVoiceCode": 511041020206,
+    "ActionType": 7,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020301,
+    "CharacterVoiceCode": 511041020301,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020302,
+    "CharacterVoiceCode": 511041020302,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020401,
+    "CharacterVoiceCode": 511041020401,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020402,
+    "CharacterVoiceCode": 511041020402,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020403,
+    "CharacterVoiceCode": 511041020403,
+    "ActionType": 10,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020404,
+    "CharacterVoiceCode": 511041020404,
+    "ActionType": 11,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020405,
+    "CharacterVoiceCode": 511041020405,
+    "ActionType": 12,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020406,
+    "CharacterVoiceCode": 511041020406,
+    "ActionType": 13,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020501,
+    "CharacterVoiceCode": 511041020501,
+    "ActionType": 17,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020502,
+    "CharacterVoiceCode": 511041020502,
+    "ActionType": 16,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020503,
+    "CharacterVoiceCode": 511041020503,
+    "ActionType": 18,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020504,
+    "CharacterVoiceCode": 511041020504,
+    "ActionType": 19,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020505,
+    "CharacterVoiceCode": 511041020505,
+    "ActionType": 20,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020506,
+    "CharacterVoiceCode": 511041020506,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020507,
+    "CharacterVoiceCode": 511041020507,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020601,
+    "CharacterVoiceCode": 511041020601,
+    "ActionType": 24,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020602,
+    "CharacterVoiceCode": 511041020602,
+    "ActionType": 25,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020603,
+    "CharacterVoiceCode": 511041020603,
+    "ActionType": 26,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020604,
+    "CharacterVoiceCode": 511041020604,
+    "ActionType": 27,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020701,
+    "CharacterVoiceCode": 511041020701,
+    "ActionType": 14,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020702,
+    "CharacterVoiceCode": 511041020702,
+    "ActionType": 15,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020801,
+    "CharacterVoiceCode": 511041020801,
+    "ActionType": 22,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020802,
+    "CharacterVoiceCode": 511041020802,
+    "ActionType": 30,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020803,
+    "CharacterVoiceCode": 511041020803,
+    "ActionType": 23,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020804,
+    "CharacterVoiceCode": 511041020804,
+    "ActionType": 31,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020805,
+    "CharacterVoiceCode": 511041020805,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020806,
+    "CharacterVoiceCode": 511041020806,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020807,
+    "CharacterVoiceCode": 511041020807,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020808,
+    "CharacterVoiceCode": 511041020808,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511041020901,
+    "CharacterVoiceCode": 511041020901,
+    "ActionType": 37,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020902,
+    "CharacterVoiceCode": 511041020902,
+    "ActionType": 36,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020903,
+    "CharacterVoiceCode": 511041020903,
+    "ActionType": 38,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020904,
+    "CharacterVoiceCode": 511041020904,
+    "ActionType": 39,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041020905,
+    "CharacterVoiceCode": 511041020905,
+    "ActionType": 40,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041021001,
+    "CharacterVoiceCode": 511041021001,
+    "ActionType": 33,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041021002,
+    "CharacterVoiceCode": 511041021002,
+    "ActionType": 34,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511041021101,
+    "CharacterVoiceCode": 511041021101,
     "ActionType": 35,
     "Listener": 0,
     "DelayTimeSec": 0,
@@ -16067,6 +17336,429 @@
   {
     "Code": 511043011101,
     "CharacterVoiceCode": 511043011101,
+    "ActionType": 35,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020101,
+    "CharacterVoiceCode": 511043020101,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020102,
+    "CharacterVoiceCode": 511043020102,
+    "ActionType": 0,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020103,
+    "CharacterVoiceCode": 511043020103,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020104,
+    "CharacterVoiceCode": 511043020104,
+    "ActionType": 1,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020201,
+    "CharacterVoiceCode": 511043020201,
+    "ActionType": 2,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020202,
+    "CharacterVoiceCode": 511043020202,
+    "ActionType": 3,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020203,
+    "CharacterVoiceCode": 511043020203,
+    "ActionType": 4,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020204,
+    "CharacterVoiceCode": 511043020204,
+    "ActionType": 5,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020205,
+    "CharacterVoiceCode": 511043020205,
+    "ActionType": 6,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020206,
+    "CharacterVoiceCode": 511043020206,
+    "ActionType": 7,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020301,
+    "CharacterVoiceCode": 511043020301,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020302,
+    "CharacterVoiceCode": 511043020302,
+    "ActionType": 8,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020401,
+    "CharacterVoiceCode": 511043020401,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020402,
+    "CharacterVoiceCode": 511043020402,
+    "ActionType": 9,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020403,
+    "CharacterVoiceCode": 511043020403,
+    "ActionType": 10,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020404,
+    "CharacterVoiceCode": 511043020404,
+    "ActionType": 11,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 3,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020405,
+    "CharacterVoiceCode": 511043020405,
+    "ActionType": 12,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020406,
+    "CharacterVoiceCode": 511043020406,
+    "ActionType": 13,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 1,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020501,
+    "CharacterVoiceCode": 511043020501,
+    "ActionType": 17,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020502,
+    "CharacterVoiceCode": 511043020502,
+    "ActionType": 16,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020503,
+    "CharacterVoiceCode": 511043020503,
+    "ActionType": 18,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020504,
+    "CharacterVoiceCode": 511043020504,
+    "ActionType": 19,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020505,
+    "CharacterVoiceCode": 511043020505,
+    "ActionType": 20,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020506,
+    "CharacterVoiceCode": 511043020506,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020507,
+    "CharacterVoiceCode": 511043020507,
+    "ActionType": 21,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020601,
+    "CharacterVoiceCode": 511043020601,
+    "ActionType": 24,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020602,
+    "CharacterVoiceCode": 511043020602,
+    "ActionType": 25,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020603,
+    "CharacterVoiceCode": 511043020603,
+    "ActionType": 26,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 4,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020604,
+    "CharacterVoiceCode": 511043020604,
+    "ActionType": 27,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020701,
+    "CharacterVoiceCode": 511043020701,
+    "ActionType": 14,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020702,
+    "CharacterVoiceCode": 511043020702,
+    "ActionType": 15,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 2,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020801,
+    "CharacterVoiceCode": 511043020801,
+    "ActionType": 22,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020802,
+    "CharacterVoiceCode": 511043020802,
+    "ActionType": 30,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020803,
+    "CharacterVoiceCode": 511043020803,
+    "ActionType": 23,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020804,
+    "CharacterVoiceCode": 511043020804,
+    "ActionType": 31,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020805,
+    "CharacterVoiceCode": 511043020805,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020806,
+    "CharacterVoiceCode": 511043020806,
+    "ActionType": 29,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020807,
+    "CharacterVoiceCode": 511043020807,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020808,
+    "CharacterVoiceCode": 511043020808,
+    "ActionType": 32,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 50
+  },
+  {
+    "Code": 511043020901,
+    "CharacterVoiceCode": 511043020901,
+    "ActionType": 37,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020902,
+    "CharacterVoiceCode": 511043020902,
+    "ActionType": 36,
+    "Listener": 1,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020903,
+    "CharacterVoiceCode": 511043020903,
+    "ActionType": 38,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020904,
+    "CharacterVoiceCode": 511043020904,
+    "ActionType": 39,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043020905,
+    "CharacterVoiceCode": 511043020905,
+    "ActionType": 40,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043021001,
+    "CharacterVoiceCode": 511043021001,
+    "ActionType": 33,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043021002,
+    "CharacterVoiceCode": 511043021002,
+    "ActionType": 34,
+    "Listener": 0,
+    "DelayTimeSec": 0,
+    "Priority": 5,
+    "Weight": 100
+  },
+  {
+    "Code": 511043021101,
+    "CharacterVoiceCode": 511043021101,
     "ActionType": 35,
     "Listener": 0,
     "DelayTimeSec": 0,

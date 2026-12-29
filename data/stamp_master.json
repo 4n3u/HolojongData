@@ -253,6 +253,17 @@
     "WaitTime": 0.0
   },
   {
+    "Code": 100601000005,
+    "CharacterCode": 1006,
+    "SortOrder": 100301000005,
+    "NameSortOrder": 750166632552001,
+    "SoundCode": 0,
+    "StampName": "緑一色",
+    "ResourcesAddress": "Stamp_Image_100601000005",
+    "SpineAddress": "Stamp_Spine_100601000005_stamp_100601000005_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
     "Code": 100701000001,
     "CharacterCode": 1007,
     "SortOrder": 100401000001,
@@ -591,6 +602,17 @@
     "StampName": "いただきまっする♡",
     "ResourcesAddress": "Stamp_Image_101701000003",
     "SpineAddress": "Stamp_Spine_101701000003_stamp_101701000003_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 101701000005,
+    "CharacterCode": 1017,
+    "SortOrder": 102001000005,
+    "NameSortOrder": 608492847104001,
+    "SoundCode": 0,
+    "StampName": "ドラ",
+    "ResourcesAddress": "Stamp_Image_101701000005",
+    "SpineAddress": "Stamp_Spine_101701000005_stamp_101701000005_SkeletonData",
     "WaitTime": 0.0
   },
   {
@@ -1144,6 +1166,28 @@
     "WaitTime": 0.0
   },
   {
+    "Code": 103702000001,
+    "CharacterCode": 1037,
+    "SortOrder": 103702000001,
+    "NameSortOrder": 513461235968001,
+    "SoundCode": 0,
+    "StampName": "ことよろ！",
+    "ResourcesAddress": "Stamp_Image_103702000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 103702000002,
+    "CharacterCode": 1037,
+    "SortOrder": 103702000002,
+    "NameSortOrder": 479484027505001,
+    "SoundCode": 103702000002,
+    "StampName": "神様聞いて～！",
+    "ResourcesAddress": "Stamp_Image_103702000002",
+    "SpineAddress": "Stamp_Spine_103702000002_stamp_103702000002_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
     "Code": 103800000001,
     "CharacterCode": 1038,
     "SortOrder": 103800000001,
@@ -1287,6 +1331,28 @@
     "WaitTime": 0.0
   },
   {
+    "Code": 104002000001,
+    "CharacterCode": 1040,
+    "SortOrder": 104002000001,
+    "NameSortOrder": 513458022060001,
+    "SoundCode": 0,
+    "StampName": "今年もよろしく！",
+    "ResourcesAddress": "Stamp_Image_104002000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 104002000002,
+    "CharacterCode": 1040,
+    "SortOrder": 104002000002,
+    "NameSortOrder": 552029350058001,
+    "SoundCode": 0,
+    "StampName": "絶対優勝！",
+    "ResourcesAddress": "Stamp_Image_104002000002",
+    "SpineAddress": "Stamp_Spine_104002000002_stamp_104002000002_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
     "Code": 104101000001,
     "CharacterCode": 1041,
     "SortOrder": 104101000001,
@@ -1317,6 +1383,28 @@
     "StampName": "マインドフルネス",
     "ResourcesAddress": "Stamp_Image_104101000003",
     "SpineAddress": "Stamp_Spine_104101000003_stamp_104101000003_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 104102000001,
+    "CharacterCode": 1041,
+    "SortOrder": 104102000001,
+    "NameSortOrder": 633635104911001,
+    "SoundCode": 0,
+    "StampName": "Happy New Year！",
+    "ResourcesAddress": "Stamp_Image_104102000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 104102000002,
+    "CharacterCode": 1041,
+    "SortOrder": 104102000002,
+    "NameSortOrder": 788250927717001,
+    "SoundCode": 0,
+    "StampName": "んっ、うまぁ",
+    "ResourcesAddress": "Stamp_Image_104102000002",
+    "SpineAddress": "Stamp_Spine_104102000002_stamp_104102000002_SkeletonData",
     "WaitTime": 0.0
   },
   {
@@ -1353,6 +1441,17 @@
     "WaitTime": 0.0
   },
   {
+    "Code": 104201000005,
+    "CharacterCode": 1042,
+    "SortOrder": 104201000005,
+    "NameSortOrder": 522768004983001,
+    "SoundCode": 0,
+    "StampName": "三暗刻",
+    "ResourcesAddress": "Stamp_Image_104201000005",
+    "SpineAddress": "Stamp_Spine_104201000005_stamp_104201000005_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
     "Code": 104301000001,
     "CharacterCode": 1043,
     "SortOrder": 104301000001,
@@ -1383,6 +1482,28 @@
     "StampName": "・・・なに？",
     "ResourcesAddress": "Stamp_Image_104301000003",
     "SpineAddress": "Stamp_Spine_104301000003_stamp_104301000003_SkeletonData",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 104302000001,
+    "CharacterCode": 1043,
+    "SortOrder": 104302000001,
+    "NameSortOrder": 440060246922001,
+    "SoundCode": 0,
+    "StampName": "あけましておめでとう！",
+    "ResourcesAddress": "Stamp_Image_104302000001",
+    "SpineAddress": "",
+    "WaitTime": 0.0
+  },
+  {
+    "Code": 104302000002,
+    "CharacterCode": 1043,
+    "SortOrder": 104302000002,
+    "NameSortOrder": 514180682390001,
+    "SoundCode": 0,
+    "StampName": "こんなのひどいよ",
+    "ResourcesAddress": "Stamp_Image_104302000002",
+    "SpineAddress": "Stamp_Spine_104302000002_stamp_104302000002_SkeletonData",
     "WaitTime": 0.0
   },
   {

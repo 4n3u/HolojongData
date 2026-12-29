@@ -891,6 +891,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 410150006,
+    "SortOrder": 410180006,
+    "Name": "誕生日2027/1/12",
+    "Description": "兎田ぺこらの誕生日を\n共にお祝いした証。",
+    "CharacterCode": 1015,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410150006",
+    "ScheduleCode": ""
+  },
+  {
     "Code": 410150101,
     "SortOrder": 410180101,
     "Name": "兎田ぺこらこそが至高",
@@ -1845,6 +1854,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 410370201,
+    "SortOrder": 410370201,
+    "Name": "奏に勝てるかな～？",
+    "Description": "羽根つきフォルテッシモ　音乃瀬奏を\nスターランク3にした証。",
+    "CharacterCode": 1037,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410370201",
+    "ScheduleCode": ""
+  },
+  {
     "Code": 410379901,
     "SortOrder": 410379901,
     "Name": "おまえら（非公式）",
@@ -2034,6 +2052,15 @@
     "ScheduleCode": ""
   },
   {
+    "Code": 410400201,
+    "SortOrder": 410400201,
+    "Name": "はじめについてきて！",
+    "Description": "君と阿吽のリズム　轟はじめを\nスターランク3にした証。",
+    "CharacterCode": 1040,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410400201",
+    "ScheduleCode": ""
+  },
+  {
     "Code": 410409901,
     "SortOrder": 410409901,
     "Name": "番長無双",
@@ -2094,6 +2121,15 @@
     "Description": "FLOW GLOW\n響咲リオナを\nスターランク3にした証。",
     "CharacterCode": 1041,
     "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410410101",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 410410201,
+    "SortOrder": 410410201,
+    "Name": "お祈り、届くといいな",
+    "Description": "初夢の続きを　響咲リオナを\nスターランク3にした証。",
+    "CharacterCode": 1041,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410410201",
     "ScheduleCode": ""
   },
   {
@@ -2202,6 +2238,15 @@
     "Description": "FLOW GLOW\n水宮枢を\nスターランク3にした証。",
     "CharacterCode": 1043,
     "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410430101",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 410430201,
+    "SortOrder": 410430201,
+    "Name": "やめろー噛むなーーー！！！！",
+    "Description": "あけおめガブリ！　水宮枢を\nスターランク3にした証。",
+    "CharacterCode": 1043,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410430201",
     "ScheduleCode": ""
   },
   {
@@ -2319,6 +2364,96 @@
     "Description": "白雪ウィズミー！　綺々羅々ヴィヴィを\nスターランク3にした証。",
     "CharacterCode": 1045,
     "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_410450201",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001001,
+    "SortOrder": 470001001,
+    "Name": "新春公式大会2027 優勝",
+    "Description": "『新春公式大会2027』で\n優勝を飾った証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001001",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001002,
+    "SortOrder": 470001002,
+    "Name": "新春公式大会2027 準優勝",
+    "Description": "『新春公式大会2027』で\n準優勝を飾った証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001002",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001003,
+    "SortOrder": 470001003,
+    "Name": "新春公式大会2027 3位",
+    "Description": "『新春公式大会2027』で\n3位を獲得した証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001003",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001004,
+    "SortOrder": 470001004,
+    "Name": "新春公式大会2027 4位",
+    "Description": "『新春公式大会2027』で\n4位を獲得した証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001004",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001005,
+    "SortOrder": 470001005,
+    "Name": "新春公式大会2027 トップ8",
+    "Description": "『新春公式大会2027』で\nトップ8入りした証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001005",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001006,
+    "SortOrder": 470001006,
+    "Name": "新春公式大会2027 トップ16",
+    "Description": "『新春公式大会2027』で\nトップ16入りした証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001006",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001007,
+    "SortOrder": 470001007,
+    "Name": "新春公式大会2027 トップ32",
+    "Description": "『新春公式大会2027』で\nトップ32入りした証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001007",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 470001008,
+    "SortOrder": 470001008,
+    "Name": "新春公式大会2027 本戦出場",
+    "Description": "『新春公式大会2027』で\n本戦に出場した証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_470001008",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 482010101,
+    "SortOrder": 482010101,
+    "Name": "ゆくホロうつホロ2027 麻雀の達人",
+    "Description": "イベント\n『ゆくホロうつホロ2027』で\n麻雀ランクL1に到達した証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_482010101",
+    "ScheduleCode": ""
+  },
+  {
+    "Code": 482010102,
+    "SortOrder": 482010102,
+    "Name": "ゆくホロうつホロ2027 大人気配信者",
+    "Description": "イベント\n『ゆくホロうつホロ2027』で\n登録者数100万人を達成した証。",
+    "CharacterCode": 0,
+    "ResourceAddress": "UI_Textures_Images_Icon_HonorBanner_HOB_482010102",
     "ScheduleCode": ""
   },
   {

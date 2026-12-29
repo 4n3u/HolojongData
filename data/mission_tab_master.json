@@ -110,5 +110,45 @@
     "ImageAddress": "UI_Textures_Sprites_Achivement_AchievementIcon009",
     "CompleteMissionCode": 3999999009,
     "HideForCompleted": false
+  },
+  {
+    "Code": 62010111,
+    "MissionShowScreenType": 4,
+    "TabName": "デイリー",
+    "ImageAddress": "",
+    "CompleteMissionCode": 0,
+    "HideForCompleted": false
+  },
+  {
+    "Code": 62010112,
+    "MissionShowScreenType": 4,
+    "TabName": "登録者",
+    "ImageAddress": "",
+    "CompleteMissionCode": 0,
+    "HideForCompleted": false
+  },
+  {
+    "Code": 62010113,
+    "MissionShowScreenType": 4,
+    "TabName": "ランク",
+    "ImageAddress": "",
+    "CompleteMissionCode": 0,
+    "HideForCompleted": false
+  },
+  {
+    "Code": 62010114,
+    "MissionShowScreenType": 4,
+    "TabName": "対局",
+    "ImageAddress": "",
+    "CompleteMissionCode": 0,
+    "HideForCompleted": false
+  },
+  {
+    "Code": 62010115,
+    "MissionShowScreenType": 4,
+    "TabName": "ミニゲーム",
+    "ImageAddress": "",
+    "CompleteMissionCode": 0,
+    "HideForCompleted": false
   }
 ]

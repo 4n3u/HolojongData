@@ -867,10 +867,10 @@
   {
     "Key": "IDLE_EVENT_ACCUMULATE_UNIT_SECONDS",
     "Value": [
-      "1500",
-      "1500",
-      "1500",
-      "1500",
+      "3600",
+      "3600",
+      "3600",
+      "3600",
       "3600"
     ]
   },
@@ -942,13 +942,13 @@
   {
     "Key": "IDLE_EVENT_FOLLOWERS_MAX_PER_UNIT",
     "Value": [
-      "2400"
+      "9000"
     ]
   },
   {
     "Key": "IDLE_EVENT_FOLLOWERS_MIN_PER_UNIT",
     "Value": [
-      "160"
+      "600"
     ]
   },
   {
@@ -960,7 +960,7 @@
   {
     "Key": "IDLE_EVENT_LESSON_DAILY_LIMIT",
     "Value": [
-      "2"
+      "5"
     ]
   },
   {
@@ -973,8 +973,8 @@
     "Key": "IDLE_EVENT_MAX_STACK_LIMIT",
     "Value": [
       "99999",
-      "100",
-      "50",
+      "999",
+      "1000000000",
       "100000000"
     ]
   },
@@ -982,8 +982,8 @@
     "Key": "IDLE_EVENT_PER_UNIT",
     "Value": [
       "400",
-      "2",
-      "1"
+      "6",
+      "4"
     ]
   },
   {
@@ -1001,7 +1001,7 @@
   {
     "Key": "IDLE_EVENT_STREAMING_DAILY_LIMIT",
     "Value": [
-      "2"
+      "5"
     ]
   },
   {
@@ -1019,7 +1019,7 @@
   {
     "Key": "IDLE_EVENT_STREAMING_NEAR_MULTIPLIER",
     "Value": [
-      "1.5"
+      "1.2"
     ]
   },
   {
@@ -1031,7 +1031,7 @@
   {
     "Key": "IDLE_EVENT_STREAMING_PERFECT_MULTIPLIER",
     "Value": [
-      "2"
+      "1.5"
     ]
   },
   {
@@ -1043,7 +1043,7 @@
   {
     "Key": "IDLE_EVENT_STREAMING_PP_REWARD",
     "Value": [
-      "2"
+      "10"
     ]
   },
   {
@@ -1057,7 +1057,7 @@
     "Value": [
       "500000",
       "1000000",
-      "100000000"
+      "3000000"
     ]
   },
   {
@@ -1069,7 +1069,8 @@
   {
     "Key": "INITIAL_ACCESSORY_FULOU_EFFECT",
     "Value": [
-      "4000001"
+      "4000001",
+      "4000002"
     ]
   },
   {
@@ -1678,7 +1679,7 @@
   {
     "Key": "SHOP_FIRST_FOCUS_SHOP_CODE",
     "Value": [
-      "2004"
+      "2005"
     ]
   },
   {

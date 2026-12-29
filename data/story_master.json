@@ -2220,6 +2220,21 @@
     "Priority": 11
   },
   {
+    "Code": 110370201,
+    "AdvFileName": "110370201",
+    "CharacterCode": 1037,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_103702",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "初めての羽根つきバトル！",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910370201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
+  },
+  {
     "Code": 110380001,
     "AdvFileName": "110380001",
     "CharacterCode": 1038,
@@ -2445,6 +2460,21 @@
     "Priority": 11
   },
   {
+    "Code": 110400201,
+    "AdvFileName": "110400201",
+    "CharacterCode": 1040,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_104002",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "２人で餅つきチャレンジ！",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910400201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
+  },
+  {
     "Code": 110410001,
     "AdvFileName": "110410001",
     "CharacterCode": 1041,
@@ -2518,6 +2548,21 @@
     "ScheduleCode": "",
     "ChapterCode": 0,
     "Priority": 11
+  },
+  {
+    "Code": 110410201,
+    "AdvFileName": "110410201",
+    "CharacterCode": 1041,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_104102",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "初日の出にお祈りを",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910410201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
   },
   {
     "Code": 110420001,
@@ -2668,6 +2713,21 @@
     "ScheduleCode": "",
     "ChapterCode": 0,
     "Priority": 11
+  },
+  {
+    "Code": 110430201,
+    "AdvFileName": "110430201",
+    "CharacterCode": 1043,
+    "IconAddress": "UI_Textures_Images_CardIcon_CCI_104302",
+    "StoryType": 5,
+    "StoryTypeParameter": 0,
+    "StoryName": "獅子舞パワー充てん中！",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 3,
+    "UnlockParameter": 910430201,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 12
   },
   {
     "Code": 110440001,
@@ -2833,5 +2893,20 @@
     "ScheduleCode": "",
     "ChapterCode": 0,
     "Priority": 12
+  },
+  {
+    "Code": 202010101,
+    "AdvFileName": "202010101",
+    "CharacterCode": 0,
+    "IconAddress": "UI_Textures_Images_StandIcon_SII_100101",
+    "StoryType": 2,
+    "StoryTypeParameter": 20101,
+    "StoryName": "お正月の初詣",
+    "StoryCodeForUnlock": 0,
+    "CharacterStoryUnlockType": 0,
+    "UnlockParameter": 0,
+    "ScheduleCode": "",
+    "ChapterCode": 0,
+    "Priority": 1
   }
 ]

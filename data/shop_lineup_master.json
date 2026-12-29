@@ -1155,5 +1155,57 @@
     "HideWhenSoldOut": false,
     "IsLotteryLineup": false,
     "LotteryLineupRate": 10000
+  },
+  {
+    "Code": 40040001,
+    "ShopCode": 4004,
+    "PurchaseLimit": 0,
+    "DisplayOrder": 1002,
+    "ScheduleCode": "110110005",
+    "UserDataForUnlock": null,
+    "TargetCountForUnlock": 0,
+    "ShowAlways": false,
+    "HideWhenSoldOut": false,
+    "IsLotteryLineup": false,
+    "LotteryLineupRate": 10000
+  },
+  {
+    "Code": 40040002,
+    "ShopCode": 4004,
+    "PurchaseLimit": 0,
+    "DisplayOrder": 1003,
+    "ScheduleCode": "110110005",
+    "UserDataForUnlock": null,
+    "TargetCountForUnlock": 0,
+    "ShowAlways": false,
+    "HideWhenSoldOut": false,
+    "IsLotteryLineup": false,
+    "LotteryLineupRate": 10000
+  },
+  {
+    "Code": 40050001,
+    "ShopCode": 4005,
+    "PurchaseLimit": 0,
+    "DisplayOrder": 1002,
+    "ScheduleCode": "110110006",
+    "UserDataForUnlock": null,
+    "TargetCountForUnlock": 0,
+    "ShowAlways": false,
+    "HideWhenSoldOut": false,
+    "IsLotteryLineup": false,
+    "LotteryLineupRate": 10000
+  },
+  {
+    "Code": 40050002,
+    "ShopCode": 4005,
+    "PurchaseLimit": 0,
+    "DisplayOrder": 1003,
+    "ScheduleCode": "110110006",
+    "UserDataForUnlock": null,
+    "TargetCountForUnlock": 0,
+    "ShowAlways": false,
+    "HideWhenSoldOut": false,
+    "IsLotteryLineup": false,
+    "LotteryLineupRate": 10000
   }
 ]

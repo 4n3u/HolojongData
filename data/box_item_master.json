@@ -2304,6 +2304,2078 @@
     "Rate": "27.02"
   },
   {
+    "Code": 72010000101,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000102,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000103,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000104,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000105,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000106,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000107,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1101101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000108,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1101201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000109,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1101301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000110,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000111,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000112,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1100401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000113,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000114,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1101501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000115,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1101601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000116,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1101701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000117,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1101801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000118,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000119,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000120,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000121,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000122,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000123,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000124,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1102701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000125,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1103101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000126,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1103201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000127,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1103301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000128,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1103501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000129,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1103701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000130,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1103801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000131,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1103901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000132,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1104001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000133,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1104101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000134,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1104201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000135,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1104301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000136,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1104401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000137,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 1104501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000138,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000139,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000140,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000141,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000142,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000143,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000144,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2101101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000145,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2101201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000146,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2101301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000147,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000148,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000149,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2100401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000150,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000151,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2101501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000152,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2101601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000153,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2101701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000154,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2101801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000155,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000156,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000157,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000158,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000159,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000160,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000161,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2102701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000162,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2103101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000163,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2103201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000164,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2103301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000165,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2103501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000166,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2103701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000167,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2103801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000168,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2103901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000169,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2104001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000170,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2104101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000171,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2104201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000172,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2104301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000173,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2104401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000174,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 2104501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000175,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000176,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000177,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000178,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000179,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000180,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000181,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3101101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000182,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3101201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000183,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3101301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000184,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000185,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000186,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3100401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000187,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000188,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3101501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000189,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3101601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000190,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3101701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000191,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3101801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000192,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000193,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000194,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000195,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000196,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000197,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000198,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3102701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000199,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3103101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000200,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3103201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000201,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3103301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000202,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3103501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000203,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3103701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000204,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3103801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000205,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3103901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000206,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3104001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000207,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3104101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000208,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3104201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000209,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3104301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000210,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3104401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000211,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 3104501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000212,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000213,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000214,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000215,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000216,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000217,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000218,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5101101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000219,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5101201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000220,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5101301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000221,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000222,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000223,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5100401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000224,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000225,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5101501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000226,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5101601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000227,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5101701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000228,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5101801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000229,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000230,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000231,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000232,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000233,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000234,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000235,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5102701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000236,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5103101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000237,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5103201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000238,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5103301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000239,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5103501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000240,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5103701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000241,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5103801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000242,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5103901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000243,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5104001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000244,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5104101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000245,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5104201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000246,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5104301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000247,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5104401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000248,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 5104501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000249,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000250,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000251,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000252,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000253,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000254,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000255,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6101101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000256,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6101201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000257,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6101301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000258,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000259,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000260,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6100401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000261,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000262,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6101501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000263,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6101601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000264,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6101701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000265,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6101801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000266,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000267,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000268,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000269,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000270,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000271,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000272,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6102701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000273,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6103101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000274,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6103201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000275,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6103301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000276,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6103501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000277,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6103701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000278,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6103801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000279,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6103901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000280,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6104001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000281,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6104101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000282,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6104201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000283,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6104301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000284,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6104401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000285,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 6104501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000286,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000287,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000288,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000289,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000290,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000291,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000292,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7101101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000293,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7101201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000294,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7101301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000295,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000296,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000297,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7100401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000298,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000299,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7101501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000300,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7101601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000301,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7101701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000302,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7101801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000303,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000304,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000305,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000306,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000307,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000308,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000309,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7102701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000310,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7103101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000311,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7103201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000312,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7103301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000313,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7103501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000314,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7103701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000315,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7103801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000316,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7103901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000317,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7104001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000318,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7104101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000319,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7104201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000320,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7104301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000321,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7104401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000322,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 7104501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000323,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000324,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000325,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000326,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000327,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000328,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000329,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8101101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000330,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8101201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000331,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8101301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000332,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000333,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000334,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8100401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000335,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000336,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8101501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000337,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8101601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000338,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8101701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000339,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8101801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000340,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000341,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000342,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000343,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000344,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000345,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102601,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000346,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8102701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000347,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8103101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000348,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8103201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000349,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8103301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000350,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8103501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000351,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8103701,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000352,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8103801,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000353,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8103901,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000354,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8104001,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000355,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8104101,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000356,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8104201,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000357,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8104301,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000358,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8104401,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
+    "Code": 72010000359,
+    "ConversionItemGroupCode": 720100001,
+    "InventoryType": 8,
+    "ItemCode": 8104501,
+    "Amount": 1,
+    "Rate": "3.86"
+  },
+  {
     "Code": 73001000101,
     "ConversionItemGroupCode": 730010001,
     "InventoryType": 2,

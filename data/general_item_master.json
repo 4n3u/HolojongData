@@ -190,6 +190,46 @@
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
   },
   {
+    "ItemCode": 911110006,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(ラプラス・ダークネス ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911110007,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(桃鈴ねね ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911110008,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(大空スバル ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911110009,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(赤井はあと ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
     "ItemCode": 911110010,
     "ItemBehaviourType": 37,
     "Rarity": 4,
@@ -240,10 +280,40 @@
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
   },
   {
+    "ItemCode": 911210005,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(正月2027イベントガチャⅠ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911210007,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(正月2027イベントガチャⅡ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
     "ItemCode": 911510001,
     "ItemBehaviourType": 37,
     "Rarity": 4,
     "Name": "ガチャボーナスPt(百鬼あやめ誕生日記念 ピックアップガチャ)",
+    "Description": "一定数集めるとガチャボーナスを獲得できる。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_911110001"
+  },
+  {
+    "ItemCode": 911510002,
+    "ItemBehaviourType": 37,
+    "Rarity": 4,
+    "Name": "ガチャボーナスPt(兎田ぺこら誕生日記念 ピックアップガチャ)",
     "Description": "一定数集めるとガチャボーナスを獲得できる。",
     "Param": 0,
     "IsShowItemInventory": false,
@@ -265,6 +335,16 @@
     "Rarity": 4,
     "Name": "ホロじゃんパスPt(シーズン1)",
     "Description": "ホロじゃんパス(シーズン1)のレベルアップに\n必要なポイント。",
+    "Param": 0,
+    "IsShowItemInventory": false,
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_921000001"
+  },
+  {
+    "ItemCode": 921000002,
+    "ItemBehaviourType": 34,
+    "Rarity": 4,
+    "Name": "ホロじゃんパスPt(シーズン2)",
+    "Description": "ホロじゃんパス(シーズン2)のレベルアップに\n必要なポイント。",
     "Param": 0,
     "IsShowItemInventory": false,
     "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_921000001"

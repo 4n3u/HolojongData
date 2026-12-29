@@ -549,6 +549,15 @@
     "UnlockValue": 0
   },
   {
+    "Code": 101037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 101037020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
     "Code": 101038010001,
     "CharacterCode": 1038,
     "CostumeCode": 103801,
@@ -603,6 +612,15 @@
     "UnlockValue": 0
   },
   {
+    "Code": 101040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 101040020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
     "Code": 101041010001,
     "CharacterCode": 1041,
     "CostumeCode": 104101,
@@ -617,6 +635,15 @@
     "CostumeCode": 104101,
     "VoiceType": 1,
     "VoiceCode": 101041010101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 101041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 101041020101,
     "UnlockTrigger": 1,
     "UnlockValue": 0
   },
@@ -653,6 +680,15 @@
     "CostumeCode": 104301,
     "VoiceType": 1,
     "VoiceCode": 101043010101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 101043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 101043020101,
     "UnlockTrigger": 1,
     "UnlockValue": 0
   },
@@ -3870,6 +3906,105 @@
     "UnlockValue": 5
   },
   {
+    "Code": 111037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111037020201,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111037020301,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111037020401,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020401,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111037020501,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020501,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111037020601,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111037020701,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 111037020801,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 111037020901,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037020901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 111037021001,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 111037021101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 111037021101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
     "Code": 111038010101,
     "CharacterCode": 1038,
     "CostumeCode": 103801,
@@ -4167,6 +4302,105 @@
     "UnlockValue": 5
   },
   {
+    "Code": 111040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111040020201,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111040020301,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111040020401,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020401,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111040020501,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020501,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111040020601,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111040020701,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 111040020801,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 111040020901,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040020901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 111040021001,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 111040021101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 111040021101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
     "Code": 111041010101,
     "CharacterCode": 1041,
     "CostumeCode": 104101,
@@ -4262,6 +4496,105 @@
     "CostumeCode": 104101,
     "VoiceType": 2,
     "VoiceCode": 111041011101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 111041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111041020201,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111041020301,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111041020401,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020401,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111041020501,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020501,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111041020601,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111041020701,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 111041020801,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 111041020901,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041020901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 111041021001,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 111041021101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 111041021101,
     "UnlockTrigger": 1,
     "UnlockValue": 5
   },
@@ -4460,6 +4793,105 @@
     "CostumeCode": 104301,
     "VoiceType": 2,
     "VoiceCode": 111043011101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 111043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111043020201,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111043020301,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 111043020401,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020401,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111043020501,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020501,
+    "UnlockTrigger": 3,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111043020601,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 111043020701,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 2
+  },
+  {
+    "Code": 111043020801,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 3
+  },
+  {
+    "Code": 111043020901,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043020901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 4
+  },
+  {
+    "Code": 111043021001,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 5
+  },
+  {
+    "Code": 111043021101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 111043021101,
     "UnlockTrigger": 1,
     "UnlockValue": 5
   },
@@ -5337,6 +5769,24 @@
     "UnlockValue": 0
   },
   {
+    "Code": 121037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 121037020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 121037020201,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 2,
+    "VoiceCode": 121037020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
     "Code": 121038010101,
     "CharacterCode": 1038,
     "CostumeCode": 103801,
@@ -5391,6 +5841,24 @@
     "UnlockValue": 0
   },
   {
+    "Code": 121040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 121040020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 121040020201,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 2,
+    "VoiceCode": 121040020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
     "Code": 121041010101,
     "CharacterCode": 1041,
     "CostumeCode": 104101,
@@ -5405,6 +5873,24 @@
     "CostumeCode": 104101,
     "VoiceType": 2,
     "VoiceCode": 121041010201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 121041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 121041020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 121041020201,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 2,
+    "VoiceCode": 121041020201,
     "UnlockTrigger": 1,
     "UnlockValue": 0
   },
@@ -5441,6 +5927,24 @@
     "CostumeCode": 104301,
     "VoiceType": 2,
     "VoiceCode": 121043010201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 121043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 121043020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 121043020201,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 2,
+    "VoiceCode": 121043020201,
     "UnlockTrigger": 1,
     "UnlockValue": 0
   },
@@ -22365,6 +22869,429 @@
     "UnlockValue": 0
   },
   {
+    "Code": 511037020101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020102,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020102,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020103,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020103,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020104,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020104,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020201,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020202,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020202,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020203,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020203,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020204,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020204,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020205,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020205,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020206,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020206,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020301,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020302,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010302,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020401,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020401,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020402,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020402,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020403,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020403,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020404,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020404,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020405,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010405,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020406,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010406,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020501,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010501,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020502,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010502,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020503,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010503,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020504,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010504,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020505,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010505,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020506,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010506,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020507,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010507,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020601,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020602,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010602,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020603,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010603,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020604,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010604,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020701,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020702,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020702,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511037020801,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020802,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010802,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020803,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020803,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020804,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020804,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020805,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020805,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020806,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010806,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020807,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037020807,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020808,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010808,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020901,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020902,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010902,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020903,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010903,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020904,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010904,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037020905,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037010905,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037021001,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037021002,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037021002,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511037021101,
+    "CharacterCode": 1037,
+    "CostumeCode": 103702,
+    "VoiceType": 1,
+    "VoiceCode": 511037021101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
     "Code": 511038010101,
     "CharacterCode": 1038,
     "CostumeCode": 103801,
@@ -23634,6 +24561,429 @@
     "UnlockValue": 0
   },
   {
+    "Code": 511040020101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020102,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020102,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020103,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020103,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020104,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020104,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020201,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020202,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020202,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020203,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020203,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020204,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020204,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020205,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020205,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020206,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020206,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020301,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020302,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010302,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020401,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020401,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020402,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020402,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020403,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020403,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020404,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020404,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020405,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010405,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020406,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010406,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020501,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010501,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020502,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010502,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020503,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010503,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020504,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010504,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020505,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010505,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020506,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010506,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020507,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010507,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020601,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020602,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010602,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020603,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010603,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020604,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010604,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020701,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020702,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020702,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511040020801,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020802,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010802,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020803,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020803,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020804,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020804,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020805,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020805,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020806,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010806,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020807,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040020807,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020808,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010808,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020901,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020902,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010902,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020903,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010903,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020904,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010904,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040020905,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040010905,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040021001,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040021002,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040021002,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511040021101,
+    "CharacterCode": 1040,
+    "CostumeCode": 104002,
+    "VoiceType": 1,
+    "VoiceCode": 511040021101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
     "Code": 511041010101,
     "CharacterCode": 1041,
     "CostumeCode": 104101,
@@ -24053,6 +25403,429 @@
     "CostumeCode": 104101,
     "VoiceType": 1,
     "VoiceCode": 511041011101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020102,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020102,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020103,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020103,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020104,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020104,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020201,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020202,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020202,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020203,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020203,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020204,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020204,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020205,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020205,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020206,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020206,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020301,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020302,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010302,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020401,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020401,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020402,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020402,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020403,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020403,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020404,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020404,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020405,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010405,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020406,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010406,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020501,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010501,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020502,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010502,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020503,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010503,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020504,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010504,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020505,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010505,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020506,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010506,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020507,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010507,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020601,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020602,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010602,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020603,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010603,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020604,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010604,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020701,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020702,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020702,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511041020801,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020802,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010802,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020803,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020803,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020804,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020804,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020805,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020805,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020806,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010806,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020807,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041020807,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020808,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010808,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020901,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020902,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010902,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020903,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010903,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020904,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010904,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041020905,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041010905,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041021001,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041021002,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041021002,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511041021101,
+    "CharacterCode": 1041,
+    "CostumeCode": 104102,
+    "VoiceType": 1,
+    "VoiceCode": 511041021101,
     "UnlockTrigger": 1,
     "UnlockValue": 0
   },
@@ -24899,6 +26672,429 @@
     "CostumeCode": 104301,
     "VoiceType": 1,
     "VoiceCode": 511043011101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020101,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020102,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020102,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020103,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020103,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020104,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020104,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020201,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020201,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020202,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020202,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020203,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020203,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020204,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020204,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020205,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020205,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020206,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020206,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020301,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010301,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020302,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010302,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020401,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020401,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020402,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020402,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020403,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020403,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020404,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020404,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020405,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010405,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020406,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010406,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020501,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010501,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020502,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010502,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020503,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010503,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020504,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010504,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020505,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010505,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020506,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010506,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020507,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010507,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020601,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010601,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020602,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010602,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020603,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010603,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020604,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010604,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020701,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020701,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020702,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020702,
+    "UnlockTrigger": 1,
+    "UnlockValue": 1
+  },
+  {
+    "Code": 511043020801,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010801,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020802,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010802,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020803,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020803,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020804,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020804,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020805,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020805,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020806,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010806,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020807,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043020807,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020808,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010808,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020901,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010901,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020902,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010902,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020903,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010903,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020904,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010904,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043020905,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043010905,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043021001,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043021001,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043021002,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043021002,
+    "UnlockTrigger": 1,
+    "UnlockValue": 0
+  },
+  {
+    "Code": 511043021101,
+    "CharacterCode": 1043,
+    "CostumeCode": 104302,
+    "VoiceType": 1,
+    "VoiceCode": 511043021101,
     "UnlockTrigger": 1,
     "UnlockValue": 0
   },

@@ -40,6 +40,10 @@
     "ItemTableType": 9
   },
   {
+    "ItemCode": 200000005,
+    "ItemTableType": 9
+  },
+  {
     "ItemCode": 210000001,
     "ItemTableType": 9
   },
@@ -49,6 +53,14 @@
   },
   {
     "ItemCode": 210000003,
+    "ItemTableType": 9
+  },
+  {
+    "ItemCode": 210000005,
+    "ItemTableType": 9
+  },
+  {
+    "ItemCode": 210000006,
     "ItemTableType": 9
   },
   {
@@ -260,6 +272,10 @@
     "ItemTableType": 2
   },
   {
+    "ItemCode": 720100001,
+    "ItemTableType": 2
+  },
+  {
     "ItemCode": 730010001,
     "ItemTableType": 2
   },
@@ -320,6 +336,22 @@
     "ItemTableType": 1
   },
   {
+    "ItemCode": 911110006,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911110007,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911110008,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911110009,
+    "ItemTableType": 1
+  },
+  {
     "ItemCode": 911110010,
     "ItemTableType": 1
   },
@@ -340,7 +372,19 @@
     "ItemTableType": 1
   },
   {
+    "ItemCode": 911210005,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911210007,
+    "ItemTableType": 1
+  },
+  {
     "ItemCode": 911510001,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 911510002,
     "ItemTableType": 1
   },
   {
@@ -349,6 +393,10 @@
   },
   {
     "ItemCode": 921000001,
+    "ItemTableType": 1
+  },
+  {
+    "ItemCode": 921000002,
     "ItemTableType": 1
   },
   {

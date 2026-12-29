@@ -440,6 +440,17 @@
     "ResourceAddress": "Props_01_8_001_01_prefab_OP_01_8_001_01"
   },
   {
+    "ItemCode": 1800201,
+    "Type": 1,
+    "Name": "ホロ水引の破魔矢",
+    "CharacterCode": 0,
+    "SortOrder": 1800201,
+    "NameSortOrder": 685880082070001,
+    "Description": "魔を払い、幸運を射止めるといわれている。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_1800201",
+    "ResourceAddress": "Props_01_8_002_01_prefab_OP_01_8_002_01"
+  },
+  {
     "ItemCode": 2000001,
     "Type": 2,
     "Name": "ホロじゃんリーチ演出",
@@ -878,6 +889,17 @@
     "Description": "粉雪が降る夜、\nサンタとトナカイがやってくる。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_2800101",
     "ResourceAddress": "Fx_02_8001_01_Timeline_CS_02_8001_01"
+  },
+  {
+    "ItemCode": 2800201,
+    "Type": 2,
+    "Name": "モチモチ鏡餅",
+    "CharacterCode": 0,
+    "SortOrder": 2800201,
+    "NameSortOrder": 715206853999001,
+    "Description": "鏡餅が降ってきたら、リーチの合図。\nそう、いつだって正解は『コレ』なのだ。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_2800201",
+    "ResourceAddress": "Fx_02_8002_01_Timeline_CS_02_8002_01"
   },
   {
     "ItemCode": 3000001,
@@ -1320,6 +1342,17 @@
     "ResourceAddress": "Fx_03_8001_01_Timeline_CS_03_8001_01"
   },
   {
+    "ItemCode": 3800201,
+    "Type": 3,
+    "Name": "新春！　鏡開き！",
+    "CharacterCode": 0,
+    "SortOrder": 3800201,
+    "NameSortOrder": 531359312311001,
+    "Description": "あけましておめでとう！\nフレッシュな新年の香りを、あなたに。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_3800201",
+    "ResourceAddress": "Fx_03_8002_01_Timeline_CS_03_8002_01"
+  },
+  {
     "ItemCode": 4000001,
     "Type": 4,
     "Name": "ホロじゃん鳴き待機演出",
@@ -1705,6 +1738,17 @@
     "ResourceAddress": "Props_05_1_037_01_prefab_OP_05_1_037_01"
   },
   {
+    "ItemCode": 5103702,
+    "Type": 5,
+    "Name": "新年の奏の打ち手",
+    "CharacterCode": 1037,
+    "SortOrder": 5103702,
+    "NameSortOrder": 531360757650001,
+    "Description": "正月仕様の音楽家の卵の手。\nかじかむ手を、おめでたい音楽で温めよう。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5103702",
+    "ResourceAddress": "Props_05_1_037_02_prefab_OP_05_1_037_02"
+  },
+  {
     "ItemCode": 5103801,
     "Type": 5,
     "Name": "一条莉々華の打ち手",
@@ -1738,6 +1782,17 @@
     "ResourceAddress": "Props_05_1_040_01_prefab_OP_05_1_040_01"
   },
   {
+    "ItemCode": 5104002,
+    "Type": 5,
+    "Name": "新年のはじめの打ち手",
+    "CharacterCode": 1040,
+    "SortOrder": 5104002,
+    "NameSortOrder": 531360757650003,
+    "Description": "正月仕様の番長の手。\n今年こそ、宇宙一になれますように。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5104002",
+    "ResourceAddress": "Props_05_1_040_02_prefab_OP_05_1_040_02"
+  },
+  {
     "ItemCode": 5104101,
     "Type": 5,
     "Name": "響咲リオナの打ち手",
@@ -1747,6 +1802,17 @@
     "Description": "頑張り屋のリーダーの手。\n緊張しやすい。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5104101",
     "ResourceAddress": "Props_05_1_041_01_prefab_OP_05_1_041_01"
+  },
+  {
+    "ItemCode": 5104102,
+    "Type": 5,
+    "Name": "新年のリオナの打ち手",
+    "CharacterCode": 1041,
+    "SortOrder": 5104102,
+    "NameSortOrder": 531360757650004,
+    "Description": "正月仕様の負けず嫌いの手。\n今年も、ストイックに勝ちを狙いにいく。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5104102",
+    "ResourceAddress": "Props_05_1_041_02_prefab_OP_05_1_041_02"
   },
   {
     "ItemCode": 5104201,
@@ -1769,6 +1835,17 @@
     "Description": "褒められたがりの手。\n自称でかくて強い。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5104301",
     "ResourceAddress": "Props_05_1_043_01_prefab_OP_05_1_043_01"
+  },
+  {
+    "ItemCode": 5104302,
+    "Type": 5,
+    "Name": "新年の枢の打ち手",
+    "CharacterCode": 1043,
+    "SortOrder": 5104302,
+    "NameSortOrder": 531360757650002,
+    "Description": "正月仕様の宣伝担当の手。\n正月くらい、充電期間にしてしまおう。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_5104302",
+    "ResourceAddress": "Props_05_1_043_02_prefab_OP_05_1_043_02"
   },
   {
     "ItemCode": 5104401,
@@ -2277,6 +2354,28 @@
     "ResourceAddress": "UI_Textures_Images_IconFrame_UIF_06104501"
   },
   {
+    "ItemCode": 6700101,
+    "Type": 6,
+    "Name": "新春公式大会2027 優勝",
+    "CharacterCode": 0,
+    "SortOrder": 6700101,
+    "NameSortOrder": 531359312311001,
+    "Description": "『新春公式大会2027』で\n優勝を飾った証。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_6700101",
+    "ResourceAddress": "UI_Textures_Images_IconFrame_UIF_06700101"
+  },
+  {
+    "ItemCode": 6700102,
+    "Type": 6,
+    "Name": "新春公式大会2027 準優勝",
+    "CharacterCode": 0,
+    "SortOrder": 6700102,
+    "NameSortOrder": 531359312311002,
+    "Description": "『新春公式大会2027』で\n準優勝を飾った証。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_6700102",
+    "ResourceAddress": "UI_Textures_Images_IconFrame_UIF_06700102"
+  },
+  {
     "ItemCode": 6800101,
     "Type": 6,
     "Name": "リボンフレーム",
@@ -2286,6 +2385,17 @@
     "Description": "途切れない輪は、永遠を願うお守り。\n嬉しいツモがずっと続きますように。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_6800101",
     "ResourceAddress": "UI_Textures_Images_IconFrame_UIF_06800101"
+  },
+  {
+    "ItemCode": 6800201,
+    "Type": 6,
+    "Name": "さんかく結びの水引フレーム",
+    "CharacterCode": 0,
+    "SortOrder": 6800201,
+    "NameSortOrder": 522768577444001,
+    "Description": "おめでたい時期にピッタリな結び。\n淑やかに、美しく飾り付けよう。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_6800201",
+    "ResourceAddress": "UI_Textures_Images_IconFrame_UIF_06800201"
   },
   {
     "ItemCode": 7000001,
@@ -2915,6 +3025,28 @@
     "ResourceAddress": "Props_07_8_001_02_prefab_OP_07_8_001_02"
   },
   {
+    "ItemCode": 7800201,
+    "Type": 7,
+    "Name": "お正月雀卓",
+    "CharacterCode": 0,
+    "SortOrder": 7800201,
+    "NameSortOrder": 474521234032001,
+    "Description": "お正月仕様のおめでたい雀卓。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_7800201",
+    "ResourceAddress": "Props_07_8_002_01_prefab_OP_07_8_002_01"
+  },
+  {
+    "ItemCode": 7800202,
+    "Type": 7,
+    "Name": "新年の雀卓",
+    "CharacterCode": 0,
+    "SortOrder": 7800202,
+    "NameSortOrder": 531360757650001,
+    "Description": "2027お正月\n今年もよろしくの気持ちを込めた雀卓。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_7800202",
+    "ResourceAddress": "Props_07_8_002_02_prefab_OP_07_8_002_02"
+  },
+  {
     "ItemCode": 8000001,
     "Type": 8,
     "Name": "ホロじゃん麻雀牌",
@@ -3355,6 +3487,17 @@
     "ResourceAddress": "Props_08_8_001_tex_OT_08_8_001_01"
   },
   {
+    "ItemCode": 8800201,
+    "Type": 8,
+    "Name": "鏡餅",
+    "CharacterCode": 0,
+    "SortOrder": 8800201,
+    "NameSortOrder": 478631143045001,
+    "Description": "美味しいお餅。\n重ねるとさらにハッピー。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_8800201",
+    "ResourceAddress": "Props_08_8_002_tex_OT_08_8_002_01"
+  },
+  {
     "ItemCode": 9000001,
     "Type": 9,
     "Name": "クラシック図柄",
@@ -3509,6 +3652,17 @@
     "ResourceAddress": "71100012"
   },
   {
+    "ItemCode": 71100013,
+    "Type": 10,
+    "Name": "初夢クエスト",
+    "CharacterCode": 0,
+    "SortOrder": 71100013,
+    "NameSortOrder": 633653077363001,
+    "Description": "和の音色とエレクトロが溶け合う、\n落ち着いた新春の対局BGM。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_71100013",
+    "ResourceAddress": "71100013"
+  },
+  {
     "ItemCode": 71100017,
     "Type": 10,
     "Name": "あやふぶみ　極楽ごきげん縁日和",
@@ -3650,6 +3804,17 @@
     "Description": "ビッグバンドが彩る、\nにぎやかなクリスマスアレンジ。",
     "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_72100012",
     "ResourceAddress": "72100012"
+  },
+  {
+    "ItemCode": 72100013,
+    "Type": 11,
+    "Name": "初夢クエスト",
+    "CharacterCode": 0,
+    "SortOrder": 72100013,
+    "NameSortOrder": 633653077363001,
+    "Description": "和風EDMで一気に派手に！\n初夢をつかみにいこう。",
+    "IconAddress": "UI_Textures_Images_Icon_AccessoryIcon_ACI_72100013",
+    "ResourceAddress": "72100013"
   },
   {
     "ItemCode": 72100017,

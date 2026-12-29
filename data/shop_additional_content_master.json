@@ -518,6 +518,69 @@
     "DisplayOrder": 3
   },
   {
+    "Code": 200500001,
+    "InventoryType": 2,
+    "InventoryCode": 100010001,
+    "Amount": 1000,
+    "DisplayOrder": 4
+  },
+  {
+    "Code": 200500001,
+    "InventoryType": 2,
+    "InventoryCode": 720100001,
+    "Amount": 1,
+    "DisplayOrder": 1
+  },
+  {
+    "Code": 200500001,
+    "InventoryType": 2,
+    "InventoryCode": 730010002,
+    "Amount": 1,
+    "DisplayOrder": 3
+  },
+  {
+    "Code": 200500001,
+    "InventoryType": 2,
+    "InventoryCode": 730010003,
+    "Amount": 2,
+    "DisplayOrder": 2
+  },
+  {
+    "Code": 200600001,
+    "InventoryType": 2,
+    "InventoryCode": 100010001,
+    "Amount": 3000,
+    "DisplayOrder": 5
+  },
+  {
+    "Code": 200600001,
+    "InventoryType": 2,
+    "InventoryCode": 730010003,
+    "Amount": 2,
+    "DisplayOrder": 4
+  },
+  {
+    "Code": 200600001,
+    "InventoryType": 8,
+    "InventoryCode": 2800201,
+    "Amount": 1,
+    "DisplayOrder": 1
+  },
+  {
+    "Code": 200600001,
+    "InventoryType": 8,
+    "InventoryCode": 3800201,
+    "Amount": 1,
+    "DisplayOrder": 2
+  },
+  {
+    "Code": 200600001,
+    "InventoryType": 8,
+    "InventoryCode": 7800202,
+    "Amount": 1,
+    "DisplayOrder": 3
+  },
+  {
     "Code": 600100001,
     "InventoryType": 2,
     "InventoryCode": 100010001,
@@ -563,6 +626,55 @@
     "Code": 600100002,
     "InventoryType": 2,
     "InventoryCode": 921000001,
+    "Amount": 15000,
+    "DisplayOrder": 4
+  },
+  {
+    "Code": 600200001,
+    "InventoryType": 2,
+    "InventoryCode": 100010001,
+    "Amount": 3000,
+    "DisplayOrder": 3
+  },
+  {
+    "Code": 600200001,
+    "InventoryType": 2,
+    "InventoryCode": 720010003,
+    "Amount": 1,
+    "DisplayOrder": 1
+  },
+  {
+    "Code": 600200001,
+    "InventoryType": 2,
+    "InventoryCode": 720020001,
+    "Amount": 1,
+    "DisplayOrder": 2
+  },
+  {
+    "Code": 600200002,
+    "InventoryType": 2,
+    "InventoryCode": 100010001,
+    "Amount": 10000,
+    "DisplayOrder": 3
+  },
+  {
+    "Code": 600200002,
+    "InventoryType": 2,
+    "InventoryCode": 720010003,
+    "Amount": 2,
+    "DisplayOrder": 1
+  },
+  {
+    "Code": 600200002,
+    "InventoryType": 2,
+    "InventoryCode": 720020001,
+    "Amount": 2,
+    "DisplayOrder": 2
+  },
+  {
+    "Code": 600200002,
+    "InventoryType": 2,
+    "InventoryCode": 921000002,
     "Amount": 15000,
     "DisplayOrder": 4
   }

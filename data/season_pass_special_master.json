@@ -7,5 +7,14 @@
     "ShopPackageResource2": "UI_Banner_Seasonpass_1001",
     "ResourceAddress": "UI_Banner_Seasonpass_1001",
     "TextResourceAddress": "UI_Banner_Seasonpass_1001"
+  },
+  {
+    "SeasonPassCode": 2,
+    "ShopPackageCode1": 600200001,
+    "ShopPackageResource1": "UI_Banner_Seasonpass_1001",
+    "ShopPackageCode2": 600200002,
+    "ShopPackageResource2": "UI_Banner_Seasonpass_1001",
+    "ResourceAddress": "UI_Banner_Seasonpass_1001",
+    "TextResourceAddress": "UI_Banner_Seasonpass_1001"
   }
 ]

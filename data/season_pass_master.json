@@ -5,5 +5,12 @@
     "PointItemCode": 921000001,
     "ResourceAddress": "UI_Textures_Images_SeasonPass_SPR_000001",
     "ScheduleCode": "100030001"
+  },
+  {
+    "SeasonPassCode": 2,
+    "ShopCode": 6002,
+    "PointItemCode": 921000002,
+    "ResourceAddress": "UI_Textures_Images_SeasonPass_SPR_000002",
+    "ScheduleCode": "100030002"
   }
 ]

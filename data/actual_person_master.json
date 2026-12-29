@@ -244,5 +244,11 @@
     "Name": "百灯キョーコ",
     "PrefabAddress": "UI_Prefabs_Mahjong_Cutin_PersonHimself_PersonHimself_1049",
     "NameImageAddress": ""
+  },
+  {
+    "Code": 1900,
+    "Name": "谷郷 元昭",
+    "PrefabAddress": "UI_Prefabs_Mahjong_Cutin_PersonHimself_PersonHimself_1900",
+    "NameImageAddress": ""
   }
 ]

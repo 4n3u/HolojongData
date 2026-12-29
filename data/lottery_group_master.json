@@ -1,0 +1,18 @@
+[
+  {
+    "Code": 310001,
+    "GroupType": 1,
+    "Unlocks": [],
+    "WebUrl": "gacha/gacha-261229-4",
+    "BannerResourceName": "UI_Textures_Images_GachaBanner_GAB_000005",
+    "AppealIllustrationAddress": ""
+  },
+  {
+    "Code": 310004,
+    "GroupType": 1,
+    "Unlocks": [],
+    "WebUrl": "gacha/gacha-270101",
+    "BannerResourceName": "UI_Textures_Images_GachaBanner_GAB_000006",
+    "AppealIllustrationAddress": ""
+  }
+]

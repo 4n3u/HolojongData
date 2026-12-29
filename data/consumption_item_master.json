@@ -165,6 +165,21 @@
     "IsShowItemInventory": true
   },
   {
+    "ItemCode": 720100001,
+    "ItemBehaviourType": 25,
+    "Rarity": 4,
+    "Name": "アクセサリーセレクトボックス",
+    "Description": "アクセサリーが詰まった特製の箱。\n使用すると対象のアイテムを1つ選んで入手できる。",
+    "Cost": 1,
+    "MaxOpenNumAtOnce": 1,
+    "SelectType": 2,
+    "TargetConversionItemGroupCode": 720100001,
+    "IsAutoOpen": false,
+    "IconText": "",
+    "IconAddress": "UI_Textures_Images_Icon_ItemIcon_ITI_720100001",
+    "IsShowItemInventory": true
+  },
+  {
     "ItemCode": 730010001,
     "ItemBehaviourType": 25,
     "Rarity": 2,

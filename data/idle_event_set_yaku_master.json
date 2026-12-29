@@ -36,6 +36,11 @@
   },
   {
     "SetGroupCode": 124,
+    "ChildYakuCode": 2,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 124,
     "ChildYakuCode": 9,
     "SortOrder": 2
   },
@@ -45,9 +50,14 @@
     "SortOrder": 3
   },
   {
-    "SetGroupCode": 124,
-    "ChildYakuCode": 2,
-    "SortOrder": 1
+    "SetGroupCode": 125,
+    "ChildYakuCode": 21,
+    "SortOrder": 4
+  },
+  {
+    "SetGroupCode": 125,
+    "ChildYakuCode": 9,
+    "SortOrder": 3
   },
   {
     "SetGroupCode": 125,
@@ -58,16 +68,6 @@
     "SetGroupCode": 125,
     "ChildYakuCode": 10,
     "SortOrder": 2
-  },
-  {
-    "SetGroupCode": 125,
-    "ChildYakuCode": 9,
-    "SortOrder": 3
-  },
-  {
-    "SetGroupCode": 125,
-    "ChildYakuCode": 21,
-    "SortOrder": 4
   },
   {
     "SetGroupCode": 126,
@@ -91,8 +91,13 @@
   },
   {
     "SetGroupCode": 128,
-    "ChildYakuCode": 11,
-    "SortOrder": 3
+    "ChildYakuCode": 10,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 128,
+    "ChildYakuCode": 9,
+    "SortOrder": 2
   },
   {
     "SetGroupCode": 128,
@@ -101,13 +106,13 @@
   },
   {
     "SetGroupCode": 128,
-    "ChildYakuCode": 9,
-    "SortOrder": 2
+    "ChildYakuCode": 11,
+    "SortOrder": 3
   },
   {
-    "SetGroupCode": 128,
-    "ChildYakuCode": 10,
-    "SortOrder": 1
+    "SetGroupCode": 129,
+    "ChildYakuCode": 32,
+    "SortOrder": 2
   },
   {
     "SetGroupCode": 129,
@@ -115,9 +120,9 @@
     "SortOrder": 1
   },
   {
-    "SetGroupCode": 129,
-    "ChildYakuCode": 32,
-    "SortOrder": 2
+    "SetGroupCode": 130,
+    "ChildYakuCode": 1,
+    "SortOrder": 1
   },
   {
     "SetGroupCode": 130,
@@ -128,11 +133,6 @@
     "SetGroupCode": 130,
     "ChildYakuCode": 9,
     "SortOrder": 3
-  },
-  {
-    "SetGroupCode": 130,
-    "ChildYakuCode": 1,
-    "SortOrder": 1
   },
   {
     "SetGroupCode": 131,
@@ -146,13 +146,13 @@
   },
   {
     "SetGroupCode": 132,
-    "ChildYakuCode": 29,
-    "SortOrder": 2
+    "ChildYakuCode": 7,
+    "SortOrder": 1
   },
   {
     "SetGroupCode": 132,
-    "ChildYakuCode": 7,
-    "SortOrder": 1
+    "ChildYakuCode": 29,
+    "SortOrder": 2
   },
   {
     "SetGroupCode": 133,
@@ -180,9 +180,109 @@
     "SortOrder": 1
   },
   {
-    "SetGroupCode": 301,
-    "ChildYakuCode": 207,
+    "SetGroupCode": 135,
+    "ChildYakuCode": 19,
     "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 135,
+    "ChildYakuCode": 18,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 136,
+    "ChildYakuCode": 18,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 136,
+    "ChildYakuCode": 22,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 137,
+    "ChildYakuCode": 18,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 137,
+    "ChildYakuCode": 23,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 138,
+    "ChildYakuCode": 2,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 138,
+    "ChildYakuCode": 9,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 138,
+    "ChildYakuCode": 25,
+    "SortOrder": 3
+  },
+  {
+    "SetGroupCode": 139,
+    "ChildYakuCode": 26,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 139,
+    "ChildYakuCode": 21,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 140,
+    "ChildYakuCode": 20,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 140,
+    "ChildYakuCode": 26,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 141,
+    "ChildYakuCode": 29,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 141,
+    "ChildYakuCode": 24,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 142,
+    "ChildYakuCode": 2,
+    "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 142,
+    "ChildYakuCode": 10,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 142,
+    "ChildYakuCode": 9,
+    "SortOrder": 3
+  },
+  {
+    "SetGroupCode": 142,
+    "ChildYakuCode": 28,
+    "SortOrder": 4
+  },
+  {
+    "SetGroupCode": 143,
+    "ChildYakuCode": 30,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 143,
+    "ChildYakuCode": 21,
+    "SortOrder": 1
   },
   {
     "SetGroupCode": 301,
@@ -195,34 +295,39 @@
     "SortOrder": 1
   },
   {
+    "SetGroupCode": 301,
+    "ChildYakuCode": 207,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 302,
+    "ChildYakuCode": 215,
+    "SortOrder": 3
+  },
+  {
+    "SetGroupCode": 302,
+    "ChildYakuCode": 207,
+    "SortOrder": 1
+  },
+  {
     "SetGroupCode": 302,
     "ChildYakuCode": 210,
     "SortOrder": 2
   },
   {
-    "SetGroupCode": 302,
-    "ChildYakuCode": 215,
-    "SortOrder": 3
-  },
-  {
-    "SetGroupCode": 302,
-    "ChildYakuCode": 207,
-    "SortOrder": 1
-  },
-  {
-    "SetGroupCode": 303,
-    "ChildYakuCode": 215,
-    "SortOrder": 3
-  },
-  {
-    "SetGroupCode": 303,
-    "ChildYakuCode": 207,
-    "SortOrder": 1
-  },
-  {
     "SetGroupCode": 303,
     "ChildYakuCode": 213,
     "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 303,
+    "ChildYakuCode": 215,
+    "SortOrder": 3
+  },
+  {
+    "SetGroupCode": 303,
+    "ChildYakuCode": 207,
+    "SortOrder": 1
   },
   {
     "SetGroupCode": 304,
@@ -246,8 +351,13 @@
   },
   {
     "SetGroupCode": 305,
-    "ChildYakuCode": 202,
-    "SortOrder": 1
+    "ChildYakuCode": 215,
+    "SortOrder": 4
+  },
+  {
+    "SetGroupCode": 305,
+    "ChildYakuCode": 207,
+    "SortOrder": 3
   },
   {
     "SetGroupCode": 305,
@@ -256,28 +366,8 @@
   },
   {
     "SetGroupCode": 305,
-    "ChildYakuCode": 215,
-    "SortOrder": 4
-  },
-  {
-    "SetGroupCode": 305,
-    "ChildYakuCode": 207,
-    "SortOrder": 3
-  },
-  {
-    "SetGroupCode": 306,
-    "ChildYakuCode": 205,
+    "ChildYakuCode": 202,
     "SortOrder": 1
-  },
-  {
-    "SetGroupCode": 306,
-    "ChildYakuCode": 207,
-    "SortOrder": 2
-  },
-  {
-    "SetGroupCode": 306,
-    "ChildYakuCode": 213,
-    "SortOrder": 4
   },
   {
     "SetGroupCode": 306,
@@ -285,14 +375,24 @@
     "SortOrder": 3
   },
   {
-    "SetGroupCode": 307,
-    "ChildYakuCode": 201,
+    "SetGroupCode": 306,
+    "ChildYakuCode": 213,
+    "SortOrder": 4
+  },
+  {
+    "SetGroupCode": 306,
+    "ChildYakuCode": 207,
+    "SortOrder": 2
+  },
+  {
+    "SetGroupCode": 306,
+    "ChildYakuCode": 205,
     "SortOrder": 1
   },
   {
     "SetGroupCode": 307,
-    "ChildYakuCode": 213,
-    "SortOrder": 3
+    "ChildYakuCode": 215,
+    "SortOrder": 4
   },
   {
     "SetGroupCode": 307,
@@ -301,8 +401,13 @@
   },
   {
     "SetGroupCode": 307,
-    "ChildYakuCode": 215,
-    "SortOrder": 4
+    "ChildYakuCode": 213,
+    "SortOrder": 3
+  },
+  {
+    "SetGroupCode": 307,
+    "ChildYakuCode": 201,
+    "SortOrder": 1
   },
   {
     "SetGroupCode": 308,
@@ -326,13 +431,8 @@
   },
   {
     "SetGroupCode": 309,
-    "ChildYakuCode": 215,
-    "SortOrder": 4
-  },
-  {
-    "SetGroupCode": 309,
-    "ChildYakuCode": 207,
-    "SortOrder": 1
+    "ChildYakuCode": 210,
+    "SortOrder": 2
   },
   {
     "SetGroupCode": 309,
@@ -341,8 +441,13 @@
   },
   {
     "SetGroupCode": 309,
-    "ChildYakuCode": 210,
-    "SortOrder": 2
+    "ChildYakuCode": 215,
+    "SortOrder": 4
+  },
+  {
+    "SetGroupCode": 309,
+    "ChildYakuCode": 207,
+    "SortOrder": 1
   },
   {
     "SetGroupCode": 310,
@@ -376,11 +481,6 @@
   },
   {
     "SetGroupCode": 313,
-    "ChildYakuCode": 204,
-    "SortOrder": 2
-  },
-  {
-    "SetGroupCode": 313,
     "ChildYakuCode": 205,
     "SortOrder": 3
   },
@@ -388,6 +488,11 @@
     "SetGroupCode": 313,
     "ChildYakuCode": 201,
     "SortOrder": 1
+  },
+  {
+    "SetGroupCode": 313,
+    "ChildYakuCode": 204,
+    "SortOrder": 2
   },
   {
     "SetGroupCode": 313,

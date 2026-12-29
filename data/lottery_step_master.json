@@ -1,0 +1,44 @@
+[
+  {
+    "LotteryCode": 310001,
+    "StepCount": 1,
+    "AppealSentence": "10回2000\nジュエル！",
+    "IsHighlightAppealSentence": false,
+    "StepBackGroundGrade": 2
+  },
+  {
+    "LotteryCode": 310002,
+    "StepCount": 2,
+    "AppealSentence": "リーチ演出セレクトボックス付き！",
+    "IsHighlightAppealSentence": false,
+    "StepBackGroundGrade": 3
+  },
+  {
+    "LotteryCode": 310003,
+    "StepCount": 3,
+    "AppealSentence": "和了演出セレクトボックス付き！",
+    "IsHighlightAppealSentence": false,
+    "StepBackGroundGrade": 4
+  },
+  {
+    "LotteryCode": 310004,
+    "StepCount": 1,
+    "AppealSentence": "10回2000\nジュエル！",
+    "IsHighlightAppealSentence": false,
+    "StepBackGroundGrade": 2
+  },
+  {
+    "LotteryCode": 310005,
+    "StepCount": 2,
+    "AppealSentence": "打ち手セレクトボックス付き！",
+    "IsHighlightAppealSentence": false,
+    "StepBackGroundGrade": 3
+  },
+  {
+    "LotteryCode": 310006,
+    "StepCount": 3,
+    "AppealSentence": "キャラクター1人確定！",
+    "IsHighlightAppealSentence": true,
+    "StepBackGroundGrade": 4
+  }
+]

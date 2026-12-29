@@ -5164,7 +5164,7 @@
     "DisplayScreenType": 8,
     "IllustrationType": 2,
     "OffsetX": -5.0,
-    "OffsetY": -1077.0,
+    "OffsetY": -1082.0,
     "OffsetScale": 0.8500000238418579
   },
   {
@@ -5260,7 +5260,7 @@
     "DisplayScreenType": 15,
     "IllustrationType": 2,
     "OffsetX": -5.0,
-    "OffsetY": -1127.0,
+    "OffsetY": -1132.0,
     "OffsetScale": 0.8500000238418579
   },
   {
@@ -5444,7 +5444,7 @@
     "DisplayScreenType": 8,
     "IllustrationType": 2,
     "OffsetX": 5.0,
-    "OffsetY": -1068.0,
+    "OffsetY": -1078.0,
     "OffsetScale": 0.8199999928474426
   },
   {
@@ -5540,7 +5540,7 @@
     "DisplayScreenType": 15,
     "IllustrationType": 2,
     "OffsetX": 5.0,
-    "OffsetY": -1118.0,
+    "OffsetY": -1128.0,
     "OffsetScale": 0.8199999928474426
   },
   {
@@ -7685,7 +7685,7 @@
     "IllustrationType": 2,
     "OffsetX": -5.0,
     "OffsetY": -1042.5,
-    "OffsetScale": 0.8500000238418579
+    "OffsetScale": 0.8399999737739563
   },
   {
     "CostumeCode": 103101,
@@ -7781,7 +7781,7 @@
     "IllustrationType": 2,
     "OffsetX": -5.0,
     "OffsetY": -1092.5,
-    "OffsetScale": 0.8500000238418579
+    "OffsetScale": 0.8399999737739563
   },
   {
     "CostumeCode": 103101,
@@ -8960,6 +8960,286 @@
     "OffsetScale": 1.5
   },
   {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 1,
+    "IllustrationType": 1,
+    "OffsetX": -117.0,
+    "OffsetY": -9.0,
+    "OffsetScale": 1.149999976158142
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 1,
+    "IllustrationType": 2,
+    "OffsetX": -1109.0,
+    "OffsetY": -1954.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 2,
+    "IllustrationType": 1,
+    "OffsetX": -600.0,
+    "OffsetY": 301.0,
+    "OffsetScale": 0.75
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 2,
+    "IllustrationType": 2,
+    "OffsetX": -1060.0,
+    "OffsetY": -1349.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 3,
+    "IllustrationType": 1,
+    "OffsetX": -524.0,
+    "OffsetY": 198.0,
+    "OffsetScale": 0.75
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 3,
+    "IllustrationType": 2,
+    "OffsetX": -1040.0,
+    "OffsetY": -1512.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 4,
+    "IllustrationType": 1,
+    "OffsetX": -534.0,
+    "OffsetY": 61.0,
+    "OffsetScale": 0.75
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 4,
+    "IllustrationType": 2,
+    "OffsetX": -1074.0,
+    "OffsetY": -1602.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 5,
+    "IllustrationType": 1,
+    "OffsetX": -129.0,
+    "OffsetY": -11.0,
+    "OffsetScale": 1.149999976158142
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 5,
+    "IllustrationType": 2,
+    "OffsetX": -1112.0,
+    "OffsetY": -2005.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 6,
+    "IllustrationType": 1,
+    "OffsetX": -474.0,
+    "OffsetY": 201.0,
+    "OffsetScale": 0.75
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 6,
+    "IllustrationType": 2,
+    "OffsetX": -998.0,
+    "OffsetY": -1507.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 7,
+    "IllustrationType": 1,
+    "OffsetX": -451.0,
+    "OffsetY": 257.0,
+    "OffsetScale": 0.75
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 7,
+    "IllustrationType": 2,
+    "OffsetX": -1005.0,
+    "OffsetY": -1422.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 8,
+    "IllustrationType": 1,
+    "OffsetX": 358.0,
+    "OffsetY": 28.0,
+    "OffsetScale": 0.5099999904632568
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 8,
+    "IllustrationType": 2,
+    "OffsetX": 3.0,
+    "OffsetY": -1066.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 9,
+    "IllustrationType": 1,
+    "OffsetX": -8.0,
+    "OffsetY": -119.0,
+    "OffsetScale": 0.3199999928474426
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 9,
+    "IllustrationType": 2,
+    "OffsetX": -11.0,
+    "OffsetY": -690.0,
+    "OffsetScale": 0.4399999976158142
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 10,
+    "IllustrationType": 1,
+    "OffsetX": 974.0,
+    "OffsetY": 311.0,
+    "OffsetScale": 0.949999988079071
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 10,
+    "IllustrationType": 2,
+    "OffsetX": -80.0,
+    "OffsetY": -215.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 11,
+    "IllustrationType": 2,
+    "OffsetX": -275.0,
+    "OffsetY": -1650.0,
+    "OffsetScale": 1.350000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 12,
+    "IllustrationType": 2,
+    "OffsetX": 6.0,
+    "OffsetY": -1380.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 13,
+    "IllustrationType": 1,
+    "OffsetX": -57.0,
+    "OffsetY": 72.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 13,
+    "IllustrationType": 2,
+    "OffsetX": -641.0,
+    "OffsetY": -1370.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 14,
+    "IllustrationType": 1,
+    "OffsetX": 627.0,
+    "OffsetY": 33.0,
+    "OffsetScale": 0.9200000166893005
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 14,
+    "IllustrationType": 2,
+    "OffsetX": -35.0,
+    "OffsetY": -1766.0,
+    "OffsetScale": 1.399999976158142
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 15,
+    "IllustrationType": 1,
+    "OffsetX": 369.0,
+    "OffsetY": -28.0,
+    "OffsetScale": 0.5199999809265137
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 15,
+    "IllustrationType": 2,
+    "OffsetX": -5.0,
+    "OffsetY": -1083.75,
+    "OffsetScale": 0.8299999833106995
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 16,
+    "IllustrationType": 1,
+    "OffsetX": -90.0,
+    "OffsetY": 24.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 16,
+    "IllustrationType": 2,
+    "OffsetX": -712.0,
+    "OffsetY": -1378.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 17,
+    "IllustrationType": 1,
+    "OffsetX": -734.0,
+    "OffsetY": -1346.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 17,
+    "IllustrationType": 2,
+    "OffsetX": -666.0,
+    "OffsetY": -1300.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 18,
+    "IllustrationType": 2,
+    "OffsetX": 5.0,
+    "OffsetY": 72.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 19,
+    "IllustrationType": 2,
+    "OffsetX": -70.0,
+    "OffsetY": -37.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 103702,
+    "DisplayScreenType": 20,
+    "IllustrationType": 2,
+    "OffsetX": -5.0,
+    "OffsetY": 80.0,
+    "OffsetScale": 1.5
+  },
+  {
     "CostumeCode": 103801,
     "DisplayScreenType": 1,
     "IllustrationType": 1,
@@ -9800,6 +10080,286 @@
     "OffsetScale": 1.5
   },
   {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 1,
+    "IllustrationType": 1,
+    "OffsetX": -143.0,
+    "OffsetY": -44.0,
+    "OffsetScale": 1.25
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 1,
+    "IllustrationType": 2,
+    "OffsetX": -1117.0,
+    "OffsetY": -2064.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 2,
+    "IllustrationType": 1,
+    "OffsetX": -556.0,
+    "OffsetY": 255.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 2,
+    "IllustrationType": 2,
+    "OffsetX": -1097.0,
+    "OffsetY": -1463.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 3,
+    "IllustrationType": 1,
+    "OffsetX": -518.0,
+    "OffsetY": 172.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 3,
+    "IllustrationType": 2,
+    "OffsetX": -1083.0,
+    "OffsetY": -1570.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 4,
+    "IllustrationType": 1,
+    "OffsetX": -533.0,
+    "OffsetY": 24.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 4,
+    "IllustrationType": 2,
+    "OffsetX": -1065.0,
+    "OffsetY": -1695.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 5,
+    "IllustrationType": 1,
+    "OffsetX": -484.0,
+    "OffsetY": -7.0,
+    "OffsetScale": 1.25
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 5,
+    "IllustrationType": 2,
+    "OffsetX": -1075.0,
+    "OffsetY": -2062.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 6,
+    "IllustrationType": 1,
+    "OffsetX": -570.0,
+    "OffsetY": 137.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 6,
+    "IllustrationType": 2,
+    "OffsetX": -960.0,
+    "OffsetY": -1564.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 7,
+    "IllustrationType": 1,
+    "OffsetX": -510.0,
+    "OffsetY": 160.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 7,
+    "IllustrationType": 2,
+    "OffsetX": -971.0,
+    "OffsetY": -1484.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 8,
+    "IllustrationType": 1,
+    "OffsetX": 386.0,
+    "OffsetY": 2.0,
+    "OffsetScale": 0.550000011920929
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 8,
+    "IllustrationType": 2,
+    "OffsetX": 21.0,
+    "OffsetY": -1104.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 9,
+    "IllustrationType": 1,
+    "OffsetX": -17.0,
+    "OffsetY": -158.0,
+    "OffsetScale": 0.36000001430511475
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 9,
+    "IllustrationType": 2,
+    "OffsetX": -4.0,
+    "OffsetY": -714.0,
+    "OffsetScale": 0.4399999976158142
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 10,
+    "IllustrationType": 1,
+    "OffsetX": 1004.0,
+    "OffsetY": 287.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 10,
+    "IllustrationType": 2,
+    "OffsetX": -20.0,
+    "OffsetY": -240.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 11,
+    "IllustrationType": 2,
+    "OffsetX": -256.0,
+    "OffsetY": -1867.0,
+    "OffsetScale": 1.4559999704360962
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 12,
+    "IllustrationType": 2,
+    "OffsetX": 12.0,
+    "OffsetY": -1430.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 13,
+    "IllustrationType": 1,
+    "OffsetX": -37.0,
+    "OffsetY": 5.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 13,
+    "IllustrationType": 2,
+    "OffsetX": -640.0,
+    "OffsetY": -1406.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 14,
+    "IllustrationType": 1,
+    "OffsetX": 712.0,
+    "OffsetY": -32.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 14,
+    "IllustrationType": 2,
+    "OffsetX": -22.0,
+    "OffsetY": -1826.0,
+    "OffsetScale": 1.399999976158142
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 15,
+    "IllustrationType": 1,
+    "OffsetX": 397.0,
+    "OffsetY": -74.0,
+    "OffsetScale": 0.550000011920929
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 15,
+    "IllustrationType": 2,
+    "OffsetX": 24.0,
+    "OffsetY": -1119.0,
+    "OffsetScale": 0.8299999833106995
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 16,
+    "IllustrationType": 1,
+    "OffsetX": -51.0,
+    "OffsetY": -36.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 16,
+    "IllustrationType": 2,
+    "OffsetX": -695.0,
+    "OffsetY": -1432.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 17,
+    "IllustrationType": 1,
+    "OffsetX": -619.0,
+    "OffsetY": -1344.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 17,
+    "IllustrationType": 2,
+    "OffsetX": -670.0,
+    "OffsetY": -1355.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 18,
+    "IllustrationType": 2,
+    "OffsetX": 21.0,
+    "OffsetY": 14.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 19,
+    "IllustrationType": 2,
+    "OffsetX": 16.0,
+    "OffsetY": -58.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104002,
+    "DisplayScreenType": 20,
+    "IllustrationType": 2,
+    "OffsetX": -5.0,
+    "OffsetY": -10.0,
+    "OffsetScale": 1.5
+  },
+  {
     "CostumeCode": 104101,
     "DisplayScreenType": 1,
     "IllustrationType": 1,
@@ -10076,6 +10636,286 @@
     "DisplayScreenType": 20,
     "IllustrationType": 2,
     "OffsetX": -5.0,
+    "OffsetY": -40.0,
+    "OffsetScale": 1.5
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 1,
+    "IllustrationType": 1,
+    "OffsetX": -113.0,
+    "OffsetY": -30.0,
+    "OffsetScale": 1.1799999475479126
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 1,
+    "IllustrationType": 2,
+    "OffsetX": -1118.0,
+    "OffsetY": -2111.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 2,
+    "IllustrationType": 1,
+    "OffsetX": -574.0,
+    "OffsetY": 277.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 2,
+    "IllustrationType": 2,
+    "OffsetX": -1089.0,
+    "OffsetY": -1464.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 3,
+    "IllustrationType": 1,
+    "OffsetX": -487.0,
+    "OffsetY": 156.0,
+    "OffsetScale": 0.7900000214576721
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 3,
+    "IllustrationType": 2,
+    "OffsetX": -1056.0,
+    "OffsetY": -1562.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 4,
+    "IllustrationType": 1,
+    "OffsetX": -531.0,
+    "OffsetY": 46.0,
+    "OffsetScale": 0.7900000214576721
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 4,
+    "IllustrationType": 2,
+    "OffsetX": -1102.0,
+    "OffsetY": -1723.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 5,
+    "IllustrationType": 1,
+    "OffsetX": -330.0,
+    "OffsetY": 15.0,
+    "OffsetScale": 0.949999988079071
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 5,
+    "IllustrationType": 2,
+    "OffsetX": -1122.0,
+    "OffsetY": -2136.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 6,
+    "IllustrationType": 1,
+    "OffsetX": -398.0,
+    "OffsetY": 158.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 6,
+    "IllustrationType": 2,
+    "OffsetX": -1000.0,
+    "OffsetY": -1615.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 7,
+    "IllustrationType": 1,
+    "OffsetX": -399.0,
+    "OffsetY": 242.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 7,
+    "IllustrationType": 2,
+    "OffsetX": -1011.0,
+    "OffsetY": -1547.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 8,
+    "IllustrationType": 1,
+    "OffsetX": 354.0,
+    "OffsetY": 17.0,
+    "OffsetScale": 0.44999998807907104
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 8,
+    "IllustrationType": 2,
+    "OffsetX": -5.0,
+    "OffsetY": -1124.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 9,
+    "IllustrationType": 1,
+    "OffsetX": -1.0,
+    "OffsetY": -138.0,
+    "OffsetScale": 0.3199999928474426
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 9,
+    "IllustrationType": 2,
+    "OffsetX": -13.0,
+    "OffsetY": -724.0,
+    "OffsetScale": 0.4399999976158142
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 10,
+    "IllustrationType": 1,
+    "OffsetX": 980.0,
+    "OffsetY": 298.0,
+    "OffsetScale": 0.9200000166893005
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 10,
+    "IllustrationType": 2,
+    "OffsetX": 0.0,
+    "OffsetY": -270.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 11,
+    "IllustrationType": 2,
+    "OffsetX": -265.0,
+    "OffsetY": -1797.0,
+    "OffsetScale": 1.399999976158142
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 12,
+    "IllustrationType": 2,
+    "OffsetX": 0.0,
+    "OffsetY": -1445.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 13,
+    "IllustrationType": 1,
+    "OffsetX": 6.0,
+    "OffsetY": 49.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 13,
+    "IllustrationType": 2,
+    "OffsetX": -657.0,
+    "OffsetY": -1415.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 14,
+    "IllustrationType": 1,
+    "OffsetX": 717.0,
+    "OffsetY": 10.0,
+    "OffsetScale": 0.9200000166893005
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 14,
+    "IllustrationType": 2,
+    "OffsetX": -46.0,
+    "OffsetY": -1839.0,
+    "OffsetScale": 1.399999976158142
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 15,
+    "IllustrationType": 1,
+    "OffsetX": 387.0,
+    "OffsetY": -30.0,
+    "OffsetScale": 0.49000000953674316
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 15,
+    "IllustrationType": 2,
+    "OffsetX": -5.0,
+    "OffsetY": -1145.0,
+    "OffsetScale": 0.8299999833106995
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 16,
+    "IllustrationType": 1,
+    "OffsetX": -41.0,
+    "OffsetY": -9.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 16,
+    "IllustrationType": 2,
+    "OffsetX": -720.0,
+    "OffsetY": -1440.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 17,
+    "IllustrationType": 1,
+    "OffsetX": -629.0,
+    "OffsetY": -1353.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 17,
+    "IllustrationType": 2,
+    "OffsetX": -714.0,
+    "OffsetY": -1390.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 18,
+    "IllustrationType": 2,
+    "OffsetX": -36.0,
+    "OffsetY": 8.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 19,
+    "IllustrationType": 2,
+    "OffsetX": -40.0,
+    "OffsetY": -110.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104102,
+    "DisplayScreenType": 20,
+    "IllustrationType": 2,
+    "OffsetX": -120.0,
     "OffsetY": -40.0,
     "OffsetScale": 1.5
   },
@@ -10485,7 +11325,7 @@
     "IllustrationType": 2,
     "OffsetX": 0.0,
     "OffsetY": -975.0,
-    "OffsetScale": 0.8399999737739563
+    "OffsetScale": 0.8199999928474426
   },
   {
     "CostumeCode": 104301,
@@ -10581,7 +11421,7 @@
     "IllustrationType": 2,
     "OffsetX": 0.0,
     "OffsetY": -1025.0,
-    "OffsetScale": 0.8399999737739563
+    "OffsetScale": 0.8199999928474426
   },
   {
     "CostumeCode": 104301,
@@ -10633,6 +11473,286 @@
   },
   {
     "CostumeCode": 104301,
+    "DisplayScreenType": 20,
+    "IllustrationType": 2,
+    "OffsetX": 0.0,
+    "OffsetY": 250.0,
+    "OffsetScale": 1.5
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 1,
+    "IllustrationType": 1,
+    "OffsetX": -142.0,
+    "OffsetY": 164.0,
+    "OffsetScale": 1.2000000476837158
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 1,
+    "IllustrationType": 2,
+    "OffsetX": -1095.0,
+    "OffsetY": -1920.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 2,
+    "IllustrationType": 1,
+    "OffsetX": -539.0,
+    "OffsetY": 405.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 2,
+    "IllustrationType": 2,
+    "OffsetX": -1051.0,
+    "OffsetY": -1257.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 3,
+    "IllustrationType": 1,
+    "OffsetX": -534.0,
+    "OffsetY": 325.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 3,
+    "IllustrationType": 2,
+    "OffsetX": -1038.0,
+    "OffsetY": -1352.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 4,
+    "IllustrationType": 1,
+    "OffsetX": -546.0,
+    "OffsetY": 163.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 4,
+    "IllustrationType": 2,
+    "OffsetX": -1092.0,
+    "OffsetY": -1523.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 5,
+    "IllustrationType": 1,
+    "OffsetX": -143.0,
+    "OffsetY": 167.0,
+    "OffsetScale": 1.2000000476837158
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 5,
+    "IllustrationType": 2,
+    "OffsetX": -1100.0,
+    "OffsetY": -1899.0,
+    "OffsetScale": 1.600000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 6,
+    "IllustrationType": 1,
+    "OffsetX": -391.0,
+    "OffsetY": 277.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 6,
+    "IllustrationType": 2,
+    "OffsetX": -986.0,
+    "OffsetY": -1422.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 7,
+    "IllustrationType": 1,
+    "OffsetX": -379.0,
+    "OffsetY": 369.0,
+    "OffsetScale": 0.800000011920929
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 7,
+    "IllustrationType": 2,
+    "OffsetX": -1003.0,
+    "OffsetY": -1335.0,
+    "OffsetScale": 1.2999999523162842
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 8,
+    "IllustrationType": 1,
+    "OffsetX": 411.0,
+    "OffsetY": 83.0,
+    "OffsetScale": 0.550000011920929
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 8,
+    "IllustrationType": 2,
+    "OffsetX": 2.0,
+    "OffsetY": -1011.0,
+    "OffsetScale": 0.8299999833106995
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 9,
+    "IllustrationType": 1,
+    "OffsetX": 5.0,
+    "OffsetY": -82.0,
+    "OffsetScale": 0.33000001311302185
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 9,
+    "IllustrationType": 2,
+    "OffsetX": -10.0,
+    "OffsetY": -660.0,
+    "OffsetScale": 0.4399999976158142
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 10,
+    "IllustrationType": 1,
+    "OffsetX": 960.0,
+    "OffsetY": 427.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 10,
+    "IllustrationType": 2,
+    "OffsetX": -80.0,
+    "OffsetY": -125.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 11,
+    "IllustrationType": 2,
+    "OffsetX": -239.0,
+    "OffsetY": -1641.0,
+    "OffsetScale": 1.440999984741211
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 12,
+    "IllustrationType": 2,
+    "OffsetX": 7.0,
+    "OffsetY": -1334.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 13,
+    "IllustrationType": 1,
+    "OffsetX": -22.0,
+    "OffsetY": 177.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 13,
+    "IllustrationType": 2,
+    "OffsetX": -635.0,
+    "OffsetY": -1289.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 14,
+    "IllustrationType": 1,
+    "OffsetX": 690.0,
+    "OffsetY": 107.0,
+    "OffsetScale": 0.949999988079071
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 14,
+    "IllustrationType": 2,
+    "OffsetX": -23.0,
+    "OffsetY": -1684.0,
+    "OffsetScale": 1.399999976158142
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 15,
+    "IllustrationType": 1,
+    "OffsetX": 378.0,
+    "OffsetY": 34.0,
+    "OffsetScale": 0.5099999904632568
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 15,
+    "IllustrationType": 2,
+    "OffsetX": 4.0,
+    "OffsetY": -1036.0,
+    "OffsetScale": 0.8299999833106995
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 16,
+    "IllustrationType": 1,
+    "OffsetX": -66.0,
+    "OffsetY": 117.0,
+    "OffsetScale": 0.8500000238418579
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 16,
+    "IllustrationType": 2,
+    "OffsetX": -702.0,
+    "OffsetY": -1302.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 17,
+    "IllustrationType": 1,
+    "OffsetX": -638.0,
+    "OffsetY": -1235.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 17,
+    "IllustrationType": 2,
+    "OffsetX": -653.0,
+    "OffsetY": -1222.0,
+    "OffsetScale": 1.100000023841858
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 18,
+    "IllustrationType": 2,
+    "OffsetX": 6.0,
+    "OffsetY": 192.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104302,
+    "DisplayScreenType": 19,
+    "IllustrationType": 2,
+    "OffsetX": -11.0,
+    "OffsetY": 86.0,
+    "OffsetScale": 1.0
+  },
+  {
+    "CostumeCode": 104302,
     "DisplayScreenType": 20,
     "IllustrationType": 2,
     "OffsetX": 0.0,
