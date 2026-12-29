@@ -1,12 +1,16 @@
 name: Update data
 
 on:
-  schedule:
-    - cron: '0 */2 * * *'
   workflow_dispatch:
+  repository_dispatch:
+    types: [update]
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
 
 jobs:
   update:
